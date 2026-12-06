@@ -402,6 +402,40 @@
   });
   $('yil').textContent = new Date().getFullYear();
 
+
+  function skyPlaceholder(c) {
+    var i = (c && c.iletisim) || {};
+    var tel = i.telefonGosterim || '+90 532 201 22 27';
+    var wa = (typeof i.whatsapp === 'string' && /^\d{10,15}$/.test(i.whatsapp)) ? i.whatsapp : '905322012227';
+    var href = 'https://wa.me/' + wa + '?text=' + encodeURIComponent('Merhaba, web sitesi yan reklam alanı hakkında bilgi almak istiyorum.');
+    return '<a class="sky-ph wa-link" href="' + href + '" target="_blank" rel="noopener"><span class="sky-k">REKLAM ALANI</span><span class="sky-s">160 × 600</span><span class="sky-c">Reklam vermek için:<br>' + esc(tel) + '</span></a>';
+  }
+  function renderSky(c) {
+    function fill(id, ad) {
+      var box = $(id); if (!box) return;
+      var img = ad && localImg(ad.gorsel);
+      if (img) {
+        var alt = ad.baslik ? String(ad.baslik) : 'Reklam';
+        var inner = '<img src="' + esc(img) + '" width="160" height="600" alt="' + esc(alt) + '" loading="lazy">';
+        var href = https(ad.link);
+        box.innerHTML = href
+          ? '<a class="sky-ad" href="' + esc(href) + '" target="_blank" rel="noopener">' + inner + '</a>'
+          : '<div class="sky-ad">' + inner + '</div>';
+      } else {
+        box.innerHTML = skyPlaceholder(c);
+      }
+    }
+    fill('skyLIn', c && c.yanReklamSol);
+    fill('skyRIn', c && c.yanReklamSag);
+  }
+  function syncHeaderH() {
+    var h = $('top');
+    if (h) document.documentElement.style.setProperty('--header-h', (h.offsetHeight + 8) + 'px');
+  }
+  if (window.ResizeObserver && $('top')) new ResizeObserver(syncHeaderH).observe($('top'));
+  window.addEventListener('resize', syncHeaderH);
+  syncHeaderH();
+
   /* ---------- uygulama config.json (afiş, reklam, iletişim) ---------- */
   function applyConfig(c) {
     var posters = null;

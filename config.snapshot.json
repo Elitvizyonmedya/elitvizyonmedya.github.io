@@ -438,5 +438,17 @@
       "yedekPuan": "https://www.thesportsdb.com/api/v1/json/123/lookuptable.php?l=4339&s={season}",
       "yedekFikstur": "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4339&r={week}&s={season}"
     }
+  },
+  "yanReklamSol": {
+    "gorsel": "",
+    "link": "",
+    "baslik": "",
+    "linkModu": "external"
+  },
+  "yanReklamSag": {
+    "gorsel": "",
+    "link": "",
+    "baslik": "",
+    "linkModu": "external"
   }
 }

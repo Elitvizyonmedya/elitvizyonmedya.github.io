@@ -15,6 +15,25 @@ button{font:inherit;cursor:pointer;color:inherit}
 .gold{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 
 
+
+/* ---------- yan reklam (yalnızca geniş masaüstü) ---------- */
+:root{--header-h:142px}
+.shell{display:block}
+.sky{display:none}
+.sky-in{position:sticky;top:var(--header-h);width:160px}
+.sky-ph,.sky-ad{display:flex;flex-direction:column;align-items:center;justify-content:center;width:160px;height:600px;text-align:center;box-sizing:border-box}
+.sky-ph{gap:14px;padding:18px 12px;background:#f6f6f6;border:1px dashed #c8c8c8;color:#444;transition:border-color .2s,background .2s}
+.sky-ph:hover{border-color:var(--red);background:#fbf6f6}
+.sky-k{font-family:var(--cond);font-weight:800;letter-spacing:.18em;font-size:.95rem;color:var(--red)}
+.sky-s{font-size:.68rem;color:#9a9a9a;letter-spacing:.08em}
+.sky-c{font-size:.78rem;line-height:1.45;color:#555}
+.sky-ad{background:#f3f3f3;border:1px solid var(--line);overflow:hidden}
+.sky-ad img{width:160px;height:600px;object-fit:contain;background:#fff}
+@media(min-width:1600px){
+  .shell{display:grid;grid-template-columns:160px minmax(0,1240px) 160px;justify-content:center;column-gap:16px;width:min(1592px,100%);margin-inline:auto;padding:16px 0 0;align-items:start}
+  .sky{display:block;align-self:stretch;min-width:0}
+  .shell .wrap{width:100%}
+}
 /* ---------- piyasa şeridi ---------- */
 .tape{display:flex;align-items:stretch;background:#161616;color:#e8e8e8;height:32px;font-size:12px;border-bottom:1px solid #2a2a2a;user-select:none}
 .tape[hidden]{display:none!important}
