@@ -243,7 +243,9 @@
       }
       return '<div class="mk"><span>' + esc(it.label) + '</span><strong>' + esc(fmt(it)) + '</strong>' + b + '</div>';
     }).join('');
-    $('mkTime').textContent = m.updated ? 'Güncelleme: ' + clock(m.updated) : '';
+    var times = items.map(function (it) { return Date.parse(it.time || it.date || ''); }).filter(function (t) { return !isNaN(t); });
+    var last = times.length ? new Date(Math.max.apply(null, times)).toISOString() : m.updated;
+    $('mkTime').textContent = last ? 'Son veri: ' + clock(last) : '';
     $('mkNote').textContent = 'Kaynak: ' + (m.source || '') + '. Veriler gecikmeli ve bilgi amaçlıdır; yatırım tavsiyesi değildir.' + (m.note ? ' ' + m.note : '');
     $('market').hidden = false;
   }
