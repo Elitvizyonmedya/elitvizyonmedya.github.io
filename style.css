@@ -303,4 +303,21 @@ img.ph-fallback{object-fit:contain!important;background:#000;padding:18%}
  .foot-links{justify-content:center}
 }
 @media(min-width:1200px){.cat-h h1{font-size:2.8rem}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* ---------- splash ---------- */
+html.splash-on{overflow:hidden}
+.splash{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:radial-gradient(ellipse 70% 55% at 50% 42%,#ff2a36 0%,var(--red) 55%,#9a040d 100%);color:#fff;-webkit-tap-highlight-color:transparent;cursor:pointer;transition:opacity .45s ease,visibility .45s ease}
+.splash.is-out{opacity:0;visibility:hidden;pointer-events:none}
+.splash[hidden]{display:none!important}
+.splash-hit{background:none;border:0;color:#fff;display:flex;flex-direction:column;align-items:center;gap:22px;padding:24px;cursor:pointer;width:100%;max-width:640px}
+.splash-logo{width:min(42vw,220px);height:auto;border-radius:50%;filter:drop-shadow(0 8px 28px rgba(0,0,0,.28));animation:spLogo .7s cubic-bezier(.2,.8,.2,1) both}
+.splash-line{font-family:var(--cond);font-weight:800;font-size:clamp(1.25rem,4.6vw,2rem);letter-spacing:.08em;line-height:1.2;text-align:center;text-shadow:0 2px 10px rgba(0,0,0,.2);animation:spText .65s ease-out .45s both}
+.splash-skip{position:absolute;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:5px 12px;pointer-events:none}
+@keyframes spLogo{from{opacity:0;transform:scale(.72)}to{opacity:1;transform:none}}
+@keyframes spText{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(min-width:900px){.splash-logo{width:240px}.splash-line{letter-spacing:.12em}}
+@media(prefers-reduced-motion:reduce){
+  *:not(#splash):not(#splash *){animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .splash-logo,.splash-line{animation:none!important;opacity:1;transform:none}
+  .splash{transition:opacity .2s ease,visibility .2s ease}
+}
+

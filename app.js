@@ -1,5 +1,39 @@
 (function () {
   'use strict';
+
+  /* Açılış tanıtımı: yalnızca sayfa yüklenince bir kez (hash değişiminde tekrarlanmaz). */
+  (function splash() {
+    var el = document.getElementById('splash');
+    if (!el) { document.documentElement.classList.remove('splash-on'); return; }
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var done = false;
+    function finish() {
+      el.hidden = true;
+      el.setAttribute('aria-hidden', 'true');
+      el.removeAttribute('aria-modal');
+      document.documentElement.classList.remove('splash-on');
+    }
+    function hide() {
+      if (done) return;
+      done = true;
+      el.classList.add('is-out');
+      var t = setTimeout(finish, reduce ? 250 : 480);
+      el.addEventListener('transitionend', function onEnd(e) {
+        if (e.propertyName === 'opacity' || e.propertyName === 'visibility') {
+          el.removeEventListener('transitionend', onEnd);
+          clearTimeout(t);
+          finish();
+        }
+      });
+    }
+    el.addEventListener('click', hide);
+    document.addEventListener('keydown', function onKey(e) {
+      if (el.hidden) { document.removeEventListener('keydown', onKey); return; }
+      if (e.key === 'Escape' || e.key === 'Enter' || e.key === ' ') { e.preventDefault(); hide(); }
+    });
+    setTimeout(hide, reduce ? 500 : 2300);
+  })();
+
   var CONFIG_URL = 'https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/config.json';
   var REPO_IMG = 'https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/images/';
   var LOCAL_IMGS = ['slayt1-onder-akgun','slayt2-eylul-yildirim','slayt3-saniye-sen','slayt4-ercan-kezer','reklam1-mcdonalds','reklam2-shell','reklam3-arcelik','reklam4-elitx'];

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" class="splash-on">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -29,6 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="preload" as="image" href="img/logo-512.webp" type="image/webp">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {
@@ -48,6 +49,14 @@
 </script>
 </head>
 <body>
+<noscript><style>#splash{display:none!important}html.splash-on{overflow:auto!important}</style></noscript>
+<div id="splash" class="splash" role="dialog" aria-label="Elit Vizyon Medya" aria-modal="true">
+  <button type="button" class="splash-hit" id="splashHit" aria-label="Tanıtımı atla">
+    <img class="splash-logo" src="img/logo-512.webp" width="220" height="220" alt="Elitvizyon">
+    <p class="splash-line">Türkiye'nin Ekonomi Sayfası</p>
+  </button>
+  <span class="splash-skip" aria-hidden="true">Atla</span>
+</div>
 <a class="skip" href="#icerik">İçeriğe geç</a>
 
 <header class="top" id="top">
