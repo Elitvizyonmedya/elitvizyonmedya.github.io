@@ -1,0 +1,442 @@
+{
+  "configVersion": 1,
+  "uygulama": {
+    "ad": "Elitvizyonmedya",
+    "slogan": "Gündem, piyasalar ve hava durumu — tek ekranda.",
+    "hakkimizda": "Elitvizyonmedya; dijital medya, sosyal medya yönetimi ve içerik üretimi alanında markalara yaratıcı çözümler sunan bir medya ajansıdır. Bu uygulama ile güncel haberleri, anlık döviz ve altın kurlarını, kripto piyasasını ve hava durumunu tek bir yerden takip edebilirsiniz."
+  },
+  "iletisim": {
+    "telefon": "+905322012227",
+    "telefonGosterim": "+90 532 201 22 27",
+    "whatsapp": "905322012227",
+    "eposta": "info@elitvizyonmedya.com",
+    "web": "https://www.elitvizyonmedya.com",
+    "adres": "İstanbul, Türkiye"
+  },
+  "sosyal": {
+    "instagram": "https://www.instagram.com/elitvizyonmedya",
+    "youtube": "https://www.youtube.com/@elitvizyonmedya",
+    "tiktok": "https://www.tiktok.com/@elitvizyonmedya",
+    "x": "https://x.com/elitvizyonmedya",
+    "facebook": "https://www.facebook.com/elitvizyonmedya"
+  },
+  "feymanTvYoutube": "https://www.youtube.com/@FeymanTV",
+  "duyuru": {
+    "metin": "",
+    "link": "",
+    "linkModu": "inApp"
+  },
+  "afisler": [
+    {
+      "id": "onder-akgun",
+      "baslik": "Önder Akgün",
+      "altBaslik": "",
+      "gorsel": "https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/images/slayt1-onder-akgun.webp",
+      "link": "https://www.youtube.com/@FeymanTV",
+      "linkModu": "external"
+    },
+    {
+      "id": "eylul-yildirim",
+      "baslik": "Eylül Yıldırım",
+      "altBaslik": "",
+      "gorsel": "https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/images/slayt2-eylul-yildirim.webp",
+      "link": "https://www.youtube.com/@FeymanTV",
+      "linkModu": "external"
+    },
+    {
+      "id": "saniye-sen",
+      "baslik": "Saniye Şen",
+      "altBaslik": "",
+      "gorsel": "https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/images/slayt3-saniye-sen.webp",
+      "link": "https://www.youtube.com/@FeymanTV",
+      "linkModu": "external"
+    },
+    {
+      "id": "ercan-kezer",
+      "baslik": "Ercan Kezer",
+      "altBaslik": "Bir Dünya İş / Feyman TV",
+      "gorsel": "https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/images/slayt4-ercan-kezer.webp",
+      "link": "https://www.youtube.com/@FeymanTV",
+      "linkModu": "external"
+    }
+  ],
+  "reklamlar": [
+    {
+      "id": "mcdonalds",
+      "baslik": "McDonald’s mı söylesek?",
+      "gorsel": "https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/images/reklam1-mcdonalds.webp",
+      "link": "https://www.mcdonalds.com.tr",
+      "linkModu": "inApp"
+    },
+    {
+      "id": "shell",
+      "baslik": "Shell ile karada da uçun",
+      "gorsel": "https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/images/reklam2-shell.webp",
+      "link": "https://havadakaradakazan.com",
+      "linkModu": "inApp"
+    },
+    {
+      "id": "arcelik",
+      "baslik": "Arçelik Ek Garanti",
+      "gorsel": "https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/images/reklam3-arcelik.webp",
+      "link": "https://www.arcelik.com.tr/ek-garanti",
+      "linkModu": "inApp"
+    },
+    {
+      "id": "elitx",
+      "baslik": "ELITX Technology – Beyond Digital",
+      "gorsel": "https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/images/reklam4-elitx.webp",
+      "link": "",
+      "linkModu": "none"
+    }
+  ],
+  "slayt": [
+    {
+      "tip": "afis",
+      "ref": "onder-akgun"
+    },
+    {
+      "tip": "reklam",
+      "ref": "mcdonalds"
+    },
+    {
+      "tip": "haber"
+    },
+    {
+      "tip": "afis",
+      "ref": "eylul-yildirim"
+    },
+    {
+      "tip": "reklam",
+      "ref": "shell"
+    },
+    {
+      "tip": "haber"
+    },
+    {
+      "tip": "afis",
+      "ref": "saniye-sen"
+    },
+    {
+      "tip": "reklam",
+      "ref": "arcelik"
+    },
+    {
+      "tip": "haber"
+    },
+    {
+      "tip": "afis",
+      "ref": "ercan-kezer"
+    },
+    {
+      "tip": "reklam",
+      "ref": "elitx"
+    },
+    {
+      "tip": "haber"
+    }
+  ],
+  "haberKaynaklari": {
+    "anasayfa": [
+      {
+        "ad": "TRT Haber",
+        "url": "https://www.trthaber.com/manset_articles.rss"
+      },
+      {
+        "ad": "NTV",
+        "url": "https://www.ntv.com.tr/gundem.rss"
+      },
+      {
+        "ad": "Hürriyet",
+        "url": "https://www.hurriyet.com.tr/rss/anasayfa"
+      },
+      {
+        "ad": "CNN Türk",
+        "url": "https://www.cnnturk.com/feed/rss/all/news"
+      },
+      {
+        "ad": "Sözcü",
+        "url": "https://www.sozcu.com.tr/feeds-rss-category-sozcu"
+      },
+      {
+        "ad": "BBC Türkçe",
+        "url": "https://feeds.bbci.co.uk/turkce/rss.xml"
+      }
+    ],
+    "ekonomiSlayt": [
+      {
+        "ad": "TRT Haber",
+        "url": "https://www.trthaber.com/ekonomi_articles.rss"
+      },
+      {
+        "ad": "CNN Türk",
+        "url": "https://www.cnnturk.com/feed/rss/ekonomi/news"
+      },
+      {
+        "ad": "Sözcü",
+        "url": "https://www.sozcu.com.tr/feeds-rss-category-ekonomi"
+      },
+      {
+        "ad": "NTV",
+        "url": "https://www.ntv.com.tr/ekonomi.rss"
+      },
+      {
+        "ad": "BBC Türkçe",
+        "url": "https://feeds.bbci.co.uk/turkce/ekonomi/rss.xml"
+      }
+    ]
+  },
+  "haberKategorileri": [
+    {
+      "id": "anasayfa",
+      "etiket": "ANASAYFA",
+      "kaynaklar": []
+    },
+    {
+      "id": "gundem",
+      "etiket": "GÜNDEM",
+      "kaynaklar": [
+        {
+          "ad": "TRT Haber",
+          "url": "https://www.trthaber.com/gundem_articles.rss"
+        },
+        {
+          "ad": "CNN Türk",
+          "url": "https://www.cnnturk.com/feed/rss/turkiye/news"
+        },
+        {
+          "ad": "NTV",
+          "url": "https://www.ntv.com.tr/gundem.rss"
+        },
+        {
+          "ad": "Sözcü",
+          "url": "https://www.sozcu.com.tr/feeds-rss-category-gundem"
+        }
+      ]
+    },
+    {
+      "id": "dunya",
+      "etiket": "DÜNYA",
+      "kaynaklar": [
+        {
+          "ad": "TRT Haber",
+          "url": "https://www.trthaber.com/dunya_articles.rss"
+        },
+        {
+          "ad": "CNN Türk",
+          "url": "https://www.cnnturk.com/feed/rss/dunya/news"
+        }
+      ]
+    },
+    {
+      "id": "ekonomi",
+      "etiket": "EKONOMİ",
+      "kaynaklar": [
+        {
+          "ad": "TRT Haber",
+          "url": "https://www.trthaber.com/ekonomi_articles.rss"
+        },
+        {
+          "ad": "CNN Türk",
+          "url": "https://www.cnnturk.com/feed/rss/ekonomi/news"
+        }
+      ]
+    },
+    {
+      "id": "spor",
+      "etiket": "SPOR",
+      "kaynaklar": [
+        {
+          "ad": "TRT Haber",
+          "url": "https://www.trthaber.com/spor_articles.rss"
+        },
+        {
+          "ad": "CNN Türk",
+          "url": "https://www.cnnturk.com/feed/rss/spor/news"
+        }
+      ]
+    },
+    {
+      "id": "teknoloji",
+      "etiket": "TEKNOLOJİ",
+      "kaynaklar": [
+        {
+          "ad": "TRT Haber",
+          "url": "https://www.trthaber.com/bilim_teknoloji_articles.rss"
+        },
+        {
+          "ad": "CNN Türk",
+          "url": "https://www.cnnturk.com/feed/rss/teknoloji/news"
+        },
+        {
+          "ad": "NTV",
+          "url": "https://www.ntv.com.tr/teknoloji.rss"
+        },
+        {
+          "ad": "Sözcü",
+          "url": "https://www.sozcu.com.tr/feeds-rss-category-bilim-teknoloji"
+        }
+      ]
+    },
+    {
+      "id": "magazin",
+      "etiket": "MAGAZİN",
+      "kaynaklar": [
+        {
+          "ad": "CNN Türk",
+          "url": "https://www.cnnturk.com/feed/rss/magazin/news"
+        },
+        {
+          "ad": "Sözcü",
+          "url": "https://www.sozcu.com.tr/feeds-rss-category-magazin"
+        },
+        {
+          "ad": "Habertürk",
+          "url": "https://www.haberturk.com/rss/kategori/magazin.xml"
+        },
+        {
+          "ad": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/rss/magazin"
+        }
+      ]
+    },
+    {
+      "id": "saglik",
+      "etiket": "SAĞLIK",
+      "kaynaklar": [
+        {
+          "ad": "TRT Haber",
+          "url": "https://www.trthaber.com/saglik_articles.rss"
+        },
+        {
+          "ad": "CNN Türk",
+          "url": "https://www.cnnturk.com/feed/rss/saglik/news"
+        }
+      ]
+    },
+    {
+      "id": "kadin",
+      "etiket": "KADIN/YAŞAM",
+      "kaynaklar": [
+        {
+          "ad": "CNN Türk",
+          "url": "https://www.cnnturk.com/feed/rss/yasam/news"
+        },
+        {
+          "ad": "NTV",
+          "url": "https://www.ntv.com.tr/yasam.rss"
+        },
+        {
+          "ad": "Sözcü",
+          "url": "https://www.sozcu.com.tr/feeds-rss-category-hayat"
+        },
+        {
+          "ad": "Habertürk",
+          "url": "https://www.haberturk.com/rss/kategori/yasam.xml"
+        },
+        {
+          "ad": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/rss/yasam"
+        }
+      ]
+    },
+    {
+      "id": "kultur",
+      "etiket": "KÜLTÜR-SANAT",
+      "kaynaklar": [
+        {
+          "ad": "CNN Türk",
+          "url": "https://www.cnnturk.com/feed/rss/kultur-sanat/news"
+        },
+        {
+          "ad": "TRT Haber",
+          "url": "https://www.trthaber.com/kultur_sanat_articles.rss"
+        },
+        {
+          "ad": "Sözcü",
+          "url": "https://www.sozcu.com.tr/feeds-rss-category-kultur-sanat"
+        }
+      ]
+    }
+  ],
+  "produksiyon": [
+    {
+      "etiket": "Magazin",
+      "ikon": "magazin",
+      "renk": "#E91E63",
+      "kategori": "magazin"
+    },
+    {
+      "etiket": "Gündem",
+      "ikon": "gundem",
+      "renk": "#E30613",
+      "kategori": "gundem"
+    },
+    {
+      "etiket": "Spor",
+      "ikon": "spor",
+      "renk": "#2E7D32",
+      "kategori": "spor"
+    },
+    {
+      "etiket": "Ekonomi",
+      "ikon": "ekonomi",
+      "renk": "#1565C0",
+      "kategori": "ekonomi"
+    },
+    {
+      "etiket": "Teknoloji",
+      "ikon": "teknoloji",
+      "renk": "#6A1B9A",
+      "kategori": "teknoloji"
+    },
+    {
+      "etiket": "Sağlık",
+      "ikon": "saglik",
+      "renk": "#C62828",
+      "kategori": "saglik"
+    },
+    {
+      "etiket": "Kadın / Yaşam",
+      "ikon": "kadin",
+      "renk": "#AD1457",
+      "kategori": "kadin"
+    },
+    {
+      "etiket": "Kültür-Sanat",
+      "ikon": "kultur",
+      "renk": "#EF6C00",
+      "kategori": "kultur"
+    },
+    {
+      "etiket": "Programlarımız",
+      "ikon": "program",
+      "renk": "#4A342C",
+      "programlar": true
+    }
+  ],
+  "ozellikler": {
+    "produksiyonSekmesi": true,
+    "moduller": [
+      "doviz",
+      "altin",
+      "kripto",
+      "cevirici",
+      "hava",
+      "superlig",
+      "whatsapp",
+      "instagram",
+      "produksiyon",
+      "programlar",
+      "kaydedilenler",
+      "hakkimizda"
+    ],
+    "superLig": true,
+    "superLigKaynaklar": {
+      "puan": "https://site.api.espn.com/apis/v2/sports/soccer/tur.1/standings",
+      "fikstur": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
+      "yedekPuan": "https://www.thesportsdb.com/api/v1/json/123/lookuptable.php?l=4339&s={season}",
+      "yedekFikstur": "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4339&r={week}&s={season}"
+    }
+  }
+}

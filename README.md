@@ -7,3 +7,9 @@ Statik (HTML/CSS/JS) site. Yayın: https://elitvizyonmedya.github.io
   (https://github.com/Elitvizyonmedya/elitvizyon-uygulama). Okunamazsa sayfadaki statik içerik görünür.
 - Yeni afiş görseli eklerseniz uygulama deposundaki `images/` adresinden otomatik yüklenir.
 - Özel alan adı: Settings → Pages → Custom domain (bkz. `CNAME` notu).
+
+## Haber portalı (v2)
+- `scripts/fetch_news.py`: uygulamadaki `config.json` içindeki RSS kaynaklarını okur → `news.json` (başlık, kısa özet, görsel, kaynak adı, özgün bağlantı). Tam metin kopyalanmaz.
+- `scripts/fetch_market.py`: Dolar, Euro, Gram Altın, BIST 100 → `market.json` (Yahoo Finance + Frankfurter; veri yoksa kalem gizlenir).
+- `.github/workflows/haberler.yml`: yaklaşık 20 dakikada bir çalışır, değişiklik varsa `news.json`/`market.json` dosyalarını commit eder.
+- Elle çalıştırma: GitHub → Actions → "Haberleri ve piyasayı güncelle" → Run workflow.
