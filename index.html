@@ -96,6 +96,7 @@
       <a href="#/k/kadin" data-cat="kadin">KADIN / YAŞAM</a>
       <a href="#/k/kultur" data-cat="kultur">KÜLTÜR-SANAT</a>
       <a href="#/k/magazin" data-cat="magazin">MAGAZİN</a>
+      <a href="#/astroloji" data-cat="astroloji">ASTROLOJİ</a>
       <a href="#programlar" class="ev">ELİTVİZYON</a>
     </div>
   </nav>
@@ -112,7 +113,7 @@
   <div class="drawer-h"><b>MENÜ</b><button class="ib" id="drawerX" aria-label="Menüyü kapat"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
   <div class="drawer-b">
     <p class="dl">HABERLER</p>
-    <a href="#/">Anasayfa</a><a href="#/k/gundem">Gündem</a><a href="#/k/ekonomi">Ekonomi</a><a href="#/k/spor">Spor</a><a href="#/k/teknoloji">Teknoloji</a><a href="#/k/saglik">Sağlık</a><a href="#/k/kadin">Kadın / Yaşam</a><a href="#/k/kultur">Kültür-Sanat</a><a href="#/k/magazin">Magazin</a>
+    <a href="#/">Anasayfa</a><a href="#/k/gundem">Gündem</a><a href="#/k/ekonomi">Ekonomi</a><a href="#/k/spor">Spor</a><a href="#/k/teknoloji">Teknoloji</a><a href="#/k/saglik">Sağlık</a><a href="#/k/kadin">Kadın / Yaşam</a><a href="#/k/kultur">Kültür-Sanat</a><a href="#/k/magazin">Magazin</a><a href="#/astroloji">Astroloji</a>
     <p class="dl">ELİTVİZYON</p>
     <a href="#programlar">Programlar</a><a href="#canli">Canlı Yayın (Feyman TV)</a><a href="#dergi">Elitvizyon Dergi</a><a href="#uygulama">Mobil Uygulama</a><a href="#hakkimizda">Hakkımızda</a><a href="#iletisim">İletişim</a>
   </div>
@@ -163,6 +164,12 @@
   </section>
 
   <section class="wrap blk" data-news hidden><div class="sh"><h2><a href="#/k/gundem">GÜNDEM</a></h2><a class="all" href="#/k/gundem">Tümü ›</a></div><div class="grid g3" data-cat="gundem" data-n="6"></div></section>
+
+  <section class="wrap blk" id="astroloji">
+    <div class="sh"><h2><a href="#/astroloji">ASTROLOJİ</a></h2><a class="all" href="#/astroloji">Tümü ›</a></div>
+    <p class="blk-sub" id="astroSub">Günlük Burç Yorumları</p>
+    <div class="astro-grid" id="astroGrid"></div>
+  </section>
 
   <section class="wrap blk" id="programlar">
     <div class="sh ev"><h2>ELİTVİZYON PROGRAMLAR</h2><a class="all" href="https://www.youtube.com/@FeymanTV" target="_blank" rel="noopener">Feyman TV ›</a></div>
@@ -278,6 +285,26 @@
   </section>
 </div>
 
+<div id="view-astro" hidden>
+  <section class="wrap">
+    <div class="sh cat-h"><h1>ASTROLOJİ</h1></div>
+    <p class="blk-sub" id="astroPageSub">Günlük Burç Yorumları</p>
+    <div class="astro-grid" id="astroPageGrid"></div>
+  </section>
+</div>
+
+<div id="view-burc" hidden>
+  <article class="wrap art burc-art">
+    <a class="art-back" id="burcBack" href="#/astroloji">‹ Geri</a>
+    <p class="burc-sym" id="burcSym" aria-hidden="true"></p>
+    <h1 id="burcTitle"></h1>
+    <p class="art-date" id="burcDates"></p>
+    <p class="burc-when" id="burcWhen"></p>
+    <div class="art-body" id="burcBody"></div>
+    <p class="art-src" id="burcSrc"></p>
+  </article>
+</div>
+
 <div id="view-cat" hidden>
   <div class="wrap">
     <div class="sh cat-h"><h1 id="catTitle"></h1></div>
@@ -317,7 +344,7 @@
   <div class="wrap foot-in">
     <div class="foot-brand"><img src="img/logo-256.webp" width="64" height="64" alt="" loading="lazy"><div><b>ELİTVİZYON MEDYA</b><span>Elitlerin buluşma adresi</span></div></div>
     <nav class="foot-links" aria-label="Alt menü">
-      <a href="#/k/gundem">Gündem</a><a href="#/k/ekonomi">Ekonomi</a><a href="#/k/spor">Spor</a><a href="#programlar">Programlar</a><a href="#dergi">Dergi</a><a href="#hakkimizda">Hakkımızda</a><a href="#iletisim">İletişim</a>
+      <a href="#/k/gundem">Gündem</a><a href="#/k/ekonomi">Ekonomi</a><a href="#/k/spor">Spor</a><a href="#/astroloji">Astroloji</a><a href="#programlar">Programlar</a><a href="#dergi">Dergi</a><a href="#hakkimizda">Hakkımızda</a><a href="#iletisim">İletişim</a>
     </nav>
     <div class="social">
       <a href="https://www.instagram.com/elitvizyonmedya" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a>

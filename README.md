@@ -11,5 +11,6 @@ Statik (HTML/CSS/JS) site. Yayın: https://elitvizyonmedya.github.io
 ## Haber portalı (v2)
 - `scripts/fetch_news.py`: uygulamadaki `config.json` içindeki RSS kaynaklarını okur → `news.json` (kalıcı `id`, başlık, kısa özet, RSS gövdesi, görsel, kaynak adı, özgün bağlantı). Kaynak sitelerin haber metni çekilmez; kaynak adı yalnızca haber sayfasının altında görünür. Tıklanınca `#/h/<id>` ile sitede açılır.
 - `scripts/fetch_market.py`: Dolar, Euro, Gram Altın, BIST 100 → `market.json` (Yahoo Finance + Frankfurter; veri yoksa kalem gizlenir).
-- `.github/workflows/haberler.yml`: yaklaşık 20 dakikada bir çalışır, değişiklik varsa `news.json`/`market.json` dosyalarını commit eder.
+- `scripts/fetch_astro.py`: 12 burcun günlük yorumu → `astro.json` (Burç Bugün JSON/RSS; metin uydurulmaz, eksikte önceki tarihli yorum tutulur). Kaynak adı yalnızca burç sayfasının altında görünür; tıklanınca `#/burc/<id>` ile sitede açılır.
+- `.github/workflows/haberler.yml`: yaklaşık 20 dakikada bir çalışır, değişiklik varsa `news.json`/`market.json`/`astro.json` dosyalarını commit eder.
 - Elle çalıştırma: GitHub → Actions → "Haberleri ve piyasayı güncelle" → Run workflow.

@@ -87,7 +87,7 @@
   }, true);
 
   /* ---------- veri ---------- */
-  var NEWS = null, MARKET = null, INDEX = {};
+  var NEWS = null, MARKET = null, ASTRO = null, INDEX = {};
   var POSTERS = [
     { baslik: 'Önder Akgün', altBaslik: '', gorsel: 'img/slayt1-onder-akgun.webp', link: YT },
     { baslik: 'Eylül Yıldırım', altBaslik: '', gorsel: 'img/slayt2-eylul-yildirim.webp', link: YT },
@@ -159,10 +159,56 @@
     }).join('') || '<p class="empty">Sonuç bulunamadı.</p>';
   });
 
-  /* ---------- yönlendirme (#/ ana, #/k/kategori, #/h/id, #bölüm) ---------- */
+  var SIGNS = [
+    {id:'koc',name:'Koç',symbol:'♈',dates:'21 Mart – 19 Nisan'},
+    {id:'boga',name:'Boğa',symbol:'♉',dates:'20 Nisan – 20 Mayıs'},
+    {id:'ikizler',name:'İkizler',symbol:'♊',dates:'21 Mayıs – 20 Haziran'},
+    {id:'yengec',name:'Yengeç',symbol:'♋',dates:'21 Haziran – 22 Temmuz'},
+    {id:'aslan',name:'Aslan',symbol:'♌',dates:'23 Temmuz – 22 Ağustos'},
+    {id:'basak',name:'Başak',symbol:'♍',dates:'23 Ağustos – 22 Eylül'},
+    {id:'terazi',name:'Terazi',symbol:'♎',dates:'23 Eylül – 22 Ekim'},
+    {id:'akrep',name:'Akrep',symbol:'♏',dates:'23 Ekim – 21 Kasım'},
+    {id:'yay',name:'Yay',symbol:'♐',dates:'22 Kasım – 21 Aralık'},
+    {id:'oglak',name:'Oğlak',symbol:'♑',dates:'22 Aralık – 19 Ocak'},
+    {id:'kova',name:'Kova',symbol:'♒',dates:'20 Ocak – 18 Şubat'},
+    {id:'balik',name:'Balık',symbol:'♓',dates:'19 Şubat – 20 Mart'}
+  ];
+  function todayISO() {
+    return new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Istanbul' });
+  }
+  function dayLabel(iso) {
+    if (!iso) return '';
+    var d = new Date(iso + 'T12:00:00+03:00');
+    if (isNaN(d)) return iso;
+    return d.toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Istanbul' });
+  }
+  function astroById(id) {
+    var list = ASTRO && Array.isArray(ASTRO.signs) ? ASTRO.signs : [];
+    for (var i = 0; i < list.length; i++) if (list[i] && list[i].id === id) return list[i];
+    return null;
+  }
+  function astroCard(s) {
+    return '<a class="astro-card" href="#/burc/' + s.id + '"><span class="astro-sym" aria-hidden="true">' + s.symbol + '</span><b>' + esc(s.name) + '</b><small>' + esc(s.dates) + '</small></a>';
+  }
+  function renderAstro() {
+    var html = SIGNS.map(astroCard).join('');
+    if ($('astroGrid')) $('astroGrid').innerHTML = html;
+    if ($('astroPageGrid')) $('astroPageGrid').innerHTML = html;
+    var sub = 'Günlük Burç Yorumları';
+    var d = ASTRO && ASTRO.date;
+    if (d) sub += ' · ' + (ASTRO.dateLabel || dayLabel(d));
+    ['astroSub', 'astroPageSub'].forEach(function (id) { if ($(id)) $(id).textContent = sub; });
+  }
+
+  /* ---------- yönlendirme (#/ ana, #/k/kategori, #/h/id, #/astroloji, #/burc/…, #bölüm) ---------- */
   var vHome = $('view-home'), vCat = $('view-cat'), vArt = $('view-haber');
+  var vAstro = $('view-astro'), vBurc = $('view-burc');
   function setActive(id) { qsa('#catNav a').forEach(function (a) { a.classList.toggle('on', a.dataset.cat === id); }); }
-  function hideViews() { vHome.hidden = true; vCat.hidden = true; vArt.hidden = true; }
+  function hideViews() {
+    vHome.hidden = true; vCat.hidden = true; vArt.hidden = true;
+    if (vAstro) vAstro.hidden = true;
+    if (vBurc) vBurc.hidden = true;
+  }
   function bodyHtml(text) {
     if (!text) return '<p class="empty">Bu haberin ayrıntılı metni RSS kaynağında yer almıyor.</p>';
     return text.split(/\n\n+/).map(function (p) { return '<p>' + esc(p).replace(/\n/g, '<br>') + '</p>'; }).join('');
@@ -204,13 +250,70 @@
     document.title = i.title + ' | Elit Vizyon Medya';
     window.scrollTo(0, 0);
   }
+  function showAstro() {
+    hideViews();
+    if (vAstro) vAstro.hidden = false;
+    setActive('astroloji');
+    document.title = 'Astroloji | Günlük Burç Yorumları | Elit Vizyon Medya';
+    window.scrollTo(0, 0);
+    var a = qs('#catNav a.on'); if (a && a.scrollIntoView) a.scrollIntoView({ block: 'nearest', inline: 'center' });
+  }
+  function showBurc(id) {
+    hideViews();
+    if (vBurc) vBurc.hidden = false;
+    setActive('astroloji');
+    var back = window._listHash || '#/astroloji';
+    if (back === '#/' || back === '#/astroloji' || back === '#astroloji') $('burcBack').href = back === '#/' ? '#astroloji' : back;
+    else $('burcBack').href = '#/astroloji';
+    var meta = null;
+    for (var i = 0; i < SIGNS.length; i++) if (SIGNS[i].id === id) meta = SIGNS[i];
+    if (!meta) {
+      $('burcSym').textContent = '';
+      $('burcTitle').textContent = 'Burç bulunamadı';
+      $('burcDates').textContent = '';
+      $('burcWhen').textContent = '';
+      $('burcBody').innerHTML = '<p class="empty">Bu burç adresi geçersiz. <a href="#/astroloji">Tüm burçlara dön</a></p>';
+      $('burcSrc').innerHTML = '';
+      document.title = 'Burç bulunamadı | Elit Vizyon Medya';
+      window.scrollTo(0, 0);
+      return;
+    }
+    var data = astroById(id);
+    $('burcSym').textContent = meta.symbol;
+    $('burcTitle').textContent = meta.name + ' Burcu';
+    $('burcDates').textContent = meta.dates;
+    var when = data && data.date;
+    var today = todayISO();
+    if (when) {
+      var label = (data && data.dateLabel) || dayLabel(when);
+      $('burcWhen').textContent = when === today ? label : (label + ' tarihli yorum');
+      $('burcWhen').classList.toggle('burc-stale', when !== today);
+    } else {
+      $('burcWhen').textContent = '';
+      $('burcWhen').classList.remove('burc-stale');
+    }
+    var text = data && data.text;
+    if (text) $('burcBody').innerHTML = bodyHtml(text);
+    else $('burcBody').innerHTML = '<p class="empty">Bu burç için kayıtlı bir yorum yok. Lütfen daha sonra tekrar deneyin.</p>';
+    var src = (data && data.source) || (ASTRO && ASTRO.source) || '';
+    var url = (data && https(data.url)) || (ASTRO && https(ASTRO.sourceUrl)) || '';
+    if (src && url) $('burcSrc').innerHTML = 'Kaynak: <a href="' + esc(url) + '" target="_blank" rel="noopener nofollow">' + esc(src) + '</a>';
+    else if (src) $('burcSrc').textContent = 'Kaynak: ' + src;
+    else $('burcSrc').innerHTML = '';
+    document.title = meta.name + ' Burcu | Elit Vizyon Medya';
+    window.scrollTo(0, 0);
+  }
   function route() {
     var h = location.hash || '#/';
     if (h === '#') h = '#/';
     var isArt = /^#\/h\//.test(h);
-    if (!isArt) window._listHash = h;
+    var isBurc = /^#\/burc\//.test(h);
+    if (!isArt && !isBurc) window._listHash = h;
     var hm = h.match(/^#\/h\/([a-f0-9]{8,40})$/i);
     if (hm) { showArticle(hm[1].toLowerCase()); return; }
+    var bm = h.match(/^#\/burc\/([a-z]+)\/?$/);
+    if (bm) { showBurc(bm[1]); return; }
+    if (h === '#/astroloji') { showAstro(); return; }
     var m = h.match(/^#\/k\/(\w+)/);
     if (m && CAT_TITLES[m[1]]) {
       var id = m[1], list = cat(id);
@@ -327,6 +430,7 @@
     restart();
     renderMarket();
     renderTape();
+    renderAstro();
     route();
   }
 
@@ -483,10 +587,12 @@
   Promise.all([
     fetchJson('news.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; }),
     fetchJson('market.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; }),
-    fetchJson(CONFIG_URL, 6000, { cache: 'no-cache' }).catch(function () { return null; })
+    fetchJson(CONFIG_URL, 6000, { cache: 'no-cache' }).catch(function () { return null; }),
+    fetchJson('astro.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; })
   ]).then(function (r) {
     NEWS = r[0]; MARKET = r[1];
     posters = r[2] ? applyConfig(r[2]) : null;
+    ASTRO = r[3];
     render(posters);
   });
 })();

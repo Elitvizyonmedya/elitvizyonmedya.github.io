@@ -267,7 +267,7 @@ img.ph-fallback{object-fit:contain!important;background:#000;padding:18%}
 .cat-h{margin-top:20px}
 .cat-h h1{font-size:2.2rem;color:var(--red)}
 .empty{padding:40px 0;color:var(--mut)}
-#view-cat,#view-haber{padding-bottom:30px}
+#view-cat,#view-haber,#view-astro,#view-burc{padding-bottom:30px}
 .art{max-width:820px;padding-top:8px}
 .art-back{display:inline-block;color:var(--red);font-weight:700;font-size:.95rem;margin:6px 0 16px}
 .art-back:hover{text-decoration:underline}
@@ -283,6 +283,20 @@ img.ph-fallback{object-fit:contain!important;background:#000;padding:18%}
 .art-src a{color:#8a8a8a;text-decoration:underline}
 .art-src a:hover{color:var(--ink)}
 .art-rel{margin-top:44px;padding-bottom:20px}
+
+
+/* ---------- astroloji ---------- */
+.astro-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.astro-card{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4px;padding:16px 8px 14px;border:1px solid var(--line);border-radius:6px;background:#fff;min-height:112px;transition:border-color .2s,box-shadow .2s}
+.astro-card:hover{border-color:var(--red);box-shadow:0 4px 14px rgba(227,6,19,.08)}
+.astro-sym{font-size:1.7rem;line-height:1;color:var(--red)}
+.astro-card b{font-family:var(--cond);font-weight:800;letter-spacing:.04em;font-size:1.05rem}
+.astro-card small{color:var(--mut);font-size:.72rem;line-height:1.25}
+.burc-sym{font-size:3.2rem;line-height:1;color:var(--red);margin:8px 0 4px}
+.burc-when{font-weight:600;color:var(--ink);margin:0 0 16px}
+.burc-when.burc-stale{color:#8a8a8a}
+@media(min-width:640px){.astro-grid{grid-template-columns:repeat(4,1fr);gap:12px}}
+@media(min-width:960px){.astro-grid{grid-template-columns:repeat(6,1fr)}}
 
 /* ---------- footer ---------- */
 .foot{margin-top:50px;background:#111;color:#ddd;border-top:4px solid var(--red);padding:34px 0 20px}
