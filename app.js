@@ -326,7 +326,46 @@
     if (tkItems.length) { tkShow(); clearInterval(tkTimer); tkTimer = setInterval(tkNext, 5000); } else { $('tkN').hidden = true; }
     restart();
     renderMarket();
+    renderTape();
     route();
+  }
+
+
+  function renderTape() {
+    var el = $('tape'), track = $('tapeTrack');
+    if (!el || !track) return;
+    var m = MARKET;
+    var list = (m && Array.isArray(m.ticker) && m.ticker.length) ? m.ticker : (m && Array.isArray(m.items) ? m.items : []);
+    list = list.filter(function (it) { return it && typeof it.value === 'number' && isFinite(it.value); });
+    if (!list.length) { el.hidden = true; return; }
+    var fmt = function (it) {
+      var d = (it.unit === '₺' && it.value >= 10000) ? 0 : (it.unit === '$' || it.unit === '₺' ? 2 : 2);
+      if (it.key === 'usd' || it.key === 'eur' || it.key === 'gbp') d = 2;
+      var n = Number(it.value).toLocaleString('tr-TR', { minimumFractionDigits: d, maximumFractionDigits: d });
+      if (it.unit === '$') return '$' + n;
+      if (it.unit === '₺') return n + ' ₺';
+      return n;
+    };
+    var cells = list.map(function (it) {
+      var chg = '';
+      if (typeof it.change === 'number' && isFinite(it.change)) {
+        var c = it.change, cls = c > 0.004 ? 'up' : c < -0.004 ? 'dn' : 'fl';
+        var arrow = c > 0.004 ? '▲ ' : c < -0.004 ? '▼ ' : '';
+        chg = '<span class="tape-chg ' + cls + '">' + arrow + '%' + Math.abs(c).toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + '</span>';
+      }
+      return '<span class="tape-item"><span class="nm">' + esc(it.label) + '</span><span class="px">' + esc(fmt(it)) + '</span>' + chg + '</span>';
+    }).join('');
+    track.innerHTML = '<span class="tape-run">' + cells + '</span><span class="tape-run tape-copy" aria-hidden="true">' + cells + '</span>';
+    var sec = Math.max(35, Math.min(80, list.length * 2.6));
+    track.style.animationDuration = sec + 's';
+    var tEl = $('tapeTime');
+    if (tEl) {
+      var times = list.map(function (it) { return Date.parse(it.time || it.date || ''); }).filter(function (t) { return !isNaN(t); });
+      var last = times.length ? new Date(Math.max.apply(null, times)).toISOString() : (m && m.updated);
+      var delay = (m && m.delay) || '15–20 dk gecikmeli';
+      tEl.textContent = last ? clock(last) + ' · gecikmeli' : delay;
+    }
+    el.hidden = false;
   }
 
   function renderMarket() {
