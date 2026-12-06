@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """RSS kaynaklarından haber başlıklarını derler -> news.json. Yalnızca standart kütüphane.
 Kaynak listesi uygulamanın config.json dosyasından okunur (olmazsa config.snapshot.json).
-Tam metin kopyalanmaz: başlık + kısa özet + görsel + kaynak adı + özgün bağlantı saklanır."""
-import json, re, html, sys, os, time, urllib.request, concurrent.futures as cf
+Kaynak sitelerin haber gövdesi çekilmez; yalnızca RSS'teki başlık, özet, content:encoded
+(varsa), görsel, tarih ve özgün bağlantı saklanır. id, bağlantının kalıcı özetidir."""
+import json, re, html, sys, os, hashlib, urllib.request, concurrent.futures as cf
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone, timedelta
@@ -12,6 +13,8 @@ CONFIG_URL = 'https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygul
 UA = 'Mozilla/5.0 (compatible; ElitvizyonHaberBot/1.0; +https://elitvizyonmedya.github.io)'
 PER_CAT = 30
 MAX_AGE_DAYS = 4
+BODY_MAX = 8000
+TEXT_TAGS = ('title', 'link', 'description', 'pubDate', 'abstract', 'encoded', 'text')
 
 def get(url, timeout=20):
     req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/rss+xml, application/xml, text/xml, */*'})
@@ -36,6 +39,26 @@ def clean(text, limit=None):
     if limit and len(t) > limit:
         t = t[:limit].rsplit(' ', 1)[0].rstrip(' ,;:-–') + '…'
     return t
+
+def clean_body(text):
+    if not text: return ''
+    t = re.sub(r'(?i)<br\s*/?>', '\n', text)
+    t = re.sub(r'(?i)</p>\s*<p[^>]*>', '\n\n', t)
+    t = re.sub(r'(?i)</h[1-6]>', '\n\n', t)
+    t = re.sub(r'(?i)</li>', '\n', t)
+    t = re.sub(r'<[^>]+>', ' ', t)
+    t = html.unescape(t)
+    t = re.sub(r'[ \t]+', ' ', t)
+    t = re.sub(r' *\n *', '\n', t)
+    t = re.sub(r'\n{3,}', '\n\n', t).strip()
+    t = re.sub(r'\s*©\s*.+$', '', t).strip()  # RSS sonundaki telif satırını çıkar
+    if len(t) > BODY_MAX:
+        t = t[:BODY_MAX].rsplit(' ', 1)[0].rstrip(' ,;:-–') + '…'
+    return t
+
+def make_id(url):
+    key = url.replace('http://', 'https://', 1).split('?')[0].rstrip('/').lower()
+    return hashlib.sha1(key.encode('utf-8')).hexdigest()[:16]
 
 IMG_RE = re.compile(r'<img[^>]+src=["\']([^"\']+)["\']', re.I)
 
@@ -75,6 +98,12 @@ def parse_date(s):
         except Exception:
             return None
 
+def elem_text(el):
+    if el is None: return ''
+    if el.text and el.text.strip(): return el.text
+    parts = [t for t in el.itertext() if t and t.strip()]
+    return ''.join(parts) if parts else ''
+
 def fetch_feed(src):
     name, url = src['ad'], src['url']
     out = []
@@ -86,20 +115,35 @@ def fetch_feed(src):
         f = {}
         for ch in it:
             n = local(ch.tag)
-            if n in ('title', 'link', 'description', 'pubDate', 'abstract') and n not in f:
-                f[n] = (ch.text or '').strip()
+            ns = ch.tag[1:].split('}')[0] if ch.tag.startswith('{') else ''
+            if 'search.yahoo.com/mrss' in ns: continue
+            if n in TEXT_TAGS and n not in f:
+                f[n] = elem_text(ch).strip()
         title = clean(f.get('title'))
         link = f.get('link', '')
         if not title or not link.startswith('http'): continue
-        summ = clean(f.get('abstract') or f.get('description'), 180)
+        bodies = [clean_body(f.get(k)) for k in ('encoded', 'description', 'abstract', 'text')]
+        bodies = [b for b in bodies if b]
+        body = max(bodies, key=len) if bodies else ''
+        if body.lower() == title.lower(): body = ''
+        summ = clean(body, 180)
         if summ.lower().rstrip('….') == title.lower().rstrip('….'): summ = ''
         d = parse_date(f.get('pubDate'))
         now = datetime.now(timezone.utc)
         if d and d > now + timedelta(minutes=10):  # bazı kaynaklar yerel saati UTC diye yazıyor
             d = d - timedelta(hours=3) if d - timedelta(hours=3) <= now + timedelta(minutes=10) else now
-        out.append({'title': title, 'summary': summ, 'image': find_image(it), 'source': name,
-                    'url': link.replace('http://', 'https://', 1), 'date': d.isoformat(timespec='seconds') if d else ''})
-    print(f'  {name}: {len(out)} haber, {sum(1 for o in out if o["image"])} görselli — {url}')
+        link = link.replace('http://', 'https://', 1)
+        out.append({
+            'id': make_id(link),
+            'title': title,
+            'summary': summ,
+            'body': body,
+            'image': find_image(it),
+            'source': name,
+            'url': link,
+            'date': d.isoformat(timespec='seconds') if d else ''
+        })
+    print(f'  {name}: {len(out)} haber, {sum(1 for o in out if o["image"])} görselli, gövde medyan {sorted(len(o["body"]) for o in out)[len(out)//2] if out else 0} kr — {url}')
     return out
 
 def merge(srcs, results, tag):
@@ -158,7 +202,10 @@ def main():
         print('Çok az haber alındı, news.json değiştirilmedi.'); sys.exit(1)
     with open(path, 'w', encoding='utf-8') as f:
         json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
+    lens = [len(i.get('body') or '') for c in out['categories'].values() for i in c]
+    short = sum(1 for n in lens if n < 80)
     print('news.json yazıldı:', {k: len(v) for k, v in out['categories'].items()})
+    print(f'  gövde: min {min(lens) if lens else 0}, medyan {sorted(lens)[len(lens)//2] if lens else 0}, max {max(lens) if lens else 0}; kısa (<80 kr) {short}/{len(lens)}')
 
 if __name__ == '__main__':
     main()

@@ -225,7 +225,22 @@ img.ph-fallback{object-fit:contain!important;background:#000;padding:18%}
 .cat-h{margin-top:20px}
 .cat-h h1{font-size:2.2rem;color:var(--red)}
 .empty{padding:40px 0;color:var(--mut)}
-#view-cat{padding-bottom:30px}
+#view-cat,#view-haber{padding-bottom:30px}
+.art{max-width:820px;padding-top:8px}
+.art-back{display:inline-block;color:var(--red);font-weight:700;font-size:.95rem;margin:6px 0 16px}
+.art-back:hover{text-decoration:underline}
+.art-tag{display:inline-block;background:var(--red);color:#fff;font-family:var(--cond);font-weight:800;font-size:1.05rem;letter-spacing:.04em;padding:2px 12px 1px;margin:0 0 10px}
+.art h1{font-family:var(--cond);font-weight:800;font-size:clamp(1.85rem,5.2vw,3.1rem);line-height:1.05;color:var(--ink);text-transform:uppercase;margin:0 0 10px}
+.art-date{color:var(--mut);font-size:.88rem;margin:0 0 18px}
+.art-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:#ddd;margin:0 0 22px}
+.art-img[hidden]{display:none!important}
+.art-body{font-size:1.08rem;line-height:1.75;color:#222}
+.art-body p{margin:0 0 1em}
+.art-body .empty{margin:0;padding:0}
+.art-src{margin:32px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:.75rem;color:#8a8a8a}
+.art-src a{color:#8a8a8a;text-decoration:underline}
+.art-src a:hover{color:var(--ink)}
+.art-rel{margin-top:44px;padding-bottom:20px}
 
 /* ---------- footer ---------- */
 .foot{margin-top:50px;background:#111;color:#ddd;border-top:4px solid var(--red);padding:34px 0 20px}

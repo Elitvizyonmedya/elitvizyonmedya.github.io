@@ -34,6 +34,17 @@
     var d = new Date(iso); if (isNaN(d)) return '';
     return d.toLocaleString('tr-TR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Istanbul' });
   }
+  function longDate(iso) {
+    if (!iso) return '';
+    var d = new Date(iso); if (isNaN(d)) return '';
+    return d.toLocaleString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Istanbul' });
+  }
+  function hrefArt(i) { return i && i.id ? '#/h/' + encodeURIComponent(i.id) : '#/'; }
+  function tagCat(tag) {
+    if (!tag) return '';
+    for (var k in CAT_TITLES) if (CAT_TITLES[k] === tag) return k;
+    return '';
+  }
 
   /* görsel yüklenemezse marka görseli */
   document.addEventListener('error', function (e) {
@@ -42,7 +53,7 @@
   }, true);
 
   /* ---------- veri ---------- */
-  var NEWS = null, MARKET = null;
+  var NEWS = null, MARKET = null, INDEX = {};
   var POSTERS = [
     { baslik: 'Önder Akgün', altBaslik: '', gorsel: 'img/slayt1-onder-akgun.webp', link: YT },
     { baslik: 'Eylül Yıldırım', altBaslik: '', gorsel: 'img/slayt2-eylul-yildirim.webp', link: YT },
@@ -51,7 +62,14 @@
   ];
   var used = {};
   function cat(id) { return (NEWS && NEWS.categories && NEWS.categories[id]) || []; }
-  function key(i) { return i.url.split('?')[0]; }
+  function key(i) { return (i.id || (i.url || '').split('?')[0]); }
+  function indexNews() {
+    INDEX = {};
+    if (!NEWS || !NEWS.categories) return;
+    Object.keys(NEWS.categories).forEach(function (c) {
+      NEWS.categories[c].forEach(function (i) { if (i.id && !INDEX[i.id]) INDEX[i.id] = i; });
+    });
+  }
   function pick(list, n, needImg) {
     var out = [];
     for (var k = 0; k < list.length && out.length < n; k++) {
@@ -64,12 +82,13 @@
   }
 
   function card(i, big) {
-    return '<a class="card-n" href="' + esc(i.url) + '" target="_blank" rel="noopener nofollow">' +
+    return '<a class="card-n" href="' + hrefArt(i) + '">' +
       '<span class="im"><img src="' + esc(i.image || 'img/logo-256.webp') + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="640" height="400"' + (i.image ? '' : ' class="ph-fallback"') + '></span>' +
       '<span class="tx"><h3>' + esc(i.title) + '</h3>' +
       '<span class="tag">#' + esc(i.tag) + '</span>' +
       (big && i.summary ? '<p class="sum">' + esc(i.summary) + '</p>' : '') +
-      '<span class="meta"><b>' + esc(i.source) + '</b> · ' + esc(ago(i.date)) + '</span></span></a>';
+      (i.date ? '<span class="meta">' + esc(ago(i.date)) + '</span>' : '') +
+      '</span></a>';
   }
 
   /* ---------- menü / arama ---------- */
@@ -90,6 +109,7 @@
     var o = searchBox.hidden; searchBox.hidden = !o; sBtn.setAttribute('aria-expanded', o);
     if (o) q.focus();
   });
+  $('qres').addEventListener('click', function (e) { if (e.target.closest('a')) closeSearch(); });
   q.addEventListener('input', function () {
     var v = q.value.trim().toLocaleLowerCase('tr'), box = $('qres');
     if (v.length < 2 || !NEWS) { box.innerHTML = v.length < 2 ? '' : '<p class="empty">Haber verisi yüklenemedi.</p>'; return; }
@@ -101,30 +121,77 @@
       });
     });
     box.innerHTML = res.slice(0, 15).map(function (i) {
-      return '<a class="qr" href="' + esc(i.url) + '" target="_blank" rel="noopener nofollow"><img src="' + esc(i.image || 'img/logo-256.webp') + '" alt="" loading="lazy" referrerpolicy="no-referrer"><span><b>' + esc(i.title) + '</b><small>' + esc(i.source) + ' · ' + esc(ago(i.date)) + '</small></span></a>';
+      return '<a class="qr" href="' + hrefArt(i) + '"><img src="' + esc(i.image || 'img/logo-256.webp') + '" alt="" loading="lazy" referrerpolicy="no-referrer"><span><b>' + esc(i.title) + '</b><small>' + esc(ago(i.date)) + '</small></span></a>';
     }).join('') || '<p class="empty">Sonuç bulunamadı.</p>';
   });
 
-  /* ---------- yönlendirme (#/ ana, #/k/kategori, #bölüm) ---------- */
-  var vHome = $('view-home'), vCat = $('view-cat');
+  /* ---------- yönlendirme (#/ ana, #/k/kategori, #/h/id, #bölüm) ---------- */
+  var vHome = $('view-home'), vCat = $('view-cat'), vArt = $('view-haber');
   function setActive(id) { qsa('#catNav a').forEach(function (a) { a.classList.toggle('on', a.dataset.cat === id); }); }
+  function hideViews() { vHome.hidden = true; vCat.hidden = true; vArt.hidden = true; }
+  function bodyHtml(text) {
+    if (!text) return '<p class="empty">Bu haberin ayrıntılı metni RSS kaynağında yer almıyor.</p>';
+    return text.split(/\n\n+/).map(function (p) { return '<p>' + esc(p).replace(/\n/g, '<br>') + '</p>'; }).join('');
+  }
+  function showArticle(id) {
+    var i = INDEX[id];
+    hideViews(); vArt.hidden = false;
+    var back = window._listHash || '#/';
+    if (back.charAt(1) === '/' && !/^#\/h\//.test(back)) $('artBack').href = back;
+    else $('artBack').href = '#/';
+    if (!i) {
+      $('artTag').textContent = '';
+      $('artTitle').textContent = 'Haber bulunamadı';
+      $('artDate').textContent = '';
+      $('artImg').hidden = true; $('artImg').removeAttribute('src');
+      $('artBody').innerHTML = '<p class="empty">Bu haber artık listede yok. <a href="#/">Ana sayfaya dön</a></p>';
+      $('artSrc').innerHTML = '';
+      $('artRelSec').hidden = true;
+      document.title = 'Haber bulunamadı | Elit Vizyon Medya';
+      setActive('home');
+      window.scrollTo(0, 0);
+      return;
+    }
+    var catId = tagCat(i.tag);
+    setActive(catId || 'home');
+    $('artTag').textContent = i.tag ? '#' + i.tag : '';
+    $('artTitle').textContent = i.title;
+    $('artDate').textContent = longDate(i.date);
+    if (i.image) { $('artImg').hidden = false; $('artImg').src = i.image; $('artImg').alt = i.title; }
+    else { $('artImg').hidden = true; $('artImg').removeAttribute('src'); }
+    $('artBody').innerHTML = bodyHtml(i.body || i.summary || '');
+    if (i.source && https(i.url)) {
+      $('artSrc').innerHTML = 'Kaynak: <a href="' + esc(i.url) + '" target="_blank" rel="noopener nofollow">' + esc(i.source) + '</a>';
+    } else if (i.source) { $('artSrc').textContent = 'Kaynak: ' + i.source; }
+    else { $('artSrc').innerHTML = ''; }
+    var rel = (catId ? cat(catId) : cat('anasayfa')).filter(function (x) { return x.id !== i.id; }).slice(0, 6);
+    $('artRel').innerHTML = rel.map(function (x) { return card(x); }).join('');
+    $('artRelSec').hidden = !rel.length;
+    document.title = i.title + ' | Elit Vizyon Medya';
+    window.scrollTo(0, 0);
+  }
   function route() {
     var h = location.hash || '#/';
+    if (h === '#') h = '#/';
+    var isArt = /^#\/h\//.test(h);
+    if (!isArt) window._listHash = h;
+    var hm = h.match(/^#\/h\/([a-f0-9]{8,40})$/i);
+    if (hm) { showArticle(hm[1].toLowerCase()); return; }
     var m = h.match(/^#\/k\/(\w+)/);
     if (m && CAT_TITLES[m[1]]) {
       var id = m[1], list = cat(id);
       $('catTitle').textContent = CAT_TITLES[id];
       $('catGrid').innerHTML = list.map(function (i) { return card(i, true); }).join('');
       $('catEmpty').hidden = list.length > 0;
-      vHome.hidden = true; vCat.hidden = false; setActive(id);
+      hideViews(); vCat.hidden = false; setActive(id);
       document.title = CAT_TITLES[id] + ' Haberleri | Elit Vizyon Medya';
       window.scrollTo(0, 0);
       var a = qs('#catNav a.on'); if (a && a.scrollIntoView) a.scrollIntoView({ block: 'nearest', inline: 'center' });
       return;
     }
-    vCat.hidden = true; vHome.hidden = false; setActive('home');
+    hideViews(); vHome.hidden = false; setActive('home');
     document.title = 'Elit Vizyon Medya | Haber, Programlar ve Elitvizyon Dergi – Elitlerin Buluşma Adresi';
-    if (h === '#/' || h === '#' || h === '') { if (m === null && (window._lastHash && window._lastHash !== h)) window.scrollTo(0, 0); }
+    if (h === '#/') { if (window._lastHash && window._lastHash !== h) window.scrollTo(0, 0); }
     else if (h.charAt(1) !== '/') { var el = document.getElementById(h.slice(1)); if (el) setTimeout(function () { el.scrollIntoView(); }, 30); }
     window._lastHash = h;
   }
@@ -136,7 +203,7 @@
     if (!tkItems.length) return;
     var i = tkItems[tkIdx % tkItems.length], a = $('tkA');
     var clone = a.cloneNode(false);
-    clone.href = i.url; clone.target = '_blank'; clone.rel = 'noopener nofollow';
+    clone.href = hrefArt(i); clone.removeAttribute('target'); clone.removeAttribute('rel');
     clone.innerHTML = '<b>#' + esc(i.tag) + ':</b> <span>' + esc(i.title) + '</span>';
     clone.id = 'tkA'; a.parentNode.replaceChild(clone, a);
   }
@@ -159,7 +226,7 @@
         return '<a class="slide ev" href="' + esc(https(p.link) || YT) + '" target="_blank" rel="noopener"><img class="bg" src="' + esc(img) + '" alt="" aria-hidden="true"><img class="posterfit" src="' + esc(img) + '" alt="' + esc(p.baslik) + ' – program afişi"><span class="badge">#ELİTVİZYON PROGRAM</span><h2>' + esc(p.baslik) + '</h2><div class="strip"><span>' + esc(p.altBaslik || 'Sektörel ve iş dünyası programı – Feyman TV') + '</span><em>Elitvizyon</em></div></a>';
       }
       var i = s.n;
-      return '<a class="slide" href="' + esc(i.url) + '" target="_blank" rel="noopener nofollow"><img class="bg" src="' + esc(i.image) + '" alt="" referrerpolicy="no-referrer"' + (out.indexOf(s) < 1 ? ' fetchpriority="high"' : ' loading="lazy"') + '><span class="badge">#' + esc(i.tag) + '</span><h2>' + esc(i.title) + '</h2><div class="strip"><span>' + esc(i.summary || i.title) + '</span><em>' + esc(i.source) + '</em></div></a>';
+      return '<a class="slide" href="' + hrefArt(i) + '"><img class="bg" src="' + esc(i.image) + '" alt="" referrerpolicy="no-referrer"' + (out.indexOf(s) < 1 ? ' fetchpriority="high"' : ' loading="lazy"') + '><span class="badge">#' + esc(i.tag) + '</span><h2>' + esc(i.title) + '</h2><div class="strip"><span>' + esc(i.summary || i.title) + '</span></div></a>';
     }).join('');
     nSlides = out.length;
     pager.innerHTML = out.map(function (_, k) { return '<button type="button" role="tab" aria-label="Manşet ' + (k + 1) + '" data-i="' + k + '"' + (k === 0 ? ' class="on"' : '') + '>' + (k + 1) + '</button>'; }).join('');
@@ -201,7 +268,7 @@
       var hot = pick(cat('gundem'), 3, true);
       $('hotRow').innerHTML = hot.map(function (i) {
         var w = i.title.split(' '), cut = Math.min(w.length, 3);
-        return '<a class="hc" href="' + esc(i.url) + '" target="_blank" rel="noopener nofollow"><img src="' + esc(i.image) + '" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src">' + esc(i.source) + '</span><h3><em>' + esc(w.slice(0, cut).join(' ')) + '</em> ' + esc(w.slice(cut).join(' ')) + '</h3></a>';
+        return '<a class="hc" href="' + hrefArt(i) + '"><img src="' + esc(i.image) + '" alt="" loading="lazy" referrerpolicy="no-referrer"><h3><em>' + esc(w.slice(0, cut).join(' ')) + '</em> ' + esc(w.slice(cut).join(' ')) + '</h3></a>';
       }).join('');
       $('hot').hidden = !hot.length;
       // Sağ sütun
@@ -220,6 +287,7 @@
       qsa('.two-col').forEach(function (w) { if (!qsa('section:not([hidden])', w).length) w.hidden = true; });
       if (NEWS.updated) $('upd').textContent = 'Haberler en son ' + clock(NEWS.updated) + ' (İstanbul) itibarıyla derlendi.';
     }
+    indexNews();
     buildSlider(news, posters || POSTERS);
     if (tkItems.length) { tkShow(); clearInterval(tkTimer); tkTimer = setInterval(tkNext, 5000); } else { $('tkN').hidden = true; }
     restart();
