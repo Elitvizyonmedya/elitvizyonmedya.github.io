@@ -299,8 +299,8 @@ img.ph-fallback{object-fit:contain!important;background:#000;padding:18%}
 @media(min-width:960px){.astro-grid{grid-template-columns:repeat(6,1fr)}}
 
 
-/* ---------- hava durumu şeridi (anasayfa, haber bloklarının altında) ---------- */
-.wx{margin-top:34px;display:flex;align-items:stretch;height:46px;background:linear-gradient(90deg,#eaf3ff,#f6faff);border:1px solid #cfe0f7;border-radius:6px;overflow:hidden;color:#12325c}
+/* ---------- hava durumu şeridi (piyasa bandının hemen altında, tüm sayfalar) ---------- */
+.wx{display:flex;align-items:stretch;width:100%;height:40px;background:linear-gradient(90deg,#eaf3ff,#f6faff);border-bottom:1px solid #cfe0f7;overflow:hidden;color:#12325c}
 .wx[hidden]{display:none!important}
 .wx-meta{flex:none;display:flex;flex-direction:column;justify-content:center;gap:1px;padding:0 12px;background:#1f6fe5;color:#fff;line-height:1.1;z-index:1}
 .wx-meta b{font-family:var(--cond);font-weight:800;font-size:.92rem;letter-spacing:.08em;white-space:nowrap}
@@ -309,13 +309,13 @@ img.ph-fallback{object-fit:contain!important;background:#000;padding:18%}
 .wx-track{display:flex;width:max-content;animation:wx-scroll 70s linear infinite;will-change:transform}
 .wx:hover .wx-track,.wx:focus-within .wx-track{animation-play-state:paused}
 .wx-run{display:flex;flex:none}
-.wx-item{display:flex;align-items:center;gap:7px;padding:0 16px;white-space:nowrap;border-right:1px solid #d6e4f7;height:44px;font-size:.86rem}
+.wx-item{display:flex;align-items:center;gap:7px;padding:0 16px;white-space:nowrap;border-right:1px solid #d6e4f7;height:39px;font-size:.86rem}
 .wx-item .ct{font-family:var(--cond);font-weight:700;letter-spacing:.03em;font-size:.98rem;color:#12325c}
 .wx-item .ic{font-size:1.15rem;line-height:1}
 .wx-item .tp{font-weight:700;font-variant-numeric:tabular-nums;color:#0b2447}
 .wx-item .mm{font-size:.72rem;color:#5b7596;font-variant-numeric:tabular-nums}
 @keyframes wx-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media(max-width:520px){.wx{height:44px}.wx-meta{padding:0 9px}.wx-meta b{font-size:.82rem}.wx-item{padding:0 12px}}
+@media(max-width:520px){.wx{height:38px}.wx-meta{padding:0 9px}.wx-meta b{font-size:.82rem}.wx-item{padding:0 12px}}
 @media(prefers-reduced-motion:reduce){
   .wx-track{animation:none!important}
   .wx-view{overflow-x:auto;-webkit-overflow-scrolling:touch;mask-image:none;scrollbar-width:thin}
