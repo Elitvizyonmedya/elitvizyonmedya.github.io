@@ -87,7 +87,7 @@
   }, true);
 
   /* ---------- veri ---------- */
-  var NEWS = null, MARKET = null, ASTRO = null, INDEX = {};
+  var NEWS = null, MARKET = null, ASTRO = null, WEATHER = null, INDEX = {};
   var POSTERS = [
     { baslik: 'Önder Akgün', altBaslik: '', gorsel: 'img/slayt1-onder-akgun.webp', link: YT },
     { baslik: 'Eylül Yıldırım', altBaslik: '', gorsel: 'img/slayt2-eylul-yildirim.webp', link: YT },
@@ -431,6 +431,7 @@
     renderMarket();
     renderTape();
     renderAstro();
+    renderWeather();
     route();
   }
 
@@ -468,6 +469,37 @@
       var last = times.length ? new Date(Math.max.apply(null, times)).toISOString() : (m && m.updated);
       var delay = (m && m.delay) || '15–20 dk gecikmeli';
       tEl.textContent = last ? clock(last) + ' · gecikmeli' : delay;
+    }
+    el.hidden = false;
+  }
+
+
+  function renderWeather() {
+    var el = $('hava'), track = $('wxTrack');
+    if (!el || !track) return;
+    var w = WEATHER;
+    var list = (w && Array.isArray(w.items) ? w.items : []).filter(function (it) {
+      return it && typeof it.city === 'string' && typeof it.temp === 'number' && isFinite(it.temp);
+    });
+    if (!list.length) { el.hidden = true; return; }
+    var deg = function (v) { return Math.round(v).toLocaleString('tr-TR') + '°'; };
+    var cells = list.map(function (it) {
+      var mm = '';
+      if (typeof it.min === 'number' && isFinite(it.min) && typeof it.max === 'number' && isFinite(it.max)) {
+        mm = '<span class="mm">' + deg(it.min) + ' / ' + deg(it.max) + '</span>';
+      }
+      var title = it.city + (it.desc ? ': ' + it.desc : '') + ', ' + deg(it.temp);
+      return '<span class="wx-item" title="' + esc(title) + '"><span class="ct">' + esc(it.city) + '</span>' +
+        (it.icon ? '<span class="ic" role="img" aria-label="' + esc(it.desc || '') + '">' + esc(it.icon) + '</span>' : '') +
+        '<span class="tp">' + esc(deg(it.temp)) + '</span>' + mm + '</span>';
+    }).join('');
+    track.innerHTML = '<span class="wx-run">' + cells + '</span><span class="wx-run wx-copy" aria-hidden="true">' + cells + '</span>';
+    track.style.animationDuration = Math.max(45, Math.min(110, list.length * 4)) + 's';
+    var tEl = $('wxTime');
+    if (tEl) {
+      var obs = w && typeof w.observed === 'string' ? w.observed : '';
+      var m = obs.match(/T(\d{2}:\d{2})/);
+      tEl.textContent = m ? m[1] + ' itibarıyla' : '';
     }
     el.hidden = false;
   }
@@ -588,11 +620,13 @@
     fetchJson('news.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; }),
     fetchJson('market.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; }),
     fetchJson(CONFIG_URL, 6000, { cache: 'no-cache' }).catch(function () { return null; }),
-    fetchJson('astro.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; })
+    fetchJson('astro.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; }),
+    fetchJson('weather.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; })
   ]).then(function (r) {
     NEWS = r[0]; MARKET = r[1];
     posters = r[2] ? applyConfig(r[2]) : null;
     ASTRO = r[3];
+    WEATHER = r[4];
     render(posters);
   });
 })();

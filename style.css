@@ -298,6 +298,30 @@ img.ph-fallback{object-fit:contain!important;background:#000;padding:18%}
 @media(min-width:640px){.astro-grid{grid-template-columns:repeat(4,1fr);gap:12px}}
 @media(min-width:960px){.astro-grid{grid-template-columns:repeat(6,1fr)}}
 
+
+/* ---------- hava durumu şeridi (anasayfa, haber bloklarının altında) ---------- */
+.wx{margin-top:34px;display:flex;align-items:stretch;height:46px;background:linear-gradient(90deg,#eaf3ff,#f6faff);border:1px solid #cfe0f7;border-radius:6px;overflow:hidden;color:#12325c}
+.wx[hidden]{display:none!important}
+.wx-meta{flex:none;display:flex;flex-direction:column;justify-content:center;gap:1px;padding:0 12px;background:#1f6fe5;color:#fff;line-height:1.1;z-index:1}
+.wx-meta b{font-family:var(--cond);font-weight:800;font-size:.92rem;letter-spacing:.08em;white-space:nowrap}
+.wx-meta small{font-size:.6rem;color:#dbe8ff;white-space:nowrap}
+.wx-view{flex:1;min-width:0;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 14px,#000 calc(100% - 14px),transparent)}
+.wx-track{display:flex;width:max-content;animation:wx-scroll 70s linear infinite;will-change:transform}
+.wx:hover .wx-track,.wx:focus-within .wx-track{animation-play-state:paused}
+.wx-run{display:flex;flex:none}
+.wx-item{display:flex;align-items:center;gap:7px;padding:0 16px;white-space:nowrap;border-right:1px solid #d6e4f7;height:44px;font-size:.86rem}
+.wx-item .ct{font-family:var(--cond);font-weight:700;letter-spacing:.03em;font-size:.98rem;color:#12325c}
+.wx-item .ic{font-size:1.15rem;line-height:1}
+.wx-item .tp{font-weight:700;font-variant-numeric:tabular-nums;color:#0b2447}
+.wx-item .mm{font-size:.72rem;color:#5b7596;font-variant-numeric:tabular-nums}
+@keyframes wx-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:520px){.wx{height:44px}.wx-meta{padding:0 9px}.wx-meta b{font-size:.82rem}.wx-item{padding:0 12px}}
+@media(prefers-reduced-motion:reduce){
+  .wx-track{animation:none!important}
+  .wx-view{overflow-x:auto;-webkit-overflow-scrolling:touch;mask-image:none;scrollbar-width:thin}
+  .wx-copy{display:none}
+}
+
 /* ---------- footer ---------- */
 .foot{margin-top:50px;background:#111;color:#ddd;border-top:4px solid var(--red);padding:34px 0 20px}
 .foot-in{display:grid;gap:20px;justify-items:center;text-align:center}

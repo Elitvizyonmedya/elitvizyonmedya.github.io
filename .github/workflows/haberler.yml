@@ -31,16 +31,20 @@ jobs:
         continue-on-error: true
         run: python3 scripts/fetch_astro.py
 
+      - name: Hava durumunu al (weather.json)
+        continue-on-error: true
+        run: python3 scripts/fetch_weather.py
+
       - name: Değişiklik varsa kaydet
         id: commit
         run: |
           git config user.name  "Elitvizyon Haber Botu"
           git config user.email "actions@users.noreply.github.com"
-          git add news.json market.json astro.json
+          git add news.json market.json astro.json weather.json
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"; echo "Değişiklik yok."
           else
-            git commit -m "Haberler, piyasa ve astroloji güncellendi $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git commit -m "Haberler, piyasa, astroloji ve hava durumu güncellendi $(date -u +'%Y-%m-%d %H:%M') UTC"
             git pull --rebase -q origin main || true
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
