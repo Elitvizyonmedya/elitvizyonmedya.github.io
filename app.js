@@ -748,8 +748,6 @@
     if (tel) { $('cTel').href = 'tel:' + tel; if (i.telefonGosterim) $('cTelT').textContent = i.telefonGosterim; }
     var wa = typeof i.whatsapp === 'string' && /^\d{10,15}$/.test(i.whatsapp) ? i.whatsapp : '';
     if (wa) qsa('.wa-link,#cWa').forEach(function (a) { a.setAttribute('href', a.getAttribute('href').replace(/wa\.me\/\d+/, 'wa.me/' + wa)); });
-    var mail = typeof i.eposta === 'string' && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(i.eposta) ? i.eposta : '';
-    if (mail) { $('cMail').href = 'mailto:' + mail; $('cMailT').textContent = mail; }
     var ig = c && c.sosyal && https(c.sosyal.instagram);
     if (ig) qsa('a[href*="instagram.com"]').forEach(function (a) { a.href = ig; });
     return posters;
