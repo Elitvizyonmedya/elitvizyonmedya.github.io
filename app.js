@@ -203,11 +203,156 @@
   /* ---------- yönlendirme (#/ ana, #/k/kategori, #/h/id, #/astroloji, #/burc/…, #bölüm) ---------- */
   var vHome = $('view-home'), vCat = $('view-cat'), vArt = $('view-haber');
   var vAstro = $('view-astro'), vBurc = $('view-burc');
+  var vKose = $('view-kose'), vYazi = $('view-yazi'), vPage = $('view-page');
+  var YAZI = [], SITE = 'https://elitvizyonmedya.github.io/';
+  var META_DESC = (document.querySelector('meta[name="description"]') || {}).content || '';
   function setActive(id) { qsa('#catNav a').forEach(function (a) { a.classList.toggle('on', a.dataset.cat === id); }); }
   function hideViews() {
     vHome.hidden = true; vCat.hidden = true; vArt.hidden = true;
     if (vAstro) vAstro.hidden = true;
     if (vBurc) vBurc.hidden = true;
+    if (vKose) vKose.hidden = true;
+    if (vYazi) vYazi.hidden = true;
+    if (vPage) vPage.hidden = true;
+    setMeta(null); setLd(null);
+  }
+  function setMeta(desc) {
+    var m = document.querySelector('meta[name="description"]');
+    if (m) m.setAttribute('content', desc || META_DESC);
+  }
+  function setLd(obj) {
+    var s = $('ldYazi');
+    if (!obj) { if (s) s.remove(); return; }
+    if (!s) { s = document.createElement('script'); s.type = 'application/ld+json'; s.id = 'ldYazi'; document.head.appendChild(s); }
+    s.textContent = JSON.stringify(obj).replace(/</g, '\\u003c');
+  }
+  function imgSrc(u) {
+    if (typeof u !== 'string' || !u) return '';
+    if (/^https:\/\//i.test(u)) return u;
+    if (/^[\w./-]+$/.test(u) && u.indexOf('..') < 0) return u;
+    return '';
+  }
+  function slugify(s) {
+    var map = { 'ç':'c','ğ':'g','ı':'i','ö':'o','ş':'s','ü':'u','Ç':'c','Ğ':'g','İ':'i','I':'i','Ö':'o','Ş':'s','Ü':'u' };
+    return String(s || '').replace(/[çğıöşüÇĞİIÖŞÜ]/g, function (c) { return map[c]; }).toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  }
+  function yaziSlug(y) { return slugify(y.slug || y.baslik); }
+  function yaziDate(t) {
+    if (!t) return '';
+    var d = /^\d{4}-\d{2}-\d{2}$/.test(t) ? new Date(t + 'T12:00:00+03:00') : new Date(t);
+    if (isNaN(d)) return String(t);
+    return d.toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Istanbul' });
+  }
+  function inlineMd(s) {
+    return esc(s)
+      .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+      .replace(/(^|[^*])\*([^*\n]+)\*(?!\*)/g, '$1<em>$2</em>')
+      .replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+  }
+  function yaziHtml(ic) {
+    var blocks = Array.isArray(ic) ? ic.map(function (x) { return String(x == null ? '' : x); }) : String(ic || '').split(/\n\s*\n/);
+    return blocks.map(function (b) {
+      b = b.trim(); if (!b) return '';
+      if (/^&?/.test(b) && /^###\s+/.test(b)) return '<h3>' + inlineMd(b.replace(/^###\s+/, '')) + '</h3>';
+      if (/^##\s+/.test(b)) return '<h2>' + inlineMd(b.replace(/^##\s+/, '')) + '</h2>';
+      if (/^#\s+/.test(b)) return '<h2>' + inlineMd(b.replace(/^#\s+/, '')) + '</h2>';
+      if (/^&gt;\s?/.test(esc(b))) return '<blockquote>' + inlineMd(b.replace(/^>\s?/, '')).replace(/\n/g, '<br>') + '</blockquote>';
+      return '<p>' + inlineMd(b).replace(/\n/g, '<br>') + '</p>';
+    }).join('');
+  }
+  function plainText(ic) {
+    var s = Array.isArray(ic) ? ic.join(' ') : String(ic || '');
+    return s.replace(/[#*>]/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\s+/g, ' ').trim();
+  }
+  function koseCard(y) {
+    var img = imgSrc(y.kapak);
+    var meta = [y.yazar, yaziDate(y.tarih)].filter(Boolean).map(esc).join(' · ');
+    return '<a class="kose-card" href="#/yazi/' + encodeURIComponent(yaziSlug(y)) + '">' +
+      (img ? '<img src="' + esc(img) + '" alt="" loading="lazy">' : '<span class="kose-noimg" aria-hidden="true">✍</span>') +
+      '<span class="kose-tx"><b>' + esc(y.baslik || '') + '</b>' +
+      (y.ozet ? '<span class="kose-oz">' + esc(y.ozet) + '</span>' : '') +
+      (meta ? '<small>' + meta + '</small>' : '') + '</span></a>';
+  }
+  function setYazilar(data) {
+    var list = Array.isArray(data) ? data : (data && Array.isArray(data.yazilar) ? data.yazilar : []);
+    YAZI = list.filter(function (y) { return y && typeof y === 'object' && (y.baslik || y.slug); });
+    YAZI.sort(function (a, b) { return String(b.tarih || '').localeCompare(String(a.tarih || '')); });
+    var home = $('koseYazilari');
+    if (home) {
+      home.hidden = !YAZI.length;
+      if (YAZI.length) $('koseHome').innerHTML = YAZI.slice(0, 3).map(koseCard).join('');
+    }
+  }
+  function showKose() {
+    hideViews(); vKose.hidden = false; setActive('kose');
+    $('koseList').innerHTML = YAZI.map(koseCard).join('');
+    $('koseEmpty').hidden = YAZI.length > 0;
+    $('koseList').hidden = !YAZI.length;
+    document.title = 'Köşe Yazıları | Elit Vizyon Medya';
+    setMeta('Elit Vizyon Medya köşe yazıları: yazarlarımızın özgün yazıları.');
+    window.scrollTo(0, 0);
+    var a = qs('#catNav a.on'); if (a && a.scrollIntoView) a.scrollIntoView({ block: 'nearest', inline: 'center' });
+  }
+  function showYazi(slug) {
+    hideViews(); vYazi.hidden = false; setActive('kose');
+    var y = null;
+    for (var i = 0; i < YAZI.length; i++) if (yaziSlug(YAZI[i]) === slug) { y = YAZI[i]; break; }
+    var img = $('yaziImg');
+    if (!y) {
+      $('yaziTitle').textContent = 'Yazı bulunamadı';
+      $('yaziMeta').textContent = '';
+      img.hidden = true; img.removeAttribute('src');
+      $('yaziBody').innerHTML = '<p class="empty">Bu yazı bulunamadı. <a href="#/kose-yazilari">Köşe yazılarına dön</a></p>';
+      document.title = 'Yazı bulunamadı | Elit Vizyon Medya';
+      window.scrollTo(0, 0);
+      return;
+    }
+    $('yaziTitle').textContent = y.baslik || '';
+    var meta = [];
+    if (y.yazar) meta.push('<span class="yazi-author">' + esc(y.yazar) + '</span>');
+    if (y.tarih) meta.push('<time datetime="' + esc(y.tarih) + '">' + esc(yaziDate(y.tarih)) + '</time>');
+    $('yaziMeta').innerHTML = meta.join(' · ');
+    var src = imgSrc(y.kapak);
+    if (src) { img.hidden = false; img.src = src; img.alt = y.baslik || ''; }
+    else { img.hidden = true; img.removeAttribute('src'); }
+    $('yaziBody').innerHTML = yaziHtml(y.icerik) || '<p class="empty">Bu yazının metni henüz eklenmedi.</p>';
+    var desc = y.ozet ? String(y.ozet) : plainText(y.icerik).slice(0, 160);
+    document.title = (y.baslik || 'Köşe Yazısı') + ' | Elit Vizyon Medya';
+    setMeta(desc);
+    var ld = {
+      '@context': 'https://schema.org', '@type': 'Article',
+      headline: y.baslik || '', description: desc,
+      mainEntityOfPage: SITE + '#/yazi/' + yaziSlug(y),
+      publisher: { '@type': 'Organization', name: 'Elit Vizyon Medya', logo: { '@type': 'ImageObject', url: SITE + 'img/icon-512.png' } }
+    };
+    if (y.yazar) ld.author = { '@type': 'Person', name: String(y.yazar) };
+    if (y.tarih) { ld.datePublished = String(y.tarih); ld.dateModified = String(y.guncelleme || y.tarih); }
+    if (src) ld.image = /^https:/i.test(src) ? src : SITE + src;
+    setLd(ld);
+    window.scrollTo(0, 0);
+  }
+  var PAGES = {
+    'hakkimizda': 'Hakkımızda',
+    'iletisim': 'İletişim',
+    'gizlilik-politikasi': 'Gizlilik Politikası',
+    'cerez-politikasi': 'Çerez Politikası',
+    'kullanim-kosullari': 'Kullanım Koşulları'
+  };
+  var PAGE_DESC = {
+    'hakkimizda': "Elit Vizyon Medya hakkında: Türkiye'nin ekonomi sayfası olma hedefiyle yayın yapan haber ve ekonomi portalı.",
+    'iletisim': 'Elit Vizyon Medya iletişim: telefon +90 532 201 22 27 ve WhatsApp.',
+    'gizlilik-politikasi': 'Elit Vizyon Medya gizlilik politikası ve KVKK kapsamında kişisel verilerin işlenmesi.',
+    'cerez-politikasi': 'Elit Vizyon Medya çerez politikası: çerezler, analitik ve Google AdSense reklam çerezleri.',
+    'kullanim-kosullari': 'Elit Vizyon Medya internet sitesi kullanım koşulları.'
+  };
+  function showPage(id) {
+    hideViews(); vPage.hidden = false; setActive('');
+    var tpl = $('pg-' + id);
+    $('pageArt').innerHTML = tpl ? tpl.innerHTML : '';
+    document.title = PAGES[id] + ' | Elit Vizyon Medya';
+    setMeta(PAGE_DESC[id]);
+    window.scrollTo(0, 0);
   }
   function bodyHtml(text) {
     if (!text) return '<p class="empty">Bu haberin ayrıntılı metni RSS kaynağında yer almıyor.</p>';
@@ -314,6 +459,11 @@
     var bm = h.match(/^#\/burc\/([a-z]+)\/?$/);
     if (bm) { showBurc(bm[1]); return; }
     if (h === '#/astroloji') { showAstro(); return; }
+    if (h === '#/kose-yazilari') { showKose(); return; }
+    var ym = h.match(/^#\/yazi\/([\w-]+)\/?$/);
+    if (ym) { showYazi(ym[1].toLowerCase()); return; }
+    var pm = h.match(/^#\/([a-z-]+)\/?$/);
+    if (pm && PAGES[pm[1]]) { showPage(pm[1]); return; }
     var m = h.match(/^#\/k\/(\w+)/);
     if (m && CAT_TITLES[m[1]]) {
       var id = m[1], list = cat(id);
@@ -621,8 +771,10 @@
     fetchJson('market.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; }),
     fetchJson(CONFIG_URL, 6000, { cache: 'no-cache' }).catch(function () { return null; }),
     fetchJson('astro.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; }),
-    fetchJson('weather.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; })
+    fetchJson('weather.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; }),
+    fetchJson('yazilar.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; })
   ]).then(function (r) {
+    setYazilar(r[5]);
     NEWS = r[0]; MARKET = r[1];
     posters = r[2] ? applyConfig(r[2]) : null;
     ASTRO = r[3];
