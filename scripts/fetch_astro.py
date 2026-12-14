@@ -14,7 +14,7 @@ from email.utils import parsedate_to_datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'astro.json')
-UA = 'Mozilla/5.0 (compatible; ElitvizyonHaberBot/1.0; +https://elitvizyonmedya.github.io)'
+UA = 'Mozilla/5.0 (compatible; ElitvizyonHaberBot/1.0; +https://elitvizyon.net)'
 JSON_URL = 'https://burcbugun.com/api/horoscopes/today'
 RSS_URL = 'https://burcbugun.com/rss.xml'
 ROBOTS_URL = 'https://burcbugun.com/robots.txt'

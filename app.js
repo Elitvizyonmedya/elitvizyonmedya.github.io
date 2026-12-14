@@ -204,7 +204,7 @@
   var vHome = $('view-home'), vCat = $('view-cat'), vArt = $('view-haber');
   var vAstro = $('view-astro'), vBurc = $('view-burc');
   var vKose = $('view-kose'), vYazi = $('view-yazi'), vPage = $('view-page');
-  var YAZI = [], SITE = 'https://elitvizyonmedya.github.io/';
+  var YAZI = [], SITE = 'https://elitvizyon.net/';
   var META_DESC = (document.querySelector('meta[name="description"]') || {}).content || '';
   function setActive(id) { qsa('#catNav a').forEach(function (a) { a.classList.toggle('on', a.dataset.cat === id); }); }
   function hideViews() {

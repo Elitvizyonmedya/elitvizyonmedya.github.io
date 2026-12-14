@@ -1,6 +1,6 @@
 # Elit Vizyon Medya – Web Sitesi
 
-Statik (HTML/CSS/JS) site. Yayın: https://elitvizyonmedya.github.io
+Statik (HTML/CSS/JS) site. Yayın: https://elitvizyon.net
 
 - Program afişleri, reklamlar, telefon, WhatsApp, e-posta ve Instagram bağlantısı çalışma anında
   uygulama deposundaki `config.json` dosyasından okunur
