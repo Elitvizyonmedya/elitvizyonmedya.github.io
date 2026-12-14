@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="preload" as="image" href="img/logo-512.webp" type="image/webp">
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="style.css?v=13">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -97,9 +97,7 @@
       <a href="#/k/ekonomi" data-cat="ekonomi">EKONOMİ</a>
       <a href="#/k/spor" data-cat="spor">SPOR</a>
       <a href="#/k/teknoloji" data-cat="teknoloji">TEKNOLOJİ</a>
-      <a href="#/k/saglik" data-cat="saglik">SAĞLIK</a>
-      <a href="#/k/kadin" data-cat="kadin">KADIN / YAŞAM</a>
-      <a href="#/k/kultur" data-cat="kultur">KÜLTÜR-SANAT</a>
+      <a href="#/dergi" data-cat="dergi">DERGİ</a>
       <a href="#/k/magazin" data-cat="magazin">MAGAZİN</a>
       <a href="#/astroloji" data-cat="astroloji">ASTROLOJİ</a>
       <a href="#/kose-yazilari" data-cat="kose">KÖŞE YAZILARI</a>
@@ -119,9 +117,9 @@
   <div class="drawer-h"><b>MENÜ</b><button class="ib" id="drawerX" aria-label="Menüyü kapat"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
   <div class="drawer-b">
     <p class="dl">HABERLER</p>
-    <a href="#/">Anasayfa</a><a href="#/k/gundem">Gündem</a><a href="#/k/ekonomi">Ekonomi</a><a href="#/k/spor">Spor</a><a href="#/k/teknoloji">Teknoloji</a><a href="#/k/saglik">Sağlık</a><a href="#/k/kadin">Kadın / Yaşam</a><a href="#/k/kultur">Kültür-Sanat</a><a href="#/k/magazin">Magazin</a><a href="#/astroloji">Astroloji</a><a href="#/kose-yazilari">Köşe Yazıları</a>
+    <a href="#/">Anasayfa</a><a href="#/k/gundem">Gündem</a><a href="#/k/ekonomi">Ekonomi</a><a href="#/k/spor">Spor</a><a href="#/k/teknoloji">Teknoloji</a><a href="#/dergi">Dergi</a><a href="#/k/magazin">Magazin</a><a href="#/astroloji">Astroloji</a><a href="#/kose-yazilari">Köşe Yazıları</a>
     <p class="dl">ELİTVİZYON</p>
-    <a href="#programlar">Programlar</a><a href="#canli">Canlı Yayın (Feyman TV)</a><a href="#dergi">Elitvizyon Dergi</a><a href="#uygulama">Mobil Uygulama</a><a href="#hakkimizda">Hakkımızda</a><a href="#iletisim">İletişim</a>
+    <a href="#programlar">Programlar</a><a href="#canli">Canlı Yayın (Feyman TV)</a><a href="#/dergi">Elitvizyon Dergi</a><a href="#uygulama">Mobil Uygulama</a><a href="#hakkimizda">Hakkımızda</a><a href="#iletisim">İletişim</a>
     <p class="dl">KURUMSAL</p>
     <a href="#/hakkimizda">Hakkımızda</a><a href="#/iletisim">İletişim</a><a href="#/gizlilik-politikasi">Gizlilik Politikası</a><a href="#/cerez-politikasi">Çerez Politikası</a><a href="#/kullanim-kosullari">Kullanım Koşulları</a>
   </div>
@@ -236,10 +234,10 @@
     </div>
   </section>
 
-  <div class="wrap two-col" data-news hidden>
-    <section class="blk"><div class="sh"><h2><a href="#/k/saglik">SAĞLIK</a></h2><a class="all" href="#/k/saglik">Tümü ›</a></div><div class="grid g2" data-cat="saglik" data-n="4"></div></section>
-    <section class="blk"><div class="sh"><h2><a href="#/k/kadin">KADIN / YAŞAM</a></h2><a class="all" href="#/k/kadin">Tümü ›</a></div><div class="grid g2" data-cat="kadin" data-n="4"></div></section>
-  </div>
+  <section class="wrap blk" id="dergiVitrin">
+    <div class="sh ev"><h2><a href="#/dergi">DERGİ</a></h2><a class="all" href="#/dergi">Tüm sayılar ›</a></div>
+    <div class="dg-grid" id="dergiHome"></div>
+  </section>
 
   <section class="wrap blk" id="dergi">
     <div class="sh ev"><h2>ELİTVİZYON DERGİ</h2></div>
@@ -257,10 +255,7 @@
     </div>
   </section>
 
-  <div class="wrap two-col" data-news hidden>
-    <section class="blk"><div class="sh"><h2><a href="#/k/kultur">KÜLTÜR-SANAT</a></h2><a class="all" href="#/k/kultur">Tümü ›</a></div><div class="grid g2" data-cat="kultur" data-n="4"></div></section>
-    <section class="blk"><div class="sh"><h2><a href="#/k/magazin">MAGAZİN</a></h2><a class="all" href="#/k/magazin">Tümü ›</a></div><div class="grid g2" data-cat="magazin" data-n="4"></div></section>
-  </div>
+  <section class="wrap blk" data-news hidden><div class="sh"><h2><a href="#/k/magazin">MAGAZİN</a></h2><a class="all" href="#/k/magazin">Tümü ›</a></div><div class="grid g3" data-cat="magazin" data-n="6"></div></section>
 
 
   <section class="wrap blk" id="reklam">
@@ -342,6 +337,37 @@
   <article class="wrap art page-art" id="pageArt"></article>
 </div>
 
+<div id="view-dergi" hidden>
+  <section class="wrap">
+    <div class="sh cat-h"><h1>DERGİ</h1></div>
+    <p class="blk-sub">Elitvizyon Dergi sayılarını sitemizden okuyabilir veya PDF olarak indirebilirsiniz.</p>
+    <div class="dg-grid" id="dergiList"></div>
+  </section>
+</div>
+
+<div id="view-oku" hidden>
+  <section class="wrap dg-reader" id="dgReader">
+    <div class="dg-head">
+      <a class="art-back" href="#/dergi">‹ Dergi</a>
+      <h1 id="dgTitle"></h1>
+      <a class="dg-dl" id="dgDownload" href="#" download>⬇ PDF indir</a>
+    </div>
+    <div class="dg-toolbar" role="toolbar" aria-label="Dergi okuyucu araçları">
+      <button type="button" class="dg-btn" id="dgPrev" aria-label="Önceki sayfa">‹</button>
+      <label class="dg-pg"><input type="number" id="dgPage" min="1" value="1" inputmode="numeric" aria-label="Sayfa numarası"> <span>/ <span id="dgTotal">–</span></span></label>
+      <button type="button" class="dg-btn" id="dgNext" aria-label="Sonraki sayfa">›</button>
+      <span class="dg-sep" aria-hidden="true"></span>
+      <button type="button" class="dg-btn" id="dgZoomOut" aria-label="Uzaklaştır">−</button>
+      <span class="dg-zoom" id="dgZoom">100%</span>
+      <button type="button" class="dg-btn" id="dgZoomIn" aria-label="Yakınlaştır">+</button>
+      <button type="button" class="dg-btn dg-fit" id="dgFit">Sığdır</button>
+    </div>
+    <div class="dg-stage" id="dgStage" tabindex="0" aria-label="Dergi sayfaları">
+      <p class="dg-status" id="dgStatus">Dergi yükleniyor…</p>
+    </div>
+  </section>
+</div>
+
 <div id="view-cat" hidden>
   <div class="wrap">
     <div class="sh cat-h"><h1 id="catTitle"></h1></div>
@@ -381,7 +407,7 @@
   <div class="wrap foot-in">
     <div class="foot-brand"><img src="img/logo-256.webp" width="64" height="64" alt="" loading="lazy"><div><b>ELİTVİZYON MEDYA</b><span>Elitlerin buluşma adresi</span></div></div>
     <nav class="foot-links" aria-label="Alt menü">
-      <a href="#/k/gundem">Gündem</a><a href="#/k/ekonomi">Ekonomi</a><a href="#/k/spor">Spor</a><a href="#/astroloji">Astroloji</a><a href="#/kose-yazilari">Köşe Yazıları</a><a href="#programlar">Programlar</a><a href="#dergi">Dergi</a>
+      <a href="#/k/gundem">Gündem</a><a href="#/k/ekonomi">Ekonomi</a><a href="#/k/spor">Spor</a><a href="#/astroloji">Astroloji</a><a href="#/kose-yazilari">Köşe Yazıları</a><a href="#programlar">Programlar</a><a href="#/dergi">Dergi</a>
     </nav>
     <nav class="foot-links foot-corp" aria-label="Kurumsal">
       <a href="#/hakkimizda">Hakkımızda</a><a href="#/iletisim">İletişim</a><a href="#/gizlilik-politikasi">Gizlilik Politikası</a><a href="#/cerez-politikasi">Çerez Politikası</a><a href="#/kullanim-kosullari">Kullanım Koşulları</a>
@@ -478,6 +504,7 @@
   <h2>İletişim</h2>
   <p>Sorularınız için bize telefonla <a href="tel:+905322012227">+90 532 201 22 27</a> veya <a href="https://wa.me/905322012227" target="_blank" rel="noopener">WhatsApp ile yazın</a> üzerinden ulaşabilirsiniz.</p>
 </template>
-<script src="app.js?v=12" defer></script>
+<script src="app.js?v=13" defer></script>
+<script src="dergi.js?v=13" defer></script>
 </body>
 </html>

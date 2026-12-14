@@ -39,7 +39,7 @@
   var LOCAL_IMGS = ['slayt1-onder-akgun','slayt2-eylul-yildirim','slayt3-saniye-sen','slayt4-ercan-kezer','reklam1-mcdonalds','reklam2-shell','reklam3-arcelik','reklam4-elitx'];
   var FEYMAN_CHANNEL_ID = 'UC-y0kUnL0BfYlkbnYjadvDw';
   var YT = 'https://www.youtube.com/@FeymanTV';
-  var CAT_TITLES = { gundem: 'GÜNDEM', ekonomi: 'EKONOMİ', spor: 'SPOR', teknoloji: 'TEKNOLOJİ', saglik: 'SAĞLIK', kadin: 'KADIN / YAŞAM', kultur: 'KÜLTÜR-SANAT', magazin: 'MAGAZİN', dunya: 'DÜNYA' };
+  var CAT_TITLES = { gundem: 'GÜNDEM', ekonomi: 'EKONOMİ', spor: 'SPOR', teknoloji: 'TEKNOLOJİ', magazin: 'MAGAZİN', dunya: 'DÜNYA' };
 
   var $ = function (id) { return document.getElementById(id); };
   var qs = function (s, r) { return (r || document).querySelector(s); };
@@ -204,8 +204,17 @@
   var vHome = $('view-home'), vCat = $('view-cat'), vArt = $('view-haber');
   var vAstro = $('view-astro'), vBurc = $('view-burc');
   var vKose = $('view-kose'), vYazi = $('view-yazi'), vPage = $('view-page');
+  var vDergi = $('view-dergi'), vOku = $('view-oku');
   var YAZI = [], SITE = 'https://elitvizyon.net/';
   var META_DESC = (document.querySelector('meta[name="description"]') || {}).content || '';
+  window.EVApp = {
+    hideViews: function () { hideViews(); },
+    setActive: function (id) { setActive(id); },
+    showDergi: function () { hideViews(); if (vDergi) vDergi.hidden = false; setActive('dergi'); window.scrollTo(0, 0); },
+    showOku: function () { hideViews(); if (vOku) vOku.hidden = false; setActive('dergi'); window.scrollTo(0, 0); },
+    setMeta: function (d) { setMeta(d); }
+  };
+
   function setActive(id) { qsa('#catNav a').forEach(function (a) { a.classList.toggle('on', a.dataset.cat === id); }); }
   function hideViews() {
     vHome.hidden = true; vCat.hidden = true; vArt.hidden = true;
@@ -214,6 +223,9 @@
     if (vKose) vKose.hidden = true;
     if (vYazi) vYazi.hidden = true;
     if (vPage) vPage.hidden = true;
+    if (vDergi) vDergi.hidden = true;
+    if (vOku) vOku.hidden = true;
+    if (window.EVDergi) window.EVDergi.close();
     setMeta(null); setLd(null);
   }
   function setMeta(desc) {
@@ -460,6 +472,7 @@
     if (bm) { showBurc(bm[1]); return; }
     if (h === '#/astroloji') { showAstro(); return; }
     if (h === '#/kose-yazilari') { showKose(); return; }
+    if (window.EVDergi && window.EVDergi.route(h)) return;
     var ym = h.match(/^#\/yazi\/([\w-]+)\/?$/);
     if (ym) { showYazi(ym[1].toLowerCase()); return; }
     var pm = h.match(/^#\/([a-z-]+)\/?$/);
