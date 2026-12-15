@@ -16,7 +16,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 
 
 
-/* ---------- yan reklam (yalnızca geniş masaüstü) ---------- */
+/* ---------- yan reklam (masaüstü ve dizüstü) ---------- */
 :root{--header-h:142px}
 .shell{display:block}
 .sky{display:none}
@@ -34,6 +34,17 @@ button{font:inherit;cursor:pointer;color:inherit}
   .sky{display:block;align-self:stretch;min-width:0}
   .shell .wrap{width:100%}
 }
+/* dizüstü (1366–1599 px): yan reklamlar; içerik alanı yanlara yer açacak şekilde daralır */
+@media(min-width:1366px) and (max-width:1599px){
+  .shell{display:grid;grid-template-columns:160px minmax(0,1fr) 160px;column-gap:12px;width:100%;padding:16px 8px 0;align-items:start}
+  .sky{display:block;align-self:stretch;min-width:0}
+  .shell .wrap{width:100%}
+}
+/* mobil/tablet (yan reklamların görünmediği genişlikler): sayfa içi reklam */
+.inad{display:flex;justify-content:center;padding:6px 0 10px}
+.inad a,.inad>div{display:block;width:200px;max-width:100%}
+.inad img{display:block;width:100%;height:auto;aspect-ratio:160/600;object-fit:contain;background:#fff;border:1px solid var(--line)}
+@media(min-width:1366px){.inad{display:none!important}}
 /* ---------- piyasa şeridi ---------- */
 .tape{display:flex;align-items:stretch;background:#161616;color:#e8e8e8;height:32px;font-size:12px;border-bottom:1px solid #2a2a2a;user-select:none}
 .tape[hidden]{display:none!important}

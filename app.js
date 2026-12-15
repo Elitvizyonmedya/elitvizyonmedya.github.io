@@ -727,6 +727,20 @@
     }
     fill('skyLIn', c && c.yanReklamSol);
     fill('skyRIn', c && c.yanReklamSag);
+    // Sayfa içi reklam (mobil/tablet): uzaktan sol, yoksa sağ yan reklam görseli; yoksa Turkish Airlines.
+    var boxes = document.querySelectorAll('[data-inad]');
+    if (boxes.length) {
+      var ad = [c && c.yanReklamSol, c && c.yanReklamSag].filter(function (a) { return a && localImg(a.gorsel); })[0];
+      var html;
+      if (ad) {
+        var inner = '<img src="' + esc(localImg(ad.gorsel)) + '" width="160" height="600" alt="' + esc(ad.baslik ? String(ad.baslik) : 'Reklam') + '" loading="lazy">';
+        var href = https(ad.link);
+        html = href ? '<a href="' + esc(href) + '" target="_blank" rel="noopener">' + inner + '</a>' : '<div>' + inner + '</div>';
+      } else {
+        html = '<a href="https://www.turkishairlines.com/" target="_blank" rel="noopener sponsored"><img src="img/reklam-thy.jpg" width="160" height="600" alt="Turkish Airlines reklamı" loading="lazy"></a>';
+      }
+      for (var k = 0; k < boxes.length; k++) boxes[k].innerHTML = html;
+    }
   }
   function syncHeaderH() {
     var h = $('top');
