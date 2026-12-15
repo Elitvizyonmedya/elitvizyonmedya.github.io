@@ -7,7 +7,7 @@
 
   var $ = function (id) { return document.getElementById(id); };
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
-  function safePath(u) { return typeof u === 'string' && (/^https:\/\//i.test(u) || (/^[\w./-]+$/.test(u) && u.indexOf('..') < 0)) ? u : ''; }
+  function safePath(u) { return typeof u === 'string' && (/^https:\/\//i.test(u) || (/^[\w./?=&-]+$/.test(u) && u.indexOf('..') < 0)) ? u : ''; }
 
   var ISSUES = [];
   var pdfjsLib = null, pdfjsLoading = null;
@@ -245,7 +245,7 @@
     var dl = $('dgDownload');
     dl.hidden = !pdfUrl;
     dl.href = pdfUrl || '#';
-    dl.setAttribute('download', (pdfUrl.split('/').pop() || 'dergi.pdf'));
+    dl.setAttribute('download', (pdfUrl.split('?')[0].split('/').pop() || 'dergi.pdf'));
     $('dgTotal').textContent = '–';
     document.title = issue.baslik + ' | Elit Vizyon Medya';
     app.setMeta(issue.baslik + ' sayısını Elit Vizyon Medya sitesinde okuyun.');
