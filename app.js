@@ -721,7 +721,8 @@
           ? '<a class="sky-ad" href="' + esc(href) + '" target="_blank" rel="noopener">' + inner + '</a>'
           : '<div class="sky-ad">' + inner + '</div>';
       } else {
-        box.innerHTML = skyPlaceholder(c);
+        // Yan reklam alanları: Turkish Airlines (uzaktan görsel tanımlanmadıysa).
+        box.innerHTML = '<a class="sky-ad" href="https://www.turkishairlines.com/" target="_blank" rel="noopener sponsored"><img src="img/reklam-thy.jpg" width="160" height="600" alt="Turkish Airlines reklamı" loading="lazy"></a>';
       }
     }
     fill('skyLIn', c && c.yanReklamSol);
