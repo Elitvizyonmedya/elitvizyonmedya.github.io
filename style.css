@@ -561,3 +561,10 @@ html.splash-on{overflow:hidden}
  .exv-band{flex-direction:row;justify-content:space-between;text-align:left;padding:28px 36px}
  .exv-band .exv-cta{margin-top:0;flex:none}
 }
+
+/* ---------- anasayfa üst yatay reklam alanı (masthead) ---------- */
+.mast{display:flex;align-items:center;justify-content:center;height:112px;margin-top:14px;background:#f6f6f6;border:1px dashed #c8c8c8;border-radius:6px;box-sizing:border-box}
+.mast-tel{font-family:var(--cond);font-weight:800;font-size:1.9rem;letter-spacing:.06em;color:var(--ink);white-space:nowrap;padding:6px 14px}
+.mast-tel:hover{color:var(--red)}
+@media(min-width:700px){.mast{height:170px}.mast-tel{font-size:2.4rem}}
+@media(min-width:1024px){.mast{height:220px;margin-top:16px}.mast-tel{font-size:3rem}}
