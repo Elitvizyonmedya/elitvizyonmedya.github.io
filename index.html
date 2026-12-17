@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="preload" as="image" href="img/logo-512.webp" type="image/webp">
-<link rel="stylesheet" href="style.css?v=18">
+<link rel="stylesheet" href="style.css?v=19">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -101,6 +101,7 @@
       <a href="#/k/magazin" data-cat="magazin">MAGAZİN</a>
       <a href="#/astroloji" data-cat="astroloji">ASTROLOJİ</a>
       <a href="#/kose-yazilari" data-cat="kose">KÖŞE YAZILARI</a>
+      <a href="#/elitx" data-cat="elitx" class="nx">ELITX</a>
       <a href="#programlar" class="ev">ELİTVİZYON</a>
     </div>
   </nav>
@@ -117,7 +118,7 @@
   <div class="drawer-h"><b>MENÜ</b><button class="ib" id="drawerX" aria-label="Menüyü kapat"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
   <div class="drawer-b">
     <p class="dl">HABERLER</p>
-    <a href="#/">Anasayfa</a><a href="#/k/gundem">Gündem</a><a href="#/k/ekonomi">Ekonomi</a><a href="#/k/spor">Spor</a><a href="#/k/teknoloji">Teknoloji</a><a href="#/dergi">Dergi</a><a href="#/k/magazin">Magazin</a><a href="#/astroloji">Astroloji</a><a href="#/kose-yazilari">Köşe Yazıları</a>
+    <a href="#/">Anasayfa</a><a href="#/k/gundem">Gündem</a><a href="#/k/ekonomi">Ekonomi</a><a href="#/k/spor">Spor</a><a href="#/k/teknoloji">Teknoloji</a><a href="#/dergi">Dergi</a><a href="#/k/magazin">Magazin</a><a href="#/astroloji">Astroloji</a><a href="#/kose-yazilari">Köşe Yazıları</a><a href="#/elitx">ElitX</a>
     <p class="dl">ELİTVİZYON</p>
     <a href="#programlar">Programlar</a><a href="#canli">Canlı Yayın (Feyman TV)</a><a href="#/dergi">Elitvizyon Dergi</a><a href="#uygulama">Mobil Uygulama</a><a href="#hakkimizda">Hakkımızda</a><a href="#iletisim">İletişim</a>
     <p class="dl">KURUMSAL</p>
@@ -145,7 +146,7 @@
 <div id="view-home">
 
   <section class="wrap hot" id="hot" data-news hidden>
-    <div class="lab"><span>SICAK GÜNDEM</span></div>
+    <div class="lab lab-ex"><span>SICAK GÜNDEM</span><a class="ex-home" href="#/elitx" aria-label="ElitX – Software &amp; Technology"><img src="img/elitx-logo.webp?v=19" width="56" height="56" alt=""><span class="ex-home-t"><b>ELITX</b><small>Software &amp; Technology</small></span><span class="ex-home-a" aria-hidden="true">›</span></a></div>
     <div class="hot-row" id="hotRow"></div>
   </section>
 
@@ -409,6 +410,66 @@
 </aside>
 </div>
 
+<div id="view-elitx" class="exv" hidden>
+  <div class="wrap">
+    <a class="art-back exv-back" href="#/">‹ Anasayfa</a>
+    <section class="exv-hero">
+      <div class="exv-hero-logo"><img src="img/elitx-logo.webp?v=19" width="512" height="512" alt="ElitX – Software &amp; Technology logosu"></div>
+      <div class="exv-hero-t">
+        <p class="exv-kicker">ELİTVİZYON MEDYA GRUBU</p>
+        <h1>ElitX <span>Software &amp; Technology</span></h1>
+        <p class="exv-lead">ElitX, <strong>Elitvizyon Medya Grubu</strong> çatısı altında faaliyet gösteren bir yazılım ve teknoloji şirketidir. İşletmelerin dijital dönüşüm yolculuğunda; özel yazılım geliştirme, web çözümleri, mobil uygulamalar ve yapay zeka destekli kurumsal sistemlerle uçtan uca teknoloji hizmeti sunar.</p>
+        <div class="exv-cta">
+          <a class="exv-btn exv-btn-p" href="#/iletisim">İletişime Geçin</a>
+          <a class="exv-btn exv-btn-wa" href="https://wa.me/905322012227?text=Merhaba%2C%20ElitX%20hizmetleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp ile Yazın</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="exv-sec">
+      <h2>Hakkımızda</h2>
+      <p>ElitX, kurumların iş süreçlerini daha verimli, güvenli ve ölçeklenebilir hale getirmeyi amaçlar. İhtiyaç analiziyle başlayan çalışma sürecimiz; tasarım, geliştirme, test ve devreye alma aşamalarını kapsar. Her projede kurumun hedeflerine uygun, kullanıcı dostu ve sürdürülebilir çözümler üretmeyi esas alırız.</p>
+    </section>
+
+    <section class="exv-sec">
+      <h2>Hizmetlerimiz</h2>
+      <div class="exv-grid">
+        <article class="exv-card">
+          <div class="exv-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div>
+          <h3>Yazılım Çözümleri</h3>
+          <p>Kurumlara özel yazılım geliştirme ve iş süreçlerinin dijitalleştirilmesi. İhtiyaca göre tasarlanan, mevcut sistemlerle uyumlu çalışan kurumsal yazılımlar.</p>
+        </article>
+        <article class="exv-card">
+          <div class="exv-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
+          <h3>Web Çözümleri</h3>
+          <p>Kurumsal web siteleri, modern web uygulamaları ve dijital platformlar. Her ekranda hızlı, güvenli ve etkileyici bir kullanıcı deneyimi.</p>
+        </article>
+        <article class="exv-card">
+          <div class="exv-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg></div>
+          <h3>Mobil Uygulamalar</h3>
+          <p>Android ve iOS platformları için hızlı ve kullanıcı odaklı mobil uygulamalar. Fikirden yayına kadar planlı ve titiz bir geliştirme süreci.</p>
+        </article>
+        <article class="exv-card">
+          <div class="exv-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><path d="M10 12h4"/></svg></div>
+          <h3>Yapay Zeka Destekli Şirket Çözümleri</h3>
+          <p>İş akışlarını hızlandıran, otomasyon ve akıllı analiz sunan yapay zeka tabanlı kurumsal sistemler. Karar süreçlerini veriyle destekleyen akıllı araçlar.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="exv-band">
+      <div>
+        <h2>Projenizi birlikte hayata geçirelim</h2>
+        <p>Yazılım, web, mobil uygulama veya yapay zeka destekli çözüm ihtiyaçlarınız için bizimle iletişime geçin.</p>
+      </div>
+      <div class="exv-cta">
+        <a class="exv-btn exv-btn-p" href="#/iletisim">İletişim</a>
+        <a class="exv-btn exv-btn-wa" href="https://wa.me/905322012227?text=Merhaba%2C%20ElitX%20hizmetleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </section>
+  </div>
+</div>
+
 <footer class="foot">
   <div class="wrap foot-in">
     <div class="foot-brand"><img src="img/logo-256.webp" width="64" height="64" alt="" loading="lazy"><div><b>ELİTVİZYON MEDYA</b><span>Elitlerin buluşma adresi</span></div></div>
@@ -510,7 +571,7 @@
   <h2>İletişim</h2>
   <p>Sorularınız için bize telefonla <a href="tel:+905322012227">+90 532 201 22 27</a> veya <a href="https://wa.me/905322012227" target="_blank" rel="noopener">WhatsApp ile yazın</a> üzerinden ulaşabilirsiniz.</p>
 </template>
-<script src="app.js?v=18" defer></script>
-<script src="dergi.js?v=18" defer></script>
+<script src="app.js?v=19" defer></script>
+<script src="dergi.js?v=19" defer></script>
 </body>
 </html>
