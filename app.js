@@ -500,17 +500,6 @@
   }
   window.addEventListener('hashchange', route);
 
-  /* ---------- anasayfa reklam alanı ölçüsü ---------- */
-  (function () {
-    var box = $('mastAd'), out = $('mastDim');
-    if (!box || !out) return;
-    function upd() { var w = box.offsetWidth, h = box.offsetHeight; if (w && h) out.textContent = w + ' × ' + h + ' px (' + (window.innerWidth < 700 ? 'Mobil' : 'Masaüstü') + ')'; }
-    upd();
-    window.addEventListener('resize', upd);
-    window.addEventListener('hashchange', function () { setTimeout(upd, 0); });
-    if (window.ResizeObserver) new ResizeObserver(upd).observe(box);
-  })();
-
   /* ---------- ticker ---------- */
   var tkItems = [], tkIdx = 0, tkTimer;
   function tkShow() {
