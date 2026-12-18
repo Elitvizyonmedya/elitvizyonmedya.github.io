@@ -21,6 +21,8 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: RSS haberlerini derle (news.json)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 scripts/fetch_news.py
 
       - name: Piyasa verisini al (market.json)

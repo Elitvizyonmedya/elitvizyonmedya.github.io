@@ -401,10 +401,8 @@
     if (i.image) { $('artImg').hidden = false; $('artImg').src = i.image; $('artImg').alt = i.title; }
     else { $('artImg').hidden = true; $('artImg').removeAttribute('src'); }
     $('artBody').innerHTML = bodyHtml(i.body || i.summary || '');
-    if (i.source && https(i.url)) {
-      $('artSrc').innerHTML = 'Kaynak: <a href="' + esc(i.url) + '" target="_blank" rel="noopener nofollow">' + esc(i.source) + '</a>';
-    } else if (i.source) { $('artSrc').textContent = 'Kaynak: ' + i.source; }
-    else { $('artSrc').innerHTML = ''; }
+    $('artSrc').innerHTML = '';
+    $('artSrc').hidden = true;
     var rel = (catId ? cat(catId) : cat('anasayfa')).filter(function (x) { return x.id !== i.id; }).slice(0, 6);
     $('artRel').innerHTML = rel.map(function (x) { return card(x); }).join('');
     $('artRelSec').hidden = !rel.length;
