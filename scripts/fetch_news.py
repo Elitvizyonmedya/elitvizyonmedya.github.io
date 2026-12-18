@@ -430,6 +430,7 @@ SEO_BRAND = 'Elitvizyon Medya'
 SEO_LOGO = SITE + '/img/icon-512.png'
 SEO_DEFAULT_IMG = SITE + '/img/og-image.jpg'
 SEO_MORE = 6
+SEO_STATIC_PAGES = ('hakkimizda', 'iletisim', 'gizlilik-politikasi', 'cerez-politikasi', 'kullanim-kosullari')
 TR_MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık']
 IST = timezone(timedelta(hours=3))
 
@@ -454,6 +455,8 @@ SEO_CSS = """
 .sh-all:hover{background:var(--red-d)}
 .sh-foot{margin-top:46px;background:#111;color:#aaa;border-top:4px solid var(--red);padding:22px 0;text-align:center;font-size:.8rem}
 .sh-foot a{color:#ddd}
+.sh-foot a:hover{color:#fff}
+.sh-foot-links{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;margin-bottom:12px;font-size:.86rem}
 @media (min-width:760px){.sh-more ul{grid-template-columns:1fr 1fr}}
 """
 
@@ -718,7 +721,7 @@ def render_article_page(aid, it, cat_id, entries):
   </article>
   {('<section class="wrap sh-more" aria-label="Daha fazla haber"><div class="sh"><h2>DAHA FAZLA HABER</h2></div><ul>' + ''.join(more) + '</ul></section>') if more else ''}
 </main>
-<footer class="sh-foot"><div class="wrap">© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></footer>
+<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
 <div class="share-toast" id="shareToast" role="status" aria-live="polite"></div>
 <script>{SHARE_JS}</script>
 <script>{beacon}</script>
@@ -774,6 +777,8 @@ def generate_seo(root=None):
         d = _parse_date(it.get('date')) or updated
         lines += ['  <url>', f'    <loc>{SITE}/haber/{_e(aid)}/</loc>', f'    <lastmod>{_e(_iso(d))}</lastmod>',
                   '    <priority>0.8</priority>', '  </url>']
+    for slug in SEO_STATIC_PAGES:
+        lines += ['  <url>', f'    <loc>{SITE}/{slug}/</loc>', '    <priority>0.5</priority>', '  </url>']
     lines.append('</urlset>')
     _write_if_changed(os.path.join(root, 'sitemap.xml'), '\n'.join(lines) + '\n')
     _write_if_changed(os.path.join(root, 'robots.txt'),
