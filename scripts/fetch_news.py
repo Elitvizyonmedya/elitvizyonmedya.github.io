@@ -824,6 +824,23 @@ def generate_news_sitemap(root, entries, now=None):
     _write_if_changed(os.path.join(root, 'news-sitemap.xml'), '\n'.join(lines) + '\n')
     return len(chosen)
 
+def kose_urls(root):
+    """kose-yazilari/ altındaki index.html içeren tüm klasörleri (/kose-yazilari/<yazar>/ ve yazıları) döndürür."""
+    base = os.path.join(root, 'kose-yazilari')
+    if not os.path.isdir(base):
+        return []
+    urls = []
+    if os.path.isfile(os.path.join(base, 'index.html')):
+        urls.append(f'{SITE}/kose-yazilari/')
+    for dirpath, dirnames, filenames in os.walk(base):
+        dirnames[:] = sorted(d for d in dirnames if re.match(r'^[a-z0-9-]+$', d))
+        if dirpath == base or 'index.html' not in filenames:
+            continue
+        rel = os.path.relpath(dirpath, base).replace(os.sep, '/')
+        urls.append(f'{SITE}/kose-yazilari/{rel}/')
+    return urls
+
+
 def roportaj_urls(root):
     """roportaj/ klasörünü tarar: /roportaj/ ve her /roportaj/<slug>/ (index.html içeren) URL'leri döndürür."""
     base = os.path.join(root, 'roportaj')
@@ -875,6 +892,8 @@ def generate_seo(root=None):
                   '    <priority>0.8</priority>', '  </url>']
     for slug in SEO_STATIC_PAGES:
         lines += ['  <url>', f'    <loc>{SITE}/{slug}/</loc>', '    <priority>0.5</priority>', '  </url>']
+    for u in kose_urls(root):
+        lines += ['  <url>', f'    <loc>{_e(u)}</loc>', '    <priority>0.85</priority>', '  </url>']
     for u in roportaj_urls(root):
         lines += ['  <url>', f'    <loc>{_e(u)}</loc>', '    <priority>0.85</priority>', '  </url>']
     lines.append('</urlset>')

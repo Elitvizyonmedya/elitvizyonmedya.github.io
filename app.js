@@ -285,7 +285,7 @@
   }
   function koseCard(y) {
     var img = imgSrc(y.kapak);
-    var meta = [y.yazar, yaziDate(y.tarih)].filter(Boolean).map(esc).join(' · ');
+    var meta = [y.yazar, y.kurum, yaziDate(y.tarih)].filter(Boolean).map(esc).join(' · ');
     return '<a class="kose-card" href="#/yazi/' + encodeURIComponent(yaziSlug(y)) + '">' +
       (img ? '<img src="' + esc(img) + '" alt="" loading="lazy">' : '<span class="kose-noimg" aria-hidden="true">✍</span>') +
       '<span class="kose-tx"><b>' + esc(y.baslik || '') + '</b>' +
@@ -328,7 +328,7 @@
     }
     $('yaziTitle').textContent = y.baslik || '';
     var meta = [];
-    if (y.yazar) meta.push('<span class="yazi-author">' + esc(y.yazar) + '</span>');
+    if (y.yazar) meta.push('<span class="yazi-author">' + esc(y.yazar) + '</span>' + (y.kurum ? ' <span class="yazi-kurum">· ' + esc(y.kurum) + '</span>' : ''));
     if (y.tarih) meta.push('<time datetime="' + esc(y.tarih) + '">' + esc(yaziDate(y.tarih)) + '</time>');
     $('yaziMeta').innerHTML = meta.join(' · ');
     var src = imgSrc(y.kapak);
