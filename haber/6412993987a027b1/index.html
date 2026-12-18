@@ -66,9 +66,40 @@
 .share-toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,12px);background:#111;color:#fff;padding:9px 18px;border-radius:999px;font-weight:600;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:300;box-shadow:0 6px 20px rgba(0,0,0,.3)}
 .share-toast.on{opacity:1;transform:translate(-50%,0)}
 @media (max-width:420px){.share-b{padding:7px 10px;font-size:.8rem}.share-l{width:100%;margin:0}}
+
+.cat-nav{background:#111;color:#fff}
+.cat-nav-in{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.cat-nav-in::-webkit-scrollbar{display:none}
+.cat-nav a{flex:none;color:#eee;font-family:var(--cond);font-weight:700;letter-spacing:.05em;font-size:1.02rem;padding:9px 12px 7px;border-bottom:3px solid transparent;text-transform:uppercase;white-space:nowrap}
+.cat-nav a:hover{color:#fff;border-bottom-color:#fff}
+.cat-nav a.on{color:#fff;border-bottom-color:var(--red)}
+.cat-head{padding:22px 0 6px}
+.cat-head h1{font-family:var(--cond);font-weight:800;font-size:clamp(2rem,5.5vw,3.2rem);line-height:1.05;text-transform:uppercase;margin:0 0 8px;color:var(--ink)}
+.cat-head p{color:var(--mut);margin:0 0 18px;max-width:760px}
+.cat-bc{font-size:.88rem;color:var(--mut);margin:14px 0 0}
+.cat-bc a{color:var(--red);font-weight:600}
+.cat-grid{display:grid;gap:16px;grid-template-columns:1fr;padding-bottom:10px}
+.cat-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.cat-card img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#ddd;display:block}
+.cat-card .cc-b{padding:10px 12px 14px}
+.cat-card h2{font-size:1.08rem;line-height:1.3;font-weight:700;color:var(--ink);margin:0 0 6px}
+.cat-card:hover h2{color:var(--red)}
+.cat-card p{font-size:.92rem;line-height:1.5;color:var(--mut);margin:0 0 8px}
+.cat-card time{font-size:.8rem;color:var(--mut)}
+.cat-empty{padding:30px 0;color:var(--mut)}
+.art-bc{font-size:.9rem;color:var(--mut);margin:8px 0 14px}
+.art-bc a{color:var(--red);font-weight:700}
+.art-bc a:hover{text-decoration:underline}
+.ev-ozel{margin-top:30px}
+.ev-ozel-in{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;background:#111;color:#fff;border-left:4px solid var(--red);border-radius:4px;padding:12px 16px}
+.ev-ozel-t{font-family:var(--cond);font-weight:800;letter-spacing:.08em;font-size:1.05rem;color:#fff}
+.ev-ozel a{color:#fff;font-weight:600;font-size:.92rem;text-decoration:underline;text-underline-offset:3px}
+.ev-ozel a:hover{color:#ffd2d5}
+@media (min-width:600px){.cat-grid{grid-template-columns:1fr 1fr}}
+@media (min-width:960px){.cat-grid{grid-template-columns:1fr 1fr 1fr}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Taksilerde mali cihaz uygulamasının ayrıntıları netleşti","description":"Taksiler için hayata geçirilen mali cihaz uygulamasında hasılat esaslı kazanç tespiti düzenlemesinin usul ve esasları belirlendi.","image":[{"@type":"ImageObject","url":"https://elitvizyon.net/haber/6412993987a027b1/kapak.webp","width":1200,"height":675}],"mainEntityOfPage":{"@type":"WebPage","@id":"https://elitvizyon.net/haber/6412993987a027b1/"},"url":"https://elitvizyon.net/haber/6412993987a027b1/","inLanguage":"tr-TR","publisher":{"@type":"NewsMediaOrganization","name":"Elitvizyon Medya","url":"https://elitvizyon.net/","logo":{"@type":"ImageObject","url":"https://elitvizyon.net/img/icon-512.png"}},"author":{"@type":"Organization","name":"Elitvizyon Medya","url":"https://elitvizyon.net/"},"datePublished":"2026-12-18T05:52:00+00:00","dateModified":"2026-12-18T05:52:00+00:00","articleSection":"EKONOMİ"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Anasayfa","item":"https://elitvizyon.net/"},{"@type":"ListItem","position":2,"name":"Ekonomi","item":"https://elitvizyon.net/#/k/ekonomi"},{"@type":"ListItem","position":3,"name":"Taksilerde mali cihaz uygulamasının ayrıntıları netleşti","item":"https://elitvizyon.net/haber/6412993987a027b1/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://elitvizyon.net/"},{"@type":"ListItem","position":2,"name":"Ekonomi","item":"https://elitvizyon.net/ekonomi/"},{"@type":"ListItem","position":3,"name":"Taksilerde mali cihaz uygulamasının ayrıntıları netleşti","item":"https://elitvizyon.net/haber/6412993987a027b1/"}]}</script>
 </head>
 <body>
 <header class="sh-top">
@@ -77,9 +108,10 @@
     <a class="sh-home" href="/">Ana Sayfa</a>
   </div>
 </header>
+<nav class="cat-nav" aria-label="Kategoriler"><div class="wrap cat-nav-in"><a href="/">Ana Sayfa</a><a href="/gundem/">Gündem</a><a href="/dunya/">Dünya</a><a href="/ekonomi/" class="on" aria-current="page">Ekonomi</a><a href="/spor/">Spor</a><a href="/teknoloji/">Teknoloji</a><a href="/magazin/">Magazin</a><a href="/roportaj/">Röportajlar</a><a href="/kose-yazilari/goncagul-feyman/">Köşe Yazıları</a></div></nav>
 <main>
   <article class="wrap art">
-    <a class="art-back" href="/">‹ Tüm Haberler</a>
+    <nav class="art-bc" aria-label="Sayfa konumu"><a href="/">Ana Sayfa</a> › <a href="/ekonomi/">Ekonomi</a> › <span>Taksilerde mali cihaz uygulamasının ayrıntıları netleşti</span></nav>
     <p class="art-tag">#EKONOMİ</p>
     <h1>Taksilerde mali cihaz uygulamasının ayrıntıları netleşti</h1>
     <p class="art-date"><time datetime="2026-12-18T05:52:00+00:00">18 Aralık 2026 08:52</time></p>
@@ -90,7 +122,9 @@
     </div>
     <p><a class="sh-all" href="/">Tüm Haberler →</a></p>
   </article>
-  <section class="wrap sh-more" aria-label="Daha fazla haber"><div class="sh"><h2>DAHA FAZLA HABER</h2></div><ul><li><a href="/haber/862b410fa763b547/"><img src="/haber/862b410fa763b547/kapak.webp" alt="" loading="lazy" decoding="async" width="112" height="70"><span><h3>İstanbul Havalimanı Avrupa&#x27;nın zirvesinde yer aldı</h3><span class="tag">#EKONOMİ</span></span></a></li><li><a href="/haber/cfcf1bc339081755/"><img src="/haber/cfcf1bc339081755/kapak.webp" alt="" loading="lazy" decoding="async" width="112" height="70"><span><h3>Enerji destekleri için 2027 bütçesinden 605 milyar lira ayrıldı</h3><span class="tag">#EKONOMİ</span></span></a></li><li><a href="/haber/170cde2ded266270/"><img src="/haber/170cde2ded266270/kapak.webp" alt="" loading="lazy" decoding="async" width="112" height="70"><span><h3>Ankara&#x27;da &#x27;Made in EU&#x27; toplantısı gerçekleştirildi</h3><span class="tag">#EKONOMİ</span></span></a></li><li><a href="/haber/c94c081d986cc6dd/"><img src="/haber/c94c081d986cc6dd/kapak.webp" alt="" loading="lazy" decoding="async" width="112" height="70"><span><h3>Türkiye&#x27;nin su yönetimi için Ulusal Master Plan 2027 sonunda tamamlanacak</h3><span class="tag">#EKONOMİ</span></span></a></li><li><a href="/haber/49b66d8e06b790c6/"><img src="/haber/49b66d8e06b790c6/kapak.webp" alt="" loading="lazy" decoding="async" width="112" height="70"><span><h3>Kasım ayında kurulan şirket sayısı azaldı, kapanan şirket sayısı arttı</h3><span class="tag">#EKONOMİ</span></span></a></li><li><a href="/haber/0b031cf7e7a42a4b/"><img src="/haber/0b031cf7e7a42a4b/kapak.webp" alt="" loading="lazy" decoding="async" width="112" height="70"><span><h3>Tarımsal destek ödemeleri hesaplara aktarılacak</h3><span class="tag">#EKONOMİ</span></span></a></li></ul></section>
+  <section class="wrap sh-more sh-related" aria-label="İlgili Ekonomi Haberleri"><div class="sh"><h2>İLGİLİ EKONOMİ HABERLERİ</h2></div><ul><li><a href="/haber/49b66d8e06b790c6/"><img src="/haber/49b66d8e06b790c6/kapak.webp" alt="" loading="lazy" decoding="async" width="112" height="70"><span><h3>Kasım ayında kurulan şirket sayısı azaldı, kapanan şirket sayısı arttı</h3><span class="tag">18 Aralık 2026 15:24</span></span></a></li><li><a href="/haber/0b031cf7e7a42a4b/"><img src="/haber/0b031cf7e7a42a4b/kapak.webp" alt="" loading="lazy" decoding="async" width="112" height="70"><span><h3>Tarımsal destek ödemeleri hesaplara aktarılacak</h3><span class="tag">18 Aralık 2026 15:14</span></span></a></li><li><a href="/haber/170cde2ded266270/"><img src="/haber/170cde2ded266270/kapak.webp" alt="" loading="lazy" decoding="async" width="112" height="70"><span><h3>Ankara&#x27;da &#x27;Made in EU&#x27; toplantısı gerçekleştirildi</h3><span class="tag">18 Aralık 2026 14:44</span></span></a></li><li><a href="/haber/bb3d1c0274d3f81b/"><img src="/haber/bb3d1c0274d3f81b/kapak.webp" alt="" loading="lazy" decoding="async" width="112" height="70"><span><h3>Almanya&#x27;da üretici enflasyonunda Şubat 2023&#x27;ten bu yana en yüksek artış</h3><span class="tag">18 Aralık 2026 14:43</span></span></a></li><li><a href="/haber/366637b03980dd4a/"><img src="/haber/366637b03980dd4a/kapak.webp" alt="" loading="lazy" decoding="async" width="112" height="70"><span><h3>Ticaret Bakanlığı&#x27;ndan &#x27;Made in EU&#x27; açıklaması</h3><span class="tag">18 Aralık 2026 14:16</span></span></a></li><li><a href="/haber/0f2e2a1bd76bf162/"><img src="/haber/0f2e2a1bd76bf162/kapak.webp" alt="" loading="lazy" decoding="async" width="112" height="70"><span><h3>Emekliye maaş düzenlemesi Meclis gündemine geliyor</h3><span class="tag">18 Aralık 2026 14:01</span></span></a></li></ul><p><a class="sh-all" href="/ekonomi/">Tüm Ekonomi Haberleri →</a></p></section>
+  <section class="wrap sh-more" aria-label="Daha fazla haber"><div class="sh"><h2>DAHA FAZLA HABER</h2></div><ul><li><a href="/haber/49b66d8e06b790c6/"><img src="/haber/49b66d8e06b790c6/kapak.webp" alt="" loading="lazy" decoding="async" width="112" height="70"><span><h3>Kasım ayında kurulan şirket sayısı azaldı, kapanan şirket sayısı arttı</h3><span class="tag">#EKONOMİ</span></span></a></li><li><a href="/haber/0b031cf7e7a42a4b/"><img src="/haber/0b031cf7e7a42a4b/kapak.webp" alt="" loading="lazy" decoding="async" width="112" height="70"><span><h3>Tarımsal destek ödemeleri hesaplara aktarılacak</h3><span class="tag">#EKONOMİ</span></span></a></li><li><a href="/haber/170cde2ded266270/"><img src="/haber/170cde2ded266270/kapak.webp" alt="" loading="lazy" decoding="async" width="112" height="70"><span><h3>Ankara&#x27;da &#x27;Made in EU&#x27; toplantısı gerçekleştirildi</h3><span class="tag">#EKONOMİ</span></span></a></li><li><a href="/haber/bb3d1c0274d3f81b/"><img src="/haber/bb3d1c0274d3f81b/kapak.webp" alt="" loading="lazy" decoding="async" width="112" height="70"><span><h3>Almanya&#x27;da üretici enflasyonunda Şubat 2023&#x27;ten bu yana en yüksek artış</h3><span class="tag">#EKONOMİ</span></span></a></li><li><a href="/haber/366637b03980dd4a/"><img src="/haber/366637b03980dd4a/kapak.webp" alt="" loading="lazy" decoding="async" width="112" height="70"><span><h3>Ticaret Bakanlığı&#x27;ndan &#x27;Made in EU&#x27; açıklaması</h3><span class="tag">#EKONOMİ</span></span></a></li><li><a href="/haber/0f2e2a1bd76bf162/"><img src="/haber/0f2e2a1bd76bf162/kapak.webp" alt="" loading="lazy" decoding="async" width="112" height="70"><span><h3>Emekliye maaş düzenlemesi Meclis gündemine geliyor</h3><span class="tag">#EKONOMİ</span></span></a></li></ul></section>
+  <aside class="wrap ev-ozel" aria-label="Elit Vizyon Özel"><div class="ev-ozel-in"><span class="ev-ozel-t">ELİT VİZYON ÖZEL</span><a href="/roportaj/">Röportajlar: Elit Vizyon Dergi röportajları</a><a href="/kose-yazilari/goncagul-feyman/">Köşe Yazıları: Goncagül Feyman</a></div></aside>
 </main>
 <footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a></nav><div>© 2026 <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
 <div class="share-toast" id="shareToast" role="status" aria-live="polite"></div>

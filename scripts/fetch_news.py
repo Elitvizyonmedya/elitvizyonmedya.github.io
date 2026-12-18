@@ -680,7 +680,8 @@ def render_article_page(aid, it, cat_id, entries):
     if tag: ld['articleSection'] = tag
 
     # Daha fazla haber: önce aynı kategoriden, sonra en yeni diğer haberler
-    same = [(a, x) for a, x, c in entries if a != aid and c == cat_id]
+    my_hub = _hub_slug(tag, cat_id)
+    same = [(a, x) for a, x, c in entries if a != aid and my_hub and _hub_slug(x.get('tag'), c) == my_hub]
     others = [(a, x) for a, x, c in entries if a != aid and c != cat_id]
     keyf = lambda p: (_parse_date(p[1].get('date')) or datetime.min.replace(tzinfo=timezone.utc))
     pool = sorted(same, key=keyf, reverse=True) + sorted(others, key=keyf, reverse=True)
@@ -690,14 +691,29 @@ def render_article_page(aid, it, cat_id, entries):
         more.append(f'<li><a href="/haber/{_e(a)}/"><img src="{_e(im)}" alt="" loading="lazy" decoding="async" width="112" height="70">'
                     f'<span><h3>{_e(clean(x.get("title") or ""))}</h3>' + (f'<span class="tag">#{_e(clean(x.get("tag") or ""))}</span>' if x.get('tag') else '') + '</span></a></li>')
 
-    crumbs = [{'@type': 'ListItem', 'position': 1, 'name': 'Anasayfa', 'item': SITE + '/'}]
-    cat_slug = SEO_CAT_IDS.get(tag)
-    if tag:
-        li = {'@type': 'ListItem', 'position': 2, 'name': _tr_title(tag)}
-        if cat_slug: li['item'] = f'{SITE}/#/k/{cat_slug}'
+    crumbs = [{'@type': 'ListItem', 'position': 1, 'name': 'Ana Sayfa', 'item': SITE + '/'}]
+    cat_slug = _hub_slug(tag, cat_id)
+    cat_name = CAT_HUB_NAME.get(cat_slug) or (_tr_title(tag) if tag else '')
+    if cat_name:
+        li = {'@type': 'ListItem', 'position': 2, 'name': cat_name}
+        if cat_slug: li['item'] = f'{SITE}/{cat_slug}/'
         crumbs.append(li)
+    if cat_slug:
+        bc_html = f'<nav class="art-bc" aria-label="Sayfa konumu"><a href="/">Ana Sayfa</a> › <a href="/{cat_slug}/">{_e(cat_name)}</a> › <span>{_e(title)}</span></nav>'
+    else:
+        bc_html = '<a class="art-back" href="/">‹ Tüm Haberler</a>'
     crumbs.append({'@type': 'ListItem', 'position': len(crumbs) + 1, 'name': title, 'item': url})
     bc = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': crumbs}
+
+    related_same = sorted(same, key=keyf, reverse=True)[:SEO_MORE]
+    related = []
+    for a, x in related_same:
+        im = _img(x)
+        dd = _parse_date(x.get('date'))
+        related.append(f'<li><a href="/haber/{_e(a)}/"><img src="{_e(im)}" alt="" loading="lazy" decoding="async" width="112" height="70">'
+                       f'<span><h3>{_e(clean(x.get("title") or ""))}</h3>' + (f'<span class="tag">{_e(_tr_date(dd))}</span>' if dd else '') + '</span></a></li>')
+    related_html = (f'<section class="wrap sh-more sh-related" aria-label="İlgili {_e(cat_name)} Haberleri"><div class="sh"><h2>İLGİLİ {_e(cat_name.replace('i', 'İ').replace('ı', 'I').upper())} HABERLERİ</h2></div><ul>'
+                    + ''.join(related) + '</ul>' + (f'<p><a class="sh-all" href="/{cat_slug}/">Tüm {_e(cat_name)} Haberleri →</a></p>' if cat_slug else '') + '</section>') if related else ''
 
     hd = _img_dims(img_rel) or (1200, 675)
     hero = (f'<img class="art-img" src="{_e(img_rel)}" alt="{_e(title)}" width="{int(hd[0])}" height="{int(hd[1])}" decoding="async">'
@@ -736,7 +752,7 @@ def render_article_page(aid, it, cat_id, entries):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="/style.css">
-<style>{SEO_CSS}{SHARE_CSS}</style>
+<style>{SEO_CSS}{SHARE_CSS}{CAT_CSS}</style>
 <script type="application/ld+json">{_jsonld(ld)}</script>
 <script type="application/ld+json">{_jsonld(bc)}</script>
 </head>
@@ -747,9 +763,10 @@ def render_article_page(aid, it, cat_id, entries):
     <a class="sh-home" href="/">Ana Sayfa</a>
   </div>
 </header>
+{_cat_nav(cat_slug)}
 <main>
   <article class="wrap art">
-    <a class="art-back" href="/">‹ Tüm Haberler</a>
+    {bc_html}
     {f'<p class="art-tag">#{_e(tag)}</p>' if tag else ''}
     <h1>{_e(title)}</h1>
     {date_html}
@@ -760,7 +777,9 @@ def render_article_page(aid, it, cat_id, entries):
     </div>
     <p><a class="sh-all" href="/">Tüm Haberler →</a></p>
   </article>
+  {related_html}
   {('<section class="wrap sh-more" aria-label="Daha fazla haber"><div class="sh"><h2>DAHA FAZLA HABER</h2></div><ul>' + ''.join(more) + '</ul></section>') if more else ''}
+  {_ozel_strip()}
 </main>
 <footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
 <div class="share-toast" id="shareToast" role="status" aria-live="polite"></div>
@@ -769,6 +788,90 @@ def render_article_page(aid, it, cat_id, entries):
 </body>
 </html>
 """
+
+# ---------- WEB-32: statik kategori sayfaları ve iç bağlantılar ----------
+CAT_HUBS = [
+    ('gundem', 'Gündem', 'GÜNDEM'),
+    ('dunya', 'Dünya', 'DÜNYA'),
+    ('ekonomi', 'Ekonomi', 'EKONOMİ'),
+    ('spor', 'Spor', 'SPOR'),
+    ('teknoloji', 'Teknoloji', 'TEKNOLOJİ'),
+    ('magazin', 'Magazin', 'MAGAZİN'),
+]
+CAT_HUB_NAME = {slug: name for slug, name, _ in CAT_HUBS}
+KOSE_URL = '/kose-yazilari/goncagul-feyman/'
+CAT_DESC = {
+    'gundem': "Gündem haberleri: Türkiye'den güncel gelişmeler, son dakika gündem haberleri ve öne çıkan başlıklar Elit Vizyon Medya'da.",
+    'dunya': "Dünya haberleri: dünyadan güncel gelişmeler, son dakika dünya haberleri ve öne çıkan başlıklar Elit Vizyon Medya'da.",
+    'ekonomi': "Ekonomi haberleri: ekonomi, piyasalar ve iş dünyasından güncel gelişmeler ve öne çıkan başlıklar Elit Vizyon Medya'da.",
+    'spor': "Spor haberleri: futbol ve diğer spor dallarından güncel gelişmeler, sonuçlar ve öne çıkan başlıklar Elit Vizyon Medya'da.",
+    'teknoloji': "Teknoloji haberleri: teknoloji dünyasından güncel gelişmeler, yenilikler ve öne çıkan başlıklar Elit Vizyon Medya'da.",
+    'magazin': "Magazin haberleri: magazin dünyasından güncel gelişmeler ve öne çıkan başlıklar Elit Vizyon Medya'da.",
+}
+ROPORTAJ_URL = '/roportaj/'
+
+def _hub_slug(tag, cat_id=None):
+    """Haberin statik kategori sayfası: etikete göre, yoksa news.json kategori kimliğine göre."""
+    slug = SEO_CAT_IDS.get(clean(tag or ''))
+    if slug: return slug
+    if cat_id in CAT_HUB_NAME: return cat_id
+    if cat_id in ('anasayfa',): return 'gundem'
+    if cat_id in ('ekonomiSlayt',): return 'ekonomi'
+    return None
+
+def _cat_nav(active=None):
+    links = ['<a href="/"' + (' aria-current="page"' if active == 'home' else '') + '>Ana Sayfa</a>']
+    for slug, name, _ in CAT_HUBS:
+        cur = ' class="on" aria-current="page"' if slug == active else ''
+        links.append(f'<a href="/{slug}/"{cur}>{_e(name)}</a>')
+    links.append(f'<a href="{ROPORTAJ_URL}">Röportajlar</a>')
+    links.append(f'<a href="{KOSE_URL}">Köşe Yazıları</a>')
+    return '<nav class="cat-nav" aria-label="Kategoriler"><div class="wrap cat-nav-in">' + ''.join(links) + '</div></nav>'
+
+def _ozel_strip():
+    return ('<aside class="wrap ev-ozel" aria-label="Elit Vizyon Özel"><div class="ev-ozel-in">'
+            '<span class="ev-ozel-t">ELİT VİZYON ÖZEL</span>'
+            f'<a href="{ROPORTAJ_URL}">Röportajlar: Elit Vizyon Dergi röportajları</a>'
+            f'<a href="{KOSE_URL}">Köşe Yazıları: Goncagül Feyman</a>'
+            '</div></aside>')
+
+CAT_CSS = """
+.cat-nav{background:#111;color:#fff}
+.cat-nav-in{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.cat-nav-in::-webkit-scrollbar{display:none}
+.cat-nav a{flex:none;color:#eee;font-family:var(--cond);font-weight:700;letter-spacing:.05em;font-size:1.02rem;padding:9px 12px 7px;border-bottom:3px solid transparent;text-transform:uppercase;white-space:nowrap}
+.cat-nav a:hover{color:#fff;border-bottom-color:#fff}
+.cat-nav a.on{color:#fff;border-bottom-color:var(--red)}
+.cat-head{padding:22px 0 6px}
+.cat-head h1{font-family:var(--cond);font-weight:800;font-size:clamp(2rem,5.5vw,3.2rem);line-height:1.05;text-transform:uppercase;margin:0 0 8px;color:var(--ink)}
+.cat-head p{color:var(--mut);margin:0 0 18px;max-width:760px}
+.cat-bc{font-size:.88rem;color:var(--mut);margin:14px 0 0}
+.cat-bc a{color:var(--red);font-weight:600}
+.cat-grid{display:grid;gap:16px;grid-template-columns:1fr;padding-bottom:10px}
+.cat-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.cat-card img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#ddd;display:block}
+.cat-card .cc-b{padding:10px 12px 14px}
+.cat-card h2{font-size:1.08rem;line-height:1.3;font-weight:700;color:var(--ink);margin:0 0 6px}
+.cat-card:hover h2{color:var(--red)}
+.cat-card p{font-size:.92rem;line-height:1.5;color:var(--mut);margin:0 0 8px}
+.cat-card time{font-size:.8rem;color:var(--mut)}
+.cat-empty{padding:30px 0;color:var(--mut)}
+.art-bc{font-size:.9rem;color:var(--mut);margin:8px 0 14px}
+.art-bc a{color:var(--red);font-weight:700}
+.art-bc a:hover{text-decoration:underline}
+.ev-ozel{margin-top:30px}
+.ev-ozel-in{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;background:#111;color:#fff;border-left:4px solid var(--red);border-radius:4px;padding:12px 16px}
+.ev-ozel-t{font-family:var(--cond);font-weight:800;letter-spacing:.08em;font-size:1.05rem;color:#fff}
+.ev-ozel a{color:#fff;font-weight:600;font-size:.92rem;text-decoration:underline;text-underline-offset:3px}
+.ev-ozel a:hover{color:#ffd2d5}
+@media (min-width:600px){.cat-grid{grid-template-columns:1fr 1fr}}
+@media (min-width:960px){.cat-grid{grid-template-columns:1fr 1fr 1fr}}
+"""
+
+def _cat_beacon(path, pid):
+    return (BEACON_JS
+            .replace("var id=__ID__;", 'var id=' + json.dumps(pid) + ';')
+            .replace("path:'/haber/'+id+'/'", 'path:' + json.dumps(path)))
 
 def _write_if_changed(path, content):
     try:
@@ -855,6 +958,122 @@ def roportaj_urls(root):
     return urls
 
 
+def _cat_items(news, slug, entries):
+    """Kategori sayfası için haberler: news.json'daki kategori listesi + aynı etiketli diğer haberler; yeniden eskiye."""
+    cats = (news or {}).get('categories') or {}
+    ids, order = set(), []
+    src_keys = [slug] + ({'gundem': ['anasayfa'], 'ekonomi': ['ekonomiSlayt']}.get(slug, []))
+    for k in src_keys:
+        for it in cats.get(k) or []:
+            if isinstance(it, dict) and isinstance(it.get('id'), str):
+                ids.add(it['id'])
+    tag = {s: t for s, _, t in CAT_HUBS}[slug]
+    out = []
+    for aid, it, cid in entries:
+        if aid in ids or clean(it.get('tag') or '') == tag or _hub_slug(it.get('tag'), cid) == slug and cid == slug:
+            out.append((aid, it))
+    keyf = lambda p: (_parse_date(p[1].get('date')) or datetime.min.replace(tzinfo=timezone.utc))
+    out.sort(key=keyf, reverse=True)
+    return out
+
+def render_category_page(slug, news, entries):
+    name = CAT_HUB_NAME[slug]
+    h1 = f'{name} Haberleri'
+    url = f'{SITE}/{slug}/'
+    desc = CAT_DESC[slug]
+    items = _cat_items(news, slug, entries)
+    first_img = None
+    for aid, it in items:
+        if aid in LOCAL_IMG:
+            first_img = SITE + LOCAL_IMG[aid]; break
+    img = first_img or SEO_DEFAULT_IMG
+    newest = _parse_date(items[0][1].get('date')) if items else None
+
+    lst = []
+    for i, (aid, it) in enumerate(items, 1):
+        lst.append({'@type': 'ListItem', 'position': i, 'url': f'{SITE}/haber/{aid}/', 'name': clean(it.get('title') or '')})
+    coll = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': h1, 'description': desc, 'url': url,
+            'inLanguage': 'tr-TR',
+            'isPartOf': {'@type': 'WebSite', 'name': 'Elit Vizyon Medya', 'url': SITE + '/'},
+            'publisher': {'@type': 'NewsMediaOrganization', 'name': 'Elit Vizyon Medya', 'url': SITE + '/',
+                          'logo': {'@type': 'ImageObject', 'url': SEO_LOGO}},
+            'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(lst), 'itemListOrder': 'https://schema.org/ItemListOrderDescending',
+                           'itemListElement': lst}}
+    if newest: coll['dateModified'] = _iso(newest)
+    bc = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': 1, 'name': 'Ana Sayfa', 'item': SITE + '/'},
+        {'@type': 'ListItem', 'position': 2, 'name': name, 'item': url}]}
+
+    cards = []
+    for aid, it in items:
+        t = clean(it.get('title') or '')
+        im = _img(it)
+        d = _parse_date(it.get('date'))
+        ex = _desc(it)
+        if ex == t: ex = ''
+        cards.append(f'<a class="cat-card" href="/haber/{_e(aid)}/"><img src="{_e(im)}" alt="{_e(t)}" loading="lazy" decoding="async" width="640" height="360">'
+                     f'<div class="cc-b"><h2>{_e(t)}</h2>' + (f'<p>{_e(ex)}</p>' if ex else '')
+                     + (f'<time datetime="{_e(_iso(d))}">{_e(_tr_date(d))}</time>' if d else '') + '</div></a>')
+    grid = ('<div class="cat-grid">' + ''.join(cards) + '</div>') if cards else '<p class="cat-empty">Bu kategoride şu anda haber bulunmuyor.</p>'
+    beacon = _cat_beacon(f'/{slug}/', 'kategori-' + slug)
+    return f"""<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{_e(h1)} – Güncel {_e(name)} Haberleri | Elit Vizyon Medya</title>
+<meta name="description" content="{_e(desc)}">
+<meta name="theme-color" content="#e30613">
+<link rel="canonical" href="{_e(url)}">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Elit Vizyon Medya">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="{_e(h1)} | Elit Vizyon Medya">
+<meta property="og:description" content="{_e(desc)}">
+<meta property="og:url" content="{_e(url)}">
+<meta property="og:image" content="{_e(img)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{_e(h1)} | Elit Vizyon Medya">
+<meta name="twitter:description" content="{_e(desc)}">
+<meta name="twitter:image" content="{_e(img)}">
+<link rel="icon" href="/favicon.ico" sizes="32x32 48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/style.css">
+<style>{SEO_CSS}{CAT_CSS}</style>
+<script type="application/ld+json">{_jsonld(coll)}</script>
+<script type="application/ld+json">{_jsonld(bc)}</script>
+</head>
+<body>
+<header class="sh-top">
+  <div class="wrap in">
+    <a class="sh-brand" href="/" aria-label="Elit Vizyon Medya ana sayfa"><img src="/img/logo-256.webp" width="40" height="40" alt=""><span class="wm"><b>ELİTVİZYON</b><small>MEDYA</small></span></a>
+    <a class="sh-home" href="/">Ana Sayfa</a>
+  </div>
+</header>
+{_cat_nav(slug)}
+<main>
+  <div class="wrap">
+    <p class="cat-bc"><a href="/">Ana Sayfa</a> › <span>{_e(name)}</span></p>
+    <div class="cat-head">
+      <h1>{_e(h1)}</h1>
+      <p>{_e(desc)}</p>
+    </div>
+    {grid}
+  </div>
+  {_ozel_strip()}
+</main>
+<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a><a href="{KOSE_URL}">Köşe Yazıları</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
+<script>{beacon}</script>
+</body>
+</html>
+"""
+
 def generate_seo(root=None):
     """news.json'dan /haber/<id>/index.html, sitemap.xml ve robots.txt üretir; eski haber klasörlerini siler."""
     import shutil
@@ -875,6 +1094,11 @@ def generate_seo(root=None):
         ids.add(aid)
         if _write_if_changed(os.path.join(haber_dir, aid, 'index.html'), render_article_page(aid, it, cid, entries)):
             changed += 1
+    n_cat = 0
+    for slug, _, _ in CAT_HUBS:
+        if _write_if_changed(os.path.join(root, slug, 'index.html'), render_category_page(slug, news, entries)):
+            n_cat += 1
+
     pruned = 0
     for name in os.listdir(haber_dir):
         p = os.path.join(haber_dir, name)
@@ -886,6 +1110,9 @@ def generate_seo(root=None):
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
              '  <url>', f'    <loc>{SITE}/</loc>', f'    <lastmod>{_e(_iso(updated))}</lastmod>',
              '    <changefreq>hourly</changefreq>', '    <priority>1.0</priority>', '  </url>']
+    for slug, _, _ in CAT_HUBS:
+        lines += ['  <url>', f'    <loc>{SITE}/{slug}/</loc>', f'    <lastmod>{_e(_iso(updated))}</lastmod>',
+                  '    <changefreq>hourly</changefreq>', '    <priority>0.90</priority>', '  </url>']
     for aid, it, cid in entries:
         d = _parse_date(it.get('date')) or updated
         lines += ['  <url>', f'    <loc>{SITE}/haber/{_e(aid)}/</loc>', f'    <lastmod>{_e(_iso(d))}</lastmod>',
@@ -901,6 +1128,7 @@ def generate_seo(root=None):
     n_news = generate_news_sitemap(root, entries)
     _write_if_changed(os.path.join(root, 'robots.txt'),
                       'User-agent: *\nAllow: /\nSitemap: https://elitvizyon.net/sitemap.xml\nSitemap: https://elitvizyon.net/news-sitemap.xml\n')
+    print(f'SEO: {len(CAT_HUBS)} kategori sayfası ({n_cat} güncellendi).')
     print(f'SEO: {len(entries)} statik haber sayfası ({changed} güncellendi, {pruned} eski klasör silindi), sitemap.xml, news-sitemap.xml ({n_news} haber) ve robots.txt hazır.')
     return len(entries)
 

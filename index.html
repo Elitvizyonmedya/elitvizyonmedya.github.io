@@ -9,7 +9,7 @@
 <meta name="keywords" content="Elit Vizyon Medya, Elitvizyon, Elitvizyon Dergi, haber, son dakika, ekonomi, iş dünyası programları, Feyman TV, İstanbul medya, Beşiktaş">
 <meta name="theme-color" content="#e30613">
 <link rel="canonical" href="https://elitvizyon.net/">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="Elit Vizyon Medya">
@@ -35,16 +35,42 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "NewsMediaOrganization",
-  "name": "Elit Vizyon Medya",
-  "alternateName": "Elitvizyon",
-  "slogan": "Elitlerin buluşma adresi",
-  "url": "https://elitvizyon.net/",
-  "logo": "https://elitvizyon.net/img/icon-512.png",
-  "description": "Sektörel ve iş dünyası programları yapan, Elitvizyon Dergi yayımlayan İstanbul merkezli medya kuruluşu.",
-  "telephone": "+905322012227",
-  "address": { "@type": "PostalAddress", "addressLocality": "Beşiktaş", "addressRegion": "İstanbul", "addressCountry": "TR" },
-  "sameAs": ["https://www.instagram.com/elitvizyonmedya", "https://www.youtube.com/@FeymanTV"]
+  "@graph": [
+    {
+      "@type": "NewsMediaOrganization",
+      "@id": "https://elitvizyon.net/#organization",
+      "name": "Elit Vizyon Medya",
+      "alternateName": "Elitvizyon",
+      "slogan": "Elitlerin buluşma adresi",
+      "url": "https://elitvizyon.net/",
+      "logo": { "@type": "ImageObject", "url": "https://elitvizyon.net/img/icon-512.png", "width": 512, "height": 512 },
+      "description": "Sektörel ve iş dünyası programları yapan, Elitvizyon Dergi yayımlayan İstanbul merkezli medya kuruluşu.",
+      "email": "cedkan@elitvizyon.net",
+      "telephone": "+90-532-201-22-27",
+      "address": { "@type": "PostalAddress", "addressLocality": "Beşiktaş", "addressRegion": "İstanbul", "addressCountry": "TR" },
+      "areaServed": { "@type": "Country", "name": "TR" },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "cedkan@elitvizyon.net",
+        "telephone": "+90-532-201-22-27",
+        "areaServed": "TR",
+        "availableLanguage": "Turkish"
+      },
+      "sameAs": ["https://www.instagram.com/elitvizyonmedya/", "https://www.youtube.com/@FeymanTV"],
+      "publishingPrinciples": "https://elitvizyon.net/hakkimizda/",
+      "masthead": "https://elitvizyon.net/hakkimizda/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://elitvizyon.net/#website",
+      "name": "Elit Vizyon Medya",
+      "alternateName": "Elitvizyon",
+      "url": "https://elitvizyon.net/",
+      "inLanguage": "tr-TR",
+      "publisher": { "@id": "https://elitvizyon.net/#organization" }
+    }
+  ]
 }
 </script>
 </head>
