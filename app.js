@@ -207,6 +207,7 @@
   var vDergi = $('view-dergi'), vOku = $('view-oku');
   var vElitx = $('view-elitx');
   var vUyelik = $('view-uyelik');
+  var vIstatistik = $('view-istatistik');
   var YAZI = [], SITE = 'https://elitvizyon.net/';
   var META_DESC = (document.querySelector('meta[name="description"]') || {}).content || '';
   window.EVApp = {
@@ -229,6 +230,7 @@
     if (vOku) vOku.hidden = true;
     if (vElitx) vElitx.hidden = true;
     if (vUyelik) vUyelik.hidden = true;
+    if (vIstatistik) vIstatistik.hidden = true;
     if (window.EVDergi) window.EVDergi.close();
     setMeta(null); setLd(null);
   }
