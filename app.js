@@ -36,7 +36,7 @@
 
   var CONFIG_URL = 'https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/config.json';
   var REPO_IMG = 'https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/images/';
-  var LOCAL_IMGS = ['slayt1-onder-akgun','slayt2-eylul-yildirim','slayt3-saniye-sen','slayt4-ercan-kezer','reklam1-mcdonalds','reklam2-shell','reklam3-arcelik','reklam4-elitx'];
+  var LOCAL_IMGS = ['slayt1-onder-akgun','slayt2-eylul-yildirim','slayt3-saniye-sen','slayt4-ercan-kezer','reklam1-thy','reklam2-beko','reklam3-turkcell','reklam4-elitx'];
   var FEYMAN_CHANNEL_ID = 'UC-y0kUnL0BfYlkbnYjadvDw';
   var YT = 'https://www.youtube.com/@FeymanTV';
   var CAT_TITLES = { gundem: 'GÜNDEM', ekonomi: 'EKONOMİ', spor: 'SPOR', teknoloji: 'TEKNOLOJİ', magazin: 'MAGAZİN', dunya: 'DÜNYA' };
