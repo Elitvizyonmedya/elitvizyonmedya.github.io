@@ -762,7 +762,7 @@ def render_article_page(aid, it, cat_id, entries):
   </article>
   {('<section class="wrap sh-more" aria-label="Daha fazla haber"><div class="sh"><h2>DAHA FAZLA HABER</h2></div><ul>' + ''.join(more) + '</ul></section>') if more else ''}
 </main>
-<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
+<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
 <div class="share-toast" id="shareToast" role="status" aria-live="polite"></div>
 <script>{SHARE_JS}</script>
 <script>{beacon}</script>
@@ -824,6 +824,20 @@ def generate_news_sitemap(root, entries, now=None):
     _write_if_changed(os.path.join(root, 'news-sitemap.xml'), '\n'.join(lines) + '\n')
     return len(chosen)
 
+def roportaj_urls(root):
+    """roportaj/ klasörünü tarar: /roportaj/ ve her /roportaj/<slug>/ (index.html içeren) URL'leri döndürür."""
+    base = os.path.join(root, 'roportaj')
+    if not os.path.isfile(os.path.join(base, 'index.html')):
+        return []
+    urls = [f'{SITE}/roportaj/']
+    for name in sorted(os.listdir(base)):
+        if not re.match(r'^[a-z0-9-]+$', name):
+            continue
+        if os.path.isfile(os.path.join(base, name, 'index.html')):
+            urls.append(f'{SITE}/roportaj/{name}/')
+    return urls
+
+
 def generate_seo(root=None):
     """news.json'dan /haber/<id>/index.html, sitemap.xml ve robots.txt üretir; eski haber klasörlerini siler."""
     import shutil
@@ -861,6 +875,8 @@ def generate_seo(root=None):
                   '    <priority>0.8</priority>', '  </url>']
     for slug in SEO_STATIC_PAGES:
         lines += ['  <url>', f'    <loc>{SITE}/{slug}/</loc>', '    <priority>0.5</priority>', '  </url>']
+    for u in roportaj_urls(root):
+        lines += ['  <url>', f'    <loc>{_e(u)}</loc>', '    <priority>0.85</priority>', '  </url>']
     lines.append('</urlset>')
     _write_if_changed(os.path.join(root, 'sitemap.xml'), '\n'.join(lines) + '\n')
     n_news = generate_news_sitemap(root, entries)
