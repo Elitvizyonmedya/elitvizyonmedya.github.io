@@ -206,6 +206,7 @@
   var vKose = $('view-kose'), vYazi = $('view-yazi'), vPage = $('view-page');
   var vDergi = $('view-dergi'), vOku = $('view-oku');
   var vElitx = $('view-elitx');
+  var vUyelik = $('view-uyelik');
   var YAZI = [], SITE = 'https://elitvizyon.net/';
   var META_DESC = (document.querySelector('meta[name="description"]') || {}).content || '';
   window.EVApp = {
@@ -227,6 +228,7 @@
     if (vDergi) vDergi.hidden = true;
     if (vOku) vOku.hidden = true;
     if (vElitx) vElitx.hidden = true;
+    if (vUyelik) vUyelik.hidden = true;
     if (window.EVDergi) window.EVDergi.close();
     setMeta(null); setLd(null);
   }
@@ -474,6 +476,7 @@
     if (bm) { showBurc(bm[1]); return; }
     if (h === '#/astroloji') { showAstro(); return; }
     if (h === '#/kose-yazilari') { showKose(); return; }
+    if (/^#\/uyelik\/?$/.test(h)) { hideViews(); if (vUyelik) vUyelik.hidden = false; setActive(''); document.title = 'Üyelik | Elit Vizyon Medya'; setMeta('Elit Vizyon Medya üyelik: giriş yap, kayıt ol veya şifreni sıfırla.'); window.scrollTo(0, 0); return; }
     if (/^#\/elitx\/?$/.test(h)) { hideViews(); if (vElitx) vElitx.hidden = false; setActive('elitx'); document.title = 'ElitX – Software & Technology | Elit Vizyon Medya'; setMeta('ElitX (Software & Technology), Elitvizyon Medya Grubu çatısı altında yazılım çözümleri, web çözümleri, mobil uygulamalar ve yapay zeka destekli şirket çözümleri sunar.'); window.scrollTo(0, 0); return; }
     if (window.EVDergi && window.EVDergi.route(h)) return;
     var ym = h.match(/^#\/yazi\/([\w-]+)\/?$/);

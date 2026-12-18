@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="preload" as="image" href="img/logo-512.webp" type="image/webp">
-<link rel="stylesheet" href="style.css?v=23">
+<link rel="stylesheet" href="style.css?v=24">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -86,6 +86,7 @@
         <button class="ib" id="searchBtn" aria-label="Haberlerde ara" aria-expanded="false">
           <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
         </button>
+        <a class="pill uye-btn" id="uyeBtn" href="#/uyelik" aria-label="Üye Girişi"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg><span>Üye Girişi</span></a>
         <a class="pill" href="#iletisim">İletişim</a>
       </div>
     </div>
@@ -117,6 +118,7 @@
 <aside class="drawer" id="drawer" aria-label="Menü" aria-hidden="true">
   <div class="drawer-h"><b>MENÜ</b><button class="ib" id="drawerX" aria-label="Menüyü kapat"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
   <div class="drawer-b">
+    <a class="dr-uye" id="uyeDrawer" href="#/uyelik">Üye Girişi</a>
     <p class="dl">HABERLER</p>
     <a href="#/">Anasayfa</a><a href="#/k/gundem">Gündem</a><a href="#/k/ekonomi">Ekonomi</a><a href="#/k/spor">Spor</a><a href="#/k/teknoloji">Teknoloji</a><a href="#/dergi">Dergi</a><a href="#/k/magazin">Magazin</a><a href="#/astroloji">Astroloji</a><a href="#/kose-yazilari">Köşe Yazıları</a><a href="#/elitx">ElitX</a>
     <p class="dl">ELİTVİZYON</p>
@@ -463,6 +465,87 @@
     </section>
   </div>
 </div>
+<div id="view-uyelik" class="uy" hidden>
+  <div class="wrap">
+    <a class="art-back" href="#/">‹ Anasayfa</a>
+    <div class="uy-card">
+      <div class="uy-head">
+        <span class="uy-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></span>
+        <h1>Üyelik</h1>
+        <p>Elit Vizyon Medya üyeliği</p>
+      </div>
+
+      <p class="uy-loading" id="uyLoading">Yükleniyor…</p>
+
+      <div id="uyAuth" hidden>
+        <div class="uy-tabs" id="uyTabs" role="tablist" aria-label="Üyelik işlemleri">
+          <button type="button" class="uy-tab on" id="uyTab-giris" role="tab" aria-selected="true" aria-controls="uyPane-giris">Giriş Yap</button>
+          <button type="button" class="uy-tab" id="uyTab-kayit" role="tab" aria-selected="false" aria-controls="uyPane-kayit">Kayıt Ol</button>
+        </div>
+
+        <div class="uy-pane" id="uyPane-giris" role="tabpanel" aria-labelledby="uyTab-giris">
+          <p class="uy-msg" id="uyLoginMsg" role="status" aria-live="polite" hidden></p>
+          <form id="uyLoginForm" novalidate>
+            <label class="uy-f"><span>E-posta</span><input type="email" id="uyLoginEmail" name="email" autocomplete="email" inputmode="email" required></label>
+            <label class="uy-f"><span>Şifre</span><input type="password" id="uyLoginPass" name="password" autocomplete="current-password" required></label>
+            <div class="uy-row"><a href="#/uyelik" id="uyForgot" class="uy-link">Şifremi Unuttum</a></div>
+            <button type="submit" class="uy-btn">Giriş Yap</button>
+          </form>
+          <p class="uy-alt">Hesabın yok mu? <a href="#/uyelik" class="uy-link uy-go-kayit">Kayıt Ol</a></p>
+        </div>
+
+        <div class="uy-pane" id="uyPane-kayit" role="tabpanel" aria-labelledby="uyTab-kayit" hidden>
+          <p class="uy-msg" id="uyRegMsg" role="status" aria-live="polite" hidden></p>
+          <form id="uyRegForm" novalidate>
+            <label class="uy-f"><span>Ad Soyad</span><input type="text" id="uyRegName" name="name" autocomplete="name" required></label>
+            <label class="uy-f"><span>E-posta</span><input type="email" id="uyRegEmail" name="email" autocomplete="email" inputmode="email" required></label>
+            <label class="uy-f"><span>Şifre <small>(en az 6 karakter)</small></span><input type="password" id="uyRegPass" name="new-password" autocomplete="new-password" minlength="6" required></label>
+            <label class="uy-f"><span>Şifre Tekrar</span><input type="password" id="uyRegPass2" name="new-password2" autocomplete="new-password" minlength="6" required></label>
+            <button type="submit" class="uy-btn">Hesap Oluştur</button>
+          </form>
+          <p class="uy-alt">Zaten hesabın var mı? <a href="#/uyelik" class="uy-link uy-go-giris">Giriş Yap</a></p>
+        </div>
+
+        <div class="uy-pane" id="uyPane-sifirla" hidden>
+          <h2 class="uy-sub">Şifre Sıfırla</h2>
+          <p class="uy-note">Hesabının e-posta adresini yaz; şifreni yenilemen için bir bağlantı gönderelim.</p>
+          <p class="uy-msg" id="uyResetMsg" role="status" aria-live="polite" hidden></p>
+          <form id="uyResetForm" novalidate>
+            <label class="uy-f"><span>E-posta</span><input type="email" id="uyResetEmail" name="email" autocomplete="email" inputmode="email" required></label>
+            <button type="submit" class="uy-btn">Sıfırlama Bağlantısı Gönder</button>
+          </form>
+          <p class="uy-alt"><a href="#/uyelik" id="uyBackLogin" class="uy-link">‹ Giriş Yap'a dön</a></p>
+        </div>
+      </div>
+
+      <div id="uyNewPass" hidden>
+        <h2 class="uy-sub">Yeni Şifre Belirle</h2>
+        <p class="uy-note">Hesabın için yeni bir şifre belirle.</p>
+        <p class="uy-msg" id="uyNewPassMsg" role="status" aria-live="polite" hidden></p>
+        <form id="uyNewPassForm" novalidate>
+          <label class="uy-f"><span>Yeni Şifre <small>(en az 6 karakter)</small></span><input type="password" id="uyNewPass1" name="new-password" autocomplete="new-password" minlength="6" required></label>
+          <label class="uy-f"><span>Yeni Şifre Tekrar</span><input type="password" id="uyNewPass2" name="new-password2" autocomplete="new-password" minlength="6" required></label>
+          <button type="submit" class="uy-btn">Şifreyi Güncelle</button>
+        </form>
+      </div>
+
+      <div id="uyAccount" class="uy-acc" hidden>
+        <h2 class="uy-sub" id="uyAccHello">Hoş geldin!</h2>
+        <p class="uy-msg" id="uyAccMsg" role="status" aria-live="polite" hidden></p>
+        <form id="uyNameForm" class="uy-name" novalidate>
+          <label class="uy-f"><span>Ad Soyad</span><input type="text" id="uyNameInput" name="name" autocomplete="name"></label>
+          <button type="submit" class="uy-btn uy-btn-s">Kaydet</button>
+        </form>
+        <dl class="uy-dl">
+          <div><dt>E-posta</dt><dd id="uyAccEmail">–</dd></div>
+          <div><dt>Kayıt Tarihi</dt><dd id="uyAccDate">–</dd></div>
+        </dl>
+        <span id="uyAccName" hidden></span>
+        <button type="button" class="uy-btn uy-btn-o" id="uySignOut">Çıkış Yap</button>
+      </div>
+    </div>
+  </div>
+</div>
 </main>
 <aside class="sky sky-r" id="skyR" aria-label="Sağ reklam alanı">
   <div class="sky-in" id="skyRIn">
@@ -574,7 +657,9 @@
   <h2>İletişim</h2>
   <p>Sorularınız için bize telefonla <a href="tel:+905322012227">+90 532 201 22 27</a> veya <a href="https://wa.me/905322012227" target="_blank" rel="noopener">WhatsApp ile yazın</a> üzerinden ulaşabilirsiniz.</p>
 </template>
-<script src="app.js?v=23" defer></script>
-<script src="dergi.js?v=23" defer></script>
+<script src="app.js?v=24" defer></script>
+<script src="dergi.js?v=24" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js" defer></script>
+<script src="uyelik.js?v=24" defer></script>
 </body>
 </html>
