@@ -567,3 +567,12 @@ html.splash-on{overflow:hidden}
 .mast-ad{display:block;line-height:0}
 .mast-ad img{width:100%;height:auto;display:block}
 @media(min-width:1024px){.mast{margin-top:16px}}
+
+/* ---------- anasayfa slider altı yatay reklam alanı ---------- */
+.adslot{display:flex;align-items:center;justify-content:center;height:112px;margin-top:16px;background:#f6f6f6;border:1px dashed #c8c8c8;border-radius:6px;box-sizing:border-box}
+.adslot-in{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:0 12px;max-width:100%}
+.adslot-in p{margin:0}
+.adslot-t{font-family:var(--cond);font-weight:800;font-size:1.45rem;letter-spacing:.02em;color:var(--ink);line-height:1.15}
+.adslot-d{font-size:.95rem;font-weight:600;color:#555;line-height:1.4;letter-spacing:.02em;white-space:nowrap}
+@media(min-width:700px){.adslot{height:170px}.adslot-t{font-size:1.9rem}.adslot-d{font-size:1.1rem}}
+@media(min-width:1024px){.adslot{height:220px}.adslot-t{font-size:2.3rem}.adslot-d{font-size:1.25rem}}
