@@ -382,6 +382,7 @@
     var back = window._listHash || '#/';
     if (back.charAt(1) === '/' && !/^#\/h\//.test(back)) $('artBack').href = back;
     else $('artBack').href = '#/';
+    if ($('artShare')) $('artShare').hidden = true;
     if (!i) {
       $('artTag').textContent = '';
       $('artTitle').textContent = 'Haber bulunamadı';
@@ -409,8 +410,49 @@
     $('artRel').innerHTML = rel.map(function (x) { return card(x); }).join('');
     $('artRelSec').hidden = !rel.length;
     document.title = i.title + ' | Elit Vizyon Medya';
+    setArticleShare(i);
     window.scrollTo(0, 0);
   }
+  /* ---------- paylaşım çubuğu: zengin önizlemeli temiz adres /haber/<id>/ paylaşılır ---------- */
+  var shareUrl = '', shareTimer = null, shareTimer2 = null;
+  function shareToast(msg) {
+    var t = $('shareToast'); if (!t) return;
+    t.textContent = msg; t.classList.add('on');
+    clearTimeout(shareTimer); shareTimer = setTimeout(function () { t.classList.remove('on'); }, 2200);
+  }
+  function shareCopied() {
+    shareToast('Kopyalandı!');
+    var b = $('shareCopy'); if (!b) return;
+    var sp = b.querySelector('span');
+    b.classList.add('ok'); if (sp) sp.textContent = 'Kopyalandı!';
+    clearTimeout(shareTimer2);
+    shareTimer2 = setTimeout(function () { b.classList.remove('ok'); if (sp) sp.textContent = 'Link Kopyala'; }, 2200);
+  }
+  function shareCopyFallback(url) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      if (ok) shareCopied(); else shareToast(url);
+    } catch (e) { shareToast(url); }
+  }
+  function setArticleShare(i) {
+    var bar = $('artShare'); if (!bar) return;
+    if (!i || !i.id || !/^[A-Za-z0-9_-]{1,64}$/.test(i.id)) { bar.hidden = true; return; }
+    shareUrl = SITE + 'haber/' + i.id + '/';
+    var title = String(i.title || '');
+    $('shareWa').href = 'https://wa.me/?text=' + encodeURIComponent(title + ' ' + shareUrl);
+    $('shareX').href = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(title) + '&url=' + encodeURIComponent(shareUrl);
+    $('shareFb').href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(shareUrl);
+    bar.hidden = false;
+  }
+  if ($('shareCopy')) $('shareCopy').addEventListener('click', function () {
+    if (!shareUrl) return;
+    if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) navigator.clipboard.writeText(shareUrl).then(shareCopied, function () { shareCopyFallback(shareUrl); });
+    else shareCopyFallback(shareUrl);
+  });
   function showAstro() {
     hideViews();
     if (vAstro) vAstro.hidden = false;

@@ -412,6 +412,377 @@ def main():
     short = sum(1 for n in lens if n < 80)
     print('news.json yazıldı:', {k: len(v) for k, v in out['categories'].items()})
     print(f'  gövde: min {min(lens) if lens else 0}, medyan {sorted(lens)[len(lens)//2] if lens else 0}, max {max(lens) if lens else 0}; kısa (<80 kr) {short}/{len(lens)}')
+    try:
+        generate_seo()
+    except Exception as e:
+        print('SEO sayfaları üretilemedi:', type(e).__name__, e)
+
+
+# ---------------------------------------------------------------------------
+# SEO: statik haber sayfaları (/haber/<id>/), sitemap.xml ve robots.txt
+# news.json yazıldıktan sonra otomatik çalışır; tek başına:
+#   python3 scripts/fetch_news.py --generate-seo-only
+# news.json'u değiştirmez (Android uygulamasıyla uyumluluk korunur).
+# ---------------------------------------------------------------------------
+SITE = 'https://elitvizyon.net'
+SEO_ID_RE = re.compile(r'^[A-Za-z0-9_-]{1,64}$')
+SEO_BRAND = 'Elitvizyon Medya'
+SEO_LOGO = SITE + '/img/icon-512.png'
+SEO_DEFAULT_IMG = SITE + '/img/og-image.jpg'
+SEO_MORE = 6
+TR_MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık']
+IST = timezone(timedelta(hours=3))
+
+SEO_CSS = """
+.sh-top{background:var(--red);color:#fff}
+.sh-top .in{display:flex;align-items:center;justify-content:space-between;height:58px;gap:10px}
+.sh-brand{display:flex;align-items:center;gap:9px;min-width:0}
+.sh-brand img{border-radius:50%;background:#000;width:40px;height:40px}
+.sh-brand .wm b{font-family:var(--cond);font-weight:800;font-size:1.55rem;letter-spacing:.04em;display:block}
+.sh-brand .wm small{font-family:var(--cond);font-weight:600;letter-spacing:.42em;font-size:.62rem;opacity:.9;display:block;margin-top:1px}
+.sh-brand .wm{line-height:1}
+.sh-home{border:2px solid #fff;border-radius:999px;padding:3px 14px;font-weight:700;font-size:.85rem;color:#fff;white-space:nowrap}
+.sh-home:hover{background:#fff;color:var(--red)}
+.sh-more{margin-top:44px;padding-bottom:10px}
+.sh-more ul{display:grid;gap:10px}
+.sh-more li a{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-left:3px solid var(--red);border-radius:4px;padding:8px}
+.sh-more li a:hover h3{color:var(--red)}
+.sh-more img{width:112px;height:70px;object-fit:cover;border-radius:3px;background:#ddd;flex:none}
+.sh-more h3{font-size:1rem;line-height:1.3;font-weight:600;color:var(--ink)}
+.sh-more .tag{display:block;margin-top:3px}
+.sh-all{display:inline-block;margin:26px 0 8px;background:var(--red);color:#fff;font-family:var(--cond);font-weight:800;letter-spacing:.06em;font-size:1.1rem;padding:8px 22px 6px;border-radius:999px}
+.sh-all:hover{background:var(--red-d)}
+.sh-foot{margin-top:46px;background:#111;color:#aaa;border-top:4px solid var(--red);padding:22px 0;text-align:center;font-size:.8rem}
+.sh-foot a{color:#ddd}
+@media (min-width:760px){.sh-more ul{grid-template-columns:1fr 1fr}}
+"""
+
+SHARE_CSS = """
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 20px;padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.share-l{font-family:var(--cond);font-weight:800;letter-spacing:.06em;font-size:1rem;color:var(--mut);margin-right:4px}
+.share-b{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:999px;padding:7px 13px;font-weight:700;font-size:.84rem;line-height:1;color:#fff;background:#444;text-decoration:none;cursor:pointer;transition:filter .15s,transform .15s}
+.share-b:hover{filter:brightness(1.08)}
+.share-b:active{transform:scale(.97)}
+.share-b svg{width:17px;height:17px;flex:none}
+.share-wa{background:#25d366}.share-x{background:#000}.share-fb{background:#1877f2}.share-cp{background:#fff;color:var(--ink);border:1px solid #cfcfcf}
+.share-cp.ok{background:#16a34a;border-color:#16a34a;color:#fff}
+.share-toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,12px);background:#111;color:#fff;padding:9px 18px;border-radius:999px;font-weight:600;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:300;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.share-toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:420px){.share-b{padding:7px 10px;font-size:.8rem}.share-l{width:100%;margin:0}}
+"""
+
+ICON_WA = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.9 5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.6-2.7-1.2-4.4-3.9-4.5-4.1-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg>'
+ICON_X = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3l-6.6 7.6L22 21h-6.1l-4.8-6.2L5.6 21h-3l7.1-8.1L2.3 3h6.2l4.3 5.7L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg>'
+ICON_FB = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3z"/></svg>'
+ICON_CP = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1 0l2.8-2.8a5 5 0 0 0-7.1-7.1L11.5 4.4"/><path d="M14 11a5 5 0 0 0-7.1 0l-2.8 2.8a5 5 0 0 0 7.1 7.1l1.3-1.3"/></svg>'
+
+SHARE_JS = """(function(){
+  var bar=document.getElementById('shareBar'); if(!bar) return;
+  var url=bar.getAttribute('data-url'), btn=bar.querySelector('.share-cp'), toast=document.getElementById('shareToast'), t=null, t2=null;
+  function show(msg){ if(!toast) return; toast.textContent=msg; toast.classList.add('on'); clearTimeout(t); t=setTimeout(function(){toast.classList.remove('on');},2200); }
+  function done(){ show('Kopyalandı!'); if(btn){ var s=btn.querySelector('span'); btn.classList.add('ok'); if(s) s.textContent='Kopyalandı!'; clearTimeout(t2); t2=setTimeout(function(){ btn.classList.remove('ok'); if(s) s.textContent='Link Kopyala'; },2200);} }
+  function fallback(){ try{ var ta=document.createElement('textarea'); ta.value=url; ta.setAttribute('readonly',''); ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); var ok=document.execCommand('copy'); document.body.removeChild(ta); if(ok) done(); else show(url);}catch(e){ show(url);} }
+  if(btn) btn.addEventListener('click',function(){
+    if(navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext){ navigator.clipboard.writeText(url).then(done,fallback); } else fallback();
+  });
+})();"""
+
+BEACON_JS = """(function(){
+  try{
+    if(navigator.webdriver) return;
+    var id=__ID__; var K='ev_vid', v=null;
+    try{ v=localStorage.getItem(K); }catch(e){}
+    if(!v){ try{ v=sessionStorage.getItem(K); }catch(e){} }
+    if(!v || !/^[A-Za-z0-9_-]{8,64}$/.test(v)){
+      v=(window.crypto&&crypto.randomUUID)?crypto.randomUUID().replace(/-/g,''):(Date.now().toString(36)+Math.random().toString(36).slice(2)+Math.random().toString(36).slice(2)).slice(0,32);
+    }
+    try{ localStorage.setItem(K,v); }catch(e){}
+    try{ sessionStorage.setItem(K,v); }catch(e){}
+    var body={path:'/haber/'+id+'/', visitor_id:v, article_id:id};
+    try{ if(document.referrer){ var h=new URL(document.referrer).hostname.toLowerCase(); if(h && h!==location.hostname.toLowerCase() && !/(^|\\.)elitvizyon\\.net$/.test(h)) body.referrer=h.slice(0,200); } }catch(e){}
+    var key='sb_publishable_MfuD5r8jRDcFxU2Oiuo9Bw_JbXAX6e9';
+    fetch('https://zlgkuvtexdoixazsmejm.supabase.co/rest/v1/page_views',{method:'POST',headers:{'apikey':key,'Authorization':'Bearer '+key,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify(body),keepalive:true,credentials:'omit'}).catch(function(){});
+  }catch(e){}
+})();"""
+
+
+def _e(s):
+    return html.escape(str(s if s is not None else ''), quote=True)
+
+def _jsonld(obj):
+    return json.dumps(obj, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
+
+def _parse_date(iso):
+    try:
+        d = datetime.fromisoformat(str(iso).replace('Z', '+00:00'))
+        if d.tzinfo is None: d = d.replace(tzinfo=timezone.utc)
+        return d
+    except Exception:
+        return None
+
+def _iso(d):
+    return d.isoformat(timespec='seconds') if d else ''
+
+def _tr_date(d):
+    if not d: return ''
+    t = d.astimezone(IST)
+    return f'{t.day} {TR_MONTHS[t.month - 1]} {t.year} {t:%H:%M}'
+
+def _desc(it):
+    s = clean(it.get('summary') or '') or clean(it.get('body') or '') or clean(it.get('title') or '')
+    if len(s) > 200:
+        s = s[:200].rsplit(' ', 1)[0].rstrip(' ,;:-–') + '…'
+    return s
+
+SEO_IMG_NAME = 'kapak.webp'
+LOCAL_IMG = {}  # id -> yerel görsel yolu (/haber/<id>/kapak.webp); kaynak sunucu adresleri sayfalara yazılmaz
+
+def _img(it):
+    aid = it.get('id') if isinstance(it, dict) else None
+    return LOCAL_IMG.get(aid) or SEO_DEFAULT_IMG
+
+def seo_fetch_images(root, entries):
+    """Haber görsellerini /haber/<id>/kapak.webp olarak yerelde saklar (kaynak alan adı görünmesin diye)."""
+    try:
+        from PIL import Image
+    except Exception:
+        print('SEO: Pillow yok, görseller site görseliyle değiştirilecek.')
+        Image = None
+    import io
+    todo = []
+    for aid, it, cid in entries:
+        dst = os.path.join(root, 'haber', aid, SEO_IMG_NAME)
+        if os.path.exists(dst) and os.path.getsize(dst) > 0:
+            LOCAL_IMG[aid] = f'/haber/{aid}/{SEO_IMG_NAME}'
+        else:
+            u = it.get('image')
+            if Image and isinstance(u, str) and u.startswith('https://'):
+                todo.append((aid, u.strip(), dst))
+    def work(job):
+        aid, u, dst = job
+        try:
+            req = urllib.request.Request(u, headers={'User-Agent': UA, 'Accept': 'image/*,*/*'})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                b = r.read(12 * 1024 * 1024)
+            im = Image.open(io.BytesIO(b)); im.load()
+            im = im.convert('RGB')
+            if im.width > 1200:
+                im = im.resize((1200, max(1, round(im.height * 1200 / im.width))), Image.LANCZOS)
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            tmp = dst + '.tmp'
+            im.save(tmp, 'WEBP', quality=80, method=4)
+            os.replace(tmp, dst)
+            return aid, True
+        except Exception:
+            return aid, False
+    ok = 0
+    if todo:
+        with cf.ThreadPoolExecutor(8) as ex:
+            for aid, good in ex.map(work, todo):
+                if good:
+                    LOCAL_IMG[aid] = f'/haber/{aid}/{SEO_IMG_NAME}'; ok += 1
+    print(f'SEO: görseller {len(LOCAL_IMG)}/{len(entries)} yerelde ({ok} yeni indirildi).')
+
+def _paragraphs(it):
+    text = it.get('body') or it.get('summary') or ''
+    parts = [p.strip() for p in re.split(r'\n\s*\n', str(text)) if p.strip()]
+    if not parts:
+        return '<p>Bu haberin ayrıntılı metni henüz eklenmedi.</p>'
+    return '\n'.join('<p>' + _e(p).replace('\n', '<br>') + '</p>' for p in parts)
+
+def _share_bar(aid, title):
+    from urllib.parse import quote
+    url = f'{SITE}/haber/{aid}/'
+    wa = 'https://wa.me/?text=' + quote(f'{title} {url}', safe='')
+    x = 'https://twitter.com/intent/tweet?text=' + quote(title, safe='') + '&url=' + quote(url, safe='')
+    fb = 'https://www.facebook.com/sharer/sharer.php?u=' + quote(url, safe='')
+    return (f'<div class="share" id="shareBar" data-url="{_e(url)}" aria-label="Haberi paylaş">'
+            f'<span class="share-l">PAYLAŞ</span>'
+            f'<a class="share-b share-wa" href="{_e(wa)}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp ile paylaş">{ICON_WA}<span>WhatsApp</span></a>'
+            f'<a class="share-b share-x" href="{_e(x)}" target="_blank" rel="noopener noreferrer" aria-label="X\'te paylaş">{ICON_X}<span>X</span></a>'
+            f'<a class="share-b share-fb" href="{_e(fb)}" target="_blank" rel="noopener noreferrer" aria-label="Facebook\'ta paylaş">{ICON_FB}<span>Facebook</span></a>'
+            f'<button type="button" class="share-b share-cp" aria-label="Linki kopyala">{ICON_CP}<span>Link Kopyala</span></button>'
+            f'</div>')
+
+def seo_collect(news):
+    """news.json içindeki benzersiz, güvenli id'li haberleri döndürür (kategori sırası korunur)."""
+    cats = (news or {}).get('categories') or {}
+    out, seen = [], {}
+    for cid, items in cats.items():
+        if not isinstance(items, list): continue
+        for it in items:
+            if not isinstance(it, dict): continue
+            aid = it.get('id')
+            if not isinstance(aid, str) or not SEO_ID_RE.match(aid): continue
+            if not clean(it.get('title') or ''): continue
+            if aid in seen: continue
+            seen[aid] = len(out)
+            out.append((aid, it, cid))
+    return out
+
+def render_article_page(aid, it, cat_id, entries):
+    title = clean(it.get('title') or '')
+    desc = _desc(it)
+    url = f'{SITE}/haber/{aid}/'
+    img_rel = _img(it)
+    img = img_rel if img_rel.startswith('https://') else SITE + img_rel
+    d = _parse_date(it.get('date'))
+    tag = clean(it.get('tag') or '')
+    ld = {
+        '@context': 'https://schema.org',
+        '@type': 'NewsArticle',
+        'headline': title[:110],
+        'description': desc,
+        'image': [img],
+        'mainEntityOfPage': {'@type': 'WebPage', '@id': url},
+        'url': url,
+        'inLanguage': 'tr-TR',
+        'publisher': {'@type': 'NewsMediaOrganization', 'name': SEO_BRAND, 'url': SITE + '/',
+                      'logo': {'@type': 'ImageObject', 'url': SEO_LOGO}},
+        'author': {'@type': 'Organization', 'name': SEO_BRAND, 'url': SITE + '/'},
+    }
+    if d:
+        ld['datePublished'] = _iso(d)
+        ld['dateModified'] = _iso(d)
+    if tag: ld['articleSection'] = tag
+
+    # Daha fazla haber: önce aynı kategoriden, sonra en yeni diğer haberler
+    same = [(a, x) for a, x, c in entries if a != aid and c == cat_id]
+    others = [(a, x) for a, x, c in entries if a != aid and c != cat_id]
+    keyf = lambda p: (_parse_date(p[1].get('date')) or datetime.min.replace(tzinfo=timezone.utc))
+    pool = sorted(same, key=keyf, reverse=True) + sorted(others, key=keyf, reverse=True)
+    more = []
+    for a, x in pool[:SEO_MORE]:
+        im = _img(x)
+        more.append(f'<li><a href="/haber/{_e(a)}/"><img src="{_e(im)}" alt="" loading="lazy" decoding="async" width="112" height="70">'
+                    f'<span><h3>{_e(clean(x.get("title") or ""))}</h3>' + (f'<span class="tag">#{_e(clean(x.get("tag") or ""))}</span>' if x.get('tag') else '') + '</span></a></li>')
+
+    hero = (f'<img class="art-img" src="{_e(img_rel)}" alt="{_e(title)}" width="1200" height="675" decoding="async">'
+            if img_rel != SEO_DEFAULT_IMG else '')
+    date_html = f'<p class="art-date"><time datetime="{_e(_iso(d))}">{_e(_tr_date(d))}</time></p>' if d else ''
+    beacon = BEACON_JS.replace('__ID__', json.dumps(aid))
+    return f"""<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{_e(title)} | {SEO_BRAND}</title>
+<meta name="description" content="{_e(desc)}">
+<meta name="theme-color" content="#e30613">
+<link rel="canonical" href="{_e(url)}">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="{SEO_BRAND}">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="{_e(title)}">
+<meta property="og:description" content="{_e(desc)}">
+<meta property="og:url" content="{_e(url)}">
+<meta property="og:image" content="{_e(img)}">
+<meta property="og:image:alt" content="{_e(title)}">
+{f'<meta property="article:published_time" content="{_e(_iso(d))}">' if d else ''}
+{f'<meta property="article:section" content="{_e(tag)}">' if tag else ''}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{_e(title)}">
+<meta name="twitter:description" content="{_e(desc)}">
+<meta name="twitter:image" content="{_e(img)}">
+<link rel="icon" href="/favicon.ico" sizes="32x32 48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/style.css">
+<style>{SEO_CSS}{SHARE_CSS}</style>
+<script type="application/ld+json">{_jsonld(ld)}</script>
+</head>
+<body>
+<header class="sh-top">
+  <div class="wrap in">
+    <a class="sh-brand" href="/" aria-label="{SEO_BRAND} ana sayfa"><img src="/img/logo-256.webp" width="40" height="40" alt=""><span class="wm"><b>ELİTVİZYON</b><small>MEDYA</small></span></a>
+    <a class="sh-home" href="/">Ana Sayfa</a>
+  </div>
+</header>
+<main>
+  <article class="wrap art">
+    <a class="art-back" href="/">‹ Tüm Haberler</a>
+    {f'<p class="art-tag">#{_e(tag)}</p>' if tag else ''}
+    <h1>{_e(title)}</h1>
+    {date_html}
+    {_share_bar(aid, title)}
+    {hero}
+    <div class="art-body">
+{_paragraphs(it)}
+    </div>
+    <p><a class="sh-all" href="/">Tüm Haberler →</a></p>
+  </article>
+  {('<section class="wrap sh-more" aria-label="Daha fazla haber"><div class="sh"><h2>DAHA FAZLA HABER</h2></div><ul>' + ''.join(more) + '</ul></section>') if more else ''}
+</main>
+<footer class="sh-foot"><div class="wrap">© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></footer>
+<div class="share-toast" id="shareToast" role="status" aria-live="polite"></div>
+<script>{SHARE_JS}</script>
+<script>{beacon}</script>
+</body>
+</html>
+"""
+
+def _write_if_changed(path, content):
+    try:
+        with open(path, encoding='utf-8') as f:
+            if f.read() == content: return False
+    except Exception:
+        pass
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + '.tmp'
+    with open(tmp, 'w', encoding='utf-8') as f:
+        f.write(content)
+    os.replace(tmp, path)
+    return True
+
+def generate_seo(root=None):
+    """news.json'dan /haber/<id>/index.html, sitemap.xml ve robots.txt üretir; eski haber klasörlerini siler."""
+    import shutil
+    root = root or ROOT
+    with open(os.path.join(root, 'news.json'), encoding='utf-8') as f:
+        news = json.load(f)
+    entries = seo_collect(news)
+    if len(entries) < 5:
+        print('SEO: çok az haber var, statik sayfalar değiştirilmedi.')
+        return 0
+    haber_dir = os.path.join(root, 'haber')
+    os.makedirs(haber_dir, exist_ok=True)
+    LOCAL_IMG.clear()
+    seo_fetch_images(root, entries)
+    changed = 0
+    ids = set()
+    for aid, it, cid in entries:
+        ids.add(aid)
+        if _write_if_changed(os.path.join(haber_dir, aid, 'index.html'), render_article_page(aid, it, cid, entries)):
+            changed += 1
+    pruned = 0
+    for name in os.listdir(haber_dir):
+        p = os.path.join(haber_dir, name)
+        if name not in ids and SEO_ID_RE.match(name) and os.path.isdir(p):
+            shutil.rmtree(p); pruned += 1
+
+    updated = _parse_date(news.get('updated')) or datetime.now(timezone.utc)
+    lines = ['<?xml version="1.0" encoding="UTF-8"?>',
+             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+             '  <url>', f'    <loc>{SITE}/</loc>', f'    <lastmod>{_e(_iso(updated))}</lastmod>',
+             '    <changefreq>hourly</changefreq>', '    <priority>1.0</priority>', '  </url>']
+    for aid, it, cid in entries:
+        d = _parse_date(it.get('date')) or updated
+        lines += ['  <url>', f'    <loc>{SITE}/haber/{_e(aid)}/</loc>', f'    <lastmod>{_e(_iso(d))}</lastmod>',
+                  '    <priority>0.8</priority>', '  </url>']
+    lines.append('</urlset>')
+    _write_if_changed(os.path.join(root, 'sitemap.xml'), '\n'.join(lines) + '\n')
+    _write_if_changed(os.path.join(root, 'robots.txt'),
+                      'User-agent: *\nAllow: /\nSitemap: https://elitvizyon.net/sitemap.xml\n')
+    print(f'SEO: {len(entries)} statik haber sayfası ({changed} güncellendi, {pruned} eski klasör silindi), sitemap.xml ve robots.txt hazır.')
+    return len(entries)
 
 if __name__ == '__main__':
-    main()
+    if '--generate-seo-only' in sys.argv[1:] or '--seo-only' in sys.argv[1:]:
+        generate_seo()
+    else:
+        main()

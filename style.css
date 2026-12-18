@@ -700,3 +700,16 @@ html.splash-on{overflow:hidden}
 .ist-empty{color:var(--mut);padding:10px 0 14px}
 @media (max-width:900px){.ist-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.ist-cols{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:420px){.ist-kpi-v{font-size:2rem}.ist-head h1{font-size:1.6rem}}
+
+/* ---------- haber paylaşım çubuğu (#/h/<id>) ---------- */
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 20px;padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.share-l{font-family:var(--cond);font-weight:800;letter-spacing:.06em;font-size:1rem;color:var(--mut);margin-right:4px}
+.share-b{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:999px;padding:7px 13px;font-weight:700;font-size:.84rem;line-height:1;color:#fff;background:#444;text-decoration:none;cursor:pointer;transition:filter .15s,transform .15s}
+.share-b:hover{filter:brightness(1.08)}
+.share-b:active{transform:scale(.97)}
+.share-b svg{width:17px;height:17px;flex:none}
+.share-wa{background:#25d366}.share-x{background:#000}.share-fb{background:#1877f2}.share-cp{background:#fff;color:var(--ink);border:1px solid #cfcfcf}
+.share-cp.ok{background:#16a34a;border-color:#16a34a;color:#fff}
+.share-toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,12px);background:#111;color:#fff;padding:9px 18px;border-radius:999px;font-weight:600;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:300;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.share-toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:420px){.share-b{padding:7px 10px;font-size:.8rem}.share-l{width:100%;margin:0}}

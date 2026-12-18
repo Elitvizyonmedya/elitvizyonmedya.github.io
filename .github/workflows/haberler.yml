@@ -20,6 +20,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Görsel işleme için Pillow kur (statik haber sayfaları)
+        continue-on-error: true
+        run: python3 -m pip install --quiet --disable-pip-version-check pillow
+
       - name: RSS haberlerini derle (news.json)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -42,7 +46,7 @@ jobs:
         run: |
           git config user.name  "Elitvizyon Haber Botu"
           git config user.email "actions@users.noreply.github.com"
-          git add news.json market.json astro.json weather.json
+          git add -A -- news.json market.json astro.json weather.json haber sitemap.xml robots.txt
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"; echo "Değişiklik yok."
           else
