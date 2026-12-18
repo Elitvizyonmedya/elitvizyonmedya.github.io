@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/b5b767691b397aea/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T02:46:56+03:00</news:publication_date>
+      <news:title>Alfred Schreuder&#x27;den maç sonrası açıklama</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/9a63bff1e72fa028/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T02:41:25+03:00</news:publication_date>
+      <news:title>Berlin zirvesinin detayları açıklandı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/1b97cf9a3601e522/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T02:30:40+03:00</news:publication_date>
+      <news:title>Sevdiğim Sensin dizisinde Dicle&#x27;nin durumu ve final iddiaları</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/72ac3883d8bfbf04/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T02:28:24+03:00</news:publication_date>
+      <news:title>19 Aralık hava durumu: Sağanak yağış uyarısı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/c021a37d0c2b7396/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T02:20:02+03:00</news:publication_date>
+      <news:title>ABD&#x27;deki sigorta şirketi yöneticisi cinayetinin zanlısına 35 yıldan fazla hapis cezası</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/c6994cad638120a1/</loc>
     <news:news>
       <news:publication>
@@ -486,17 +541,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/b5b767691b397aea/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T23:46:56+03:00</news:publication_date>
-      <news:title>Alfred Schreuder&#x27;den maç sonrası açıklama</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/f2ba8fdb2e885530/</loc>
     <news:news>
       <news:publication>
@@ -505,39 +549,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T23:41:53+03:00</news:publication_date>
       <news:title>Deniz Yavuzyılmaz hakkında kulisler</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/9a63bff1e72fa028/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T23:41:25+03:00</news:publication_date>
-      <news:title>Berlin zirvesinin detayları açıklandı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/1b97cf9a3601e522/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T23:30:40+03:00</news:publication_date>
-      <news:title>Sevdiğim Sensin dizisinde Dicle&#x27;nin durumu ve final iddiaları</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/72ac3883d8bfbf04/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T23:28:24+03:00</news:publication_date>
-      <news:title>19 Aralık hava durumu: Sağanak yağış uyarısı</news:title>
     </news:news>
   </url>
   <url>
@@ -1605,17 +1616,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T14:33:00+03:00</news:publication_date>
       <news:title>Organize suç örgütü elebaşı Fatih Uzunyayla Türkiye&#x27;ye getirildi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/b199cc335acc9b21/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T14:10:32+03:00</news:publication_date>
-      <news:title>Inés Mendoza&#x27;nın ailesinden adalet mücadelesi</news:title>
     </news:news>
   </url>
   <url>
