@@ -1043,7 +1043,7 @@ def render_article_page(aid, it, cat_id, entries):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=32">
 <style>{SEO_CSS}{SHARE_CSS}{CAT_CSS}</style>
 <script type="application/ld+json">{_jsonld(ld)}</script>
 <script type="application/ld+json">{_jsonld(bc)}</script>
@@ -1067,6 +1067,7 @@ def render_article_page(aid, it, cat_id, entries):
     <div class="art-body">
 {_paragraphs(it)}
     </div>
+    <section class="yorumlar" id="yorumlar" data-article-id="{_e(aid)}" aria-label="Yorumlar"></section>
     <p><a class="sh-all" href="/">Tüm Haberler →</a></p>
   </article>
   {related_html}
@@ -1077,6 +1078,8 @@ def render_article_page(aid, it, cat_id, entries):
 <div class="share-toast" id="shareToast" role="status" aria-live="polite"></div>
 <script>{SHARE_JS}</script>
 <script>{beacon}</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js" defer></script>
+<script src="/yorumlar.js?v=32" defer></script>
 </body>
 </html>
 """
