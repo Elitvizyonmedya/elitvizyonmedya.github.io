@@ -2,14 +2,36 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://elitvizyon.net/haber/daf075aa789b5f38/</loc>
+    <loc>https://elitvizyon.net/haber/f74411430b76f26d/</loc>
     <news:news>
       <news:publication>
         <news:name>Elitvizyon Medya</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-20T01:55:56+03:00</news:publication_date>
-      <news:title>Dijital yalnızlık ve ekran bağımlılığı kalp sağlığını tehdit ediyor</news:title>
+      <news:publication_date>2026-12-20T02:25:47+03:00</news:publication_date>
+      <news:title>Okan Buruk&#x27;tan Alanyaspor maçı sonrası transfer açıklaması</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/29733992ba5200e9/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T02:22:50+03:00</news:publication_date>
+      <news:title>Sırbistan&#x27;daki mühimmat fabrikası patlaması için Rus istihbaratı iddiası</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/903e971b8325fc97/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T02:07:50+03:00</news:publication_date>
+      <news:title>Van&#x27;da 5.7 büyüklüğünde deprem meydana geldi</news:title>
     </news:news>
   </url>
   <url>
@@ -19,8 +41,19 @@
         <news:name>Elitvizyon Medya</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-20T01:55:37+03:00</news:publication_date>
+      <news:publication_date>2026-12-20T02:00:14+03:00</news:publication_date>
       <news:title>Van&#x27;ın Muradiye ilçesinde 5.7 büyüklüğünde deprem meydana geldi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/daf075aa789b5f38/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T01:55:56+03:00</news:publication_date>
+      <news:title>Dijital yalnızlık ve ekran bağımlılığı kalp sağlığını tehdit ediyor</news:title>
     </news:news>
   </url>
   <url>
@@ -46,17 +79,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/903e971b8325fc97/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T01:35:04+03:00</news:publication_date>
-      <news:title>Van&#x27;da 5.7 büyüklüğünde deprem meydana geldi</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/e923b00d92b162c2/</loc>
     <news:news>
       <news:publication>
@@ -65,6 +87,17 @@
       </news:publication>
       <news:publication_date>2026-12-20T01:33:52+03:00</news:publication_date>
       <news:title>Portekiz&#x27;deki okullarda cep telefonu kısıtlaması akran zorbalığını azalttı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/73348b1baf673924/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T01:33:00+03:00</news:publication_date>
+      <news:title>Van&#x27;ın Muradiye ilçesinde 5.7 büyüklüğünde deprem meydana geldi</news:title>
     </news:news>
   </url>
   <url>
@@ -365,17 +398,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/f74411430b76f26d/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T23:25:47+03:00</news:publication_date>
-      <news:title>Okan Buruk&#x27;tan Alanyaspor maçı sonrası transfer açıklaması</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/0a7fdfdb945512c8/</loc>
     <news:news>
       <news:publication>
@@ -384,17 +406,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T23:24:39+03:00</news:publication_date>
       <news:title>Müteahhitlerin yetki ve sınıflandırma kurallarında kapsamlı değişiklik</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/29733992ba5200e9/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T23:22:50+03:00</news:publication_date>
-      <news:title>Sırbistan&#x27;daki mühimmat fabrikası patlaması için Rus istihbaratı iddiası</news:title>
     </news:news>
   </url>
   <url>
@@ -417,17 +428,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T23:04:22+03:00</news:publication_date>
       <news:title>Marketlerde bez çanta ve file bulundurma zorunluluğu getirildi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/d76d1bf05b647f5c/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T23:02:51+03:00</news:publication_date>
-      <news:title>Antalya merkezli yasa dışı üreme hücresi operasyonunda 3 tutuklama</news:title>
     </news:news>
   </url>
   <url>
@@ -1671,17 +1671,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T10:21:00+03:00</news:publication_date>
       <news:title>Aselsan Tolun F tek atışta dört hedefi vurdu</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/46878afe42ab96f7/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T10:12:50+03:00</news:publication_date>
-      <news:title>Kerkük&#x27;te eski ITC başkanı Hasan Turan&#x27;ın oğlu ölü bulundu</news:title>
     </news:news>
   </url>
   <url>
