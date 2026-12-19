@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/a7459fe9eaf8948b/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T04:00:36+03:00</news:publication_date>
+      <news:title>Karadeniz&#x27;de petrol tankerine saldırısı! Türk kaptandan haber alınamıyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/72d7ca87a5de6b44/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T03:59:26+03:00</news:publication_date>
+      <news:title>MasterChef&#x27;te ödül oyunu heyecanı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/83770f0356c93851/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T03:38:40+03:00</news:publication_date>
+      <news:title>Galatasaray&#x27;da Victor Osimhen&#x27;in Alanyaspor maçı öncesi durumu merak ediliyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/69a27c7d8134aafc/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T03:38:06+03:00</news:publication_date>
+      <news:title>Galatasaray, Alanyaspor&#x27;u konuk etmeye hazırlanıyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/3c53649edeec9912/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T03:35:01+03:00</news:publication_date>
+      <news:title>Güvenlik bilançosu açıklandı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/f2188d8411f6716b/</loc>
     <news:news>
       <news:publication>
@@ -288,28 +343,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/a7459fe9eaf8948b/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T01:00:36+03:00</news:publication_date>
-      <news:title>Karadeniz&#x27;de petrol tankerine saldırısı! Türk kaptandan haber alınamıyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/72d7ca87a5de6b44/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T00:59:26+03:00</news:publication_date>
-      <news:title>MasterChef&#x27;te ödül oyunu heyecanı</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/702ea6157423a28a/</loc>
     <news:news>
       <news:publication>
@@ -365,28 +398,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/83770f0356c93851/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T00:38:40+03:00</news:publication_date>
-      <news:title>Galatasaray&#x27;da Victor Osimhen&#x27;in Alanyaspor maçı öncesi durumu merak ediliyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/69a27c7d8134aafc/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T00:38:06+03:00</news:publication_date>
-      <news:title>Galatasaray, Alanyaspor&#x27;u konuk etmeye hazırlanıyor</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/422fa2f577930809/</loc>
     <news:news>
       <news:publication>
@@ -428,17 +439,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T00:35:21+03:00</news:publication_date>
       <news:title>İstanbul&#x27;da seyir halindeki araç alev topuna döndü</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/3c53649edeec9912/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T00:35:01+03:00</news:publication_date>
-      <news:title>Güvenlik bilançosu açıklandı</news:title>
     </news:news>
   </url>
   <url>
