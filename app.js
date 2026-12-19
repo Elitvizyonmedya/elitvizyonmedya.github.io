@@ -647,7 +647,19 @@
       if (NEWS.updated) $('upd').textContent = 'Haberler en son ' + clock(NEWS.updated) + ' (İstanbul) itibarıyla derlendi.';
     }
     indexNews();
-    buildSlider(news, posters || POSTERS);
+    // Manşet yalnızca haber: afiş (program) slaytlarının yerine ek haberler (sayfanın diğer bölümlerini etkilemez)
+    var sliderNews = news.slice();
+    if (hasNews) {
+      var seenSl = {};
+      sliderNews.forEach(function (i) { seenSl[key(i)] = 1; });
+      var pool = cat('anasayfa');
+      for (var q = 0; q < pool.length && sliderNews.length < 14; q++) {
+        var it = pool[q];
+        if (seenSl[key(it)] || !it.image) continue;
+        seenSl[key(it)] = 1; sliderNews.push(it);
+      }
+    }
+    buildSlider(sliderNews, []);
     if (tkItems.length) { tkShow(); clearInterval(tkTimer); tkTimer = setInterval(tkNext, 5000); } else { $('tkN').hidden = true; }
     restart();
     renderMarket();
