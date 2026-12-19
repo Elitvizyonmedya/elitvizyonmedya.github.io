@@ -1021,6 +1021,7 @@ def render_article_page(aid, it, cat_id, entries):
 <meta name="theme-color" content="#e30613">
 <link rel="canonical" href="{_e(url)}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="alternate" type="application/rss+xml" title="Elitvizyon Haber Akışı" href="https://elitvizyon.net/rss.xml">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="{SEO_BRAND}">
 <meta property="og:locale" content="tr_TR">
@@ -1316,7 +1317,8 @@ def render_category_page(slug, news, entries):
 <meta name="description" content="{_e(desc)}">
 <meta name="theme-color" content="#e30613">
 <link rel="canonical" href="{_e(url)}">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="alternate" type="application/rss+xml" title="Elitvizyon Haber Akışı" href="https://elitvizyon.net/rss.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Elit Vizyon Medya">
 <meta property="og:locale" content="tr_TR">
@@ -1364,6 +1366,67 @@ def render_category_page(slug, news, entries):
 </body>
 </html>
 """
+
+RSS_MAX_ITEMS = 50
+
+def _rss_text(t):
+    """RSS için düz metin: etiketler temizlenir, kaynak adları ve geçersiz XML karakterleri çıkarılır."""
+    t = clean(re.sub(r'<[^>]+>', ' ', str(t or '')))
+    t = strip_source_names(t)
+    t = re.sub(r'(?i)\(?\s*kaynak\s*:[^.\n)]*\)?', '', t)
+    t = re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', '', t)
+    return re.sub(r'\s+', ' ', t).strip()
+
+def generate_rss(root, news, entries):
+    """news.json'daki en yeni ~50 haberden RSS 2.0 akışı (rss.xml) üretir."""
+    from email.utils import format_datetime
+    from xml.sax.saxutils import escape as _x
+    hub_ids = {aid for aid, _, _ in entries}
+    items, seen = [], set()
+    for cid, lst in ((news or {}).get('categories') or {}).items():
+        if not isinstance(lst, list): continue
+        for it in lst:
+            if not isinstance(it, dict): continue
+            aid = it.get('id')
+            if not isinstance(aid, str) or aid not in hub_ids or aid in seen: continue
+            seen.add(aid)
+            items.append(it)
+    epoch = datetime.min.replace(tzinfo=timezone.utc)
+    items.sort(key=lambda x: _parse_date(x.get('date')) or epoch, reverse=True)
+    items = items[:RSS_MAX_ITEMS]
+    updated = _parse_date((news or {}).get('updated')) or datetime.now(timezone.utc)
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">',
+           '  <channel>',
+           '    <title>Elitvizyon</title>',
+           f'    <link>{SITE}/</link>',
+           '    <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>',
+           '    <language>tr-TR</language>',
+           f'    <atom:link href="{SITE}/rss.xml" rel="self" type="application/rss+xml" />',
+           f'    <lastBuildDate>{format_datetime(updated)}</lastBuildDate>',
+           f'    <image><url>{SEO_LOGO}</url><title>Elitvizyon</title><link>{SITE}/</link></image>']
+    for it in items:
+        aid = it['id']
+        url = f'{SITE}/haber/{aid}/'
+        title = _rss_text(it.get('title'))
+        desc = _rss_text(it.get('summary')) or _rss_text((it.get('body') or '').split('\n\n')[0]) or title
+        d = _parse_date(it.get('date')) or updated
+        tag = _rss_text(it.get('tag'))
+        out.append('    <item>')
+        out.append(f'      <title>{_x(title)}</title>')
+        out.append(f'      <link>{_x(url)}</link>')
+        out.append(f'      <guid isPermaLink="true">{_x(url)}</guid>')
+        out.append(f'      <description>{_x(desc)}</description>')
+        out.append(f'      <pubDate>{format_datetime(d)}</pubDate>')
+        if tag: out.append(f'      <category>{_x(tag)}</category>')
+        local = LOCAL_IMG.get(aid)
+        if local:
+            out.append(f'      <media:content url="{_x(SITE + local)}" medium="image" type="image/webp" />')
+        out.append('    </item>')
+    out += ['  </channel>', '</rss>', '']
+    _write_if_changed(os.path.join(root, 'rss.xml'), '\n'.join(out))
+    return len(items)
+
 
 def generate_seo(root=None):
     """news.json'dan /haber/<id>/index.html, sitemap.xml ve robots.txt üretir; eski haber klasörlerini siler."""
@@ -1417,10 +1480,11 @@ def generate_seo(root=None):
     lines.append('</urlset>')
     _write_if_changed(os.path.join(root, 'sitemap.xml'), '\n'.join(lines) + '\n')
     n_news = generate_news_sitemap(root, entries)
+    n_rss = generate_rss(root, news, entries)
     _write_if_changed(os.path.join(root, 'robots.txt'),
                       'User-agent: *\nAllow: /\nSitemap: https://elitvizyon.net/sitemap.xml\nSitemap: https://elitvizyon.net/news-sitemap.xml\n')
     print(f'SEO: {len(CAT_HUBS)} kategori sayfası ({n_cat} güncellendi).')
-    print(f'SEO: {len(entries)} statik haber sayfası ({changed} güncellendi, {pruned} eski klasör silindi), sitemap.xml, news-sitemap.xml ({n_news} haber) ve robots.txt hazır.')
+    print(f'SEO: {len(entries)} statik haber sayfası ({changed} güncellendi, {pruned} eski klasör silindi), sitemap.xml, news-sitemap.xml ({n_news} haber), rss.xml ({n_rss} haber) ve robots.txt hazır.')
     return len(entries)
 
 if __name__ == '__main__':
