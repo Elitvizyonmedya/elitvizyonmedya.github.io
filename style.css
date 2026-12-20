@@ -756,3 +756,10 @@ html.splash-on{overflow:hidden}
 .yorum-sil:disabled{opacity:.6}
 .yorum-metin{margin:0 0 0 46px;font-size:1rem;line-height:1.6;color:var(--tx);white-space:pre-wrap;overflow-wrap:anywhere}
 @media (max-width:480px){.yorumlar-h{font-size:1.45rem}.yorum-metin{margin-left:0;margin-top:6px}.yorumlar-giris{padding:16px 12px}.yorumlar-gonder,.yorumlar-uye{padding:10px 16px}}
+
+/* ---------- Son Dakika nav ---------- */
+.cats a.sd{display:inline-flex;align-items:center;gap:6px;color:var(--red);font-weight:800}
+.cats a.sd:hover{color:#b8040f}
+.cats a.sd .sd-dot{width:8px;height:8px;border-radius:50%;background:var(--red);flex:none;box-shadow:0 0 0 0 rgba(227,6,19,.55);animation:sdPulse 1.8s infinite}
+@keyframes sdPulse{0%{box-shadow:0 0 0 0 rgba(227,6,19,.55)}70%{box-shadow:0 0 0 7px rgba(227,6,19,0)}100%{box-shadow:0 0 0 0 rgba(227,6,19,0)}}
+.drawer-b a.dr-sd{color:var(--red);font-weight:700}

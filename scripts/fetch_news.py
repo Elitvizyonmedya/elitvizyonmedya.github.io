@@ -1193,7 +1193,10 @@ def _hub_slug(tag, cat_id=None):
     return None
 
 def _cat_nav(active=None):
-    links = ['<a href="/"' + (' aria-current="page"' if active == 'home' else '') + '>Ana Sayfa</a>']
+    links = [
+        '<a href="/"' + (' aria-current="page"' if active == 'home' else '') + '>Ana Sayfa</a>',
+        '<a href="/son-dakika/"' + (' class="on" aria-current="page"' if active == 'son-dakika' else '') + '>Son Dakika</a>',
+    ]
     for slug, name, _ in CAT_HUBS:
         cur = ' class="on" aria-current="page"' if slug == active else ''
         links.append(f'<a href="/{slug}/"{cur}>{_e(name)}</a>')
@@ -1266,27 +1269,32 @@ def _xml_clean(s):
     # XML 1.0'da geçersiz denetim karakterlerini çıkar
     return re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', '', str(s or ''))
 
-def generate_news_sitemap(root, entries, now=None):
-    """Google News Sitemap: son 48 saatte yayımlanan haberler (en fazla 1000), yeniden eskiye."""
+def generate_news_sitemap(root, entries, now=None, breaking_rows=None):
+    """Google News Sitemap: son 48 saatte yayımlanan haberler + son dakika (en fazla 1000), yeniden eskiye."""
     now = now or datetime.now(timezone.utc)
     dated = []
     for aid, it, cid in entries:
         d = _parse_date(it.get('date'))
         if d is None: continue
-        dated.append((d, aid, it))
+        dated.append((d, f'{SITE}/haber/{aid}/', clean(it.get('title') or '')))
+    for br in (breaking_rows or []):
+        slug = br.get('slug') or ''
+        title = clean(br.get('title') or '')
+        d = _parse_date(br.get('published_at'))
+        if slug and title and d is not None:
+            dated.append((d, f'{SITE}/son-dakika/{slug}/', title))
     dated.sort(key=lambda x: x[0], reverse=True)
     # son 48 saat (saat farklarına karşı en fazla 2 saat ileri tarihli olanlar da kabul edilir)
     recent = [x for x in dated if -timedelta(hours=2) <= now - x[0] <= timedelta(hours=48)]
-    chosen = recent  # 48 saatten eski haberler Google News site haritasına eklenmez
-    chosen = chosen[:1000]
+    chosen = recent[:1000]  # 48 saatten eski haberler Google News site haritasına eklenmez
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
              '        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">']
-    for d, aid, it in chosen:
-        title = _xml_clean(clean(it.get('title') or ''))
+    for d, loc_url, raw_title in chosen:
+        title = _xml_clean(raw_title)
         pub = d.astimezone(IST).isoformat(timespec='seconds')
         lines += ['  <url>',
-                  f'    <loc>{SITE}/haber/{_xml(aid)}/</loc>',
+                  f'    <loc>{_xml(loc_url)}</loc>',
                   '    <news:news>',
                   '      <news:publication>',
                   f'        <news:name>{SEO_BRAND}</news:name>',
@@ -1539,6 +1547,540 @@ def seo_sanitize_news_json(root, news):
     return changed
 
 
+
+# ---------- Canlı Son Dakika (Supabase breaking_news -> /son-dakika/) ----------
+BREAKING_SB_URL = 'https://zlgkuvtexdoixazsmejm.supabase.co'
+BREAKING_SB_KEY = 'sb_publishable_MfuD5r8jRDcFxU2Oiuo9Bw_JbXAX6e9'
+BREAKING_OG_IMG = SITE + '/img/logo-512.webp'
+BREAKING_MAX_STATIC = 60
+
+BREAKING_CSS = """
+.sd-hero{background:#111;color:#fff;border-bottom:4px solid var(--red);padding:22px 0 20px}
+.sd-hero-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin-bottom:8px}
+.sd-live{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;font-family:var(--cond);font-weight:800;font-size:.95rem;letter-spacing:.08em;padding:4px 12px;border-radius:4px}
+.sd-live-dot{width:8px;height:8px;border-radius:50%;background:#fff;animation:sdBlink 1.3s infinite}
+@keyframes sdBlink{0%,100%{opacity:1}50%{opacity:.25}}
+.sd-status{display:flex;align-items:center;gap:10px;font-size:.86rem;color:#d6d6d6}
+.sd-refresh{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.38);border-radius:999px;padding:4px 12px;font-size:.82rem;font-weight:600;cursor:pointer}
+.sd-refresh:hover{background:#fff;color:#111}
+.sd-hero h1{font-family:var(--cond);font-weight:800;font-size:clamp(2rem,5vw,3rem);line-height:1.05;margin:6px 0 6px;letter-spacing:.02em;text-transform:uppercase}
+.sd-hero p{color:#d0d0d0;margin:0;max-width:760px;font-size:.96rem;line-height:1.5}
+.sd-filters{display:flex;flex-wrap:wrap;gap:8px;padding:16px 0 12px;border-bottom:1px solid var(--line)}
+.sd-f{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:600;color:var(--ink);cursor:pointer}
+.sd-f:hover{border-color:var(--red);color:var(--red)}
+.sd-f.on{background:var(--red);border-color:var(--red);color:#fff}
+.sd-list{display:flex;flex-direction:column;gap:14px;padding:18px 0 28px}
+.sd-card{display:grid;grid-template-columns:86px 1fr;gap:14px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:6px;padding:14px 16px;transition:box-shadow .15s ease}
+.sd-card:hover{box-shadow:0 6px 20px -12px rgba(0,0,0,.22)}
+.sd-time{display:flex;flex-direction:column;align-items:flex-start;gap:3px;border-right:1px solid var(--line);padding-right:12px}
+.sd-clock{font-family:var(--cond);font-weight:800;font-size:1.5rem;line-height:1;color:var(--red)}
+.sd-rel{font-size:.76rem;color:var(--mut);font-weight:600}
+.sd-date{font-size:.74rem;color:var(--mut)}
+.sd-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:6px}
+.sd-cat{display:inline-block;background:#fdecee;color:#b8040f;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:2px 8px;border-radius:4px}
+.sd-title{font-family:var(--cond);font-weight:800;font-size:clamp(1.22rem,2.4vw,1.5rem);line-height:1.18;margin:0 0 6px;color:var(--ink)}
+.sd-title a{color:inherit;text-decoration:none}
+.sd-title a:hover{color:var(--red)}
+.sd-sum{margin:0 0 10px;color:#333;font-size:.96rem;line-height:1.55}
+.sd-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.sd-toggle{background:#111;color:#fff;border:none;border-radius:4px;padding:6px 13px;font-size:.84rem;font-weight:600;cursor:pointer}
+.sd-toggle:hover{background:var(--red)}
+.sd-link{font-size:.84rem;font-weight:600;color:var(--red);text-decoration:none}
+.sd-link:hover{text-decoration:underline}
+.sd-body{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font-size:.98rem;line-height:1.72;color:#222}
+.sd-body p{margin:0 0 12px}
+.sd-body p:last-child{margin-bottom:0}
+.sd-share{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.sd-share a,.sd-share button{font-size:.8rem;font-weight:600;padding:5px 11px;border-radius:4px;border:1px solid var(--line);background:#fafafa;color:var(--ink);cursor:pointer;text-decoration:none}
+.sd-share a:hover,.sd-share button:hover{border-color:var(--red);color:var(--red)}
+.sd-single{background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);border-radius:6px;padding:22px 24px;margin:18px 0 24px}
+.sd-single h1{font-family:var(--cond);font-weight:800;font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.12;margin:8px 0 10px;color:var(--ink)}
+.sd-single .sd-lead{font-size:1.08rem;line-height:1.6;color:#333;font-weight:500;margin:0 0 16px}
+.sd-single .sd-art-body p{font-size:1.03rem;line-height:1.78;color:#222;margin:0 0 14px}
+.sd-back{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--red);margin-bottom:10px;text-decoration:none}
+.sd-back:hover{text-decoration:underline}
+.sd-empty{padding:30px 0;color:var(--mut)}
+@media (max-width:600px){
+  .sd-card{grid-template-columns:1fr;gap:8px;padding:12px 14px}
+  .sd-time{flex-direction:row;align-items:baseline;gap:8px;border-right:none;border-bottom:1px solid var(--line);padding-right:0;padding-bottom:6px}
+  .sd-single{padding:16px}
+}
+"""
+
+def fetch_breaking_news_rows(limit=BREAKING_MAX_STATIC):
+    """Supabase public.breaking_news tablosundan en yeni son dakika haberlerini çeker."""
+    url = (f'{BREAKING_SB_URL}/rest/v1/breaking_news'
+           f'?select=id,slug,title,summary,body,category,published_at'
+           f'&order=published_at.desc&limit={int(limit)}')
+    req = urllib.request.Request(url, headers={
+        'apikey': BREAKING_SB_KEY,
+        'Accept': 'application/json',
+        'User-Agent': 'ElitvizyonSEO/1.0',
+    })
+    try:
+        with urllib.request.urlopen(req, timeout=12) as resp:
+            data = json.loads(resp.read().decode('utf-8'))
+            if not isinstance(data, list):
+                return []
+            out = []
+            for r in data:
+                if not isinstance(r, dict): continue
+                slug = str(r.get('slug') or '').strip()
+                title = strip_source_names(clean(r.get('title') or ''))
+                summary = strip_source_names(clean(r.get('summary') or ''))
+                body = strip_source_names(str(r.get('body') or '').strip())
+                if not slug or not re.match(r'^[a-z0-9-]+$', slug) or not title or not body:
+                    continue
+                out.append({
+                    'id': str(r.get('id') or slug),
+                    'slug': slug,
+                    'title': title,
+                    'summary': summary,
+                    'body': body,
+                    'category': clean(r.get('category') or 'Gündem') or 'Gündem',
+                    'published_at': str(r.get('published_at') or ''),
+                })
+            return out
+    except Exception as e:
+        print(f'Son Dakika: Supabase okunamadı ({e}), mevcut statik sayfalar korunacak.')
+        return None
+
+
+def _breaking_paragraphs_html(body):
+    parts = [p.strip() for p in re.split(r'\n{2,}', body or '') if p.strip()]
+    if not parts:
+        parts = [body.strip()] if body and body.strip() else []
+    return ''.join(f'<p>{_e(p)}</p>' for p in parts)
+
+
+def render_breaking_article_page(row, all_rows):
+    slug = row['slug']
+    title = row['title']
+    summary = row['summary'] or title
+    body = row['body']
+    cat = row['category']
+    url = f'{SITE}/son-dakika/{slug}/'
+    d = _parse_date(row.get('published_at')) or datetime.now(timezone.utc)
+    iso = _iso(d)
+    tr_dt = _tr_date(d)
+    clock = d.astimezone(IST).strftime('%H:%M')
+
+    ld = {
+        '@context': 'https://schema.org',
+        '@type': 'NewsArticle',
+        'headline': title[:110],
+        'description': summary[:200],
+        'articleBody': body,
+        'articleSection': cat,
+        'inLanguage': 'tr-TR',
+        'datePublished': iso,
+        'dateModified': iso,
+        'mainEntityOfPage': {'@type': 'WebPage', '@id': url},
+        'image': [{'@type': 'ImageObject', 'url': BREAKING_OG_IMG, 'width': 512, 'height': 512}],
+        'author': {'@type': 'Organization', 'name': SEO_BRAND, 'url': SITE + '/'},
+        'publisher': {
+            '@type': 'NewsMediaOrganization',
+            'name': SEO_BRAND,
+            'url': SITE + '/',
+            'logo': {'@type': 'ImageObject', 'url': SEO_LOGO, 'width': 512, 'height': 512},
+        },
+    }
+    bc = {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'Ana Sayfa', 'item': SITE + '/'},
+            {'@type': 'ListItem', 'position': 2, 'name': 'Son Dakika', 'item': SITE + '/son-dakika/'},
+            {'@type': 'ListItem', 'position': 3, 'name': title, 'item': url},
+        ],
+    }
+
+    others = [r for r in all_rows if r['slug'] != slug][:6]
+    other_cards = []
+    for o in others:
+        od = _parse_date(o.get('published_at')) or d
+        oc = od.astimezone(IST).strftime('%H:%M')
+        other_cards.append(
+            f'<article class="sd-card">'
+            f'<div class="sd-time"><span class="sd-clock">{_e(oc)}</span><span class="sd-date">TSİ</span></div>'
+            f'<div><div class="sd-meta"><span class="sd-cat">{_e(o["category"])}</span></div>'
+            f'<h3 class="sd-title"><a href="/son-dakika/{_e(o["slug"])}/">{_e(o["title"])}</a></h3>'
+            f'<p class="sd-sum">{_e(o["summary"])}</p></div></article>'
+        )
+    others_html = ('<section aria-label="Diğer son dakika haberleri"><h2 style="font-family:var(--cond);font-size:1.45rem;margin:20px 0 10px;text-transform:uppercase">Diğer Son Dakika Haberleri</h2><div class="sd-list">'
+                   + ''.join(other_cards) + '</div></section>') if other_cards else ''
+    wa_href = 'https://wa.me/?text=' + urllib.parse.quote(f'{title} {url}')
+    x_href = 'https://x.com/intent/tweet?text=' + urllib.parse.quote(title) + '&url=' + urllib.parse.quote(url)
+    beacon = _cat_beacon(f'/son-dakika/{slug}/', 'son-dakika-' + slug[:32])
+
+    return f"""<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{_e(title)} – Son Dakika | Elit Vizyon Medya</title>
+<meta name="description" content="{_e(summary[:160])}">
+<meta name="theme-color" content="#e30613">
+<link rel="canonical" href="{_e(url)}">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="alternate" type="application/rss+xml" title="Elitvizyon Haber Akışı" href="https://elitvizyon.net/rss.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Elit Vizyon Medya">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="{_e(title)}">
+<meta property="og:description" content="{_e(summary[:200])}">
+<meta property="og:url" content="{_e(url)}">
+<meta property="og:image" content="{_e(BREAKING_OG_IMG)}">
+<meta property="article:published_time" content="{_e(iso)}">
+<meta property="article:section" content="{_e(cat)}">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{_e(title)}">
+<meta name="twitter:description" content="{_e(summary[:200])}">
+<meta name="twitter:image" content="{_e(BREAKING_OG_IMG)}">
+<link rel="icon" href="/favicon.ico" sizes="32x32 48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/style.css?v=33">
+<style>{SEO_CSS}{CAT_CSS}{BREAKING_CSS}</style>
+<script type="application/ld+json">{_jsonld(ld)}<\/script>
+<script type="application/ld+json">{_jsonld(bc)}<\/script>
+</head>
+<body>
+<header class="sh-top">
+  <div class="wrap in">
+    <a class="sh-brand" href="/" aria-label="Elit Vizyon Medya ana sayfa"><img src="/img/logo-256.webp" width="40" height="40" alt=""><span class="wm"><b>ELİTVİZYON</b><small>MEDYA</small></span></a>
+    <a class="sh-home" href="/">Ana Sayfa</a>
+  </div>
+</header>
+{_cat_nav('son-dakika')}
+<main>
+  <div class="wrap">
+    <p class="cat-bc"><a href="/">Ana Sayfa</a> › <a href="/son-dakika/">Son Dakika</a> › <span>{_e(cat)}</span></p>
+    <article class="sd-single">
+      <a class="sd-back" href="/son-dakika/">← Tüm Son Dakika Haberleri</a>
+      <div class="sd-meta">
+        <span class="sd-live" style="font-size:.78rem;padding:2px 8px">SON DAKİKA</span>
+        <span class="sd-cat">{_e(cat)}</span>
+        <time datetime="{_e(iso)}" style="font-size:.86rem;color:var(--mut);font-weight:600">{_e(tr_dt)} · {_e(clock)} TSİ</time>
+      </div>
+      <h1>{_e(title)}</h1>
+      <p class="sd-lead">{_e(summary)}</p>
+      <div class="sd-art-body">{_breaking_paragraphs_html(body)}</div>
+      <div class="sd-share">
+        <a href="{_e(wa_href)}" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="{_e(x_href)}" target="_blank" rel="noopener">X'te Paylaş</a>
+        <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href).then(function(){{this.textContent='Kopyalandı'}}.bind(this))">Linki Kopyala</button>
+      </div>
+    </article>
+    {others_html}
+  </div>
+  {_ozel_strip()}
+</main>
+<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a><a href="{KOSE_URL}">Köşe Yazıları</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
+<script>{beacon}<\/script>
+</body>
+</html>
+"""
+
+
+def render_breaking_hub_page(rows):
+    url = f'{SITE}/son-dakika/'
+    desc = "Türkiye ve dünyadan anlık son dakika haberleri: 60 saniyede bir canlı güncellenen özgün haber akışı Elit Vizyon Medya'da."
+    newest = _parse_date(rows[0].get('published_at')) if rows else datetime.now(timezone.utc)
+    lst = []
+    for i, r in enumerate(rows[:40], 1):
+        lst.append({'@type': 'ListItem', 'position': i, 'url': f'{SITE}/son-dakika/{r["slug"]}/', 'name': r['title']})
+    coll = {
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        'name': 'Son Dakika Haberleri',
+        'description': desc,
+        'url': url,
+        'inLanguage': 'tr-TR',
+        'dateModified': _iso(newest),
+        'isPartOf': {'@type': 'WebSite', 'name': SEO_BRAND, 'url': SITE + '/'},
+        'publisher': {
+            '@type': 'NewsMediaOrganization',
+            'name': SEO_BRAND,
+            'url': SITE + '/',
+            'logo': {'@type': 'ImageObject', 'url': SEO_LOGO, 'width': 512, 'height': 512},
+        },
+        'mainEntity': {
+            '@type': 'ItemList',
+            'numberOfItems': len(lst),
+            'itemListOrder': 'https://schema.org/ItemListOrderDescending',
+            'itemListElement': lst,
+        },
+    }
+    bc = {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'Ana Sayfa', 'item': SITE + '/'},
+            {'@type': 'ListItem', 'position': 2, 'name': 'Son Dakika', 'item': url},
+        ],
+    }
+
+    ssr_cards = []
+    for r in rows[:40]:
+        d = _parse_date(r.get('published_at')) or newest
+        clock = d.astimezone(IST).strftime('%H:%M')
+        tr_d = _tr_date(d)
+        art_url = f'/son-dakika/{r["slug"]}/'
+        ssr_cards.append(
+            f'<article class="sd-card" data-cat="{_e(r["category"])}" data-slug="{_e(r["slug"])}">'
+            f'<div class="sd-time"><span class="sd-clock">{_e(clock)}</span><span class="sd-date">{_e(tr_d)}</span></div>'
+            f'<div><div class="sd-meta"><span class="sd-cat">{_e(r["category"])}</span></div>'
+            f'<h2 class="sd-title"><a href="{_e(art_url)}">{_e(r["title"])}</a></h2>'
+            f'<p class="sd-sum">{_e(r["summary"])}</p>'
+            f'<div class="sd-actions"><button type="button" class="sd-toggle" aria-expanded="false">Haberi Oku</button>'
+            f'<a class="sd-link" href="{_e(art_url)}">Haber sayfası →</a></div>'
+            f'<div class="sd-body" hidden>{_breaking_paragraphs_html(r["body"])}</div>'
+            f'</div></article>'
+        )
+    initial_html = ''.join(ssr_cards) if ssr_cards else '<p class="sd-empty">Canlı son dakika akışı yükleniyor…</p>'
+    static_slugs_json = json.dumps([r['slug'] for r in rows[:BREAKING_MAX_STATIC]], ensure_ascii=False)
+    beacon = _cat_beacon('/son-dakika/', 'son-dakika')
+
+    live_js = """
+(function(){
+  var SB_URL = """ + json.dumps(BREAKING_SB_URL) + """;
+  var SB_KEY = """ + json.dumps(BREAKING_SB_KEY) + """;
+  var STATIC_SLUGS = new Set(""" + static_slugs_json + """);
+  var listEl = document.getElementById('sdList');
+  var singleEl = document.getElementById('sdSingle');
+  var statusEl = document.getElementById('sdStatus');
+  var refreshBtn = document.getElementById('sdRefresh');
+  var filterBtns = document.querySelectorAll('.sd-f');
+  var activeCat = 'Tümü';
+  var latestRows = [];
+
+  function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function fmtClock(iso){
+    var d = new Date(iso);
+    if(isNaN(d)) return '--:--';
+    return d.toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Istanbul'});
+  }
+  function fmtDate(iso){
+    var d = new Date(iso);
+    if(isNaN(d)) return '';
+    return d.toLocaleDateString('tr-TR',{day:'numeric',month:'long',timeZone:'Europe/Istanbul'});
+  }
+  function fmtRel(iso){
+    var d = new Date(iso);
+    if(isNaN(d)) return '';
+    var m = Math.max(0, Math.floor((Date.now() - d.getTime()) / 60000));
+    if(m < 1) return 'Az önce';
+    if(m < 60) return m + ' dk önce';
+    var h = Math.floor(m / 60);
+    if(h < 24) return h + ' sa önce';
+    return Math.floor(h / 24) + ' gün önce';
+  }
+  function bodyHtml(text){
+    return String(text||'').split(/\\n{2,}/).filter(function(p){return p.trim();}).map(function(p){return '<p>'+esc(p.trim())+'</p>';}).join('');
+  }
+  function wireToggles(root){
+    root.querySelectorAll('.sd-toggle').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var card = btn.closest('.sd-card');
+        var body = card && card.querySelector('.sd-body');
+        if(!body) return;
+        var open = !body.hidden;
+        body.hidden = open;
+        btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+        btn.textContent = open ? 'Haberi Oku' : 'Kapat';
+      });
+    });
+  }
+  function renderSingle(row){
+    if(!singleEl || !row) return;
+    var shareUrl = location.origin + (STATIC_SLUGS.has(row.slug) ? '/son-dakika/' + row.slug + '/' : '/son-dakika/?haber=' + encodeURIComponent(row.slug));
+    singleEl.hidden = false;
+    singleEl.innerHTML =
+      '<a class="sd-back" href="/son-dakika/">← Tüm Son Dakika Akışına Dön</a>' +
+      '<div class="sd-meta"><span class="sd-live" style="font-size:.78rem;padding:2px 8px">SON DAKİKA</span>' +
+      '<span class="sd-cat">' + esc(row.category) + '</span>' +
+      '<span style="font-size:.86rem;color:var(--mut);font-weight:600">' + esc(fmtDate(row.published_at)) + ' · ' + esc(fmtClock(row.published_at)) + ' TSİ</span></div>' +
+      '<h1>' + esc(row.title) + '</h1>' +
+      '<p class="sd-lead">' + esc(row.summary) + '</p>' +
+      '<div class="sd-art-body">' + bodyHtml(row.body) + '</div>' +
+      '<div class="sd-share">' +
+      '<a href="https://wa.me/?text=' + encodeURIComponent(row.title + ' ' + shareUrl) + '" target="_blank" rel="noopener">WhatsApp</a>' +
+      '<a href="https://x.com/intent/tweet?text=' + encodeURIComponent(row.title) + '&url=' + encodeURIComponent(shareUrl) + '" target="_blank" rel="noopener">X\\'te Paylaş</a>' +
+      '</div>';
+    document.title = row.title + ' – Son Dakika | Elit Vizyon Medya';
+  }
+  function renderList(rows){
+    if(!listEl) return;
+    var filtered = activeCat === 'Tümü' ? rows : rows.filter(function(r){return r.category === activeCat;});
+    if(!filtered.length){
+      listEl.innerHTML = '<p class="sd-empty">Bu kategoride henüz son dakika haberi bulunmuyor.</p>';
+      return;
+    }
+    var html = filtered.map(function(r){
+      var href = STATIC_SLUGS.has(r.slug) ? '/son-dakika/' + encodeURIComponent(r.slug) + '/' : '/son-dakika/?haber=' + encodeURIComponent(r.slug);
+      var shareUrl = location.origin + href;
+      return '<article class="sd-card" data-cat="' + esc(r.category) + '" data-slug="' + esc(r.slug) + '">' +
+        '<div class="sd-time"><span class="sd-clock">' + esc(fmtClock(r.published_at)) + '</span><span class="sd-rel">' + esc(fmtRel(r.published_at)) + '</span><span class="sd-date">' + esc(fmtDate(r.published_at)) + '</span></div>' +
+        '<div><div class="sd-meta"><span class="sd-cat">' + esc(r.category) + '</span></div>' +
+        '<h2 class="sd-title"><a href="' + href + '">' + esc(r.title) + '</a></h2>' +
+        '<p class="sd-sum">' + esc(r.summary) + '</p>' +
+        '<div class="sd-actions"><button type="button" class="sd-toggle" aria-expanded="false">Haberi Oku</button><a class="sd-link" href="' + href + '">Haber sayfası →</a></div>' +
+        '<div class="sd-body" hidden>' + bodyHtml(r.body) +
+        '<div class="sd-share"><a href="https://wa.me/?text=' + encodeURIComponent(r.title + ' ' + shareUrl) + '" target="_blank" rel="noopener">WhatsApp</a>' +
+        '<a href="https://x.com/intent/tweet?text=' + encodeURIComponent(r.title) + '&url=' + encodeURIComponent(shareUrl) + '" target="_blank" rel="noopener">X\\'te Paylaş</a></div>' +
+        '</div></div></article>';
+    }).join('');
+    listEl.innerHTML = html;
+    wireToggles(listEl);
+  }
+  function loadLive(){
+    fetch(SB_URL + '/rest/v1/breaking_news?select=id,slug,title,summary,body,category,published_at&order=published_at.desc&limit=40', {
+      headers: { 'apikey': SB_KEY, 'Accept': 'application/json' }
+    }).then(function(r){ return r.ok ? r.json() : Promise.reject(r.status); }).then(function(rows){
+      if(!Array.isArray(rows) || !rows.length) return;
+      latestRows = rows;
+      renderList(rows);
+      var qSlug = new URLSearchParams(location.search).get('haber');
+      if(qSlug){
+        var found = rows.find(function(x){return x.slug === qSlug;});
+        if(found) renderSingle(found);
+      }
+      if(statusEl){
+        var nowT = new Date().toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Istanbul'});
+        statusEl.textContent = 'Son kontrol: ' + nowT + ' TSİ · 60 sn\\'de bir güncellenir';
+      }
+    }).catch(function(){});
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){b.classList.remove('on');});
+      btn.classList.add('on');
+      activeCat = btn.getAttribute('data-cat') || 'Tümü';
+      if(latestRows.length){
+        renderList(latestRows);
+      } else {
+        listEl.querySelectorAll('.sd-card').forEach(function(c){
+          c.style.display = (activeCat === 'Tümü' || c.getAttribute('data-cat') === activeCat) ? '' : 'none';
+        });
+      }
+    });
+  });
+  if(refreshBtn) refreshBtn.addEventListener('click', loadLive);
+  wireToggles(listEl);
+  loadLive();
+  setInterval(loadLive, 60000);
+})();
+"""
+
+    return f"""<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Son Dakika Haberleri – Canlı Akış | Elit Vizyon Medya</title>
+<meta name="description" content="{_e(desc)}">
+<meta name="theme-color" content="#e30613">
+<link rel="canonical" href="{_e(url)}">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="alternate" type="application/rss+xml" title="Elitvizyon Haber Akışı" href="https://elitvizyon.net/rss.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Elit Vizyon Medya">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Son Dakika Haberleri – Canlı Akış | Elit Vizyon Medya">
+<meta property="og:description" content="{_e(desc)}">
+<meta property="og:url" content="{_e(url)}">
+<meta property="og:image" content="{_e(BREAKING_OG_IMG)}">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Son Dakika Haberleri – Canlı Akış | Elit Vizyon Medya">
+<meta name="twitter:description" content="{_e(desc)}">
+<meta name="twitter:image" content="{_e(BREAKING_OG_IMG)}">
+<link rel="icon" href="/favicon.ico" sizes="32x32 48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/style.css?v=33">
+<style>{SEO_CSS}{CAT_CSS}{BREAKING_CSS}</style>
+<script type="application/ld+json">{_jsonld(coll)}<\/script>
+<script type="application/ld+json">{_jsonld(bc)}<\/script>
+</head>
+<body>
+<header class="sh-top">
+  <div class="wrap in">
+    <a class="sh-brand" href="/" aria-label="Elit Vizyon Medya ana sayfa"><img src="/img/logo-256.webp" width="40" height="40" alt=""><span class="wm"><b>ELİTVİZYON</b><small>MEDYA</small></span></a>
+    <a class="sh-home" href="/">Ana Sayfa</a>
+  </div>
+</header>
+{_cat_nav('son-dakika')}
+<section class="sd-hero" aria-label="Son dakika canlı akış">
+  <div class="wrap">
+    <div class="sd-hero-top">
+      <span class="sd-live"><span class="sd-live-dot" aria-hidden="true"></span>CANLI • SON DAKİKA</span>
+      <div class="sd-status"><span id="sdStatus">60 sn'de bir otomatik güncellenir</span><button type="button" class="sd-refresh" id="sdRefresh">Yenile</button></div>
+    </div>
+    <h1>Son Dakika Haberleri</h1>
+    <p>Türkiye ve dünyadan öne çıkan son dakika gelişmeleri, ters piramit haber diliyle anlık olarak güncellenir.</p>
+  </div>
+</section>
+<main>
+  <div class="wrap">
+    <p class="cat-bc"><a href="/">Ana Sayfa</a> › <span>Son Dakika</span></p>
+    <article class="sd-single" id="sdSingle" hidden></article>
+    <div class="sd-filters" role="tablist" aria-label="Son dakika kategorileri">
+      <button type="button" class="sd-f on" data-cat="Tümü">Tümü</button>
+      <button type="button" class="sd-f" data-cat="Gündem">Gündem</button>
+      <button type="button" class="sd-f" data-cat="Ekonomi">Ekonomi</button>
+      <button type="button" class="sd-f" data-cat="Spor">Spor</button>
+      <button type="button" class="sd-f" data-cat="Dünya">Dünya</button>
+      <button type="button" class="sd-f" data-cat="Teknoloji">Teknoloji</button>
+      <button type="button" class="sd-f" data-cat="Magazin">Magazin</button>
+    </div>
+    <div class="sd-list" id="sdList">{initial_html}</div>
+  </div>
+  {_ozel_strip()}
+</main>
+<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a><a href="{KOSE_URL}">Köşe Yazıları</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
+<script>{live_js}<\/script>
+<script>{beacon}<\/script>
+</body>
+</html>
+"""
+
+
+def generate_breaking_news(root):
+    """Supabase public.breaking_news verisiyle /son-dakika/index.html ve /son-dakika/<slug>/index.html üretir."""
+    import shutil
+    rows = fetch_breaking_news_rows(BREAKING_MAX_STATIC)
+    sd_dir = os.path.join(root, 'son-dakika')
+    os.makedirs(sd_dir, exist_ok=True)
+    if rows is None:
+        return []
+    changed = 0
+    if _write_if_changed(os.path.join(sd_dir, 'index.html'), render_breaking_hub_page(rows)):
+        changed += 1
+    valid_slugs = set()
+    for r in rows:
+        slug = r['slug']
+        valid_slugs.add(slug)
+        if _write_if_changed(os.path.join(sd_dir, slug, 'index.html'), render_breaking_article_page(r, rows)):
+            changed += 1
+    pruned = 0
+    for name in os.listdir(sd_dir):
+        full = os.path.join(sd_dir, name)
+        if os.path.isdir(full) and name not in valid_slugs and re.match(r'^[a-z0-9-]+$', name):
+            shutil.rmtree(full, ignore_errors=True)
+            pruned += 1
+    print(f'Son Dakika: {len(rows)} canlı haber işlendi ({changed} sayfa güncellendi, {pruned} eski klasör silindi).')
+    return rows
+
+
 def generate_seo(root=None):
     """news.json'dan /haber/<id>/index.html, sitemap.xml ve robots.txt üretir; eski haber klasörlerini siler."""
     import shutil
@@ -1577,6 +2119,13 @@ def generate_seo(root=None):
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
              '  <url>', f'    <loc>{SITE}/</loc>', f'    <lastmod>{_e(_iso(updated))}</lastmod>',
              '    <changefreq>hourly</changefreq>', '    <priority>1.0</priority>', '  </url>']
+    breaking_rows = generate_breaking_news(root)
+    lines += ['  <url>', f'    <loc>{SITE}/son-dakika/</loc>', f'    <lastmod>{_e(_iso(updated))}</lastmod>',
+              '    <changefreq>always</changefreq>', '    <priority>0.95</priority>', '  </url>']
+    for br in breaking_rows:
+        bd = _parse_date(br.get('published_at')) or updated
+        lines += ['  <url>', f'    <loc>{SITE}/son-dakika/{_e(br["slug"])}/</loc>', f'    <lastmod>{_e(_iso(bd))}</lastmod>',
+                  '    <priority>0.85</priority>', '  </url>']
     for slug, _, _ in CAT_HUBS:
         lines += ['  <url>', f'    <loc>{SITE}/{slug}/</loc>', f'    <lastmod>{_e(_iso(updated))}</lastmod>',
                   '    <changefreq>hourly</changefreq>', '    <priority>0.90</priority>', '  </url>']
@@ -1592,7 +2141,7 @@ def generate_seo(root=None):
         lines += ['  <url>', f'    <loc>{_e(u)}</loc>', '    <priority>0.85</priority>', '  </url>']
     lines.append('</urlset>')
     _write_if_changed(os.path.join(root, 'sitemap.xml'), '\n'.join(lines) + '\n')
-    n_news = generate_news_sitemap(root, entries)
+    n_news = generate_news_sitemap(root, entries, breaking_rows=breaking_rows)
     n_rss = generate_rss(root, news, entries)
     _write_if_changed(os.path.join(root, 'robots.txt'),
                       'User-agent: *\nAllow: /\nSitemap: https://elitvizyon.net/sitemap.xml\nSitemap: https://elitvizyon.net/news-sitemap.xml\n')
