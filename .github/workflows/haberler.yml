@@ -18,7 +18,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      # Sırada bekleyen çalıştırmalar tetiklendiği andaki eski commit yerine main'in en güncel hâlini alsın (eşzamanlı push çakışmasını önler)
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Görsel işleme için Pillow kur (statik haber sayfaları)
         continue-on-error: true
