@@ -1746,8 +1746,8 @@ def render_breaking_article_page(row, all_rows):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="/style.css?v=33">
 <style>{SEO_CSS}{CAT_CSS}{BREAKING_CSS}</style>
-<script type="application/ld+json">{_jsonld(ld)}<\/script>
-<script type="application/ld+json">{_jsonld(bc)}<\/script>
+<script type="application/ld+json">{_jsonld(ld)}</script>
+<script type="application/ld+json">{_jsonld(bc)}</script>
 </head>
 <body>
 <header class="sh-top">
@@ -1781,7 +1781,7 @@ def render_breaking_article_page(row, all_rows):
   {_ozel_strip()}
 </main>
 <footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a><a href="{KOSE_URL}">Köşe Yazıları</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
-<script>{beacon}<\/script>
+<script>{beacon}</script>
 </body>
 </html>
 """
@@ -2008,8 +2008,8 @@ def render_breaking_hub_page(rows):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="/style.css?v=33">
 <style>{SEO_CSS}{CAT_CSS}{BREAKING_CSS}</style>
-<script type="application/ld+json">{_jsonld(coll)}<\/script>
-<script type="application/ld+json">{_jsonld(bc)}<\/script>
+<script type="application/ld+json">{_jsonld(coll)}</script>
+<script type="application/ld+json">{_jsonld(bc)}</script>
 </head>
 <body>
 <header class="sh-top">
@@ -2047,8 +2047,8 @@ def render_breaking_hub_page(rows):
   {_ozel_strip()}
 </main>
 <footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a><a href="{KOSE_URL}">Köşe Yazıları</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
-<script>{live_js}<\/script>
-<script>{beacon}<\/script>
+<script>{live_js}</script>
+<script>{beacon}</script>
 </body>
 </html>
 """
