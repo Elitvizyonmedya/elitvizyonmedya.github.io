@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 23:16:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:50:25 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Arsenal karşısında mağlup olan Manchester United son sırada yer aldı</title>
+      <link>https://elitvizyon.net/haber/9b4bd708e71d5160/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/9b4bd708e71d5160/</guid>
+      <description>Arsenal deplasmanında mağlubiyet yaşayan Manchester United, İngiltere Premier Lig'in son sırasına geriledi.</description>
+      <pubDate>Sun, 20 Dec 2026 23:55:33 +0000</pubDate>
+      <category>SPOR</category>
+      <media:content url="https://elitvizyon.net/haber/9b4bd708e71d5160/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Oyuncu Duygu Sarışın evlilik yolunda ilk adımı attı</title>
       <link>https://elitvizyon.net/haber/b1342e1abb01e136/</link>
@@ -16,6 +25,32 @@
       <pubDate>Sun, 20 Dec 2026 23:25:51 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/b1342e1abb01e136/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Fatih'te apartmanda hayasızca hareketlerde bulunan şüpheli gözaltına alındı</title>
+      <link>https://elitvizyon.net/haber/ecf336599868fd16/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/ecf336599868fd16/</guid>
+      <description>İstanbul'un Fatih ilçesinde bir apartmanda hayasızca hareketlerde bulunduğu belirlenen şüpheli emniyet güçlerince yakalandı.</description>
+      <pubDate>Sun, 20 Dec 2026 23:06:30 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/ecf336599868fd16/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>İzmir'de yanan barakada erkek cesedi bulundu</title>
+      <link>https://elitvizyon.net/haber/c21828fb8ae3bb82/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/c21828fb8ae3bb82/</guid>
+      <description>İzmir'de çıkan yangına müdahale eden ekipler, söndürme çalışmalarının ardından bir barakada erkek cesedi buldu.</description>
+      <pubDate>Sun, 20 Dec 2026 23:06:30 +0000</pubDate>
+      <category>GÜNDEM</category>
+    </item>
+    <item>
+      <title>İzmir'de 16 yaşındaki sürücü kazada hayatını kaybetti</title>
+      <link>https://elitvizyon.net/haber/6b1f37b722d907c3/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/6b1f37b722d907c3/</guid>
+      <description>İzmir'de meydana gelen trafik kazasında 16 yaşındaki sürücü yaşamını yitirdi.</description>
+      <pubDate>Sun, 20 Dec 2026 23:06:30 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/6b1f37b722d907c3/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Milyoner'de sorulan olimpiyat madalyası sorusu</title>
@@ -198,15 +233,6 @@
       <media:content url="https://elitvizyon.net/haber/1a6b422476d7f083/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Suruç Sulh Hukuk Mahkemesi duyurusu</title>
-      <link>https://elitvizyon.net/haber/0bab37a639303b72/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/0bab37a639303b72/</guid>
-      <description>Suruç Sulh Hukuk Mahkemesi tarafından yürütülen yargı süreçleri.</description>
-      <pubDate>Sun, 20 Dec 2026 21:22:39 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/0bab37a639303b72/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>İstanbul Barajlarında Güncel Doluluk Oranları Açıklandı</title>
       <link>https://elitvizyon.net/haber/ae3a9df7388d6a87/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/ae3a9df7388d6a87/</guid>
@@ -239,7 +265,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/6963bd392a1420fd/</guid>
       <description>Enerji Piyasası Düzenleme Kurumu, doğal gazda 2027 yılı serbest tüketici limitini değiştirmeyerek aynı seviyede tuttu.</description>
       <pubDate>Sun, 20 Dec 2026 21:09:23 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/6963bd392a1420fd/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -259,15 +285,6 @@
       <pubDate>Sun, 20 Dec 2026 21:03:21 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/f1d70cb14829c0e0/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Tunceli 2. Asliye Hukuk Mahkemesi Hakimliğinden</title>
-      <link>https://elitvizyon.net/haber/95484dd66fae96cd/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/95484dd66fae96cd/</guid>
-      <description>Tunceli 2. Asliye Hukuk Mahkemesi Hakimliğine ilişkin resmi duyuru metni.</description>
-      <pubDate>Sun, 20 Dec 2026 21:00:43 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/95484dd66fae96cd/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Kocaeli İcra Dairesi Müdürlüğü'nden duyuru</title>
@@ -295,15 +312,6 @@
       <pubDate>Sun, 20 Dec 2026 20:56:00 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/e027826af152fd08/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Arsenal karşısında mağlup olan Manchester United son sırada yer aldı</title>
-      <link>https://elitvizyon.net/haber/9b4bd708e71d5160/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/9b4bd708e71d5160/</guid>
-      <description>Arsenal deplasmanında mağlubiyet yaşayan Manchester United, İngiltere Premier Lig'in son sırasına geriledi.</description>
-      <pubDate>Sun, 20 Dec 2026 20:55:33 +0000</pubDate>
-      <category>SPOR</category>
-      <media:content url="https://elitvizyon.net/haber/9b4bd708e71d5160/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Real Madrid, Deportivo La Coruna deplasmanında tur mücadelesinde</title>
@@ -448,15 +456,6 @@
       <pubDate>Sun, 20 Dec 2026 18:57:26 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/e94e7909baab78f4/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Bakan Memişoğlu'ndan Ar-Ge açıklaması: 3 milyar 477 milyon lira destek sağlandı</title>
-      <link>https://elitvizyon.net/haber/60c7df996e634073/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/60c7df996e634073/</guid>
-      <description>Sağlık Bakanı Kemal Memişoğlu, Türkiye Sağlık Enstitüleri Başkanlığı vasıtasıyla bugüne kadar 2 bin 773 projeye toplam 3 milyar 477 milyon lira Ar-Ge desteği verdiklerini açıkladı.</description>
-      <pubDate>Sun, 20 Dec 2026 18:39:00 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/60c7df996e634073/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
