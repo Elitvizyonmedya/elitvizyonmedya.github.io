@@ -836,8 +836,41 @@ def _img(it):
     aid = it.get('id') if isinstance(it, dict) else None
     return LOCAL_IMG.get(aid) or SEO_DEFAULT_IMG
 
+def _hires_candidates(u):
+    """RSS küçük boy görsel veriyorsa aynı görselin daha büyük sürüm adreslerini döndürür (yoksa boş liste).
+    Görsel büyütülmez (upscale yok); yalnızca sunucudaki gerçek büyük sürüm kullanılır."""
+    out = []
+    if not isinstance(u, str): return out
+    m = re.match(r'^(https://image\.cnnturk\.com/i/cnnturk/\d+/)(\d+)x(\d+)(/.*)$', u)
+    if m and m.group(2) != '0':
+        out.append(m.group(1) + '0x0' + m.group(4))  # özgün boyut
+    m = re.match(r'^(https://ichef\.bbci\.co\.uk/ace/ws/)(\d+)(/.*)$', u)
+    if m and int(m.group(2)) < 1280:
+        out.append(m.group(1) + '1280' + m.group(3))
+    return [x for x in out if x != u]
+
+
+def _download_image(u, Image, io):
+    req = urllib.request.Request(u, headers={'User-Agent': UA, 'Accept': 'image/*,*/*'})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        b = r.read(12 * 1024 * 1024)
+    im = Image.open(io.BytesIO(b)); im.load()
+    return im.convert('RGB')
+
+
+def _save_cover(im, dst, Image):
+    if im.width > SEO_IMG_MAX_W:
+        im = im.resize((SEO_IMG_MAX_W, max(1, round(im.height * SEO_IMG_MAX_W / im.width))), Image.LANCZOS)
+    os.makedirs(os.path.dirname(dst), exist_ok=True)
+    tmp = dst + '.tmp'
+    im.save(tmp, 'WEBP', quality=82, method=4)
+    os.replace(tmp, dst)
+
+
 def seo_fetch_images(root, entries):
-    """Haber görsellerini /haber/<id>/kapak.webp olarak yerelde saklar (kaynak alan adı görünmesin diye)."""
+    """Haber görsellerini /haber/<id>/kapak.webp olarak yerelde saklar (kaynak alan adı görünmesin diye).
+    RSS küçük boy görsel veriyorsa (ör. 720 px, 240 px) aynı görselin sunucudaki daha büyük sürümü alınır;
+    mevcut küçük kapaklar da bir kez büyük sürümle yenilenir (Google Discover >=1200 px genişlik önerir)."""
     try:
         from PIL import Image
     except Exception:
@@ -845,28 +878,64 @@ def seo_fetch_images(root, entries):
         Image = None
     import io
     todo = []
+    upgrade = []
     for aid, it, cid in entries:
         dst = os.path.join(root, 'haber', aid, SEO_IMG_NAME)
+        u = it.get('image')
         if os.path.exists(dst) and os.path.getsize(dst) > 0:
             LOCAL_IMG[aid] = f'/haber/{aid}/{SEO_IMG_NAME}'
+            if Image and isinstance(u, str) and u.startswith('https://') and _hires_candidates(u):
+                try:
+                    with Image.open(dst) as cur:
+                        cw = cur.width
+                except Exception:
+                    cw = 0
+                if 0 < cw < 1200:
+                    upgrade.append((aid, u.strip(), dst, cw))
         else:
-            u = it.get('image')
             if Image and isinstance(u, str) and u.startswith('https://'):
                 todo.append((aid, u.strip(), dst))
     def work(job):
         aid, u, dst = job
         try:
-            req = urllib.request.Request(u, headers={'User-Agent': UA, 'Accept': 'image/*,*/*'})
-            with urllib.request.urlopen(req, timeout=20) as r:
-                b = r.read(12 * 1024 * 1024)
-            im = Image.open(io.BytesIO(b)); im.load()
-            im = im.convert('RGB')
-            if im.width > SEO_IMG_MAX_W:
-                im = im.resize((SEO_IMG_MAX_W, max(1, round(im.height * SEO_IMG_MAX_W / im.width))), Image.LANCZOS)
-            os.makedirs(os.path.dirname(dst), exist_ok=True)
-            tmp = dst + '.tmp'
-            im.save(tmp, 'WEBP', quality=80, method=4)
-            os.replace(tmp, dst)
+            im = None
+            for hu in _hires_candidates(u):
+                try:
+                    cand = _download_image(hu, Image, io)
+                    if cand.width >= 1200 or im is None or cand.width > im.width:
+                        im = cand
+                    if cand.width >= 1200: break
+                except Exception:
+                    pass
+            base = None
+            if im is None or im.width < 1200:
+                try:
+                    base = _download_image(u, Image, io)
+                except Exception:
+                    base = None
+            if base is not None and (im is None or base.width > im.width):
+                im = base
+            if im is None:
+                return aid, False
+            _save_cover(im, dst, Image)
+            return aid, True
+        except Exception:
+            return aid, False
+    def work_upgrade(job):
+        aid, u, dst, cw = job
+        best = None
+        for hu in _hires_candidates(u):
+            try:
+                cand = _download_image(hu, Image, io)
+            except Exception:
+                continue
+            if cand.width > cw * 1.1 and (best is None or cand.width > best.width):
+                best = cand
+            if cand.width >= 1200: break
+        if best is None:
+            return aid, False
+        try:
+            _save_cover(best, dst, Image)
             return aid, True
         except Exception:
             return aid, False
@@ -876,7 +945,12 @@ def seo_fetch_images(root, entries):
             for aid, good in ex.map(work, todo):
                 if good:
                     LOCAL_IMG[aid] = f'/haber/{aid}/{SEO_IMG_NAME}'; ok += 1
-    print(f'SEO: görseller {len(LOCAL_IMG)}/{len(entries)} yerelde ({ok} yeni indirildi).')
+    up = 0
+    if upgrade:
+        with cf.ThreadPoolExecutor(8) as ex:
+            for aid, good in ex.map(work_upgrade, upgrade):
+                if good: up += 1
+    print(f'SEO: görseller {len(LOCAL_IMG)}/{len(entries)} yerelde ({ok} yeni indirildi, {up} küçük kapak büyük sürümle yenilendi).')
 
 IMG_DIMS = {}
 def _img_dims(img_rel):
@@ -1007,7 +1081,7 @@ def render_article_page(aid, it, cat_id, entries):
                     + ''.join(related) + '</ul>' + (f'<p><a class="sh-all" href="/{cat_slug}/">Tüm {_e(cat_name)} Haberleri →</a></p>' if cat_slug else '') + '</section>') if related else ''
 
     hd = _img_dims(img_rel) or (1200, 675)
-    hero = (f'<img class="art-img" src="{_e(img_rel)}" alt="{_e(title)}" width="{int(hd[0])}" height="{int(hd[1])}" decoding="async">'
+    hero = (f'<img class="art-img" src="{_e(img_rel)}" alt="{_e(title)}" width="{int(hd[0])}" height="{int(hd[1])}" decoding="async" fetchpriority="high">'
             if img_rel != SEO_DEFAULT_IMG else '')
     date_html = f'<p class="art-date"><time datetime="{_e(_iso(d))}">{_e(_tr_date(d))}</time></p>' if d else ''
     beacon = BEACON_JS.replace('__ID__', json.dumps(aid))
@@ -1030,7 +1104,7 @@ def render_article_page(aid, it, cat_id, entries):
 <meta property="og:url" content="{_e(url)}">
 <meta property="og:image" content="{_e(img)}">
 <meta property="og:image:alt" content="{_e(title)}">
-{f'<meta property="article:published_time" content="{_e(_iso(d))}">' if d else ''}
+{f'<meta property="og:image:width" content="{int(dims[0])}">{chr(10)}<meta property="og:image:height" content="{int(dims[1])}">{chr(10)}' if dims else ''}{f'<meta property="article:published_time" content="{_e(_iso(d))}">' if d else ''}
 {f'<meta property="article:section" content="{_e(tag)}">' if tag else ''}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{_e(title)}">
@@ -1203,7 +1277,7 @@ def generate_news_sitemap(root, entries, now=None):
     dated.sort(key=lambda x: x[0], reverse=True)
     # son 48 saat (saat farklarına karşı en fazla 2 saat ileri tarihli olanlar da kabul edilir)
     recent = [x for x in dated if -timedelta(hours=2) <= now - x[0] <= timedelta(hours=48)]
-    chosen = recent if len(recent) >= 5 else dated[:max(5, len(recent))]
+    chosen = recent  # 48 saatten eski haberler Google News site haritasına eklenmez
     chosen = chosen[:1000]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
@@ -1439,6 +1513,32 @@ def generate_rss(root, news, entries):
     return len(items)
 
 
+def seo_sanitize_news_json(root, news):
+    """news.json herkese açık olduğundan dış haber kaynağı adresleri (url) boşaltılır ve görseller
+    yerel /haber/<id>/kapak.webp adresine çevrilir. Diğer alanlar ve biçim değişmez;
+    site (app.js) ve Android uygulaması görselleri https:// adresinden okumaya devam eder."""
+    changed = False
+    for items in ((news or {}).get('categories') or {}).values():
+        if not isinstance(items, list): continue
+        for it in items:
+            if not isinstance(it, dict): continue
+            if it.get('url'):
+                it['url'] = ''; changed = True
+            aid = it.get('id')
+            local = LOCAL_IMG.get(aid) if isinstance(aid, str) else None
+            if local and os.path.exists(os.path.join(root, local.lstrip('/'))):
+                new_img = SITE + local
+                if it.get('image') != new_img:
+                    it['image'] = new_img; changed = True
+    if changed:
+        path = os.path.join(root, 'news.json')
+        tmp = path + '.tmp'
+        with open(tmp, 'w', encoding='utf-8') as f:
+            json.dump(news, f, ensure_ascii=False, separators=(',', ':'))
+        os.replace(tmp, path)
+    return changed
+
+
 def generate_seo(root=None):
     """news.json'dan /haber/<id>/index.html, sitemap.xml ve robots.txt üretir; eski haber klasörlerini siler."""
     import shutil
@@ -1463,6 +1563,8 @@ def generate_seo(root=None):
     for slug, _, _ in CAT_HUBS:
         if _write_if_changed(os.path.join(root, slug, 'index.html'), render_category_page(slug, news, entries)):
             n_cat += 1
+
+    seo_sanitize_news_json(root, news)
 
     pruned = 0
     for name in os.listdir(haber_dir):
