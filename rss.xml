@@ -6,8 +6,35 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 05:27:31 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:57:22 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Küresel piyasalarda dolar baskısı ve sermaye çıkışı</title>
+      <link>https://elitvizyon.net/haber/e93ab727d2474db7/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/e93ab727d2474db7/</guid>
+      <description>Amerikan Merkez Bankası'nın politikalarıyla değer kazanan dolar, değerli metaller ve kripto paralar üzerinde baskı kurarken gelişmekte olan ülke borsalarından ciddi sermaye çıkışına yol açtı.</description>
+      <pubDate>Sun, 20 Dec 2026 05:38:36 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/e93ab727d2474db7/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>İsrail'den Hamas'a silah bırakma için süre planı</title>
+      <link>https://elitvizyon.net/haber/ada9a5b0982cad04/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/ada9a5b0982cad04/</guid>
+      <description>Yeni hükümetin Hamas'a dört ay süre vermeyi planladığı, silahsızlanma olmaması durumunda Gazze'de geniş çaplı operasyon ve yeniden işgalin gündeme gelebileceği belirtiliyor.</description>
+      <pubDate>Sun, 20 Dec 2026 05:33:15 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/ada9a5b0982cad04/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Meteoroloji'den batıda fırtına ve sağanak, doğuda buzlanma uyarısı</title>
+      <link>https://elitvizyon.net/haber/cd8ef45a04681288/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/cd8ef45a04681288/</guid>
+      <description>Türkiye genelinde sıcaklıklar mevsim normallerinin üzerinde seyretmeye devam ederken, Balıkesir'in Edremit ilçesinde kuvvetli sağanak, Marmara'nın batısı ile Kuzey Ege'de ise fırtına bekleniyor.</description>
+      <pubDate>Sun, 20 Dec 2026 05:08:00 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/cd8ef45a04681288/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Mehmet Emin Topuz şehit oldu</title>
       <link>https://elitvizyon.net/haber/a7b1b387527bcec3/</link>
@@ -156,15 +183,6 @@
       <media:content url="https://elitvizyon.net/haber/081fd0410d853973/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Güçlenen dolar küresel piyasaları ve borsaları baskılıyor</title>
-      <link>https://elitvizyon.net/haber/3c0586de5084324c/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/3c0586de5084324c/</guid>
-      <description>Fed'in faiz politikası ve güvenli liman talebiyle güçlenen dolar, kıymetli madenler ile kripto paraları baskı altına alırken sermaye çıkışına neden oldu.</description>
-      <pubDate>Sun, 20 Dec 2026 03:11:28 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/3c0586de5084324c/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>İstanbul Havalimanı yakınlarında yeni alışveriş merkezi açıldı</title>
       <link>https://elitvizyon.net/haber/6a5c536899ca344c/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/6a5c536899ca344c/</guid>
@@ -224,7 +242,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/ecadd5b6e7a78de8/</guid>
       <description>Murat Yıldırım ve Cemre Baysel'in başrollerini paylaştığı Güller ve Günahlar dizisinin 46. bölümünde Kaan, Berrak'ı yakalamak için harekete geçiyor.</description>
       <pubDate>Sun, 20 Dec 2026 01:04:17 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/ecadd5b6e7a78de8/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -233,7 +251,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/0b3b60385d028e47/</guid>
       <description>MasterChef Türkiye'de eleme potasına giren ilk isimler netleşirken, dokunulmazlık oyununun sonuçları ve yeni adaylar merak ediliyor.</description>
       <pubDate>Sun, 20 Dec 2026 01:03:23 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/0b3b60385d028e47/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -433,24 +451,6 @@
       <pubDate>Sat, 19 Dec 2026 20:45:52 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/af809796a14a4ec0/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>İstanbul'da boşanma davasına sahte evrak sunan iki polis açığa alındı</title>
-      <link>https://elitvizyon.net/haber/031d5c211340c87f/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/031d5c211340c87f/</guid>
-      <description>İstanbul'da çekişmeli bir boşanma davasında mahkemeye sahte ve imzasız evrak sunduğu belirlenen iki polis memuru görevden uzaklaştırıldı.</description>
-      <pubDate>Sat, 19 Dec 2026 20:45:45 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/031d5c211340c87f/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Kırmızı bültenle aranan suç örgütü yöneticisi Lider Camgöz Türkiye'ye getirildi</title>
-      <link>https://elitvizyon.net/haber/ff611713152578cb/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/ff611713152578cb/</guid>
-      <description>Çeşitli suçlardan kırmızı bültenle aranan organize suç örgütü yöneticisi Lider Camgöz, yakalandığı Arjantin'den Türkiye'ye nakledildi.</description>
-      <pubDate>Sat, 19 Dec 2026 20:40:00 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/ff611713152578cb/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
