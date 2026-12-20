@@ -270,3 +270,10 @@ def main():
 
 if __name__ == '__main__':
     main()
+    # astro.json güncellendikten sonra /astroloji/ SEO sayfalarını aynı çalıştırmada yenile
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from fetch_news import generate_astroloji_pages
+        generate_astroloji_pages(ROOT)
+    except Exception as ex:
+        print('Astroloji sayfaları yenilenemedi:', ex)

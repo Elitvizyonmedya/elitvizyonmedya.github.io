@@ -188,7 +188,7 @@
     return null;
   }
   function astroCard(s) {
-    return '<a class="astro-card" href="#/burc/' + s.id + '"><span class="astro-sym" aria-hidden="true">' + s.symbol + '</span><b>' + esc(s.name) + '</b><small>' + esc(s.dates) + '</small></a>';
+    return '<a class="astro-card" href="/astroloji/' + s.id + '/"><span class="astro-sym" aria-hidden="true">' + s.symbol + '</span><b>' + esc(s.name) + '</b><small>' + esc(s.dates) + '</small></a>';
   }
   function renderAstro() {
     var html = SIGNS.map(astroCard).join('');

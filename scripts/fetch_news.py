@@ -1201,6 +1201,8 @@ def _cat_nav(active=None):
         cur = ' class="on" aria-current="page"' if slug == active else ''
         links.append(f'<a href="/{slug}/"{cur}>{_e(name)}</a>')
     links.append(f'<a href="{ROPORTAJ_URL}">Röportajlar</a>')
+    links.append('<a href="/astroloji/"' + (' class="on" aria-current="page"' if active == 'astroloji' else '') + '>Astroloji</a>')
+    links.append('<a href="/son-depremler/"' + (' class="on" aria-current="page"' if active == 'son-depremler' else '') + '>Son Depremler</a>')
     links.append(f'<a href="{KOSE_URL}">Köşe Yazıları</a>')
     return '<nav class="cat-nav" aria-label="Kategoriler"><div class="wrap cat-nav-in">' + ''.join(links) + '</div></nav>'
 
@@ -2133,6 +2135,24 @@ def generate_seo(root=None):
         d = _parse_date(it.get('date')) or updated
         lines += ['  <url>', f'    <loc>{SITE}/haber/{_e(aid)}/</loc>', f'    <lastmod>{_e(_iso(d))}</lastmod>',
                   '    <priority>0.8</priority>', '  </url>']
+    astro_signs = generate_astroloji_pages(root)
+    eq_events = generate_depremler(root)
+    astro_mod = None
+    try:
+        with open(os.path.join(root, 'astro.json'), encoding='utf-8') as f:
+            astro_mod = _parse_date(json.load(f).get('updated'))
+    except Exception:
+        pass
+    astro_mod = astro_mod or updated
+    if astro_signs:
+        lines += ['  <url>', f'    <loc>{SITE}/astroloji/</loc>', f'    <lastmod>{_e(_iso(astro_mod))}</lastmod>',
+                  '    <changefreq>daily</changefreq>', '    <priority>0.85</priority>', '  </url>']
+        for s_ in astro_signs:
+            lines += ['  <url>', f'    <loc>{SITE}/astroloji/{_e(s_["id"])}/</loc>', f'    <lastmod>{_e(_iso(astro_mod))}</lastmod>',
+                      '    <changefreq>daily</changefreq>', '    <priority>0.8</priority>', '  </url>']
+    if eq_events is not None:
+        lines += ['  <url>', f'    <loc>{SITE}/son-depremler/</loc>', f'    <lastmod>{_e(_iso(datetime.now(timezone.utc)))}</lastmod>',
+                  '    <changefreq>always</changefreq>', '    <priority>0.9</priority>', '  </url>']
     for slug in SEO_STATIC_PAGES:
         lines += ['  <url>', f'    <loc>{SITE}/{slug}/</loc>', '    <priority>0.5</priority>', '  </url>']
     for u in kose_urls(root):
@@ -2148,6 +2168,605 @@ def generate_seo(root=None):
     print(f'SEO: {len(CAT_HUBS)} kategori sayfası ({n_cat} güncellendi).')
     print(f'SEO: {len(entries)} statik haber sayfası ({changed} güncellendi, {pruned} eski klasör silindi), sitemap.xml, news-sitemap.xml ({n_news} haber), rss.xml ({n_rss} haber) ve robots.txt hazır.')
     return len(entries)
+
+# ---------------------------------------------------------------------------
+# Astroloji SEO sayfaları (/astroloji/, /astroloji/<id>/) ve Son Depremler (/son-depremler/)
+# ---------------------------------------------------------------------------
+EQ_LIVE_URL = 'https://zlgkuvtexdoixazsmejm.supabase.co/functions/v1/get-earthquakes'
+AFAD_API = 'https://deprem.afad.gov.tr/apiv2/event/filter'
+ASTRO_ORDER = ['koc', 'boga', 'ikizler', 'yengec', 'aslan', 'basak', 'terazi', 'akrep', 'yay', 'oglak', 'kova', 'balik']
+
+
+def _site_header():
+    return """<header class="sh-top">
+  <div class="wrap in">
+    <a class="sh-brand" href="/" aria-label="Elit Vizyon Medya ana sayfa"><img src="/img/logo-256.webp" width="40" height="40" alt=""><span class="wm"><b>ELİTVİZYON</b><small>MEDYA</small></span></a>
+    <a class="sh-home" href="/">Ana Sayfa</a>
+  </div>
+</header>"""
+
+
+def _site_footer():
+    return (f'<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal">'
+            f'<a href="/son-dakika/">Son Dakika</a><a href="/astroloji/">Astroloji</a><a href="/son-depremler/">Son Depremler</a>'
+            f'<a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a>'
+            f'<a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a>'
+            f'<a href="/roportaj/">Röportajlar</a><a href="{KOSE_URL}">Köşe Yazıları</a></nav>'
+            f'<div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>')
+
+
+def _share_bar_url(url, title):
+    from urllib.parse import quote
+    wa = 'https://wa.me/?text=' + quote(f'{title} {url}', safe='')
+    x = 'https://twitter.com/intent/tweet?text=' + quote(title, safe='') + '&url=' + quote(url, safe='')
+    fb = 'https://www.facebook.com/sharer/sharer.php?u=' + quote(url, safe='')
+    return (f'<div class="share" id="shareBar" data-url="{_e(url)}" aria-label="Paylaş">'
+            f'<span class="share-l">PAYLAŞ</span>'
+            f'<a class="share-b share-wa" href="{_e(wa)}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp ile paylaş">{ICON_WA}<span>WhatsApp</span></a>'
+            f'<a class="share-b share-x" href="{_e(x)}" target="_blank" rel="noopener noreferrer" aria-label="X\'te paylaş">{ICON_X}<span>X</span></a>'
+            f'<a class="share-b share-fb" href="{_e(fb)}" target="_blank" rel="noopener noreferrer" aria-label="Facebook\'ta paylaş">{ICON_FB}<span>Facebook</span></a>'
+            f'<button type="button" class="share-b share-cp" aria-label="Linki kopyala">{ICON_CP}<span>Link Kopyala</span></button>'
+            f'</div><div class="share-toast" id="shareToast" role="status" aria-live="polite"></div>')
+
+
+def _head_common(title, desc, url, og_type='website', extra_ld=()):
+    img = SEO_DEFAULT_IMG
+    ld = '\n'.join(f'<script type="application/ld+json">{_jsonld(o)}</script>' for o in extra_ld)
+    return f"""<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{_e(title)}</title>
+<meta name="description" content="{_e(desc)}">
+<meta name="theme-color" content="#e30613">
+<link rel="canonical" href="{_e(url)}">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="alternate" type="application/rss+xml" title="Elitvizyon Haber Akışı" href="https://elitvizyon.net/rss.xml">
+<meta property="og:type" content="{og_type}">
+<meta property="og:site_name" content="Elit Vizyon Medya">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="{_e(title)}">
+<meta property="og:description" content="{_e(desc)}">
+<meta property="og:url" content="{_e(url)}">
+<meta property="og:image" content="{_e(img)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{_e(title)}">
+<meta name="twitter:description" content="{_e(desc)}">
+<meta name="twitter:image" content="{_e(img)}">
+<link rel="icon" href="/favicon.ico" sizes="32x32 48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Elitvizyon">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/style.css">
+{ld}"""
+
+
+def _publisher():
+    return {'@type': 'NewsMediaOrganization', 'name': 'Elit Vizyon Medya', 'url': SITE + '/',
+            'logo': {'@type': 'ImageObject', 'url': SEO_LOGO}}
+
+
+# ---------------- Astroloji ----------------
+ASTRO_CSS = """
+.as-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:6px 0 10px}
+.as-card{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);border-radius:6px;padding:14px 14px 16px;transition:box-shadow .2s,border-color .2s}
+.as-card:hover{box-shadow:0 6px 18px rgba(227,6,19,.10);border-color:#f1b6ba;border-top-color:var(--red)}
+.as-card .as-sym{font-size:2.2rem;line-height:1;color:var(--red)}
+.as-card h2{font-family:var(--cond);font-weight:800;font-size:1.45rem;letter-spacing:.03em;margin:0;color:var(--ink);text-transform:uppercase}
+.as-card small{color:var(--mut);font-size:.78rem}
+.as-card p{margin:4px 0 0;font-size:.9rem;line-height:1.5;color:#444}
+.as-card .as-go{margin-top:auto;padding-top:6px;color:var(--red);font-weight:700;font-size:.86rem}
+.as-hero{display:flex;align-items:center;gap:16px;margin:8px 0 6px}
+.as-hero .as-big{font-size:3.6rem;line-height:1;color:var(--red)}
+.as-hero h1{font-family:var(--cond);font-weight:800;font-size:clamp(2rem,5.5vw,3.1rem);line-height:1.05;margin:0;color:var(--ink);text-transform:uppercase}
+.as-hero .as-dates{color:var(--mut);margin:4px 0 0;font-size:.95rem}
+.as-when{display:inline-block;background:#fff3f4;color:var(--red-d,#b8040f);border:1px solid #f6c9cc;border-radius:999px;padding:4px 12px;font-weight:700;font-size:.86rem;margin:6px 0 14px}
+.as-body{max-width:780px}
+.as-sec{background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:4px;padding:12px 16px;margin:0 0 12px}
+.as-sec h2{font-family:var(--cond);font-weight:800;font-size:1.25rem;letter-spacing:.04em;text-transform:uppercase;margin:0 0 6px;color:var(--red)}
+.as-sec p{margin:0 0 8px;line-height:1.7;color:#222}
+.as-sec p:last-child{margin:0}
+.as-sec.as-tip{background:#111;border-color:#111;border-left-color:var(--gold,#d4a62f)}
+.as-sec.as-tip h2{color:var(--gold,#d4a62f)}
+.as-sec.as-tip p{color:#fff}
+.as-lucky{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 14px}
+.as-lucky span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:.88rem}
+.as-lucky b{color:var(--red)}
+.as-others{margin-top:30px}
+.as-others h2{font-family:var(--cond);font-weight:800;font-size:1.5rem;text-transform:uppercase;margin:0 0 10px;border-bottom:3px solid var(--red);display:inline-block;padding-bottom:2px}
+.as-chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.as-chip{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:6px;padding:9px 10px;font-weight:700;background:#fff}
+.as-chip span{color:var(--red);font-size:1.3rem;line-height:1}
+.as-chip:hover{border-color:var(--red);color:var(--red)}
+@media (min-width:640px){.as-grid{grid-template-columns:repeat(3,1fr)}.as-chips{grid-template-columns:repeat(4,1fr)}}
+@media (min-width:960px){.as-grid{grid-template-columns:repeat(4,1fr)}.as-chips{grid-template-columns:repeat(6,1fr)}}
+"""
+
+_ASTRO_SEC_TITLES = ['Genel', 'Aşk ve İlişkiler', 'Kariyer ve Para', 'Sağlık', 'Günün Önerisi']
+
+
+def _load_astro(root):
+    try:
+        with open(os.path.join(root, 'astro.json'), encoding='utf-8') as f:
+            d = json.load(f)
+    except Exception:
+        return None
+    signs = [s for s in (d.get('signs') or []) if isinstance(s, dict) and re.match(r'^[a-z]+$', str(s.get('id') or ''))]
+    if not signs:
+        return None
+    order = {k: i for i, k in enumerate(ASTRO_ORDER)}
+    signs.sort(key=lambda s: order.get(s['id'], 99))
+    return d, signs
+
+
+def _astro_paras(text):
+    return [p.strip() for p in re.split(r'\n\s*\n', str(text or '')) if p.strip()]
+
+
+def _astro_date_label(d, signs):
+    return d.get('dateLabel') or (signs[0].get('dateLabel') if signs else '') or ''
+
+
+def _excerpt(s, n=150):
+    s = ' '.join(str(s or '').split())
+    if len(s) > n:
+        s = s[:n].rsplit(' ', 1)[0].rstrip(' ,;:-–') + '…'
+    return s
+
+
+def render_astro_hub(d, signs):
+    url = SITE + '/astroloji/'
+    label = _astro_date_label(d, signs)
+    title = f'Günlük Burç Yorumları – {label} | Elit Vizyon Medya'
+    desc = f'{label} günlük burç yorumları: Koç, Boğa, İkizler, Yengeç, Aslan, Başak, Terazi, Akrep, Yay, Oğlak, Kova ve Balık burçları için aşk, kariyer ve sağlık yorumları.'
+    mod = _parse_date(d.get('updated'))
+    lst = [{'@type': 'ListItem', 'position': i, 'url': f'{SITE}/astroloji/{s["id"]}/', 'name': f'{s.get("name")} Burcu Günlük Yorumu'}
+           for i, s in enumerate(signs, 1)]
+    coll = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': f'Günlük Burç Yorumları – {label}',
+            'description': desc, 'url': url, 'inLanguage': 'tr-TR',
+            'isPartOf': {'@type': 'WebSite', 'name': 'Elit Vizyon Medya', 'url': SITE + '/'},
+            'publisher': _publisher(),
+            'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(lst), 'itemListElement': lst}}
+    if mod: coll['dateModified'] = _iso(mod)
+    bc = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': 1, 'name': 'Ana Sayfa', 'item': SITE + '/'},
+        {'@type': 'ListItem', 'position': 2, 'name': 'Astroloji', 'item': url}]}
+    cards = []
+    for s in signs:
+        ps = _astro_paras(s.get('text'))
+        ex = _excerpt(ps[0]) if ps else ''
+        cards.append(f'<a class="as-card" href="/astroloji/{_e(s["id"])}/"><span class="as-sym" aria-hidden="true">{_e(s.get("symbol") or "")}</span>'
+                     f'<h2>{_e(s.get("name"))} Burcu</h2><small>{_e(s.get("dates") or "")}</small>'
+                     + (f'<p>{_e(ex)}</p>' if ex else '') + '<span class="as-go">Günlük yorumu oku ›</span></a>')
+    beacon = _cat_beacon('/astroloji/', 'astroloji')
+    return f"""<!DOCTYPE html>
+<html lang="tr">
+<head>
+{_head_common(title, desc, url, 'website', (coll, bc))}
+<style>{SEO_CSS}{CAT_CSS}{ASTRO_CSS}</style>
+</head>
+<body>
+{_site_header()}
+{_cat_nav('astroloji')}
+<main>
+  <div class="wrap">
+    <p class="cat-bc"><a href="/">Ana Sayfa</a> › <span>Astroloji</span></p>
+    <div class="cat-head">
+      <h1>Günlük Burç Yorumları</h1>
+      <p>{_e(label)} · 12 burcun günlük aşk, kariyer ve sağlık yorumları. Burcunu seç, günün yorumunu oku.</p>
+    </div>
+    <div class="as-grid">{''.join(cards)}</div>
+  </div>
+  {_ozel_strip()}
+</main>
+{_site_footer()}
+<script>{beacon}</script>
+</body>
+</html>
+"""
+
+
+def render_astro_sign(d, signs, s):
+    sid = s['id']
+    name = s.get('name') or sid
+    url = f'{SITE}/astroloji/{sid}/'
+    label = s.get('dateLabel') or _astro_date_label(d, signs)
+    title = f'{name} Burcu Günlük Yorumu ({label}) | Elit Vizyon Medya'
+    ps = _astro_paras(s.get('text'))
+    desc = _excerpt(f'{name} burcu günlük yorumu {label}: ' + (ps[0] if ps else ''), 158)
+    mod = _parse_date(d.get('updated'))
+    try:
+        day = datetime.strptime(str(s.get('date') or d.get('date')), '%Y-%m-%d').replace(tzinfo=IST)
+    except Exception:
+        day = None
+    art = {'@context': 'https://schema.org', '@type': 'Article', 'headline': f'{name} Burcu Günlük Yorumu ({label})',
+           'description': desc, 'url': url, 'mainEntityOfPage': {'@type': 'WebPage', '@id': url}, 'inLanguage': 'tr-TR',
+           'image': [SEO_DEFAULT_IMG], 'author': {'@type': 'Organization', 'name': 'Elit Vizyon Medya', 'url': SITE + '/'},
+           'publisher': _publisher(), 'articleSection': 'Astroloji',
+           'articleBody': '\n\n'.join(ps)}
+    if day: art['datePublished'] = _iso(day)
+    if mod: art['dateModified'] = _iso(mod)
+    bc = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': 1, 'name': 'Ana Sayfa', 'item': SITE + '/'},
+        {'@type': 'ListItem', 'position': 2, 'name': 'Astroloji', 'item': SITE + '/astroloji/'},
+        {'@type': 'ListItem', 'position': 3, 'name': f'{name} Burcu', 'item': url}]}
+    secs = []
+    if ps:
+        if len(ps) == 5:
+            for i, p in enumerate(ps):
+                body = p
+                cls = 'as-sec'
+                if i == 4:
+                    body = re.sub(r'^\s*Günün önerisi\s*:\s*', '', p, flags=re.I)
+                    cls += ' as-tip'
+                secs.append(f'<section class="{cls}"><h2>{_ASTRO_SEC_TITLES[i]}</h2><p>{_e(body)}</p></section>')
+        else:
+            secs.append('<section class="as-sec"><h2>Günlük Yorum</h2>' + ''.join(f'<p>{_e(p)}</p>' for p in ps) + '</section>')
+    else:
+        secs.append('<section class="as-sec"><p>Bu burç için günlük yorum henüz hazır değil.</p></section>')
+    lucky = []
+    for key, lab in (('luckyNumber', 'Şanslı sayı'), ('lucky_number', 'Şanslı sayı'), ('luckyColor', 'Şanslı renk'), ('lucky_color', 'Şanslı renk')):
+        if s.get(key):
+            lucky.append(f'<span>{lab}: <b>{_e(s.get(key))}</b></span>')
+    lucky_html = ('<div class="as-lucky">' + ''.join(lucky) + '</div>') if lucky else ''
+    chips = ''.join(f'<a class="as-chip" href="/astroloji/{_e(o["id"])}/"><span aria-hidden="true">{_e(o.get("symbol") or "")}</span>{_e(o.get("name"))}</a>'
+                    for o in signs if o['id'] != sid)
+    beacon = _cat_beacon(f'/astroloji/{sid}/', 'burc-' + sid)
+    return f"""<!DOCTYPE html>
+<html lang="tr">
+<head>
+{_head_common(title, desc, url, 'article', (art, bc))}
+<style>{SEO_CSS}{CAT_CSS}{SHARE_CSS}{ASTRO_CSS}</style>
+</head>
+<body>
+{_site_header()}
+{_cat_nav('astroloji')}
+<main>
+  <div class="wrap">
+    <p class="cat-bc"><a href="/">Ana Sayfa</a> › <a href="/astroloji/">Astroloji</a> › <span>{_e(name)} Burcu</span></p>
+    <article class="as-body">
+      <div class="as-hero"><span class="as-big" aria-hidden="true">{_e(s.get("symbol") or "")}</span><div><h1>{_e(name)} Burcu Günlük Yorumu</h1><p class="as-dates">{_e(s.get("dates") or "")}</p></div></div>
+      <p><span class="as-when">{_e(label)} günlük yorumu</span></p>
+      {_share_bar_url(url, f'{name} Burcu Günlük Yorumu ({label})')}
+      {lucky_html}
+      {''.join(secs)}
+    </article>
+    <nav class="as-others" aria-label="Diğer burçlar"><h2>Diğer Burçlar</h2><div class="as-chips">{chips}</div>
+      <p style="margin-top:14px"><a class="sh-all" href="/astroloji/">Tüm Burç Yorumları</a></p></nav>
+  </div>
+  {_ozel_strip()}
+</main>
+{_site_footer()}
+<script>{SHARE_JS}</script>
+<script>{beacon}</script>
+</body>
+</html>
+"""
+
+
+def generate_astroloji_pages(root=None):
+    """astro.json'dan /astroloji/index.html ve /astroloji/<id>/index.html üretir."""
+    root = root or ROOT
+    loaded = _load_astro(root)
+    if not loaded:
+        print('Astroloji: astro.json okunamadı, sayfalar değiştirilmedi.')
+        return []
+    d, signs = loaded
+    n = 0
+    if _write_if_changed(os.path.join(root, 'astroloji', 'index.html'), render_astro_hub(d, signs)): n += 1
+    for s in signs:
+        if _write_if_changed(os.path.join(root, 'astroloji', s['id'], 'index.html'), render_astro_sign(d, signs, s)): n += 1
+    print(f'Astroloji: {len(signs)} burç sayfası + merkez sayfa ({n} güncellendi).')
+    return signs
+
+# ---------------- Son Depremler ----------------
+def _eq_num(v):
+    try:
+        return float(str(v).replace(',', '.'))
+    except Exception:
+        return None
+
+
+def _eq_norm(e):
+    mag = _eq_num(e.get('magnitude'))
+    dt = str(e.get('date') or '')
+    try:
+        d = datetime.fromisoformat(dt.replace('Z', '+00:00'))
+        if d.tzinfo is None: d = d.replace(tzinfo=timezone.utc)
+    except Exception:
+        return None
+    if mag is None:
+        return None
+    return {
+        'id': str(e.get('id') or e.get('eventID') or ''),
+        'utc': d.astimezone(timezone.utc).isoformat(timespec='seconds').replace('+00:00', 'Z'),
+        'location': str(e.get('location') or '').strip(),
+        'province': e.get('province') or '',
+        'district': e.get('district') or '',
+        'mag': mag,
+        'type': e.get('type') or '',
+        'depth': _eq_num(e.get('depth')),
+        'lat': _eq_num(e.get('latitude')),
+        'lon': _eq_num(e.get('longitude')),
+    }
+
+
+def fetch_afad_earthquakes():
+    """AFAD resmi servisinden son 24 saatin depremlerini alır (UTC). Başarısızsa None."""
+    now = datetime.now(timezone.utc)
+    start = (now - timedelta(hours=24)).strftime('%Y-%m-%dT%H:%M:%S')
+    end = (now + timedelta(hours=1)).strftime('%Y-%m-%dT%H:%M:%S')
+    url = f'{AFAD_API}?start={start}&end={end}&orderby=timedesc'
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (compatible; ElitvizyonHaberBot/1.0; +https://elitvizyon.net)', 'Accept': 'application/json'})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            data = json.loads(r.read().decode('utf-8'))
+    except Exception as ex:
+        print('Son Depremler: AFAD verisi alınamadı:', ex)
+        return None
+    if not isinstance(data, list):
+        return None
+    out = [x for x in (_eq_norm(e) for e in data if isinstance(e, dict)) if x]
+    out.sort(key=lambda x: x['utc'], reverse=True)
+    return out
+
+
+def _eq_tsi(iso_utc):
+    return datetime.fromisoformat(iso_utc.replace('Z', '+00:00')).astimezone(IST)
+
+
+def _eq_cls(m):
+    if m >= 4.0: return 'm-hi'
+    if m >= 3.0: return 'm-mid'
+    return 'm-lo'
+
+
+def _eq_fmt(v, n=1):
+    if v is None: return '–'
+    return f'{v:.{n}f}'.replace('.', ',')
+
+
+def _eq_ago(d, now):
+    sec = int((now - d).total_seconds())
+    if sec < 60: return 'az önce'
+    m = sec // 60
+    if m < 60: return f'{m} dk önce'
+    h = m // 60
+    if h < 24: return f'{h} sa {m % 60} dk önce'
+    return f'{h // 24} gün önce'
+
+
+def _eq_row_html(e, now):
+    d = _eq_tsi(e['utc'])
+    loc = e['location'] or ' '.join(x for x in (e['district'], e['province']) if x)
+    search = ' '.join([loc, e['province'], e['district']]).lower()
+    coords = (f"{e['lat']:.4f}, {e['lon']:.4f}" if e['lat'] is not None and e['lon'] is not None else '–')
+    return (f'<tr class="eq-row" data-mag="{e["mag"]}" data-t="{_e(e["utc"])}" data-q="{_e(search)}">'
+            f'<td class="eq-m"><span class="eq-mag {_eq_cls(e["mag"])}">{_eq_fmt(e["mag"])}</span>' + (f'<small>{_e(e["type"])}</small>' if e['type'] else '') + '</td>'
+            f'<td class="eq-loc"><b>{_e(loc)}</b><span class="eq-d-m">Derinlik: {_eq_fmt(e["depth"])} km</span><span class="eq-co">{_e(coords)}</span></td>'
+            f'<td class="eq-d">{_eq_fmt(e["depth"])} km</td>'
+            f'<td class="eq-t"><time datetime="{_e(e["utc"])}">{d:%d.%m.%Y %H:%M:%S}</time><span class="eq-ago">{_e(_eq_ago(d, now))}</span></td>'
+            f'</tr>')
+
+
+EQ_CSS = """
+.eq-live{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;font-family:var(--cond);font-weight:800;letter-spacing:.08em;font-size:1rem;padding:5px 14px 3px;border-radius:999px;margin:4px 0 10px}
+.eq-live i{width:9px;height:9px;border-radius:50%;background:#fff;display:inline-block;animation:eqpulse 1.4s infinite}
+@keyframes eqpulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.8)}70%{box-shadow:0 0 0 8px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+.eq-stats{display:grid;grid-template-columns:1fr;gap:10px;margin:6px 0 16px}
+.eq-stat{background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:6px;padding:12px 14px}
+.eq-stat small{display:block;color:var(--mut);font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.eq-stat b{display:block;font-family:var(--cond);font-weight:800;font-size:1.7rem;line-height:1.15;color:var(--ink);margin-top:2px}
+.eq-stat span{display:block;color:#444;font-size:.86rem;margin-top:2px}
+.eq-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+.eq-f{border:1px solid #d5d5d5;background:#fff;color:var(--ink);border-radius:999px;padding:7px 16px;font-weight:700;font-size:.9rem;cursor:pointer}
+.eq-f.on{background:#111;border-color:#111;color:#fff}
+.eq-q{flex:1 1 200px;min-width:160px;border:1px solid #d5d5d5;border-radius:999px;padding:8px 16px;font:inherit;font-size:.92rem}
+.eq-q:focus{outline:2px solid var(--red);border-color:var(--red)}
+.eq-rf{border:0;background:var(--red);color:#fff;border-radius:999px;padding:8px 16px;font-weight:700;font-size:.9rem;cursor:pointer}
+.eq-rf:hover{background:var(--red-d,#b8040f)}
+.eq-status{color:var(--mut);font-size:.84rem;margin:0 0 10px}
+.eq-tw{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+.eq-table{width:100%;border-collapse:collapse;font-size:.93rem}
+.eq-table th{background:#111;color:#fff;text-align:left;font-family:var(--cond);font-weight:700;letter-spacing:.05em;font-size:1rem;padding:9px 12px;text-transform:uppercase;white-space:nowrap}
+.eq-table td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:middle}
+.eq-table tbody tr:nth-child(even){background:#fafafa}
+.eq-mag{display:inline-block;min-width:46px;text-align:center;border-radius:4px;padding:4px 6px;font-weight:800;font-family:var(--cond);font-size:1.15rem;line-height:1}
+.eq-m small{display:block;color:var(--mut);font-size:.7rem;text-align:center;margin-top:2px}
+.m-lo{background:#fff4d6;color:#8a5a00}.m-mid{background:#ffe0c2;color:#c2410c}.m-hi{background:var(--red);color:#fff}
+.eq-loc b{display:block;color:var(--ink)}
+.eq-co{display:block;color:var(--mut);font-size:.78rem;margin-top:2px}
+.eq-d{white-space:nowrap}
+.eq-t time{display:block;white-space:nowrap;font-variant-numeric:tabular-nums}
+.eq-ago{display:block;color:var(--mut);font-size:.78rem}
+.eq-empty{padding:24px 12px;color:var(--mut);text-align:center}
+.eq-info{margin-top:30px;max-width:820px}
+.eq-info h2{font-family:var(--cond);font-weight:800;font-size:1.5rem;text-transform:uppercase;margin:22px 0 8px;border-left:4px solid var(--red);padding-left:10px}
+.eq-info p,.eq-info li{line-height:1.7;color:#222}
+.eq-legend{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:.86rem;color:#444;margin:8px 0}
+.eq-legend>span{display:inline-flex;align-items:center;gap:6px}
+@media (min-width:700px){.eq-stats{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){.eq-table th:nth-child(3),.eq-table td.eq-d{display:none}.eq-table td,.eq-table th{padding:8px 8px}.eq-loc .eq-d-m{display:block}}
+.eq-loc .eq-d-m{display:none;color:var(--mut);font-size:.78rem}
+"""
+
+
+EQ_JS = r"""(function(){
+  var LIVE='__LIVE__';
+  var tb=document.getElementById('eqBody'), st=document.getElementById('eqStatus');
+  if(!tb) return;
+  var minMag=0, q='';
+  function trLower(s){ return String(s||'').replace(/I/g,'ı').replace(/İ/g,'i').toLowerCase(); }
+  function fmt(v,n){ if(v===null||v===undefined||isNaN(v)) return '–'; return Number(v).toFixed(n).replace('.',','); }
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  function cls(m){ return m>=4?'m-hi':(m>=3?'m-mid':'m-lo'); }
+  function tsi(iso){ var d=new Date(iso); var p=new Intl.DateTimeFormat('tr-TR',{timeZone:'Europe/Istanbul',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).formatToParts(d); var o={}; p.forEach(function(x){o[x.type]=x.value;}); return o.day+'.'+o.month+'.'+o.year+' '+o.hour+':'+o.minute+':'+o.second; }
+  function ago(iso){ var s=Math.floor((Date.now()-new Date(iso).getTime())/1000); if(s<60) return 'az önce'; var m=Math.floor(s/60); if(m<60) return m+' dk önce'; var h=Math.floor(m/60); if(h<24) return h+' sa '+(m%60)+' dk önce'; return Math.floor(h/24)+' gün önce'; }
+  function apply(){
+    var rows=tb.querySelectorAll('tr.eq-row'), shown=0;
+    rows.forEach(function(r){
+      var ok=(parseFloat(r.getAttribute('data-mag'))>=minMag) && (!q || trLower(r.getAttribute('data-q')).indexOf(q)>=0);
+      r.style.display= ok ? '' : 'none'; if(ok) shown++;
+    });
+    var em=document.getElementById('eqNone'); if(em) em.hidden = shown>0 || rows.length===0;
+  }
+  function tick(){ tb.querySelectorAll('tr.eq-row').forEach(function(r){ var a=r.querySelector('.eq-ago'); if(a) a.textContent=ago(r.getAttribute('data-t')); }); }
+  function num(v){ if(v===null||v===undefined||v==='') return null; var n=parseFloat(String(v).replace(',','.')); return isNaN(n)?null:n; }
+  function norm(e){
+    var m=num(e.magnitude!==undefined?e.magnitude:e.mag); if(m===null) return null;
+    var raw=String(e.date||e.utc||''); if(!raw) return null;
+    var iso = e.utc ? e.utc : (raw.replace(' ','T') + (/Z|[+-]\d\d:?\d\d$/.test(raw)?'':'Z'));
+    var t=new Date(iso); if(isNaN(t.getTime())) return null;
+    return {utc:t.toISOString(), location:String(e.location||'').trim(), province:e.province||'', district:e.district||'', mag:m, type:e.type||'', depth:num(e.depth), lat:num(e.latitude!==undefined?e.latitude:e.lat), lon:num(e.longitude!==undefined?e.longitude:e.lon)};
+  }
+  function render(list){
+    list=list.map(norm).filter(Boolean);
+    var cut=Date.now()-25*3600*1000;
+    list=list.filter(function(e){return new Date(e.utc).getTime()>=cut;});
+    if(!list.length) return false;
+    list.sort(function(a,b){return new Date(b.utc)-new Date(a.utc);});
+    tb.innerHTML=list.map(function(e){
+      var loc=e.location || [e.district,e.province].filter(Boolean).join(' ');
+      var co=(e.lat!==null&&e.lon!==null)? e.lat.toFixed(4)+', '+e.lon.toFixed(4) : '–';
+      return '<tr class="eq-row" data-mag="'+e.mag+'" data-t="'+esc(e.utc)+'" data-q="'+esc(trLower([loc,e.province,e.district].join(' ')))+'">'
+        +'<td class="eq-m"><span class="eq-mag '+cls(e.mag)+'">'+fmt(e.mag,1)+'</span>'+(e.type?'<small>'+esc(e.type)+'</small>':'')+'</td>'
+        +'<td class="eq-loc"><b>'+esc(loc)+'</b><span class="eq-d-m">Derinlik: '+fmt(e.depth,1)+' km</span><span class="eq-co">'+esc(co)+'</span></td>'
+        +'<td class="eq-d">'+fmt(e.depth,1)+' km</td>'
+        +'<td class="eq-t"><time datetime="'+esc(e.utc)+'">'+tsi(e.utc)+'</time><span class="eq-ago">'+esc(ago(e.utc))+'</span></td></tr>';
+    }).join('');
+    var tot=document.getElementById('eqTotal'); if(tot) tot.textContent=list.length;
+    var big=list.reduce(function(a,b){return b.mag>a.mag?b:a;},list[0]);
+    var bm=document.getElementById('eqBig'); if(bm) bm.textContent=fmt(big.mag,1);
+    var bl=document.getElementById('eqBigLoc'); if(bl) bl.textContent=(big.location||'')+' · '+tsi(big.utc);
+    var lt=document.getElementById('eqLast'); if(lt) lt.textContent=tsi(list[0].utc);
+    var ll=document.getElementById('eqLastLoc'); if(ll) ll.textContent=list[0].location||'';
+    apply();
+    return true;
+  }
+  function getJSON(u){ return fetch(u+(u.indexOf('?')>=0?'&':'?')+'_='+Math.floor(Date.now()/30000),{cache:'no-store',credentials:'omit'}).then(function(r){ if(!r.ok) throw r.status; return r.json(); }); }
+  function status(src){ if(!st) return; var t=new Intl.DateTimeFormat('tr-TR',{timeZone:'Europe/Istanbul',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).format(new Date()); st.textContent='Son kontrol: '+t+' TSİ · 60 saniyede bir güncellenir · '+src; }
+  function load(){
+    getJSON(LIVE).then(function(j){ if(j && j.ok && Array.isArray(j.events) && render(j.events)) status('AFAD canlı veri'); else throw 0; })
+    .catch(function(){ getJSON('/depremler.json').then(function(j){ if(j && Array.isArray(j.events)) render(j.events); status('AFAD verisi (yedek)'); }).catch(function(){ status('Bağlantı kurulamadı, son kayıtlı liste gösteriliyor'); }); });
+  }
+  document.querySelectorAll('.eq-f').forEach(function(b){ b.addEventListener('click',function(){ document.querySelectorAll('.eq-f').forEach(function(x){x.classList.remove('on');}); b.classList.add('on'); minMag=parseFloat(b.getAttribute('data-min'))||0; apply(); }); });
+  var qi=document.getElementById('eqSearch'); if(qi) qi.addEventListener('input',function(){ q=trLower(qi.value.trim()); apply(); });
+  var rb=document.getElementById('eqRefresh'); if(rb) rb.addEventListener('click',load);
+  load(); setInterval(load,60000); setInterval(tick,30000);
+})();"""
+
+
+def render_deprem_page(events, fetched_at):
+    url = SITE + '/son-depremler/'
+    title = 'Son Depremler – Anlık Türkiye Deprem Listesi (AFAD) | Elit Vizyon Medya'
+    desc = "Son depremler listesi: Türkiye'de ve yakın çevrede son 24 saatte meydana gelen depremler, büyüklük, derinlik, yer ve saat (TSİ) bilgisiyle AFAD verilerinden anlık güncellenir."
+    now = datetime.now(timezone.utc)
+    rows = ''.join(_eq_row_html(e, now) for e in events)
+    total = len(events)
+    big = max(events, key=lambda e: e['mag']) if events else None
+    last = events[0] if events else None
+    big_html = (f'<b id="eqBig">{_eq_fmt(big["mag"])}</b><span id="eqBigLoc">{_e(big["location"])} · {_eq_tsi(big["utc"]):%d.%m.%Y %H:%M:%S}</span>') if big else '<b id="eqBig">–</b><span id="eqBigLoc"></span>'
+    last_html = (f'<b id="eqLast">{_eq_tsi(last["utc"]):%d.%m.%Y %H:%M:%S}</b><span id="eqLastLoc">{_e(last["location"])}</span>') if last else '<b id="eqLast">–</b><span id="eqLastLoc"></span>'
+    upd = fetched_at.astimezone(IST)
+    wp = {'@context': 'https://schema.org', '@type': 'WebPage', 'name': 'Son Depremler – Anlık Türkiye Deprem Listesi',
+          'description': desc, 'url': url, 'inLanguage': 'tr-TR', 'dateModified': _iso(fetched_at),
+          'isPartOf': {'@type': 'WebSite', 'name': 'Elit Vizyon Medya', 'url': SITE + '/'}, 'publisher': _publisher()}
+    faqs = [
+        ('Son depremler listesi hangi verilerden hazırlanıyor?', 'Liste, Afet ve Acil Durum Yönetimi Başkanlığı (AFAD) tarafından yayımlanan resmi deprem kayıtlarından hazırlanır ve son 24 saatte kaydedilen depremleri gösterir.'),
+        ('Son depremler listesi ne sıklıkla güncellenir?', 'Sayfa 60 saniyede bir otomatik olarak yenilenir; ayrıca Yenile düğmesiyle listeyi istediğiniz anda güncelleyebilirsiniz.'),
+        ('Deprem büyüklüğündeki renkler ne anlama geliyor?', '3,0 altındaki depremler açık sarı, 3,0 ile 3,9 arasındakiler turuncu, 4,0 ve üzeri depremler kırmızı rozetle gösterilir.'),
+        ('Deprem saatleri hangi saat dilimine göre veriliyor?', 'Tüm deprem saatleri Türkiye saati (TSİ) ile gün.ay.yıl saat:dakika:saniye biçiminde gösterilir.'),
+    ]
+    faq = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
+        {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faqs]}
+    bc = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': 1, 'name': 'Ana Sayfa', 'item': SITE + '/'},
+        {'@type': 'ListItem', 'position': 2, 'name': 'Son Depremler', 'item': url}]}
+    faq_html = ''.join(f'<h2>{_e(q)}</h2><p>{_e(a)}</p>' for q, a in faqs)
+    table = (f'<tbody id="eqBody">{rows}</tbody>' if rows else '<tbody id="eqBody"><tr><td colspan="4" class="eq-empty">Şu anda listelenecek deprem kaydı bulunmuyor.</td></tr></tbody>')
+    beacon = _cat_beacon('/son-depremler/', 'son-depremler')
+    js = EQ_JS.replace('__LIVE__', EQ_LIVE_URL)
+    return f"""<!DOCTYPE html>
+<html lang="tr">
+<head>
+{_head_common(title, desc, url, 'website', (wp, faq, bc))}
+<style>{SEO_CSS}{CAT_CSS}{EQ_CSS}</style>
+</head>
+<body>
+{_site_header()}
+{_cat_nav('son-depremler')}
+<main>
+  <div class="wrap">
+    <p class="cat-bc"><a href="/">Ana Sayfa</a> › <span>Son Depremler</span></p>
+    <div class="cat-head">
+      <span class="eq-live"><i aria-hidden="true"></i>CANLI • SON DEPREMLER</span>
+      <h1>Son Depremler</h1>
+      <p>Türkiye ve yakın çevresinde son 24 saatte meydana gelen depremler. Veriler AFAD resmi deprem kayıtlarından alınır ve liste 60 saniyede bir otomatik yenilenir.</p>
+    </div>
+    <div class="eq-stats">
+      <div class="eq-stat"><small>Son 24 saat toplam</small><b id="eqTotal">{total}</b><span>deprem kaydı</span></div>
+      <div class="eq-stat"><small>En büyük deprem</small>{big_html}</div>
+      <div class="eq-stat"><small>Son deprem zamanı (TSİ)</small>{last_html}</div>
+    </div>
+    <div class="eq-bar" role="group" aria-label="Filtreler">
+      <button type="button" class="eq-f on" data-min="0">Tümü</button>
+      <button type="button" class="eq-f" data-min="3">3.0+</button>
+      <button type="button" class="eq-f" data-min="4">4.0+</button>
+      <input type="search" class="eq-q" id="eqSearch" placeholder="İl veya ilçe ara..." aria-label="İl veya ilçe ara">
+      <button type="button" class="eq-rf" id="eqRefresh">Yenile</button>
+    </div>
+    <p class="eq-status" id="eqStatus">Liste güncellemesi: {upd:%d.%m.%Y %H:%M} TSİ · 60 saniyede bir güncellenir</p>
+    <div class="eq-tw">
+      <table class="eq-table">
+        <thead><tr><th>Büyüklük</th><th>Yer</th><th>Derinlik</th><th>Tarih / Saat (TSİ)</th></tr></thead>
+        {table}
+      </table>
+      <p class="eq-empty" id="eqNone" hidden>Bu filtreye uyan deprem kaydı bulunamadı.</p>
+    </div>
+    <div class="eq-legend"><span><span class="eq-mag m-lo">&lt;3,0</span> 3,0 altı</span><span><span class="eq-mag m-mid">3,0+</span> 3,0 – 3,9</span><span><span class="eq-mag m-hi">4,0+</span> 4,0 ve üzeri</span></div>
+    <section class="eq-info">
+      <h2>Son Depremler Listesi Hakkında</h2>
+      <p>Bu sayfada son 24 saat içinde meydana gelen depremler en yeniden eskiye doğru sıralanır. Her satırda depremin büyüklüğü, meydana geldiği yer, kilometre cinsinden derinliği, Türkiye saatiyle (TSİ) tarihi ve üzerinden geçen süre ile koordinatları yer alır. İl veya ilçe adıyla arama yapabilir, 3.0+ ve 4.0+ filtreleriyle yalnızca belirli büyüklüğün üzerindeki depremleri listeleyebilirsiniz.</p>
+      {faq_html}
+    </section>
+  </div>
+  {_ozel_strip()}
+</main>
+{_site_footer()}
+<script>{js}</script>
+<script>{beacon}</script>
+</body>
+</html>
+"""
+
+
+def generate_depremler(root=None):
+    """AFAD son 24 saat verisini /depremler.json'a yazar ve /son-depremler/index.html'i önceden oluşturur."""
+    root = root or ROOT
+    events = fetch_afad_earthquakes()
+    path = os.path.join(root, 'depremler.json')
+    if events is None:
+        try:
+            with open(path, encoding='utf-8') as f:
+                old = json.load(f)
+            events = old.get('events') or []
+            fetched = _parse_date(old.get('updated')) or datetime.now(timezone.utc)
+            print('Son Depremler: önceki depremler.json korundu.')
+        except Exception:
+            print('Son Depremler: veri yok, sayfa değiştirilmedi.')
+            return None
+    else:
+        fetched = datetime.now(timezone.utc)
+        _write_if_changed(path, json.dumps({'updated': _iso(fetched), 'source': 'AFAD', 'events': events}, ensure_ascii=False, separators=(',', ':')) + '\n')
+    _write_if_changed(os.path.join(root, 'son-depremler', 'index.html'), render_deprem_page(events, fetched))
+    print(f'Son Depremler: {len(events)} deprem kaydı işlendi.')
+    return events
+
 
 if __name__ == '__main__':
     if '--generate-seo-only' in sys.argv[1:] or '--seo-only' in sys.argv[1:]:

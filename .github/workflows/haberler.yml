@@ -46,7 +46,7 @@ jobs:
         run: |
           git config user.name  "Elitvizyon Haber Botu"
           git config user.email "actions@users.noreply.github.com"
-          git add -A -- news.json market.json astro.json weather.json haber son-dakika gundem dunya ekonomi spor teknoloji magazin sitemap.xml robots.txt news-sitemap.xml rss.xml
+          git add -A -- news.json market.json astro.json weather.json haber son-dakika gundem dunya ekonomi spor teknoloji magazin astroloji son-depremler depremler.json sitemap.xml robots.txt news-sitemap.xml rss.xml
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"; echo "Değişiklik yok."
           else
