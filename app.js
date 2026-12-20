@@ -73,7 +73,7 @@
     var d = new Date(iso); if (isNaN(d)) return '';
     return d.toLocaleString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Istanbul' });
   }
-  function hrefArt(i) { return i && i.id ? '#/h/' + encodeURIComponent(i.id) : '#/'; }
+  function hrefArt(i) { return i && i.id ? '/haber/' + encodeURIComponent(i.id) + '/' : '/'; }
   function tagCat(tag) {
     if (!tag) return '';
     for (var k in CAT_TITLES) if (CAT_TITLES[k] === tag) return k;
