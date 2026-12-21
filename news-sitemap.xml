@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/4026bb6226208b0d/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T00:02:19+03:00</news:publication_date>
+      <news:title>Konya&#x27;da 5 katlı bina çöktü</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/22-aralik-2026-son-depremler-afad-ve-kandilli-rasathanesi-son-deprem-2d78d1/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T00:00:00+03:00</news:publication_date>
+      <news:title>22 Aralık 2026 Son Depremler: AFAD ve Kandilli Rasathanesi Son Deprem Bilgileri</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/konya-da-5-katli-bina-henuz-belirlenemeyen-bir-nedenle-coktu-155227/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T23:57:00+03:00</news:publication_date>
+      <news:title>Konya&#x27;da 5 katlı bina henüz belirlenemeyen bir nedenle çöktü</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/2d771ae6b78ac49a/</loc>
     <news:news>
       <news:publication>
@@ -10,6 +43,17 @@
       </news:publication>
       <news:publication_date>2026-12-21T23:56:54+03:00</news:publication_date>
       <news:title>Avrupa Birliği ülkeleri &#x27;Made in EU&#x27; düzenlemesinde uzlaşamadı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/c732d728703699fc/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T23:56:47+03:00</news:publication_date>
+      <news:title>Konya&#x27;da 5 katlı bina çöktü</news:title>
     </news:news>
   </url>
   <url>
@@ -43,6 +87,17 @@
       </news:publication>
       <news:publication_date>2026-12-21T23:50:00+03:00</news:publication_date>
       <news:title>Van&#x27;da Okul Servisine İsabet Eden Kurşun 8 Yaşındaki Sümeyye&#x27;yi Hayattan Kopardı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/7ae0f812015751f3/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T23:49:55+03:00</news:publication_date>
+      <news:title>Thomas Reis: Basit ve saçma bir mağlubiyet aldık</news:title>
     </news:news>
   </url>
   <url>
@@ -186,17 +241,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T23:19:01+03:00</news:publication_date>
       <news:title>Ziraat Bankası Aralık ayı emekli promosyon ödeme tutarları açıklandı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/0d54849eee1ab43e/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T23:19:01+03:00</news:publication_date>
-      <news:title>Van&#x27;ın Erciş ilçesinde deprem nedeniyle eğitime bir gün ara verildi</news:title>
     </news:news>
   </url>
   <url>
@@ -1795,17 +1839,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/son-dakika/necmeddin-bilal-erdogan-dan-gazze-aciklamasi-gencler-egitim-istiyor-393e52/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T15:58:11+03:00</news:publication_date>
-      <news:title>Necmeddin Bilal Erdoğan&#x27;dan Gazze Açıklaması: Gençler Eğitim İstiyor</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/15044245bf2c21bf/</loc>
     <news:news>
       <news:publication>
@@ -1814,17 +1847,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T15:51:00+03:00</news:publication_date>
       <news:title>İran&#x27;dan ABD ablukasına karşı plan açıklaması</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/iran-dan-abd-ye-abluka-meydan-okumasi-yakinda-kiracagiz-1e4eae/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T15:51:00+03:00</news:publication_date>
-      <news:title>İran&#x27;dan ABD&#x27;ye abluka meydan okuması: Yakında kıracağız</news:title>
     </news:news>
   </url>
   <url>
