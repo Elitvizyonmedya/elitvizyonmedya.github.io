@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/db3901de37de5f90/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:45:58+03:00</news:publication_date>
+      <news:title>Türkiye&#x27;nin hibrit füze teknolojisindeki başarısı komşu kamuoyunda yankı uyandırdı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/van-da-son-dakika-deprem-hareketliligi-bolgede-sarsinti-yasandi-mi-4df816/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:30:00+03:00</news:publication_date>
+      <news:title>Van&#x27;da son dakika deprem hareketliliği: Bölgede sarsıntı yaşandı mı?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/f90f1b0bbc0bcf02/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:29:00+03:00</news:publication_date>
+      <news:title>Borsa İstanbul günü yükselişle tamamladı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/borsa-istanbul-da-bist-100-endeksi-gunu-yukselisle-kapatti-611196/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:29:00+03:00</news:publication_date>
+      <news:title>Borsa İstanbul&#x27;da BIST 100 endeksi günü yükselişle kapattı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/4ae6ead741c71737/</loc>
     <news:news>
       <news:publication>
@@ -10,6 +54,17 @@
       </news:publication>
       <news:publication_date>2026-12-21T18:27:24+03:00</news:publication_date>
       <news:title>Van&#x27;ın Muradiye ilçesinde 5,4 büyüklüğünde deprem</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/307cd4e17e1f42c1/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:25:37+03:00</news:publication_date>
+      <news:title>Çılgın Sayısal Loto çekilişi için heyecan</news:title>
     </news:news>
   </url>
   <url>
@@ -24,6 +79,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://elitvizyon.net/haber/18586bbb54d2ae2f/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:24:26+03:00</news:publication_date>
+      <news:title>Sevdan Bir Ateş dizisinin 16&#x27;ncı bölüm ön izlemesi yayınlandı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/97840b00a49d2619/</loc>
     <news:news>
       <news:publication>
@@ -32,6 +98,28 @@
       </news:publication>
       <news:publication_date>2026-12-21T18:18:26+03:00</news:publication_date>
       <news:title>Trabzonspor&#x27;da Yeniköy Motors ile sponsorluk imzalandı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/8f338cdab0f3649d/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:17:00+03:00</news:publication_date>
+      <news:title>Güçlü İletişim Etkin Kamu Eğitim Programı 9 bin 700&#x27;ü aşkın katılımcıya ulaştı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/kamu-calisanlarina-yonelik-iletisim-egitimleri-binlerce-kisiye-ulast-672cc7/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:17:00+03:00</news:publication_date>
+      <news:title>Kamu çalışanlarına yönelik iletişim eğitimleri binlerce kişiye ulaştı</news:title>
     </news:news>
   </url>
   <url>
@@ -1014,17 +1102,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/db3901de37de5f90/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T15:45:58+03:00</news:publication_date>
-      <news:title>Türkiye&#x27;nin hibrit füze teknolojisindeki başarısı komşu kamuoyunda yankı uyandırdı</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/96f014ec76ed1882/</loc>
     <news:news>
       <news:publication>
@@ -1872,28 +1949,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/son-dakika/bursa-da-sokak-ortasinda-kanli-kavga-21-yasindaki-genc-hayatini-kayb-248dd8/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T13:02:00+03:00</news:publication_date>
-      <news:title>Bursa&#x27;da Sokak Ortasında Kanlı Kavga: 21 Yaşındaki Genç Hayatını Kaybetti</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/bursa-da-alkollu-surucuden-polise-tehdit-ve-ardindan-gelen-ozur-8a4468/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T13:00:11+03:00</news:publication_date>
-      <news:title>Bursa&#x27;da Alkollü Sürücüden Polise Tehdit ve Ardından Gelen Özür</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/0f795d2184e4266d/</loc>
     <news:news>
       <news:publication>
@@ -1902,17 +1957,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T12:57:00+03:00</news:publication_date>
       <news:title>TCDD 77 sürekli işçi alımı yapacak</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/tcdd-personel-alimi-basladi-toplam-77-daimi-isci-istihdam-edilecek-dbb385/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T12:57:00+03:00</news:publication_date>
-      <news:title>TCDD Personel Alimi Basladi: Toplam 77 Daimi Isci Istihdam Edilecek</news:title>
     </news:news>
   </url>
   <url>
@@ -2279,17 +2323,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/c883efc4b0408355/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:21:48+03:00</news:publication_date>
-      <news:title>Efsanevi Şarkıcı Frankie Valli 92 Yaşında Hayatını Kaybetti</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/19157ee511958295/</loc>
     <news:news>
       <news:publication>
@@ -2474,17 +2507,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T22:16:44+03:00</news:publication_date>
       <news:title>Google&#x27;da yapay zeka güvenliği endişesiyle istifa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/38a2f8060d716cf1/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T19:45:57+03:00</news:publication_date>
-      <news:title>Uzmandan 2027 yılı küresel piyasalar ve emtia değerlendirmesi</news:title>
     </news:news>
   </url>
   <url>
