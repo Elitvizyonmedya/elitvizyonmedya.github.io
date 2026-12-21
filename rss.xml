@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 05:30:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:33:48 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>SpaceX Starship test uçuşunu erteledi</title>
+      <link>https://elitvizyon.net/haber/81b8d625dce0bb90/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/81b8d625dce0bb90/</guid>
+      <description>SpaceX, fırlatma rampasındaki teknik sorunlar ve hava koşulları nedeniyle Teksas'tan pazar günü yapılması planlanan 16'ncı Starship test uçuşunu iptal etti.</description>
+      <pubDate>Mon, 21 Dec 2026 05:25:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/81b8d625dce0bb90/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Beşiktaş'ta Vaclav Cerny Çaykur Rizespor maçında sahneye çıktı</title>
       <link>https://elitvizyon.net/haber/9d61b12126bb62a8/</link>
@@ -16,6 +25,15 @@
       <pubDate>Mon, 21 Dec 2026 05:22:39 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/9d61b12126bb62a8/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Çin'de 2015'ten bu yana ilk MERS vakaları görüldü</title>
+      <link>https://elitvizyon.net/haber/c39899630ae7f4e5/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/c39899630ae7f4e5/</guid>
+      <description>Çin'in Sincan bölgesinde cuma günü üç Orta Doğu Solunum Sendromu vakası doğrulanırken, 2015'ten bu yana görülen ilk vakalarda bir kişi hayatını kaybetti.</description>
+      <pubDate>Mon, 21 Dec 2026 05:12:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/c39899630ae7f4e5/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Oyuncu Selma Ergeç güzellik sırrını paylaştı</title>
@@ -435,24 +453,6 @@
       <pubDate>Sun, 20 Dec 2026 23:05:17 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/b65662b3cdf3d78a/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Van'ın Muradiye ilçesindeki depremin ardından artçı sarsıntılar sürüyor</title>
-      <link>https://elitvizyon.net/haber/3f98da48861a0e1f/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/3f98da48861a0e1f/</guid>
-      <description>Van'ın Muradiye ilçesinde yaşanan 5,7 büyüklüğündeki depremin ardından bölgede toplam 248 artçı sarsıntı kaydedildi.</description>
-      <pubDate>Sun, 20 Dec 2026 23:02:34 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/3f98da48861a0e1f/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Recep Uçar'dan Maç Sonrası Değerlendirme: Basit Hatalar Yaptık</title>
-      <link>https://elitvizyon.net/haber/d8e65d50ccf82643/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/d8e65d50ccf82643/</guid>
-      <description>Çaykur Rizespor teknik direktörü Recep Uçar, Beşiktaş ile deplasmanda oynadıkları maçın ardından düzenlenen basın toplantısında açıklamalarda bulundu.</description>
-      <pubDate>Sun, 20 Dec 2026 22:59:46 +0000</pubDate>
-      <category>SPOR</category>
-      <media:content url="https://elitvizyon.net/haber/d8e65d50ccf82643/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
