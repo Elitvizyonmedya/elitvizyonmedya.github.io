@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/4720d0d4a16f88bd/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T02:38:03+03:00</news:publication_date>
+      <news:title>Irak&#x27;ta araca düzenlenen insansız hava aracı saldırısında dört kişi hayatını kaybetti</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/c192c644dac96331/</loc>
     <news:news>
       <news:publication>
@@ -461,17 +472,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T23:42:08+03:00</news:publication_date>
       <news:title>Van&#x27;da okul servisindeki çocuk av tüfeğiyle vurularak hayatını kaybetti</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/4720d0d4a16f88bd/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T23:38:03+03:00</news:publication_date>
-      <news:title>Irak&#x27;ta araca düzenlenen insansız hava aracı saldırısında dört kişi hayatını kaybetti</news:title>
     </news:news>
   </url>
   <url>
