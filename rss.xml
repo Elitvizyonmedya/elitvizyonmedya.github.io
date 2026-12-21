@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 15:58:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:00:16 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Trabzonspor ile Kocaelispor ligde 43. randevuda karşılaşıyor</title>
@@ -25,6 +25,15 @@
       <pubDate>Mon, 21 Dec 2026 16:01:20 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/86903963d95a56b2/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Diyarbakır ve Şırnak'ta aynı gecede iki kadın hayatını kaybetti</title>
+      <link>https://elitvizyon.net/haber/eb4d82fb3c523484/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/eb4d82fb3c523484/</guid>
+      <description>Diyarbakır'ın Kayapınar ve Şırnak'ın İdil ilçelerinde 18 Aralık gecesi meydana gelen iki ayrı olayda 19 yaşındaki İrem Beyaz ile 24 yaşındaki Bahar Şimşek yaşamını yitirdi.</description>
+      <pubDate>Mon, 21 Dec 2026 15:56:46 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/eb4d82fb3c523484/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Tekirdağ'daki karton fabrikasında patlama: 1i ağır 12 yaralı</title>
@@ -113,7 +122,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/4ae6ead741c71737/</guid>
       <description>Van'ın Muradiye ilçesinde 5,4 büyüklüğünde bir deprem meydana geldi.</description>
       <pubDate>Mon, 21 Dec 2026 15:27:24 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/4ae6ead741c71737/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -448,15 +457,6 @@
       <pubDate>Mon, 21 Dec 2026 14:13:06 +0000</pubDate>
       <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/ffbed442778ec1ad/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Uzak Şehir dizisinin yeni bölüm tanıtımı yayınlandı</title>
-      <link>https://elitvizyon.net/haber/37798a41bc92ab55/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/37798a41bc92ab55/</guid>
-      <description>Merakla beklenen yeni bölüme saatler kala paylaşılan Uzak Şehir tanıtımında Albora Konağı'nda ikiz bebek sevinci yaşanacağı görüldü.</description>
-      <pubDate>Mon, 21 Dec 2026 14:10:06 +0000</pubDate>
-      <category>MAGAZİN</category>
-      <media:content url="https://elitvizyon.net/haber/37798a41bc92ab55/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
