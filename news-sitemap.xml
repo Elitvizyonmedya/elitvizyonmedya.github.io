@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/789a795222a034d8/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T05:25:00+03:00</news:publication_date>
+      <news:title>Kolombiya&#x27;da silahlı saldırı: 8 ölü, 7 yaralı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/ecf336599868fd16/</loc>
     <news:news>
       <news:publication>
@@ -1935,17 +1946,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T00:27:00+03:00</news:publication_date>
       <news:title>İşgal altındaki Batı Şeria&#x27;da bir aile 77 gündür abluka altında tutuluyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/20c722a45c30b542/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T00:22:00+03:00</news:publication_date>
-      <news:title>Anthropic&#x27;ten Yapay Zeka Modelinin Eğitimine Yönelik Kısıtlama</news:title>
     </news:news>
   </url>
   <url>
