@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/1a6b422476d7f083/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T03:27:49+03:00</news:publication_date>
+      <news:title>Perihan Savaş hastanelik olduğu günleri anlattı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/6963bd392a1420fd/</loc>
     <news:news>
       <news:publication>
@@ -329,17 +340,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T00:29:24+03:00</news:publication_date>
       <news:title>Bolu&#x27;da düğünde bıçaklı kavga çıktı: 2 yaralı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/1a6b422476d7f083/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T00:27:49+03:00</news:publication_date>
-      <news:title>Perihan Savaş hastanelik olduğu günleri anlattı</news:title>
     </news:news>
   </url>
   <url>
