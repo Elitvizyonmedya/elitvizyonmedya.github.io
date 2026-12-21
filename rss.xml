@@ -6,8 +6,26 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 02:30:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:40:17 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Husilerden Suudi Arabistan açıklaması: 3 ölü</title>
+      <link>https://elitvizyon.net/haber/a45c498941af9c25/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/a45c498941af9c25/</guid>
+      <description>Yemen'deki Husiler, Suudi Arabistan'a ait savaş uçaklarının düzenlediği hava saldırısında bir anne ile iki çocuğunun hayatını kaybettiğini duyurdu.</description>
+      <pubDate>Mon, 21 Dec 2026 02:33:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/a45c498941af9c25/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Arap Koalisyonundan Cazan limanına saldırı açıklaması</title>
+      <link>https://elitvizyon.net/haber/e9fe304fe4602dae/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/e9fe304fe4602dae/</guid>
+      <description>Yemen'de meşru hükümeti destekleyen Arap Koalisyonu, Husilerin Suudi Arabistan'ın Cazan kentindeki bir liman iskelesine saldırı gerçekleştirdiğini açıkladı.</description>
+      <pubDate>Mon, 21 Dec 2026 02:29:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/e9fe304fe4602dae/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Kolombiya'da silahlı saldırı: 8 ölü, 7 yaralı</title>
       <link>https://elitvizyon.net/haber/789a795222a034d8/</link>
@@ -438,24 +456,6 @@
       <pubDate>Sun, 20 Dec 2026 19:18:58 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/7d8b8f0701048052/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Google'da yapay zeka güvenliği endişesiyle istifa</title>
-      <link>https://elitvizyon.net/haber/780c869a7a32cad0/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/780c869a7a32cad0/</guid>
-      <description>Teknoloji devinde yapay zeka güvenliği çalışmalarını yürüten ekibin lideri Neel Nanda, güvenlik önlemlerinin teknolojinin gelişim hızına yetişemediği gerekçesiyle görevinden ayrıldı.</description>
-      <pubDate>Sun, 20 Dec 2026 19:16:44 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/780c869a7a32cad0/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Beşiktaş ile Çaykur Rizespor Süper Lig'in 16. haftasında karşı karşıya geliyor</title>
-      <link>https://elitvizyon.net/haber/f027c6f1d6bc0aa8/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/f027c6f1d6bc0aa8/</guid>
-      <description>Trendyol Süper Lig'in 16. haftasında Beşiktaş, sahasında Çaykur Rizespor'u konuk ediyor. Tüpraş Stadyumu'ndaki karşılaşma 20 Aralık 2026 Pazar günü saat 19.00'da oynanacak.</description>
-      <pubDate>Sun, 20 Dec 2026 19:16:05 +0000</pubDate>
-      <category>SPOR</category>
-      <media:content url="https://elitvizyon.net/haber/f027c6f1d6bc0aa8/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
