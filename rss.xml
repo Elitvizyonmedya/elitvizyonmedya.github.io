@@ -6,8 +6,26 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 23:30:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:40:14 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Thomas Reis: Basit ve saçma bir mağlubiyet aldık</title>
+      <link>https://elitvizyon.net/haber/7ae0f812015751f3/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/7ae0f812015751f3/</guid>
+      <description>Teknik direktör Thomas Reis, Trabzonspor’un Kocaelispor karşısında aldığı yenilginin ardından değerlendirmelerde bulundu.</description>
+      <pubDate>Mon, 21 Dec 2026 23:49:55 +0000</pubDate>
+      <category>SPOR</category>
+      <media:content url="https://elitvizyon.net/haber/7ae0f812015751f3/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Van'da okul servisindeki çocuk av tüfeğiyle vurularak hayatını kaybetti</title>
+      <link>https://elitvizyon.net/haber/b73e42ce781d991a/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/b73e42ce781d991a/</guid>
+      <description>Van'da okul servis minibüsünde kazara ateş alan av tüfeğinden çıkan saçmaların isabet ettiği 8 yaşındaki Sümeyye Sancar ağır yaralandı. Hastaneye kaldırılan küçük çocuk doktorların müdahalesine rağmen kurtarılamadı.</description>
+      <pubDate>Mon, 21 Dec 2026 23:42:08 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/b73e42ce781d991a/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Irak'ta araca düzenlenen insansız hava aracı saldırısında dört kişi hayatını kaybetti</title>
       <link>https://elitvizyon.net/haber/4720d0d4a16f88bd/</link>
@@ -27,6 +45,15 @@
       <media:content url="https://elitvizyon.net/haber/c192c644dac96331/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
+      <title>Trabzonspor'da puan kayıpları ve üst üste yenilgiler sürüyor</title>
+      <link>https://elitvizyon.net/haber/876139bba5ce59a6/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/876139bba5ce59a6/</guid>
+      <description>Süper Lig'in 16. haftasında Kocaelispor'a sahasında 1-0 mağlup olan Trabzonspor, bu sezon resmi maçlarda ilk kez üst üste üç yenilgi aldı.</description>
+      <pubDate>Mon, 21 Dec 2026 23:29:00 +0000</pubDate>
+      <category>SPOR</category>
+      <media:content url="https://elitvizyon.net/haber/876139bba5ce59a6/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
       <title>Ziraat Bankası Aralık ayı emekli promosyon ödeme tutarları açıklandı</title>
       <link>https://elitvizyon.net/haber/ce41bcd9ba42e91f/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/ce41bcd9ba42e91f/</guid>
@@ -34,6 +61,23 @@
       <pubDate>Mon, 21 Dec 2026 23:19:01 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/ce41bcd9ba42e91f/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Sağlık Bakanlığı 8 bin 939 sürekli işçi alımı yapacak</title>
+      <link>https://elitvizyon.net/haber/b17f350b7fb6efb3/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/b17f350b7fb6efb3/</guid>
+      <description>Sağlık Bakanlığı bünyesinde istihdam edilmek üzere 8 bin 939 sürekli işçi alımı gerçekleştirileceği bildirildi.</description>
+      <pubDate>Mon, 21 Dec 2026 23:11:27 +0000</pubDate>
+      <category>GÜNDEM</category>
+    </item>
+    <item>
+      <title>Bakan Kacır'dan GÖKSUR paylaşımı geldi</title>
+      <link>https://elitvizyon.net/haber/2c32aa303e6c3eb4/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/2c32aa303e6c3eb4/</guid>
+      <description>Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, GÖKSUR ile ilgili bir paylaşımda bulundu.</description>
+      <pubDate>Mon, 21 Dec 2026 23:11:27 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/2c32aa303e6c3eb4/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Konya'da 5 katlı bina çöktü</title>
@@ -248,17 +292,8 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/4b35d475bec99880/</guid>
       <description>İran'da meydana gelen araç patlamasında biri bilim adamı olmak üzere iki kişi hayatını kaybetti, olayla ilgili farklı iddialar ortaya atıldı.</description>
       <pubDate>Mon, 21 Dec 2026 21:07:33 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/4b35d475bec99880/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Cizre 3. Asliye Hukuk Mahkemesi Hakimliğinden Açıklama</title>
-      <link>https://elitvizyon.net/haber/2166cab01b95effd/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/2166cab01b95effd/</guid>
-      <description>Cizre 3. Asliye Hukuk Mahkemesi Hakimliğine ilişkin idari ve adli süreçler hakkında resmi bilgilendirme yapıldı.</description>
-      <pubDate>Mon, 21 Dec 2026 21:00:43 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/2166cab01b95effd/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Konya'da 6 katlı bina çöktü: 1 can kaybı</title>
@@ -279,15 +314,6 @@
       <media:content url="https://elitvizyon.net/haber/2d771ae6b78ac49a/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Thomas Reis: Basit ve saçma bir mağlubiyet aldık</title>
-      <link>https://elitvizyon.net/haber/7ae0f812015751f3/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/7ae0f812015751f3/</guid>
-      <description>Teknik direktör Thomas Reis, Trabzonspor’un Kocaelispor karşısında aldığı yenilginin ardından değerlendirmelerde bulundu.</description>
-      <pubDate>Mon, 21 Dec 2026 20:49:55 +0000</pubDate>
-      <category>SPOR</category>
-      <media:content url="https://elitvizyon.net/haber/7ae0f812015751f3/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>Florence Pugh'un rol aldığı iki film aynı hafta vizyona girerek rekor kırdı</title>
       <link>https://elitvizyon.net/haber/19a4c7cdb4d61a8a/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/19a4c7cdb4d61a8a/</guid>
@@ -304,15 +330,6 @@
       <pubDate>Mon, 21 Dec 2026 20:43:53 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/aee336ec68e4766d/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Van'da okul servisindeki çocuk av tüfeğiyle vurularak hayatını kaybetti</title>
-      <link>https://elitvizyon.net/haber/b73e42ce781d991a/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/b73e42ce781d991a/</guid>
-      <description>Van'da okul servis minibüsünde kazara ateş alan av tüfeğinden çıkan saçmaların isabet ettiği 8 yaşındaki Sümeyye Sancar ağır yaralandı. Hastaneye kaldırılan küçük çocuk doktorların müdahalesine rağmen kurtarılamadı.</description>
-      <pubDate>Mon, 21 Dec 2026 20:42:08 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/b73e42ce781d991a/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Bangladeş'te bankalardan siber saldırı önlemi: Dijital hizmetler kısıtlandı</title>
@@ -439,24 +456,6 @@
       <pubDate>Mon, 21 Dec 2026 19:06:40 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/f25ecfe511fdd435/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>İmamoğlu Çıkar Amaçlı Suç Örgütü davasında mütalaa açıklandı</title>
-      <link>https://elitvizyon.net/haber/5896898d1e41e67d/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/5896898d1e41e67d/</guid>
-      <description>İmamoğlu Çıkar Amaçlı Suç Örgütü davasında 1234 sayfalık mütalaa verildi. Ekrem İmamoğlu mütalaada suç örgütü lideri olarak yer aldı.</description>
-      <pubDate>Mon, 21 Dec 2026 18:58:00 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/5896898d1e41e67d/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Gazze'deki saldırılarda can kaybı arttı</title>
-      <link>https://elitvizyon.net/haber/81fca662b7c0fbff/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/81fca662b7c0fbff/</guid>
-      <description>Gazze Şeridi'nin orta ve güney kesimlerinde düzenlenen saldırılarda hayatını kaybedenlerin sayısı 11'e yükseldi.</description>
-      <pubDate>Mon, 21 Dec 2026 18:58:00 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/81fca662b7c0fbff/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
