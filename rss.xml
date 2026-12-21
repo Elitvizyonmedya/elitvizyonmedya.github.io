@@ -6,8 +6,26 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 05:40:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:50:18 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Nizip'te sondaj kuyusuna düşen çocuktan acı haber</title>
+      <link>https://elitvizyon.net/haber/b4ca60f7d460315b/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/b4ca60f7d460315b/</guid>
+      <description>Gaziantep'in Nizip ilçesinde arkadaşlarıyla oynarken yaklaşık 130 metre derinliğindeki sondaj kuyusuna düşen 13 yaşındaki Harun Efe Bozkurt'tan acı haber geldi.</description>
+      <pubDate>Mon, 21 Dec 2026 05:48:17 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/b4ca60f7d460315b/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>KPSS 2026/2 tercihleri başladı: Nitelik kodları nasıl incelenir?</title>
+      <link>https://elitvizyon.net/haber/222bf677ee5f8175/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/222bf677ee5f8175/</guid>
+      <description>Kamu kurum ve kuruluşlarında görev almak isteyen adaylar için KPSS 2026/2 merkezi yerleştirme tercih işlemleri erişime açıldı. Tercih sürecinde mezuniyet şartlarını belirten nitelik kodları büyük önem taşıyor.</description>
+      <pubDate>Mon, 21 Dec 2026 05:37:59 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/222bf677ee5f8175/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>KPSS 2026/2 merkezi yerleştirme tercih kılavuzu yayımlandı</title>
       <link>https://elitvizyon.net/haber/d8ba60103e03ffb3/</link>
@@ -122,7 +140,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/9a43e09933f553a0/</guid>
       <description>Yeni yıl itibarıyla araç kiralama süreçlerinde sigorta uygulamaları ve trafik kazası hasar süreçleri açısından yeni bir döneme giriliyor.</description>
       <pubDate>Mon, 21 Dec 2026 04:56:26 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/9a43e09933f553a0/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -131,7 +149,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/ba8e0f6cd427a259/</guid>
       <description>La Liga'nın 17. haftasında Getafe, milli futbolcu Enes Ünal'ın uzatma dakikalarında attığı penaltı golüyle Levante'yi 1-0 mağlup etti.</description>
       <pubDate>Mon, 21 Dec 2026 04:54:40 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/ba8e0f6cd427a259/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -435,24 +453,6 @@
       <pubDate>Mon, 21 Dec 2026 00:09:23 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/6963bd392a1420fd/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Arsenal karşısında mağlup olan Manchester United son sırada yer aldı</title>
-      <link>https://elitvizyon.net/haber/9b4bd708e71d5160/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/9b4bd708e71d5160/</guid>
-      <description>Arsenal deplasmanında mağlubiyet yaşayan Manchester United, İngiltere Premier Lig'in son sırasına geriledi.</description>
-      <pubDate>Sun, 20 Dec 2026 23:55:33 +0000</pubDate>
-      <category>SPOR</category>
-      <media:content url="https://elitvizyon.net/haber/9b4bd708e71d5160/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Oyuncu Duygu Sarışın evlilik yolunda ilk adımı attı</title>
-      <link>https://elitvizyon.net/haber/b1342e1abb01e136/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/b1342e1abb01e136/</guid>
-      <description>Oyuncu Duygu Sarışın, Prof. Dr. Mete Atatüre ile evlilik yolunda ilk adımı atarak kız isteme töreni gerçekleştirdi.</description>
-      <pubDate>Sun, 20 Dec 2026 23:25:51 +0000</pubDate>
-      <category>MAGAZİN</category>
-      <media:content url="https://elitvizyon.net/haber/b1342e1abb01e136/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
