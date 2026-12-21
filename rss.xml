@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 19:20:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:30:17 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Trabzonspor ile Kocaelispor maçı hazırlıkları</title>
+      <link>https://elitvizyon.net/haber/5b968915e1672296/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/5b968915e1672296/</guid>
+      <description>Trabzonspor ile Kocaelispor, Trendyol Süper Lig'in 16. haftasında 21 Aralık 2026 Pazartesi günü karşı karşıya gelecek.</description>
+      <pubDate>Mon, 21 Dec 2026 19:38:41 +0000</pubDate>
+      <category>SPOR</category>
+      <media:content url="https://elitvizyon.net/haber/5b968915e1672296/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Trabzonspor ile Kocaelispor ligde 43. randevuda karşılaşıyor</title>
       <link>https://elitvizyon.net/haber/df74eb2ddd2fd546/</link>
@@ -41,7 +50,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/5a4a05d5c2bafe9e/</guid>
       <description>İran Ordusu, ABD’ye ait MQ-1 tipi bir insansız hava aracının Hürmüz Boğazı'nın doğusunda vurularak düşürüldüğünü açıkladı.</description>
       <pubDate>Mon, 21 Dec 2026 19:18:36 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/5a4a05d5c2bafe9e/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -88,6 +97,15 @@
       <pubDate>Mon, 21 Dec 2026 18:58:00 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/5896898d1e41e67d/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Gazze'deki saldırılarda can kaybı arttı</title>
+      <link>https://elitvizyon.net/haber/81fca662b7c0fbff/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/81fca662b7c0fbff/</guid>
+      <description>Gazze Şeridi'nin orta ve güney kesimlerinde düzenlenen saldırılarda hayatını kaybedenlerin sayısı 11'e yükseldi.</description>
+      <pubDate>Mon, 21 Dec 2026 18:58:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/81fca662b7c0fbff/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>İbb'ye yönelik yolsuzluk davasında yeni gelişme</title>
@@ -239,7 +257,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/494d05b44786bc39/</guid>
       <description>Orta Doğu'da ABD ile İran arasındaki gerilim tırmanırken Tahran yönetimi, uygulanan ABD ablukasını yakında kıracaklarını öne sürdü ve Körfez ülkelerini uyardı.</description>
       <pubDate>Mon, 21 Dec 2026 18:25:16 +0000</pubDate>
-      <category>DÜNYA</category>
+      <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/494d05b44786bc39/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -439,24 +457,6 @@
       <pubDate>Mon, 21 Dec 2026 17:20:16 +0000</pubDate>
       <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/32c86a21efbcc9c7/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Van'ın Erciş ilçesinde deprem nedeniyle eğitime bir gün ara verildi</title>
-      <link>https://elitvizyon.net/haber/0d54849eee1ab43e/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/0d54849eee1ab43e/</guid>
-      <description>Muradiye merkezli depremin hissedildiği Van'ın Erciş ilçesinde, tüm resmi ve özel eğitim kurumlarında eğitime bir gün ara verildi.</description>
-      <pubDate>Mon, 21 Dec 2026 17:19:01 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/0d54849eee1ab43e/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>TFF yönetimi olağanüstü toplanıyor</title>
-      <link>https://elitvizyon.net/haber/7fd3d395f395455d/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/7fd3d395f395455d/</guid>
-      <description>Türkiye Futbol Federasyonu Yönetim Kurulu, olağanüstü gündemle yarın toplanma kararı aldı.</description>
-      <pubDate>Mon, 21 Dec 2026 17:17:01 +0000</pubDate>
-      <category>SPOR</category>
-      <media:content url="https://elitvizyon.net/haber/7fd3d395f395455d/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
