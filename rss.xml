@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 02:50:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:00:17 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Suriye'deki üniversite yurdunda yangın: 50 yaralı</title>
+      <link>https://elitvizyon.net/haber/a377a624e9296d8d/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/a377a624e9296d8d/</guid>
+      <description>Suriye'nin Hama kentindeki bir üniversite yurdunda çıkan yangın korkuya neden oldu. Olayda dumandan etkilenme ve yaşanan izdiham nedeniyle 50 kişi yaralandı.</description>
+      <pubDate>Mon, 21 Dec 2026 02:47:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/a377a624e9296d8d/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>İsrail'de tartışmalı timsahlı hendek kararı iptal edildi</title>
       <link>https://elitvizyon.net/haber/82fbc24ca0479be9/</link>
@@ -447,15 +456,6 @@
       <pubDate>Sun, 20 Dec 2026 19:29:00 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/5024f3d8e6807935/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Savunma sanayiinde hibrit itkili füze sistemi geliştirildi</title>
-      <link>https://elitvizyon.net/haber/0abfb5f552ceb637/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/0abfb5f552ceb637/</guid>
-      <description>Türkiye savunma sanayiinde hibrit itki teknolojisine sahip F1 füze sistemini geliştirdi. Sistem dünyada bir ilk olma özelliği taşıyor.</description>
-      <pubDate>Sun, 20 Dec 2026 19:26:30 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/0abfb5f552ceb637/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
