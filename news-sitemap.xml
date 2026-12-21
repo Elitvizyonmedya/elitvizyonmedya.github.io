@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/6963bd392a1420fd/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T03:09:23+03:00</news:publication_date>
+      <news:title>Doğal gaz serbest tüketici limiti 75 bin metreküp olarak belirlendi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/9b4bd708e71d5160/</loc>
     <news:news>
       <news:publication>
@@ -362,17 +373,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T00:17:53+03:00</news:publication_date>
       <news:title>Kılıçdaroğlu&#x27;ndan Diyarbakır mesajı: Bölgenin huzuru Türkiye&#x27;nin huzurudur</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/6963bd392a1420fd/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T00:09:23+03:00</news:publication_date>
-      <news:title>Doğal gaz serbest tüketici limiti 75 bin metreküp olarak belirlendi</news:title>
     </news:news>
   </url>
   <url>
