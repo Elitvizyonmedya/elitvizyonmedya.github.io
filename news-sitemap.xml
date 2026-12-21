@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/daecc2721cb24580/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T04:49:31+03:00</news:publication_date>
+      <news:title>Daha 17 dizisinin 30. bölümü yayınlandı ve yeni bölüm fragmanı merak ediliyor</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/421a29ccbe2f90bc/</loc>
     <news:news>
       <news:publication>
@@ -142,17 +153,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T01:59:46+03:00</news:publication_date>
       <news:title>Recep Uçar&#x27;dan Maç Sonrası Değerlendirme: Basit Hatalar Yaptık</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/daecc2721cb24580/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T01:49:31+03:00</news:publication_date>
-      <news:title>Daha 17 dizisinin 30. bölümü yayınlandı ve yeni bölüm fragmanı merak ediliyor</news:title>
     </news:news>
   </url>
   <url>
