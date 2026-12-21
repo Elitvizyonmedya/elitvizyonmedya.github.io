@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 03:10:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:20:16 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Beştepe'de yılın son kabine toplantısı</title>
+      <link>https://elitvizyon.net/haber/fdc854022b68f2eb/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/fdc854022b68f2eb/</guid>
+      <description>Yılın son Kabine toplantısı, Cumhurbaşkanı Recep Tayyip Erdoğan'ın başkanlığında bugün Beştepe'de gerçekleştirilecek.</description>
+      <pubDate>Mon, 21 Dec 2026 03:16:00 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/fdc854022b68f2eb/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Suriye'deki üniversite yurdunda yangın: 50 yaralı</title>
       <link>https://elitvizyon.net/haber/a377a624e9296d8d/</link>
@@ -96,6 +105,15 @@
       <pubDate>Mon, 21 Dec 2026 01:49:31 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/daecc2721cb24580/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>2027 yılı bütçesi TBMM Genel Kurulu'nda kabul edildi</title>
+      <link>https://elitvizyon.net/haber/46a74041bc5c6e75/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/46a74041bc5c6e75/</guid>
+      <description>2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi ile 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi, TBMM Genel Kurulu'nda onaylandı.</description>
+      <pubDate>Mon, 21 Dec 2026 01:04:15 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/46a74041bc5c6e75/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Birleşik Arap Emirlikleri'nin Birleşmiş Milletler adaylığı Arap medyasında tartışma yarattı</title>
@@ -438,24 +456,6 @@
       <pubDate>Sun, 20 Dec 2026 19:58:19 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/342d8b4d2618a5e7/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Mardin 1969 Spor'da Ivaylo Petev dönemi sona erdi</title>
-      <link>https://elitvizyon.net/haber/19d3aef9238ecdc7/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/19d3aef9238ecdc7/</guid>
-      <description>Mardin 1969 Spor kulübü, teknik direktör Ivaylo Petev ile yollarını ayırdığını resmi olarak açıkladı.</description>
-      <pubDate>Sun, 20 Dec 2026 19:49:51 +0000</pubDate>
-      <category>SPOR</category>
-      <media:content url="https://elitvizyon.net/haber/19d3aef9238ecdc7/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Van'ın Muradiye ilçesinde eğitime 2 gün ara verildi</title>
-      <link>https://elitvizyon.net/haber/5ff9f4b0a1065995/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/5ff9f4b0a1065995/</guid>
-      <description>Van’ın Muradiye ilçesinde meydana gelen depremin ardından, vatandaşların can güvenliği gerekçesiyle okullarda 21 ve 22 Aralık tarihlerinde eğitime ara verildi.</description>
-      <pubDate>Sun, 20 Dec 2026 19:31:20 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/5ff9f4b0a1065995/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
