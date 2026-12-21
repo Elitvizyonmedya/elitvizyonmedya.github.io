@@ -6,14 +6,23 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 05:20:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:30:19 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Beşiktaş'ta Vaclav Cerny Çaykur Rizespor maçında sahneye çıktı</title>
+      <link>https://elitvizyon.net/haber/9d61b12126bb62a8/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/9d61b12126bb62a8/</guid>
+      <description>Süper Lig'in 16. haftasında Çaykur Rizespor'u 3-0 yenen Beşiktaş'ta Vaclav Cerny, 44. dakikada attığı golle takımını öne geçirdi ve sezon boyunca dikkat çeken bir geleneği sürdürdü.</description>
+      <pubDate>Mon, 21 Dec 2026 05:22:39 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/9d61b12126bb62a8/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Oyuncu Selma Ergeç güzellik sırrını paylaştı</title>
       <link>https://elitvizyon.net/haber/306af973e98319cc/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/306af973e98319cc/</guid>
       <description>Oyuncu Selma Ergeç, yıllardır vazgeçmediği güzellik rutinini kamuoyuyla paylaştı.</description>
-      <pubDate>Mon, 21 Dec 2026 05:07:04 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 05:10:16 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/306af973e98319cc/kapak.webp" medium="image" type="image/webp" />
     </item>
@@ -140,7 +149,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/43d7cd2f269e813e/</guid>
       <description>Emekli aylığı zamlarına sayılı günler kala bankalar SSK, Bağ-Kur ve Emekli Sandığı emeklilerine yönelik promosyon rakamlarını güncelledi.</description>
       <pubDate>Mon, 21 Dec 2026 04:30:44 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/43d7cd2f269e813e/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -444,15 +453,6 @@
       <pubDate>Sun, 20 Dec 2026 22:59:46 +0000</pubDate>
       <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/d8e65d50ccf82643/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Türkiye'de plastik poşetlerin ücretlendirilmesi yarışma sorusu oldu</title>
-      <link>https://elitvizyon.net/haber/2a1b67e2c7a45c54/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/2a1b67e2c7a45c54/</guid>
-      <description>Televizyon yarışmasında yarışmacıya Türkiye'de taşıma amaçlı plastik alışveriş poşetlerinin ücretlendirilmeye başlandığı yıl soruldu.</description>
-      <pubDate>Sun, 20 Dec 2026 22:46:01 +0000</pubDate>
-      <category>MAGAZİN</category>
-      <media:content url="https://elitvizyon.net/haber/2a1b67e2c7a45c54/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>

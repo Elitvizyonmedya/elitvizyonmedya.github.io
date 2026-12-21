@@ -2,13 +2,35 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/9d61b12126bb62a8/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:22:39+03:00</news:publication_date>
+      <news:title>Beşiktaş&#x27;ta Vaclav Cerny Çaykur Rizespor maçında sahneye çıktı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/kahramanmaras-ta-facia-yanginda-hayatini-kaybeden-anne-ve-iki-kizi-t-516e34/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:17:10+03:00</news:publication_date>
+      <news:title>Kahramanmaraş&#x27;ta facia: Yangında hayatını kaybeden anne ve iki kızı toprağa verildi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/306af973e98319cc/</loc>
     <news:news>
       <news:publication>
         <news:name>Elitvizyon Medya</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-21T08:07:04+03:00</news:publication_date>
+      <news:publication_date>2026-12-21T08:10:16+03:00</news:publication_date>
       <news:title>Oyuncu Selma Ergeç güzellik sırrını paylaştı</news:title>
     </news:news>
   </url>
@@ -1814,17 +1836,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T20:26:00+03:00</news:publication_date>
       <news:title>Hürmüz Boğazı&#x27;nda iki petrol tankerinde patlama meydana geldi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/hurmuz-bogazi-nda-iki-petrol-tankeri-patladi-3bfd65/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T20:26:00+03:00</news:publication_date>
-      <news:title>Hürmüz Boğazı&#x27;nda İki Petrol Tankeri Patladı</news:title>
     </news:news>
   </url>
   <url>
