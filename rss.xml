@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 23:10:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:20:30 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Ziraat Bankası Aralık ayı emekli promosyon ödeme tutarları açıklandı</title>
@@ -16,6 +16,23 @@
       <pubDate>Mon, 21 Dec 2026 23:19:01 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/ce41bcd9ba42e91f/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Sağlık Bakanlığı 8 bin 939 sürekli işçi alımı yapacak</title>
+      <link>https://elitvizyon.net/haber/b17f350b7fb6efb3/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/b17f350b7fb6efb3/</guid>
+      <description>Sağlık Bakanlığı bünyesinde istihdam edilmek üzere 8 bin 939 sürekli işçi alımı gerçekleştirileceği açıklandı.</description>
+      <pubDate>Mon, 21 Dec 2026 23:11:27 +0000</pubDate>
+      <category>GÜNDEM</category>
+    </item>
+    <item>
+      <title>Bakan Kacır'dan GÖKSUR paylaşımı</title>
+      <link>https://elitvizyon.net/haber/2c32aa303e6c3eb4/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/2c32aa303e6c3eb4/</guid>
+      <description>Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, GÖKSUR hava savunma füze sistemi ile ilgili sosyal medya hesabından bir paylaşımda bulundu.</description>
+      <pubDate>Mon, 21 Dec 2026 23:11:27 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/2c32aa303e6c3eb4/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Konya'da 5 katlı bina çöktü</title>
@@ -230,17 +247,8 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/4b35d475bec99880/</guid>
       <description>İran'da meydana gelen araç patlamasında biri bilim adamı olmak üzere iki kişi hayatını kaybetti, olayla ilgili farklı iddialar ortaya atıldı.</description>
       <pubDate>Mon, 21 Dec 2026 21:07:33 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/4b35d475bec99880/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Cizre 3. Asliye Hukuk Mahkemesi Hakimliğinden Açıklama</title>
-      <link>https://elitvizyon.net/haber/2166cab01b95effd/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/2166cab01b95effd/</guid>
-      <description>Cizre 3. Asliye Hukuk Mahkemesi Hakimliğine ilişkin hukuki süreçler ve gelişmeler takip ediliyor.</description>
-      <pubDate>Mon, 21 Dec 2026 21:00:43 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/2166cab01b95effd/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Konya'da 6 katlı bina çöktü: 1 can kaybı</title>
@@ -448,15 +456,6 @@
       <pubDate>Mon, 21 Dec 2026 18:58:00 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/5896898d1e41e67d/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Gazze'deki saldırılarda can kaybı arttı</title>
-      <link>https://elitvizyon.net/haber/81fca662b7c0fbff/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/81fca662b7c0fbff/</guid>
-      <description>Gazze Şeridi'nin orta ve güney kesimlerinde düzenlenen saldırılarda hayatını kaybedenlerin sayısı 11'e yükseldi.</description>
-      <pubDate>Mon, 21 Dec 2026 18:58:00 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/81fca662b7c0fbff/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
