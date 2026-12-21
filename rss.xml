@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 11:15:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:20:17 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>21 Aralık 2026 tarihinde Türkiye ve dünyada öne çıkan gelişmeler</title>
+      <link>https://elitvizyon.net/haber/1e305e939502b6b7/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/1e305e939502b6b7/</guid>
+      <description>21 Aralık 2026 Pazartesi günü Türkiye'de ve dünyada yaşanan son dakika önemli gelişmeleri derlendi.</description>
+      <pubDate>Mon, 21 Dec 2026 11:26:46 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/1e305e939502b6b7/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>31 Aralık resmi tatil mi, okullar ve iş yerleri açık mı?</title>
       <link>https://elitvizyon.net/haber/6d524efb31a55edd/</link>
@@ -43,6 +52,15 @@
       <pubDate>Mon, 21 Dec 2026 11:18:41 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/cc4b54eef9a8142a/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Sırbistan'daki fabrika patlaması soruşturmasına uluslararası destek</title>
+      <link>https://elitvizyon.net/haber/5b4c0663400de256/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/5b4c0663400de256/</guid>
+      <description>Sırbistan hükümeti, başkent Belgrad yakınlarında bir hafta önce meydana gelen büyük fabrika patlamasının soruşturulması için uluslararası destek alınacağını açıkladı.</description>
+      <pubDate>Mon, 21 Dec 2026 11:13:16 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/5b4c0663400de256/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>21 Aralık Altın Fiyatları: Gram, Çeyrek ve Cumhuriyet Altını Ne Kadar Oldu?</title>
@@ -437,24 +455,6 @@
       <pubDate>Mon, 21 Dec 2026 09:48:00 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/e7fb5a4dcee377a5/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Cevdet Yılmaz'dan sermaye piyasaları ve emekli açıklaması</title>
-      <link>https://elitvizyon.net/haber/491c0c94012f4741/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/491c0c94012f4741/</guid>
-      <description>Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, Meclis Genel Kurulu'nda yaptığı bütçe konuşmasında Sermaye Piyasası Kanunu'nda değişiklik yapılacağını duyurdu.</description>
-      <pubDate>Mon, 21 Dec 2026 09:45:07 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/491c0c94012f4741/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Çin'de MERS Virüsü Yeniden Görüldü</title>
-      <link>https://elitvizyon.net/haber/bf8d6a9df3dcef41/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/bf8d6a9df3dcef41/</guid>
-      <description>Çin'in Urumçi kentinde üç kişide MERS-CoV tespit edildi, bir kişi hayatını kaybetti.</description>
-      <pubDate>Mon, 21 Dec 2026 09:42:56 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/bf8d6a9df3dcef41/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>

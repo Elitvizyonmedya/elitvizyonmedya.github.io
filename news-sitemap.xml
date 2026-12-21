@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/1e305e939502b6b7/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T14:26:46+03:00</news:publication_date>
+      <news:title>21 Aralık 2026 tarihinde Türkiye ve dünyada öne çıkan gelişmeler</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/6d524efb31a55edd/</loc>
     <news:news>
       <news:publication>
@@ -43,6 +54,17 @@
       </news:publication>
       <news:publication_date>2026-12-21T14:18:41+03:00</news:publication_date>
       <news:title>Bakan Işıkhan&#x27;dan emekli aylıkları düzenlemesi açıklaması</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/5b4c0663400de256/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T14:13:16+03:00</news:publication_date>
+      <news:title>Sırbistan&#x27;daki fabrika patlaması soruşturmasına uluslararası destek</news:title>
     </news:news>
   </url>
   <url>
@@ -1333,17 +1355,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/1e305e939502b6b7/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T11:26:46+03:00</news:publication_date>
-      <news:title>21 Aralık 2026 tarihinde Türkiye ve dünyada öne çıkan gelişmeler</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/e29cc4630eb0c42a/</loc>
     <news:news>
       <news:publication>
@@ -2444,17 +2455,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/5228d76272fdba22/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T18:58:20+03:00</news:publication_date>
-      <news:title>Sinema eleştirmenlerinden en iyi filmler seçkisi</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/e7fbee191a64fe3a/</loc>
     <news:news>
       <news:publication>
@@ -2551,17 +2551,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T16:03:00+03:00</news:publication_date>
       <news:title>Türkiye&#x27;nin çevre koruma harcamaları 9 katına çıktı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/365b6d5a14530135/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T14:19:06+03:00</news:publication_date>
-      <news:title>OpenAI&#x27;ın yeni modeli Astra&#x27;nın özellikleri dikkat çekiyor</news:title>
     </news:news>
   </url>
 </urlset>
