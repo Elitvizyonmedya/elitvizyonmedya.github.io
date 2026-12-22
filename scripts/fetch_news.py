@@ -172,6 +172,15 @@ def merge(srcs, results, tag):
         idx += 1
     return out[:PER_CAT]
 
+def sort_newest_first(items):
+    """Listeyi yayın tarihine göre yeniden eskiye sıralar.
+    Tarihi olmayan veya çözümlenemeyen haberler en sona alınır; eşit tarihlerde mevcut sıra korunur."""
+    epoch = datetime.min.replace(tzinfo=timezone.utc)
+    def keyf(it):
+        d = _parse_date(it.get('date')) if isinstance(it, dict) else None
+        return d or epoch
+    return sorted(items, key=keyf, reverse=True)
+
 
 # ---------------------------------------------------------------------------
 # WEB-35: kaynak haber sayfasından tam metin çıkarma (Gemini'ye daha zengin, doğrulanmış girdi).
@@ -675,6 +684,9 @@ def main():
         if not items:
             items = old.get('categories', {}).get(cid, [])
             print(f'UYARI: {cid} için taze haber yok, eski içerik korundu ({len(items)})')
+        if cid == 'anasayfa':
+            # Ana sayfa manşeti ve slider: kaynaklar arası seçim ve tekilleştirme korunur, sonuç en yeniden eskiye sıralanır
+            items = sort_newest_first(items)
         out['categories'][cid] = items
     total = sum(len(v) for v in out['categories'].values())
     if total < 20:
