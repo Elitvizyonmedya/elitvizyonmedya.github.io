@@ -585,7 +585,7 @@
         return '<a class="slide ev" href="' + esc(https(p.link) || YT) + '" target="_blank" rel="noopener"><img class="bg" src="' + esc(img) + '" alt="" aria-hidden="true"><img class="posterfit" src="' + esc(img) + '" alt="' + esc(p.baslik) + ' – program afişi"><span class="badge">#ELİTVİZYON PROGRAM</span><h2>' + esc(p.baslik) + '</h2><div class="strip"><span>' + esc(p.altBaslik || 'Sektörel ve iş dünyası programı – Feyman TV') + '</span><em>Elitvizyon</em></div></a>';
       }
       var i = s.n;
-      return '<a class="slide" href="' + hrefArt(i) + '"><img class="bg" src="' + esc(i.image) + '" alt="" referrerpolicy="no-referrer"' + (out.indexOf(s) < 1 ? ' fetchpriority="high"' : ' loading="lazy"') + '><span class="badge">#' + esc(i.tag) + '</span><h2>' + esc(i.title) + '</h2><div class="strip"><span>' + esc(i.summary || i.title) + '</span></div></a>';
+      return '<a class="slide" href="' + (i.href || hrefArt(i)) + '"><img class="bg" src="' + esc(i.image) + '" alt="" referrerpolicy="no-referrer"' + (out.indexOf(s) < 1 ? ' fetchpriority="high"' : ' loading="lazy"') + '><span class="badge">#' + esc(i.tag) + '</span><h2>' + esc(i.title) + '</h2><div class="strip"><span>' + esc(i.summary || i.title) + '</span></div></a>';
     }).join('');
     nSlides = out.length;
     pager.innerHTML = out.map(function (_, k) { return '<button type="button" role="tab" aria-label="Manşet ' + (k + 1) + '" data-i="' + k + '"' + (k === 0 ? ' class="on"' : '') + '>' + (k + 1) + '</button>'; }).join('');
@@ -658,6 +658,19 @@
         if (seenSl[key(it)] || !it.image) continue;
         seenSl[key(it)] = 1; sliderNews.push(it);
       }
+    }
+    // Sabit manşet: 2027 asgari ücret haberi (süreli; bitiş tarihinden sonra kendiliğinden kalkar)
+    var PIN_UNTIL = Date.parse('2026-12-24T21:30:00+03:00');
+    if (Date.now() < PIN_UNTIL) {
+      var pinWage = {
+        id: 'pin-asgari-ucret-2027',
+        href: '/son-dakika/son-dakika-2027-asgari-ucret-belli-oldu-net-36-521-tl-15d264/',
+        title: '2027 Asgari Ücret Belli Oldu! Net 36.521 TL',
+        summary: '2027 yılında geçerli olacak net asgari ücret 36.521 TL olarak açıklandı. Asgari ücrete yüzde 30 oranında artış yapıldı.',
+        image: 'img/asgari-ucret-2027.webp',
+        tag: 'SON DAKİKA'
+      };
+      sliderNews = [pinWage].concat(sliderNews);
     }
     buildSlider(sliderNews, []);
     if (tkItems.length) { tkShow(); clearInterval(tkTimer); tkTimer = setInterval(tkNext, 5000); } else { $('tkN').hidden = true; }
