@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/a0b387ffa59d2853/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T02:34:24+03:00</news:publication_date>
+      <news:title>Ankara&#x27;dan Suudi Arabistan&#x27;a yönelik saldırılara kınama</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/9748fd4d6e3fc2dd/</loc>
     <news:news>
       <news:publication>
@@ -527,17 +538,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T23:36:00+03:00</news:publication_date>
       <news:title>Cumhurbaşkanlığı Kültür Sanat Büyük Ödülleri sahiplerini buldu</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/a0b387ffa59d2853/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:34:24+03:00</news:publication_date>
-      <news:title>Ankara&#x27;dan Suudi Arabistan&#x27;a yönelik saldırılara kınama</news:title>
     </news:news>
   </url>
   <url>
