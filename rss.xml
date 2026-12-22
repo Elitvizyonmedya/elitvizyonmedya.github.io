@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 08:40:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:50:16 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>İmamoğlu davasında mütalaa ve örgüt şeması</title>
@@ -16,6 +16,15 @@
       <pubDate>Tue, 22 Dec 2026 08:39:26 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/7216b28a7b2d3ce0/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Grönland başbakanından ABD gerilimi açıklaması</title>
+      <link>https://elitvizyon.net/haber/2c52bc96e7a4319e/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/2c52bc96e7a4319e/</guid>
+      <description>Grönland Başbakanı Jens Frederik Nielsen, ABD ile yaşanan gerilim döneminde kaçırılma ihtimaline karşı önlem aldıklarını açıkladı.</description>
+      <pubDate>Tue, 22 Dec 2026 08:39:05 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/2c52bc96e7a4319e/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>2027 asgari ücret zammı için gözler üçüncü toplantıda</title>
@@ -34,6 +43,15 @@
       <pubDate>Tue, 22 Dec 2026 08:35:05 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/6f5513081b8576d5/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Husilerin Taiz kuşatması binlerce aileyi göçe zorluyor</title>
+      <link>https://elitvizyon.net/haber/bcb7cbe3a96a0a4f/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/bcb7cbe3a96a0a4f/</guid>
+      <description>İran destekli Husilerin kuşatma altında tuttuğu ve tüm yolları kapattığı Taiz kentindeki saldırıları, on binlerce ailenin göç etmesine yol açıyor.</description>
+      <pubDate>Tue, 22 Dec 2026 08:33:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/bcb7cbe3a96a0a4f/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Konya'da 6 katlı bina çöktü</title>
@@ -439,24 +457,6 @@
       <pubDate>Tue, 22 Dec 2026 07:17:00 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/278c792c044b4fbc/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Yargıtay'dan boşanma davalarında sanal medya yazışmaları kararı</title>
-      <link>https://elitvizyon.net/haber/e1145639eddf8c2a/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/e1145639eddf8c2a/</guid>
-      <description>Yüksek mahkeme, boşanma davalarında kritik bir emsal karara imza atarak ortak kullanılan bilgisayarda açık unutulan sanal medya yazışmalarının ispat sayılacağını hükmetti.</description>
-      <pubDate>Tue, 22 Dec 2026 07:16:59 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/e1145639eddf8c2a/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Kahramanmaraş'taki okul saldırısı davasında yeni rapor</title>
-      <link>https://elitvizyon.net/haber/55f42e6720c6ff19/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/55f42e6720c6ff19/</guid>
-      <description>Kahramanmaraş'ta öğretmen Ayla Kara ile 9 öğrencinin hayatını kaybettiği Ayser Çalık Ortaokulu saldırısı davasında dosyaya yeni bir rapor girdi.</description>
-      <pubDate>Tue, 22 Dec 2026 07:16:41 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/55f42e6720c6ff19/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
