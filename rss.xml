@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 13:47:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:50:25 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Kademeli emeklilik düzenlemesinde son durum</title>
@@ -42,6 +42,16 @@
       <description>Oyuncu Özgür Çevik'in annesi Nihal Çevik hayatını kaybetti. Çevik acı haberi sosyal medya paylaşımıyla duyurdu.</description>
       <pubDate>Tue, 22 Dec 2026 13:46:35 +0000</pubDate>
       <category>MAGAZİN</category>
+      <media:content url="https://elitvizyon.net/haber/7aea2db215886fb3/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısı başladı</title>
+      <link>https://elitvizyon.net/haber/718ac10d3cbeb209/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/718ac10d3cbeb209/</guid>
+      <description>Çalışma ve Sosyal Güvenlik Bakanlığının ev sahipliğinde gerçekleştirilen Asgari Ücret Tespit Komisyonu üçüncü toplantısı için bir araya geldi.</description>
+      <pubDate>Tue, 22 Dec 2026 13:46:00 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/718ac10d3cbeb209/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>İsviçre'de Kızamık Teması Nedeniyle 73 Kişi Karantinaya Alındı</title>
@@ -76,7 +86,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/4681f539f312c41a/</guid>
       <description>Kapadokya'da yerin yaklaşık 85 metre altına uzanan binlerce yıllık Derinkuyu Yeraltı Şehri uluslararası basında yer buldu.</description>
       <pubDate>Tue, 22 Dec 2026 13:34:03 +0000</pubDate>
-      <category>DÜNYA</category>
+      <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/4681f539f312c41a/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -103,7 +113,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/e273be4d53a32112/</guid>
       <description>TÜMOSAN Konyaspor, rakibi Eminevim Ümraniyespor'u kupanın dışına iterek Ziraat Türkiye Kupası'nda yoluna devam etme hakkı kazandı.</description>
       <pubDate>Tue, 22 Dec 2026 13:29:54 +0000</pubDate>
-      <category>SPOR</category>
+      <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/e273be4d53a32112/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -283,7 +293,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/1fb35cd2047f730e/</guid>
       <description>Avrupa basketbolunun önemli organizasyonunda iki İstanbul temsilcisi EuroLeague 19. hafta mücadelesinde karşı karşıya gelecek.</description>
       <pubDate>Tue, 22 Dec 2026 13:03:37 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/1fb35cd2047f730e/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -292,7 +302,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/0d864361ed27d1a1/</guid>
       <description>Altın fiyatlarındaki sert düşüş piyasalarda dengesizlik yaratırken, gram altın 6 bin TL'yi yeniden aştı.</description>
       <pubDate>Tue, 22 Dec 2026 13:03:34 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/0d864361ed27d1a1/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -447,15 +457,6 @@
       <pubDate>Tue, 22 Dec 2026 12:35:18 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/75ad895280b4a7fc/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Kanada'da siber saldırılar nedeniyle halka nakit para çağrısı</title>
-      <link>https://elitvizyon.net/haber/ba7a361d7a9e18ca/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/ba7a361d7a9e18ca/</guid>
-      <description>Kanada federal hükümeti, artan siber saldırı riskine karşı vatandaşların en az 72 saatlik temel ihtiyaçları için yanlarında nakit bulundurmasını istedi.</description>
-      <pubDate>Tue, 22 Dec 2026 12:34:00 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/ba7a361d7a9e18ca/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
