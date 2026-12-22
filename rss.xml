@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 03:50:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:58:47 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>abd kongresinden yapay zeka çipleri için yeni ihracat kısıtlamaları</title>
+      <link>https://elitvizyon.net/haber/ab2969f767555763/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/ab2969f767555763/</guid>
+      <description>abd kongresi, nvidia skandalının ardından yapay zeka çiplerinin çin'e yasa dışı yollarla ulaşmasını önlemek amacıyla yeni ihracat kısıtlamalarını onayladı.</description>
+      <pubDate>Tue, 22 Dec 2026 03:49:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/ab2969f767555763/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Birleşmiş Milletler'de genel sekreter krizine geçici formül</title>
       <link>https://elitvizyon.net/haber/1cb65966b59d4f7f/</link>
@@ -447,15 +456,6 @@
       <pubDate>Mon, 21 Dec 2026 20:16:10 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/156321bfbcae2f45/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Özlem Ada Şahin'den kızlarıyla hayal ettiği poz</title>
-      <link>https://elitvizyon.net/haber/be59654257b2253e/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/be59654257b2253e/</guid>
-      <description>Özlem Ada Şahin, üç kızıyla birlikte çekilen yeni fotoğrafını sosyal medya hesabından takipçileriyle paylaştı.</description>
-      <pubDate>Mon, 21 Dec 2026 20:14:40 +0000</pubDate>
-      <category>MAGAZİN</category>
-      <media:content url="https://elitvizyon.net/haber/be59654257b2253e/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
