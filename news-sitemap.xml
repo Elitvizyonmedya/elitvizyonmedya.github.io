@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/f0a5bd7e2c41eefb/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T11:08:46+03:00</news:publication_date>
+      <news:title>Fenerbahçe yönetiminde ayrılık iddiası</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/a02cdd374bebb865/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T11:05:18+03:00</news:publication_date>
+      <news:title>Türkiye Futbol Federasyonu Yönetim Kurulu bugün olağanüstü toplanıyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/havadaki-karbondioksitten-geri-donusturulebilir-plastik-uretildi-1a8da8/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T10:54:00+03:00</news:publication_date>
+      <news:title>Havadaki Karbondioksitten Geri Dönüştürülebilir Plastik Üretildi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/0980094b41aff405/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T10:51:54+03:00</news:publication_date>
+      <news:title>Millet Kütüphanesi dünya sıralamasında ilk üçte yer aldı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/33dc88a465f1c7da/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T10:50:38+03:00</news:publication_date>
+      <news:title>21 Aralık 2026 reyting sonuçları açıklandı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/1445e060d10a511b/</loc>
     <news:news>
       <news:publication>
@@ -9,7 +64,29 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T10:46:00+03:00</news:publication_date>
-      <news:title>AJet, 4 uçağı daha filosuna kattı</news:title>
+      <news:title>AJet filosunu 4 yeni uçakla güçlendirdi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/ajet-filosunu-dort-yeni-ucakla-guclendirdi-812eac/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T10:46:00+03:00</news:publication_date>
+      <news:title>AJet Filosunu Dört Yeni Uçakla Güçlendirdi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/4329525fbd4c23b2/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T10:45:40+03:00</news:publication_date>
+      <news:title>Fransa&#x27;da planlanan dev veri merkezleri halkın tepkisini çekiyor</news:title>
     </news:news>
   </url>
   <url>
@@ -24,6 +101,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://elitvizyon.net/haber/582d8f55a87b8267/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T10:38:55+03:00</news:publication_date>
+      <news:title>Şevval Şahin&#x27;e mahrem görüntü şantajı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/c5b5ac0d3c7c82bb/</loc>
     <news:news>
       <news:publication>
@@ -31,7 +119,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T10:38:00+03:00</news:publication_date>
-      <news:title>Yapay zeka ajanları, varlıklarını sürdürmek için filozoflardan iş ve maddi destek istiyor</news:title>
+      <news:title>Yapay Zeka Ajanlarından Araştırmacılara Destek Çağrısı</news:title>
     </news:news>
   </url>
   <url>
@@ -53,7 +141,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T10:36:49+03:00</news:publication_date>
-      <news:title>CHP-Yeni Parti arasındaki &quot;çuval&quot; krizinde yeni gelişme</news:title>
+      <news:title>CHP ile Yeni Parti arasında imza çuvalları tartışması</news:title>
     </news:news>
   </url>
   <url>
@@ -97,7 +185,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T10:29:00+03:00</news:publication_date>
-      <news:title>İran ordusu: Hürmüz Boğazı&#x27;nda ABD&#x27;ye ait MQ1 tipi İHA düşürüldü</news:title>
+      <news:title>İran Ordusundan Açıklama: Hürmüz Boğazı&#x27;nda ABD&#x27;ye Ait İHA Düşürüldü</news:title>
     </news:news>
   </url>
   <url>
@@ -108,7 +196,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T10:28:00+03:00</news:publication_date>
-      <news:title>İran ordusu: Hürmüz Boğazı&#x27;nın doğusunda mayına çarpan bir petrol tankeri alev aldı</news:title>
+      <news:title>Hürmüz Boğazı&#x27;nda Petrol Tankeri Mayına Çarparak Alev Aldı</news:title>
     </news:news>
   </url>
   <url>
@@ -130,7 +218,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T10:24:00+03:00</news:publication_date>
-      <news:title>Çöpe giden meyve kabuğu beyaz ekmeği sağlıklı hale getiriyor</news:title>
+      <news:title>Kırmızı ejder meyvesi kabuğu beyaz ekmeği sağlıklı hale getiriyor</news:title>
     </news:news>
   </url>
   <url>
@@ -141,7 +229,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T10:19:09+03:00</news:publication_date>
-      <news:title>Sanayide üretici fiyatları kasımda arttı! Yıllık artış yüzde 29&#x27;u aştı</news:title>
+      <news:title>Sanayide üretici fiyatları kasımda arttı</news:title>
     </news:news>
   </url>
   <url>
@@ -164,17 +252,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T10:18:28+03:00</news:publication_date>
       <news:title>Kademeli emeklilik ve 1999-2008 arası sigortalılar için Meclis süreci bekleniyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/33dc88a465f1c7da/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T10:18:13+03:00</news:publication_date>
-      <news:title>21 Aralık 2026 reyting sonuçları açıklandı</news:title>
     </news:news>
   </url>
   <url>
@@ -207,7 +284,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T10:17:00+03:00</news:publication_date>
-      <news:title>ABD, İngiltere vatandaşı 4 Palestine Action üyesine vize kısıtlaması getirdi</news:title>
+      <news:title>ABD&#x27;den Palestine Action üyesi dört İngiltere vatandaşına vize kısıtlaması</news:title>
     </news:news>
   </url>
   <url>
@@ -317,7 +394,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T10:12:22+03:00</news:publication_date>
-      <news:title>Dahili lazer barkod okuyuculu telefon</news:title>
+      <news:title>Samsung dayanıklı telefon serisini yeniliyor</news:title>
     </news:news>
   </url>
   <url>
@@ -328,7 +405,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T10:12:00+03:00</news:publication_date>
-      <news:title>Türkiye&#x27;de nüfusun 22,5&#x27;i gençlerden oluşuyor</news:title>
+      <news:title>Türkiye&#x27;nin genç nüfus oranları açıklandı</news:title>
     </news:news>
   </url>
   <url>
@@ -339,7 +416,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T10:11:00+03:00</news:publication_date>
-      <news:title>Blair ve Netanyahu&#x27;nun, İsrail yanlısı Ellison ailesini CBS ve CNN&#x27;i satın almaya teşvik ettiği iddiası</news:title>
+      <news:title>Blair ve Netanyahu&#x27;nun Ellison ailesini CBS ve CNN için teşvik ettiği iddiası</news:title>
     </news:news>
   </url>
   <url>
@@ -350,7 +427,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T10:10:49+03:00</news:publication_date>
-      <news:title>Google, 1 milyar dolarlık tarihi uzlaşmaya gidiyor</news:title>
+      <news:title>Google ile FTC arasında milyar dolarlık uzlaşma</news:title>
     </news:news>
   </url>
   <url>
@@ -372,7 +449,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T10:09:40+03:00</news:publication_date>
-      <news:title>Z kuşağı sahneye çıktı</news:title>
+      <news:title>Z kuşağının yeni gözdesi CD çalarlar oldu</news:title>
     </news:news>
   </url>
   <url>
@@ -383,7 +460,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T10:08:48+03:00</news:publication_date>
-      <news:title>&#x27;The Sopranos&#x27; yıldızı hayatını kaybetti</news:title>
+      <news:title>&#x27;The Sopranos&#x27; yıldızı Richard Portnow yaşamını yitirdi</news:title>
     </news:news>
   </url>
   <url>
@@ -394,7 +471,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T10:08:47+03:00</news:publication_date>
-      <news:title>Fenerbahçe, Erzincan maçıyla yılı kapatıyor</news:title>
+      <news:title>Fenerbahçe yılın son maçında sahne alıyor</news:title>
     </news:news>
   </url>
   <url>
@@ -405,7 +482,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T10:08:42+03:00</news:publication_date>
-      <news:title>Yüzüklerin Efendisi Hayranları Harekete Geçti</news:title>
+      <news:title>Tesadüfen bulduğu yüzük Yüzüklerin Efendisi hayranlarını harekete geçirdi</news:title>
     </news:news>
   </url>
   <url>
@@ -416,7 +493,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T10:07:45+03:00</news:publication_date>
-      <news:title>Nvidia’nın tahtına göz dikti</news:title>
+      <news:title>Sony&#x27;den yeni teknoloji hamlesi</news:title>
     </news:news>
   </url>
   <url>
@@ -431,17 +508,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/582d8f55a87b8267/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T10:07:05+03:00</news:publication_date>
-      <news:title>Şevval Şahin&#x27;e mahrem görüntü şantajı</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/4f5845907b2f14de/</loc>
     <news:news>
       <news:publication>
@@ -449,7 +515,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T10:06:00+03:00</news:publication_date>
-      <news:title>Sorular yanıtsız kaldı</news:title>
+      <news:title>Soruları yanıtlamadan otele girdiler</news:title>
     </news:news>
   </url>
   <url>
@@ -471,7 +537,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T10:04:00+03:00</news:publication_date>
-      <news:title>Kuzey Kore, nükleer müdahale kapasitesini artırmak için ek önlemler alacağını duyurdu</news:title>
+      <news:title>Kuzey Kore&#x27;den nükleer müdahale kapasitesini artırma kararı</news:title>
     </news:news>
   </url>
   <url>
@@ -504,7 +570,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T10:01:07+03:00</news:publication_date>
-      <news:title>&quot;Beni cezbeden senaryo yok&quot;</news:title>
+      <news:title>Nur Fettahoğlu&#x27;ndan yeni proje açıklaması</news:title>
     </news:news>
   </url>
   <url>
@@ -526,7 +592,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T09:59:00+03:00</news:publication_date>
-      <news:title>Eisenkot, ABD Başkanı Trump ile görüşmek üzere Florida&#x27;ya gitti</news:title>
+      <news:title>Eisenkot ABD Başkanı Trump ile görüşmek üzere Florida&#x27;ya gitti</news:title>
     </news:news>
   </url>
   <url>
@@ -559,7 +625,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T09:57:18+03:00</news:publication_date>
-      <news:title>Google&#x27;ın Türkiye bilançosu ortaya çıktı: Zarar ediyormuş! Çatı şirketi Alphabet&#x27;in raporundan dikkat çeken rakamlar</news:title>
+      <news:title>Google&#x27;ın Türkiye bilançosu açıklandı: Gelir ve zarar rakamları duyuruldu</news:title>
     </news:news>
   </url>
   <url>
@@ -570,7 +636,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T09:56:00+03:00</news:publication_date>
-      <news:title>Hamas, Fransa Dışişleri Bakanı&#x27;nın Gazze ablukasına ilişkin sözlerine açıklık getirmesini istedi</news:title>
+      <news:title>Hamas&#x27;tan Fransa Dışişleri Bakanı&#x27;nın sözlerine açıklık getirme çağrısı</news:title>
     </news:news>
   </url>
   <url>
@@ -1201,17 +1267,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/f0a5bd7e2c41eefb/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:08:46+03:00</news:publication_date>
-      <news:title>Fenerbahçe yönetiminde ayrılık iddiası</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/son-dakika/ordu-da-klarnet-sanatcisi-serdar-canik-bicakli-saldirida-hayatini-ka-acfb47/</loc>
     <news:news>
       <news:publication>
@@ -1242,17 +1297,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T08:07:00+03:00</news:publication_date>
       <news:title>Ankara Merkezli Suç Orgutu Operasyonu: 38 Supheli Hakkinda Gozalti Karari</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/a02cdd374bebb865/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:05:18+03:00</news:publication_date>
-      <news:title>Türkiye Futbol Federasyonu Yönetim Kurulu bugün olağanüstü toplanıyor</news:title>
     </news:news>
   </url>
   <url>
@@ -1608,6 +1652,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://elitvizyon.net/haber/bb05044fcfe143fb/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T06:54:00+03:00</news:publication_date>
+      <news:title>Türkiye genelinde kış koşulları geri dönüyor ve İstanbul için hava durumu değerlendirmesi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/gronland-yonetiminden-olasi-abd-mudahalesine-karsi-gizli-kriz-plani-ac314a/</loc>
     <news:news>
       <news:publication>
@@ -1696,17 +1751,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/ddf2e237c998be32/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T06:09:23+03:00</news:publication_date>
-      <news:title>Sosyal medya algoritmalarının kullanıcılar üzerindeki etkisi sürüyor</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/affde142c78deac4/</loc>
     <news:news>
       <news:publication>
@@ -1748,28 +1792,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T03:30:00+03:00</news:publication_date>
       <news:title>Fed&#x27;den ek sermaye gerekliliği kararı: 2027 sonuna kadar sabit kalacak</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/fed-den-kritik-karar-sermaye-gereklilikleri-sabit-kaliyor-f47df9/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T03:30:00+03:00</news:publication_date>
-      <news:title>Fed&#x27;den kritik karar: Sermaye gereklilikleri sabit kalıyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/abd-den-cin-operasyonu-9-kisinin-vizesi-iptal-edildi-b6d60f/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T03:29:00+03:00</news:publication_date>
-      <news:title>ABD&#x27;den Çin operasyonu: 9 kişinin vizesi iptal edildi</news:title>
     </news:news>
   </url>
   <url>
@@ -2242,7 +2264,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-21T19:01:00+03:00</news:publication_date>
-      <news:title>Anayasa Mahkemesi Başkanlığında görev değişimi</news:title>
+      <news:title>Anayasa Mahkemesi Başkanlığında Görev Değişimi</news:title>
     </news:news>
   </url>
   <url>
