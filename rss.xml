@@ -6,8 +6,26 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 22:30:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:40:16 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Eski milli futbolcu Caner Erkin'in acı günü</title>
+      <link>https://elitvizyon.net/haber/9a95d8da679c1994/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/9a95d8da679c1994/</guid>
+      <description>Eski milli futbolcu Caner Erkin'in annesi Gülşen Erkin yaşamını yitirdi. Acı haberi sosyal medya hesabından duyuran futbolcunun eşi Şükran Ovalı da bir veda mesajı yayımladı.</description>
+      <pubDate>Tue, 22 Dec 2026 22:46:29 +0000</pubDate>
+      <category>MAGAZİN</category>
+      <media:content url="https://elitvizyon.net/haber/9a95d8da679c1994/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Amerikan Kongresi'nden yapay zeka çip ihracatına yasak</title>
+      <link>https://elitvizyon.net/haber/7fb06734d3aea5f4/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/7fb06734d3aea5f4/</guid>
+      <description>Teknoloji şirketi Nvidia'nın CEO'sunun adının karıştığı olayın ardından Amerikan Kongresi, yapay zeka çip ihracatını oybirliğiyle yasaklayan bir yasa çıkardı.</description>
+      <pubDate>Tue, 22 Dec 2026 22:41:22 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/7fb06734d3aea5f4/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Fenerbahçe Ziraat Türkiye Kupası'nda turladı</title>
       <link>https://elitvizyon.net/haber/7a0dacd5f9849933/</link>
@@ -439,24 +457,6 @@
       <pubDate>Tue, 22 Dec 2026 19:55:00 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/15a3f447267b4c86/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Yapay zeka geliştiricisinin CEO'su hakkında sığınak iddiası</title>
-      <link>https://elitvizyon.net/haber/1a1b0321b9cb03a7/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/1a1b0321b9cb03a7/</guid>
-      <description>ChatGPT'nin arkasındaki OpenAI şirketinin CEO'su Sam Altman'ın, olası felaketlere hazırlık amacıyla Kaliforniya'daki mülkünü güçlendirdiği ve arazisinde sığınak inşa ettirdiği öne sürüldü.</description>
-      <pubDate>Tue, 22 Dec 2026 19:54:00 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/1a1b0321b9cb03a7/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>İBB davasında mütalaa açıklandı: Milyarlarca liralık kamu zararı iddiası</title>
-      <link>https://elitvizyon.net/haber/acc4b9ee87c26819/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/acc4b9ee87c26819/</guid>
-      <description>İmamoğlu çıkar amaçlı suç örgütü davasında Cumhuriyet savcısının esas hakkındaki mütalaası açıklandı. Mütalaada kaçak hafriyat ve dökümler nedeniyle İSTAÇ'ın 31 milyar liranın üzerinde kamu gelirinden mahrum kaldığı belirtildi.</description>
-      <pubDate>Tue, 22 Dec 2026 19:53:30 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/acc4b9ee87c26819/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
