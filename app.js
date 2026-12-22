@@ -659,7 +659,7 @@
         seenSl[key(it)] = 1; sliderNews.push(it);
       }
     }
-    // Sabit manşet: 2027 asgari ücret haberi (süreli; bitiş tarihinden sonra kendiliğinden kalkar)
+    // Sabit manşet: 2027 asgari ücret işveren maliyeti (1.) ve 2027 asgari ücret haberi (2.) (süreli; bitiş tarihinden sonra kendiliğinden kalkar)
     var PIN_UNTIL = Date.parse('2026-12-24T21:30:00+03:00');
     if (Date.now() < PIN_UNTIL) {
       var pinWage = {
@@ -670,7 +670,15 @@
         image: 'img/asgari-ucret-2027.webp',
         tag: 'SON DAKİKA'
       };
-      sliderNews = [pinWage].concat(sliderNews);
+      var pinCost = {
+        id: 'pin-asgari-ucret-isveren-maliyeti-2027',
+        href: '/ekonomi/2027-asgari-ucret-isveren-maliyeti/',
+        title: '2027 Asgari Ücretin İşverene Maliyeti Belli Oldu: 53.170,28 TL',
+        summary: '2027 asgari ücretinin işverene aylık toplam maliyeti, SGK prim indirimi uygulanmayan iş yerlerinde 53.170,28 TL olarak hesaplandı.',
+        image: 'img/asgari-ucret-isveren-maliyeti-2027.webp',
+        tag: 'EKONOMİ'
+      };
+      sliderNews = [pinCost, pinWage].concat(sliderNews);
     }
     buildSlider(sliderNews, []);
     if (tkItems.length) { tkShow(); clearInterval(tkTimer); tkTimer = setInterval(tkNext, 5000); } else { $('tkN').hidden = true; }
