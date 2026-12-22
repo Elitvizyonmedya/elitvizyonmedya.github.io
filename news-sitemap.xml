@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/e5199ad299af7b61/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T03:44:44+03:00</news:publication_date>
+      <news:title>Hürmüz Boğazı&#x27;nda iki petrol tankeri deniz mayınına çarparak patladı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/87124764246a2f98/</loc>
     <news:news>
       <news:publication>
@@ -230,17 +241,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T01:46:27+03:00</news:publication_date>
       <news:title>GÖKSUR hava savunma sisteminde kritik test başarıyla tamamlandı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/e5199ad299af7b61/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T01:43:25+03:00</news:publication_date>
-      <news:title>Hürmüz Boğazı&#x27;nda iki petrol tankeri deniz mayınına çarparak patladı</news:title>
     </news:news>
   </url>
   <url>
