@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/424d0f5b493ad1a8/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T04:32:16+03:00</news:publication_date>
+      <news:title>Bakan Kacır&#x27;dan GÖKSUR hava savunma sistemi paylaşımı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/9ff70affe37c8c4a/</loc>
     <news:news>
       <news:publication>
@@ -296,17 +307,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T01:33:08+03:00</news:publication_date>
       <news:title>Yeni yıl öncesinde 31 aralık ve 1 ocak tatil takvimi merak ediliyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/424d0f5b493ad1a8/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T01:32:16+03:00</news:publication_date>
-      <news:title>Bakan Kacır&#x27;dan GÖKSUR hava savunma sistemi paylaşımı</news:title>
     </news:news>
   </url>
   <url>
