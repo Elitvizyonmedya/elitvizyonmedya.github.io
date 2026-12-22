@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 04:00:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:10:16 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Amerika Birleşik Devletleri'nde ölüm ve savaş bahislerine yasak</title>
+      <link>https://elitvizyon.net/haber/3ba547722d01185b/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/3ba547722d01185b/</guid>
+      <description>ABD Kongresi, çevrim içi tahmin piyasalarında ölüm, savaş, suikast ve askeri operasyonlar üzerine bahis oynanmasını yasaklayan tasarıyı onayladı.</description>
+      <pubDate>Tue, 22 Dec 2026 03:59:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/3ba547722d01185b/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Gronland Başbakanı Nielsen'den ABD endişesi ve kriz planı açıklaması</title>
       <link>https://elitvizyon.net/haber/19355a0e8f6aac4d/</link>
@@ -61,6 +70,15 @@
       <pubDate>Tue, 22 Dec 2026 03:10:00 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/c53c5868b19905bf/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Sosyal medya algoritmalarının kullanıcılar üzerindeki etkisi sürüyor</title>
+      <link>https://elitvizyon.net/haber/ddf2e237c998be32/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/ddf2e237c998be32/</guid>
+      <description>Sosyal medyada günlerdir sadece bütçe videoları ile karşılaştığını belirten bir kullanıcı, pazar günü sona eren bu sürecin etkisinden hala çıkamadığını ifade etti.</description>
+      <pubDate>Tue, 22 Dec 2026 03:09:23 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/ddf2e237c998be32/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Sağlık Bakanlığı 8 bin 939 sürekli işçi alımı yapacak</title>
@@ -438,24 +456,6 @@
       <pubDate>Mon, 21 Dec 2026 20:21:08 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/dff706388e2282d5/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Yasa dışı bahis soruşturmasında TFF yöneticisi tutuklandı</title>
-      <link>https://elitvizyon.net/haber/9714f1daa381807c/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/9714f1daa381807c/</guid>
-      <description>İstanbul'da yürütülen yasa dışı bahis soruşturması çerçevesinde gözaltına alınan Türkiye Futbol Federasyonu yönetim kurulu üyesi Tahir Ediz Kıray tutuklandı.</description>
-      <pubDate>Mon, 21 Dec 2026 20:18:08 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/9714f1daa381807c/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>TFF yönetimi olağanüstü toplanıyor</title>
-      <link>https://elitvizyon.net/haber/7fd3d395f395455d/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/7fd3d395f395455d/</guid>
-      <description>Türkiye Futbol Federasyonu Yönetim Kurulu, olağanüstü gündemle yarın toplanma kararı aldı.</description>
-      <pubDate>Mon, 21 Dec 2026 20:17:01 +0000</pubDate>
-      <category>SPOR</category>
-      <media:content url="https://elitvizyon.net/haber/7fd3d395f395455d/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
