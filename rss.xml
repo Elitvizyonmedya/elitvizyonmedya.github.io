@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 19:03:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:10:18 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Sosyal medya düzenlemesinde yaş sınırı geliyor</title>
@@ -27,6 +27,15 @@
       <media:content url="https://elitvizyon.net/haber/c396a1469fce7481/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
+      <title>22 Aralık 2026 Süper Loto Sonuçları Açıklandı</title>
+      <link>https://elitvizyon.net/haber/d99fe05d31b5e057/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/d99fe05d31b5e057/</guid>
+      <description>Süper Loto'nun 22 Aralık 2026 Salı günü gerçekleştirilen çekiliş sonuçları canlı yayınla erişime açıldı.</description>
+      <pubDate>Tue, 22 Dec 2026 19:03:13 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/d99fe05d31b5e057/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
       <title>Özgür Özel'den Avrupa Birliği'nin Made In EU uygulamasına tepki</title>
       <link>https://elitvizyon.net/haber/9c575d448c3c5231/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/9c575d448c3c5231/</guid>
@@ -41,7 +50,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/6008b2d140027389/</guid>
       <description>Mert Ramazan Demir ve Lizge Cömert'in başrolünde yer aldığı Susuz Yaz dizisinin yeni bölüm fragmanı izleyiciler tarafından aranıyor.</description>
       <pubDate>Tue, 22 Dec 2026 18:57:18 +0000</pubDate>
-      <category>MAGAZİN</category>
+      <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/6008b2d140027389/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -59,7 +68,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/d2058ecd90cf4e92/</guid>
       <description>Mert Ramazan Demir ve Lizge Cömert'in başrollerini paylaştığı Susuz Yaz dizisinin 4. bölümü izleyiciler tarafından internette araştırılıyor.</description>
       <pubDate>Tue, 22 Dec 2026 18:53:07 +0000</pubDate>
-      <category>MAGAZİN</category>
+      <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/d2058ecd90cf4e92/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -212,7 +221,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/abffdd114ba3d3a1/</guid>
       <description>Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan'ın yaptığı açıklama sonrasında 2027 yılı askerlik ve doğum borçlanması tutarlarının ne kadar olduğu merak ediliyor.</description>
       <pubDate>Tue, 22 Dec 2026 18:06:16 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/abffdd114ba3d3a1/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -221,7 +230,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/a685758f8a840b33/</guid>
       <description>2027 yılı asgari ücretinin açıklanmasıyla birlikte işsizlik maaşı, GSS primi, stajyer ücreti ile askerlik ve doğum borçlanması gibi birçok ödeme kalemi yeniden hesaplandı.</description>
       <pubDate>Tue, 22 Dec 2026 18:04:24 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/a685758f8a840b33/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -448,15 +457,6 @@
       <pubDate>Tue, 22 Dec 2026 16:53:30 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/acc4b9ee87c26819/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Van'daki depremlerin ardından çalışmalar sürdürülüyor</title>
-      <link>https://elitvizyon.net/haber/3c844ed1c7c17812/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/3c844ed1c7c17812/</guid>
-      <description>İçişleri Bakanı Mustafa Çiftçi, Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından yürütülen son çalışmaları paylaştı.</description>
-      <pubDate>Tue, 22 Dec 2026 16:51:20 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/3c844ed1c7c17812/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
