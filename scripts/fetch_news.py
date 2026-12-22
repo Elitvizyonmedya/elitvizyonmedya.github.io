@@ -1555,6 +1555,66 @@ BREAKING_SB_URL = 'https://zlgkuvtexdoixazsmejm.supabase.co'
 BREAKING_SB_KEY = 'sb_publishable_MfuD5r8jRDcFxU2Oiuo9Bw_JbXAX6e9'
 BREAKING_OG_IMG = SITE + '/img/logo-512.webp'
 BREAKING_MAX_STATIC = 60
+BREAKING_STORAGE_PREFIX = BREAKING_SB_URL + '/storage/v1/object/public/sd-gorsel/'
+BREAKING_TOPIC_PREFIX = SITE + '/img/sd/'
+BREAKING_FALLBACK_IMG = SITE + '/img/sd/gundem.webp'
+BREAKING_IMG_ONERROR = 'onerror="this.onerror=null;this.src=&#39;/img/sd/gundem.webp&#39;"'
+
+_BREAKING_TOPIC_RULES = [
+    (r'deprem|sarsıntı|artçı|fay hatt|afad', 'deprem'),
+    (r'enkaz|bina çök|çöken bina|göçük', 'enkaz'),
+    (r'yangın|itfaiye|alev|kül oldu', 'yangin'),
+    (r'basketbol|voleybol|potada', 'basketbol'),
+    (r'futbol|spor|galatasaray|fenerbahçe|beşiktaş|trabzonspor|süper lig|milli takım|federasyon|transfer|teknik direktör|derbi|\bmaç', 'spor'),
+    (r'trafik kaza|kaza|çarpış|devrildi|zincirleme', 'kaza'),
+    (r'trafik|otoyol|ulaşım', 'trafik'),
+    (r'kar yağ|kar\b|buzlan|tipi|kış şart', 'kar'),
+    (r'fırtına|hortum|şimşek|yıldırım|lodos', 'firtina'),
+    (r'yağış|yağmur|sağanak|sel|su baskın|hava durumu|meteoroloji|dolu', 'hava'),
+    (r'sağlık|hastane|hasta|doktor|ameliyat|bebek|tedavi|virüs|salgın', 'saglik'),
+    (r'eğitim|okul|öğrenci|sınav|üniversite|öğretmen|\blgs\b|\byks\b|meb|ders', 'egitim'),
+    (r'borsa|bist|hisse', 'borsa'),
+    (r'ekonomi|altın|dolar|euro|enflasyon|faiz|merkez bankası|asgari ücret|emekli|maaş|zam|vergi|bütçe|ihracat|piyasa|kredi|promosyon', 'ekonomi'),
+    (r'akaryakıt|benzin|motorin|mazot|doğalgaz|doğal gaz|enerji|elektrik|petrol|rafineri', 'enerji'),
+    (r'teknoloji|yapay zek|siber|dijital|yazılım|internet|uygulama|telefon|bilgisayar|robot|çip', 'teknoloji'),
+    (r'mahkeme|dava|yargı|savcı|savcılık|hakim|tutukl|gözalt|adliye|ceza|soruşturma|beraat|tahliye|hapis', 'yargi'),
+    (r'polis|jandarma|operasyon|uyuşturucu|kaçakçı|çete|silah|saldırı|cinayet|öldür|şüpheli', 'polis'),
+    (r'meclis|tbmm|kabine|milletvekil|bakan|cumhurbaşkan|parti|seçim|muhalefet|chp|ak parti|mhp|siyaset|yasa teklifi', 'siyaset'),
+    (r'savaş|ordu|asker|füze|çatışma|israil|gazze|rusya|ukrayna|iran|suriye', 'savas'),
+    (r'gemi|tanker|boğaz|liman|deniz', 'deniz'),
+    (r'tarım|çiftçi|buğday|hasat|fındık|rekolte', 'tarim'),
+]
+_BREAKING_AGENCY_RE = re.compile(r'hurriyet|hurimg|ntv|milliyet|milimaj|trt|haberturk|sozcu|cnnturk|cnn|dha|iha|anadolu|aa\.com', re.I)
+
+
+def breaking_topic_image(title, summary='', category=''):
+    """Konuya uygun yerel yedek görsel (https://elitvizyon.net/img/sd/<konu>.webp)."""
+    t = f'{title or ""} {summary or ""}'.lower()
+    for pat, topic in _BREAKING_TOPIC_RULES:
+        if re.search(pat, t, re.I):
+            return BREAKING_TOPIC_PREFIX + topic + '.webp'
+    cat = (category or '').lower()
+    for c, topic in (('ekonomi', 'ekonomi'), ('spor', 'spor'), ('teknoloji', 'teknoloji'), ('dünya', 'dunya'), ('magazin', 'magazin')):
+        if cat == c:
+            return BREAKING_TOPIC_PREFIX + topic + '.webp'
+    if re.search(r'dünya|abd|avrupa|birleşmiş milletler|diplomasi|zirve', t):
+        return BREAKING_TOPIC_PREFIX + 'dunya.webp'
+    return BREAKING_FALLBACK_IMG
+
+
+def breaking_image(row):
+    """Satırın görseli: yalnızca kendi depomuzdaki/sitemizdeki adresler kabul edilir; yoksa konu yedek görseli."""
+    u = str((row or {}).get('image_url') or '').strip()
+    if u.startswith('https://') and (u.startswith(BREAKING_STORAGE_PREFIX) or u.startswith(BREAKING_TOPIC_PREFIX)) \
+            and not _BREAKING_AGENCY_RE.search(u):
+        return u
+    return breaking_topic_image((row or {}).get('title'), (row or {}).get('summary'), (row or {}).get('category'))
+
+
+def _breaking_thumb_html(row, href, cls='sd-thumb'):
+    img = breaking_image(row)
+    return (f'<a class="{cls}" href="{_e(href)}" tabindex="-1" aria-hidden="true">'
+            f'<img src="{_e(img)}" alt="" width="640" height="360" loading="lazy" decoding="async" {BREAKING_IMG_ONERROR}></a>')
 
 BREAKING_CSS = """
 .sd-hero{background:#111;color:#fff;border-bottom:4px solid var(--red);padding:22px 0 20px}
@@ -1597,6 +1657,13 @@ BREAKING_CSS = """
 .sd-share a:hover,.sd-share button:hover{border-color:var(--red);color:var(--red)}
 .sd-single{background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);border-radius:6px;padding:22px 24px;margin:18px 0 24px}
 .sd-single h1{font-family:var(--cond);font-weight:800;font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.12;margin:8px 0 10px;color:var(--ink)}
+.sd-card{grid-template-columns:86px 208px 1fr}
+.sd-thumb{display:block;align-self:start;aspect-ratio:16/9;border-radius:5px;overflow:hidden;background:#ececec}
+.sd-thumb img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s ease}
+.sd-card:hover .sd-thumb img{transform:scale(1.03)}
+.sd-card-main{min-width:0}
+.sd-cover{margin:6px 0 16px;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#ececec}
+.sd-cover img{display:block;width:100%;height:100%;object-fit:cover}
 .sd-single .sd-lead{font-size:1.08rem;line-height:1.6;color:#333;font-weight:500;margin:0 0 16px}
 .sd-single .sd-art-body p{font-size:1.03rem;line-height:1.78;color:#222;margin:0 0 14px}
 .sd-back{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--red);margin-bottom:10px;text-decoration:none}
@@ -1604,6 +1671,7 @@ BREAKING_CSS = """
 .sd-empty{padding:30px 0;color:var(--mut)}
 @media (max-width:600px){
   .sd-card{grid-template-columns:1fr;gap:8px;padding:12px 14px}
+  .sd-thumb{width:100%}
   .sd-time{flex-direction:row;align-items:baseline;gap:8px;border-right:none;border-bottom:1px solid var(--line);padding-right:0;padding-bottom:6px}
   .sd-single{padding:16px}
 }
@@ -1612,7 +1680,7 @@ BREAKING_CSS = """
 def fetch_breaking_news_rows(limit=BREAKING_MAX_STATIC):
     """Supabase public.breaking_news tablosundan en yeni son dakika haberlerini çeker."""
     url = (f'{BREAKING_SB_URL}/rest/v1/breaking_news'
-           f'?select=id,slug,title,summary,body,category,published_at'
+           f'?select=id,slug,title,summary,body,category,published_at,image_url'
            f'&order=published_at.desc&limit={int(limit)}')
     req = urllib.request.Request(url, headers={
         'apikey': BREAKING_SB_KEY,
@@ -1641,6 +1709,7 @@ def fetch_breaking_news_rows(limit=BREAKING_MAX_STATIC):
                     'body': body,
                     'category': clean(r.get('category') or 'Gündem') or 'Gündem',
                     'published_at': str(r.get('published_at') or ''),
+                    'image_url': str(r.get('image_url') or '').strip(),
                 })
             return out
     except Exception as e:
@@ -1666,6 +1735,8 @@ def render_breaking_article_page(row, all_rows):
     iso = _iso(d)
     tr_dt = _tr_date(d)
     clock = d.astimezone(IST).strftime('%H:%M')
+    img = breaking_image(row)
+    img_dims = _img_dims(img[len(SITE):]) if img.startswith(SITE + '/') else None
 
     ld = {
         '@context': 'https://schema.org',
@@ -1678,7 +1749,7 @@ def render_breaking_article_page(row, all_rows):
         'datePublished': iso,
         'dateModified': iso,
         'mainEntityOfPage': {'@type': 'WebPage', '@id': url},
-        'image': [{'@type': 'ImageObject', 'url': BREAKING_OG_IMG, 'width': 512, 'height': 512}],
+        'image': [{'@type': 'ImageObject', 'url': img, **({'width': int(img_dims[0]), 'height': int(img_dims[1])} if img_dims else {})}],
         'author': {'@type': 'Organization', 'name': SEO_BRAND, 'url': SITE + '/'},
         'publisher': {
             '@type': 'NewsMediaOrganization',
@@ -1705,7 +1776,8 @@ def render_breaking_article_page(row, all_rows):
         other_cards.append(
             f'<article class="sd-card">'
             f'<div class="sd-time"><span class="sd-clock">{_e(oc)}</span><span class="sd-date">TSİ</span></div>'
-            f'<div><div class="sd-meta"><span class="sd-cat">{_e(o["category"])}</span></div>'
+            + _breaking_thumb_html(o, f'/son-dakika/{o["slug"]}/') +
+            f'<div class="sd-card-main"><div class="sd-meta"><span class="sd-cat">{_e(o["category"])}</span></div>'
             f'<h3 class="sd-title"><a href="/son-dakika/{_e(o["slug"])}/">{_e(o["title"])}</a></h3>'
             f'<p class="sd-sum">{_e(o["summary"])}</p></div></article>'
         )
@@ -1732,13 +1804,15 @@ def render_breaking_article_page(row, all_rows):
 <meta property="og:title" content="{_e(title)}">
 <meta property="og:description" content="{_e(summary[:200])}">
 <meta property="og:url" content="{_e(url)}">
-<meta property="og:image" content="{_e(BREAKING_OG_IMG)}">
+<meta property="og:image" content="{_e(img)}">
+<meta property="og:image:alt" content="{_e(title)}">
+{f'<meta property="og:image:width" content="{int(img_dims[0])}"><meta property="og:image:height" content="{int(img_dims[1])}">' if img_dims else ''}
 <meta property="article:published_time" content="{_e(iso)}">
 <meta property="article:section" content="{_e(cat)}">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{_e(title)}">
 <meta name="twitter:description" content="{_e(summary[:200])}">
-<meta name="twitter:image" content="{_e(BREAKING_OG_IMG)}">
+<meta name="twitter:image" content="{_e(img)}">
 <link rel="icon" href="/favicon.ico" sizes="32x32 48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
@@ -1770,6 +1844,7 @@ def render_breaking_article_page(row, all_rows):
         <time datetime="{_e(iso)}" style="font-size:.86rem;color:var(--mut);font-weight:600">{_e(tr_dt)} · {_e(clock)} TSİ</time>
       </div>
       <h1>{_e(title)}</h1>
+      <figure class="sd-cover"><img src="{_e(img)}" alt="{_e(title)}" width="1200" height="675" fetchpriority="high" decoding="async" {BREAKING_IMG_ONERROR}></figure>
       <p class="sd-lead">{_e(summary)}</p>
       <div class="sd-art-body">{_breaking_paragraphs_html(body)}</div>
       <div class="sd-share">
@@ -1836,7 +1911,8 @@ def render_breaking_hub_page(rows):
         ssr_cards.append(
             f'<article class="sd-card" data-cat="{_e(r["category"])}" data-slug="{_e(r["slug"])}">'
             f'<div class="sd-time"><span class="sd-clock">{_e(clock)}</span><span class="sd-date">{_e(tr_d)}</span></div>'
-            f'<div><div class="sd-meta"><span class="sd-cat">{_e(r["category"])}</span></div>'
+            + _breaking_thumb_html(r, art_url) +
+            f'<div class="sd-card-main"><div class="sd-meta"><span class="sd-cat">{_e(r["category"])}</span></div>'
             f'<h2 class="sd-title"><a href="{_e(art_url)}">{_e(r["title"])}</a></h2>'
             f'<p class="sd-sum">{_e(r["summary"])}</p>'
             f'<div class="sd-actions"><button type="button" class="sd-toggle" aria-expanded="false">Haberi Oku</button>'
@@ -1882,6 +1958,26 @@ def render_breaking_hub_page(rows):
     if(h < 24) return h + ' sa önce';
     return Math.floor(h / 24) + ' gün önce';
   }
+  var SB_STORE = SB_URL + '/storage/v1/object/public/sd-gorsel/';
+  var TOPIC_RULES = [["deprem|sarsıntı|artçı|fay hatt|afad", "deprem"], ["enkaz|bina çök|çöken bina|göçük", "enkaz"], ["yangın|itfaiye|alev|kül oldu", "yangin"], ["basketbol|voleybol|potada", "basketbol"], ["futbol|spor|galatasaray|fenerbahçe|beşiktaş|trabzonspor|süper lig|milli takım|federasyon|transfer|teknik direktör|derbi|\\bmaç", "spor"], ["trafik kaza|kaza|çarpış|devrildi|zincirleme", "kaza"], ["trafik|otoyol|ulaşım", "trafik"], ["kar yağ|kar\\b|buzlan|tipi|kış şart", "kar"], ["fırtına|hortum|şimşek|yıldırım|lodos", "firtina"], ["yağış|yağmur|sağanak|sel|su baskın|hava durumu|meteoroloji|dolu", "hava"], ["sağlık|hastane|hasta|doktor|ameliyat|bebek|tedavi|virüs|salgın", "saglik"], ["eğitim|okul|öğrenci|sınav|üniversite|öğretmen|\\blgs\\b|\\byks\\b|meb|ders", "egitim"], ["borsa|bist|hisse", "borsa"], ["ekonomi|altın|dolar|euro|enflasyon|faiz|merkez bankası|asgari ücret|emekli|maaş|zam|vergi|bütçe|ihracat|piyasa|kredi|promosyon", "ekonomi"], ["akaryakıt|benzin|motorin|mazot|doğalgaz|doğal gaz|enerji|elektrik|petrol|rafineri", "enerji"], ["teknoloji|yapay zek|siber|dijital|yazılım|internet|uygulama|telefon|bilgisayar|robot|çip", "teknoloji"], ["mahkeme|dava|yargı|savcı|savcılık|hakim|tutukl|gözalt|adliye|ceza|soruşturma|beraat|tahliye|hapis", "yargi"], ["polis|jandarma|operasyon|uyuşturucu|kaçakçı|çete|silah|saldırı|cinayet|öldür|şüpheli", "polis"], ["meclis|tbmm|kabine|milletvekil|bakan|cumhurbaşkan|parti|seçim|muhalefet|chp|ak parti|mhp|siyaset|yasa teklifi", "siyaset"], ["savaş|ordu|asker|füze|çatışma|israil|gazze|rusya|ukrayna|iran|suriye", "savas"], ["gemi|tanker|boğaz|liman|deniz", "deniz"], ["tarım|çiftçi|buğday|hasat|fındık|rekolte", "tarim"]];
+  function topicImg(r){
+    var t = String(r.title||'') + ' ' + String(r.summary||'');
+    for(var i=0;i<TOPIC_RULES.length;i++){
+      try{ if(new RegExp(TOPIC_RULES[i][0],'i').test(t)) return '/img/sd/' + TOPIC_RULES[i][1] + '.webp'; }catch(e){}
+    }
+    var c = String(r.category||'').toLocaleLowerCase('tr-TR');
+    var m = {'ekonomi':'ekonomi','spor':'spor','teknoloji':'teknoloji','dünya':'dunya','magazin':'magazin'};
+    if(m[c]) return '/img/sd/' + m[c] + '.webp';
+    return '/img/sd/gundem.webp';
+  }
+  function imgOf(r){
+    var u = String((r && r.image_url) || '').trim();
+    if(/^https:\\/\\//.test(u) && (u.indexOf(SB_STORE) === 0 || u.indexOf('https://elitvizyon.net/img/sd/') === 0) && !/hurriyet|hurimg|ntv|milliyet|milimaj|trt|haberturk|sozcu|cnn|dha|iha|anadolu/i.test(u)) return u;
+    return topicImg(r || {});
+  }
+  function thumbHtml(r, href){
+    return '<a class="sd-thumb" href="' + href + '" tabindex="-1" aria-hidden="true"><img src="' + esc(imgOf(r)) + '" alt="" width="640" height="360" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=\\'/img/sd/gundem.webp\\'"></a>';
+  }
   function bodyHtml(text){
     return String(text||'').split(/\\n{2,}/).filter(function(p){return p.trim();}).map(function(p){return '<p>'+esc(p.trim())+'</p>';}).join('');
   }
@@ -1908,6 +2004,7 @@ def render_breaking_hub_page(rows):
       '<span class="sd-cat">' + esc(row.category) + '</span>' +
       '<span style="font-size:.86rem;color:var(--mut);font-weight:600">' + esc(fmtDate(row.published_at)) + ' · ' + esc(fmtClock(row.published_at)) + ' TSİ</span></div>' +
       '<h1>' + esc(row.title) + '</h1>' +
+      '<figure class="sd-cover"><img src="' + esc(imgOf(row)) + '" alt="' + esc(row.title) + '" width="1200" height="675" decoding="async" onerror="this.onerror=null;this.src=\\'/img/sd/gundem.webp\\'"></figure>' +
       '<p class="sd-lead">' + esc(row.summary) + '</p>' +
       '<div class="sd-art-body">' + bodyHtml(row.body) + '</div>' +
       '<div class="sd-share">' +
@@ -1928,7 +2025,8 @@ def render_breaking_hub_page(rows):
       var shareUrl = location.origin + href;
       return '<article class="sd-card" data-cat="' + esc(r.category) + '" data-slug="' + esc(r.slug) + '">' +
         '<div class="sd-time"><span class="sd-clock">' + esc(fmtClock(r.published_at)) + '</span><span class="sd-rel">' + esc(fmtRel(r.published_at)) + '</span><span class="sd-date">' + esc(fmtDate(r.published_at)) + '</span></div>' +
-        '<div><div class="sd-meta"><span class="sd-cat">' + esc(r.category) + '</span></div>' +
+        thumbHtml(r, href) +
+        '<div class="sd-card-main"><div class="sd-meta"><span class="sd-cat">' + esc(r.category) + '</span></div>' +
         '<h2 class="sd-title"><a href="' + href + '">' + esc(r.title) + '</a></h2>' +
         '<p class="sd-sum">' + esc(r.summary) + '</p>' +
         '<div class="sd-actions"><button type="button" class="sd-toggle" aria-expanded="false">Haberi Oku</button><a class="sd-link" href="' + href + '">Haber sayfası →</a></div>' +
@@ -1941,7 +2039,7 @@ def render_breaking_hub_page(rows):
     wireToggles(listEl);
   }
   function loadLive(){
-    fetch(SB_URL + '/rest/v1/breaking_news?select=id,slug,title,summary,body,category,published_at&order=published_at.desc&limit=40', {
+    fetch(SB_URL + '/rest/v1/breaking_news?select=id,slug,title,summary,body,category,published_at,image_url&order=published_at.desc&limit=40', {
       headers: { 'apikey': SB_KEY, 'Accept': 'application/json' }
     }).then(function(r){ return r.ok ? r.json() : Promise.reject(r.status); }).then(function(rows){
       if(!Array.isArray(rows) || !rows.length) return;
