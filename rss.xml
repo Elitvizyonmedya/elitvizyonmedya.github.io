@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 16:10:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:11:07 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Avrupa'da elektrikli otomobil pazar payı yüzde 24,2'ye çıktı</title>
@@ -43,6 +43,15 @@
       <pubDate>Tue, 22 Dec 2026 16:06:12 +0000</pubDate>
       <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/27a6177b70afa20d/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Özgür Özel'den Avrupa Birliği'nin Made In EU uygulamasına tepki</title>
+      <link>https://elitvizyon.net/haber/9c575d448c3c5231/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/9c575d448c3c5231/</guid>
+      <description>Yeni Parti Genel Başkanı Özgür Özel, Avrupa Birliği'nin 'Made In EU' adımına tepki göstererek, Malezya ve Tokyo'nun Avrupa'da sayılıp İstanbul'un sayılmamasının iki yüzlülük olduğunu belirtti.</description>
+      <pubDate>Tue, 22 Dec 2026 16:00:41 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/9c575d448c3c5231/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Sosyal medyada çocukların kullanımı için yeni düzenleme geliyor</title>
@@ -293,7 +302,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/7eb8ff7cd5283fbe/</guid>
       <description>2027 Milli Piyango yılbaşı çekilişi yaklaşırken bilet satışları başladı ve bu yıl büyük ikramiye 1 milyar TL olarak belirlendi.</description>
       <pubDate>Tue, 22 Dec 2026 14:49:57 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/7eb8ff7cd5283fbe/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -448,15 +457,6 @@
       <pubDate>Tue, 22 Dec 2026 14:26:57 +0000</pubDate>
       <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/2723fa0a0ab2974a/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Oyuncu Özgür Çevik'in annesi Nihal Çevik hayatını kaybetti</title>
-      <link>https://elitvizyon.net/haber/ccc004ac61e463ed/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/ccc004ac61e463ed/</guid>
-      <description>Yabancı Damat dizisinde canlandırdığı Niko karakteriyle tanınan oyuncu Özgür Çevik, annesi Nihal Çevik’in vefatıyla büyük üzüntü yaşadı. Acı haberi sosyal medya hesabından duyurdu.</description>
-      <pubDate>Tue, 22 Dec 2026 14:23:20 +0000</pubDate>
-      <category>MAGAZİN</category>
-      <media:content url="https://elitvizyon.net/haber/ccc004ac61e463ed/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
