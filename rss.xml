@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 20:10:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:20:18 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Anthropic'ten 2027 beklentisi: Kendi kendini geliştiren yapay zeka</title>
+      <link>https://elitvizyon.net/haber/f462f3e8de150705/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/f462f3e8de150705/</guid>
+      <description>ABD merkezli yapay zeka şirketi Anthropic'in, 2027 ortalarına kadar kısıtlı insan müdahalesiyle yapay zekanın kendi kendini geliştirebileceği bir aşamaya ulaşmasını beklediği iddia edildi.</description>
+      <pubDate>Tue, 22 Dec 2026 20:15:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/f462f3e8de150705/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Amedspor Türkiye Kupası'nda üst tura çıktı</title>
       <link>https://elitvizyon.net/haber/2a8e0be4914c06fd/</link>
@@ -32,7 +41,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/7c88608848c83e38/</guid>
       <description>Ticaret Bakanı Ömer Bolat, asgari ücret artışını fırsata çevirmek isteyenlere izin verilmeyeceğini vurgulayarak ülke genelinde denetimlerin sürdüğünü bildirdi.</description>
       <pubDate>Tue, 22 Dec 2026 20:02:47 +0000</pubDate>
-      <category>EKONOMİ</category>
+      <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/7c88608848c83e38/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -149,7 +158,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/b4477eb1a8556e47/</guid>
       <description>Çalışma ve Sosyal Güvenlik Bakanlığı'nda yapılan toplantının ardından 2027 yılı asgari ücreti açıklandı.</description>
       <pubDate>Tue, 22 Dec 2026 19:32:16 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/b4477eb1a8556e47/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -158,7 +167,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/3a2e35c1b6de4954/</guid>
       <description>Asgari ücretin ardından 2027 yılı işsizlik maaşı miktarları da Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan'ın açıklamasıyla netleşti.</description>
       <pubDate>Tue, 22 Dec 2026 19:32:13 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/3a2e35c1b6de4954/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -185,7 +194,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/abffdd114ba3d3a1/</guid>
       <description>Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan'ın yaptığı açıklama sonrasında 2027 yılı askerlik ve doğum borçlanması tutarlarının ne kadar olduğu merak ediliyor.</description>
       <pubDate>Tue, 22 Dec 2026 19:32:01 +0000</pubDate>
-      <category>EKONOMİ</category>
+      <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/abffdd114ba3d3a1/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -448,15 +457,6 @@
       <pubDate>Tue, 22 Dec 2026 18:06:55 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/c64f0d6ba6bfc763/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Asgari ücret zammıyla işsizlik maaşı, prim ve borçlanma tutarları yeniden belirlendi</title>
-      <link>https://elitvizyon.net/haber/a685758f8a840b33/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/a685758f8a840b33/</guid>
-      <description>2027 yılı asgari ücretinin açıklanmasıyla birlikte işsizlik maaşı, GSS primi, stajyer ücreti ile askerlik ve doğum borçlanması gibi birçok ödeme kalemi yeniden hesaplandı.</description>
-      <pubDate>Tue, 22 Dec 2026 18:04:24 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/a685758f8a840b33/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
