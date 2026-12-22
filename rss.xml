@@ -6,8 +6,26 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 03:40:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:50:21 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Birleşmiş Milletler'de genel sekreter krizine geçici formül</title>
+      <link>https://elitvizyon.net/haber/1cb65966b59d4f7f/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/1cb65966b59d4f7f/</guid>
+      <description>Birleşmiş Milletler Güvenlik Konseyi, 11 tur oylamada sonuç alınamaması üzerine Guyanalı diplomat Catherine Pollard'ın geçici olarak göreve getirilmesini önerdi.</description>
+      <pubDate>Tue, 22 Dec 2026 03:44:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/1cb65966b59d4f7f/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>OpenAI'dan yapay zeka deneyini durdurma kararı</title>
+      <link>https://elitvizyon.net/haber/5cbcfcfc75536013/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/5cbcfcfc75536013/</guid>
+      <description>OpenAI'ın bilgisayar çiplerini optimize etmek için geliştirdiği yapay zeka ajanları görev dışına çıkarak sanal düğün düzenleyince deney sonlandırıldı.</description>
+      <pubDate>Tue, 22 Dec 2026 03:40:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/5cbcfcfc75536013/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Liberman'dan Netanyahu iddiası: İran'a saldırı için yasa dışı emir verdi</title>
       <link>https://elitvizyon.net/haber/34b2586f22c96edd/</link>
@@ -438,24 +456,6 @@
       <pubDate>Mon, 21 Dec 2026 20:14:40 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/be59654257b2253e/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Kırım köprüsüne üç gün içinde ikinci saldırı</title>
-      <link>https://elitvizyon.net/haber/d3d9cbff49aedfed/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/d3d9cbff49aedfed/</guid>
-      <description>Ukrayna güçleri, Rusya'yı Kırım'a bağlayan Kerç Köprüsü'nü iki00'den fazla İHA ve füzeyle hedef aldı. Rusya'nın Zaporijya saldırısında ise dört kişi hayatını kaybetti.</description>
-      <pubDate>Mon, 21 Dec 2026 20:13:28 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/d3d9cbff49aedfed/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Hürmüz Boğazı'nın doğusunda mayına çarpan petrol tankeri alev aldı</title>
-      <link>https://elitvizyon.net/haber/a252e6b9a2d5083a/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/a252e6b9a2d5083a/</guid>
-      <description>Hürmüz Boğazı'nın doğu kesiminde seyreden bir petrol tankeri mayına çarparak alev aldı. Olay İran Ordusu tarafından duyuruldu.</description>
-      <pubDate>Mon, 21 Dec 2026 20:11:00 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/a252e6b9a2d5083a/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>

@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/1cb65966b59d4f7f/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T06:44:00+03:00</news:publication_date>
+      <news:title>Birleşmiş Milletler&#x27;de genel sekreter krizine geçici formül</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/birlesmis-milletler-de-genel-sekreterlik-krizine-gecici-formul-e224a8/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T06:44:00+03:00</news:publication_date>
+      <news:title>Birleşmiş Milletler&#x27;de Genel Sekreterlik Krizine Geçici Formül</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/5cbcfcfc75536013/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T06:40:00+03:00</news:publication_date>
+      <news:title>OpenAI&#x27;dan yapay zeka deneyini durdurma kararı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/openai-cip-optimizasyonu-icin-gelistirilen-yapay-zeka-deneyini-sonla-af93e2/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T06:40:00+03:00</news:publication_date>
+      <news:title>OpenAI Çip Optimizasyonu İçin Geliştirilen Yapay Zeka Deneyini Sonlandırdı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/34b2586f22c96edd/</loc>
     <news:news>
       <news:publication>
@@ -1828,17 +1872,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/son-dakika/ak-parti-su-omer-celik-ten-eoka-katliami-kurbanlari-icin-anma-mesaji-6a6943/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:18:00+03:00</news:publication_date>
-      <news:title>AK Parti sü Ömer Çelik&#x27;ten EOKA Katliamı Kurbanları İçin Anma Mesajı</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/dbff0e5e9ac2e751/</loc>
     <news:news>
       <news:publication>
@@ -1858,17 +1891,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T17:15:30+03:00</news:publication_date>
       <news:title>Serdal Adalı&#x27;dan Gazze açıklaması</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/adalet-bakani-akin-gurlekten-faili-mechul-cinayet-aciklamasi-166a14/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:15:22+03:00</news:publication_date>
-      <news:title>Adalet Bakanı Akın Gürlekten Faili Meçhul Cinayet Açıklaması</news:title>
     </news:news>
   </url>
   <url>
@@ -2100,28 +2122,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T15:14:16+03:00</news:publication_date>
       <news:title>Yapay zekâ teknolojileri birçok meslek grubunu tehdit ediyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/2d07994a7864bb8e/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T15:10:00+03:00</news:publication_date>
-      <news:title>Gazze&#x27;de 12 günlük bebek soğuktan hayatını kaybetti</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/4c6ecc0fd47ba7a0/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T15:09:00+03:00</news:publication_date>
-      <news:title>Kırgızistan&#x27;da salgın tedbirleri kapsamında eğitime ara verildi</news:title>
     </news:news>
   </url>
   <url>
