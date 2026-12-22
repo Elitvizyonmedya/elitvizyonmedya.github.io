@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 14:30:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:31:53 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Kartlı ödemelerde kasım rekoru: Harcamalar 3 trilyon lirayı aştı</title>
@@ -61,6 +61,15 @@
       <pubDate>Tue, 22 Dec 2026 14:23:20 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/ccc004ac61e463ed/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Ömer Çelik'ten Özgür Özel'e sert tepki</title>
+      <link>https://elitvizyon.net/haber/410d82b335266f70/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/410d82b335266f70/</guid>
+      <description>AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, sanal medya hesabı üzerinden yaptığı açıklamada Yeni Parti Genel Başkanı Özgür Özel'e tepki gösterdi.</description>
+      <pubDate>Tue, 22 Dec 2026 14:23:16 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/410d82b335266f70/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Cumhurbaşkanı Erdoğan eski KKTC Başbakanı Üstel'i kabul etti</title>
@@ -187,6 +196,15 @@
       <pubDate>Tue, 22 Dec 2026 13:58:01 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/c3513ea97cd873f9/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>İtalya açıklarındaki göçmen botu faciasında can kaybı arttı</title>
+      <link>https://elitvizyon.net/haber/0fc767d7604f888c/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/0fc767d7604f888c/</guid>
+      <description>İtalya'nın Lampedusa Adası açıklarında düzensiz göçmenleri taşıyan botun kayalıklara çarpması sonucu meydana gelen kazada ölenlerin sayısı 20'ye yükseldi.</description>
+      <pubDate>Tue, 22 Dec 2026 13:58:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/0fc767d7604f888c/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Kademeli emeklilik düzenlemesinde son durum</title>
@@ -439,24 +457,6 @@
       <pubDate>Tue, 22 Dec 2026 13:04:00 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/918ead2d46d7f6c6/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Fenerbahçe, Ziraat Türkiye Kupası'nda Erzincanspor'u konuk ediyor</title>
-      <link>https://elitvizyon.net/haber/df0b3eccbbc1f00d/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/df0b3eccbbc1f00d/</guid>
-      <description>Ziraat Türkiye Kupası 5. eleme turunda Fenerbahçe ile Erzincanspor karşı karşıya geliyor. Karşılaşma 22 Aralık 2026 Salı günü oynanacak.</description>
-      <pubDate>Tue, 22 Dec 2026 13:03:41 +0000</pubDate>
-      <category>SPOR</category>
-      <media:content url="https://elitvizyon.net/haber/df0b3eccbbc1f00d/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Beşiktaş ve Fenerbahçe EuroLeague'de 13 yıl sonra karşı karşıya geliyor</title>
-      <link>https://elitvizyon.net/haber/1fb35cd2047f730e/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/1fb35cd2047f730e/</guid>
-      <description>Avrupa basketbolunun önemli organizasyonunda iki İstanbul temsilcisi EuroLeague 19. hafta mücadelesinde karşı karşıya gelecek.</description>
-      <pubDate>Tue, 22 Dec 2026 13:03:37 +0000</pubDate>
-      <category>SPOR</category>
-      <media:content url="https://elitvizyon.net/haber/1fb35cd2047f730e/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
