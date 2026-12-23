@@ -6,8 +6,26 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 10:00:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:10:21 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Beşiktaş'tan Nikola Milenkovic İçin Transfer Girişimi</title>
+      <link>https://elitvizyon.net/haber/9812e9bd0a502cc6/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/9812e9bd0a502cc6/</guid>
+      <description>Ara transfer döneminde savunmasını güçlendirmek isteyen Beşiktaş, Nottingham Forest forması giyen Nikola Milenkovic'i transfer listesinin ilk sırasına aldı.</description>
+      <pubDate>Wed, 23 Dec 2026 10:15:10 +0000</pubDate>
+      <category>SPOR</category>
+      <media:content url="https://elitvizyon.net/haber/9812e9bd0a502cc6/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>İran'dan BAE'ye sert yanıt</title>
+      <link>https://elitvizyon.net/haber/900610922785bd2d/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/900610922785bd2d/</guid>
+      <description>Eski BAE Hava Kuvvetleri Komutanı Halid el-Mazrui'nin saldırı iddiasının ardından İran, BAE'yi tehdit ederek konuyu BM'ye taşıyacağını açıkladı.</description>
+      <pubDate>Wed, 23 Dec 2026 10:13:17 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/900610922785bd2d/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Galatasaray'da Kazımcan Karataş'ın Geleceği Belirsiz</title>
       <link>https://elitvizyon.net/haber/2ed698769d00f8b0/</link>
@@ -221,7 +239,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/e811bb50721d9eee/</guid>
       <description>Milyonlarca çalışanın gündemindeki kademeli emeklilik düzenlemesi için beklentiler devam ediyor. 1999-2008 arası sigorta girişi olanlar Meclis'teki süreci takip ediyor.</description>
       <pubDate>Wed, 23 Dec 2026 09:26:38 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/e811bb50721d9eee/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -439,24 +457,6 @@
       <pubDate>Wed, 23 Dec 2026 09:09:11 +0000</pubDate>
       <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/8c161b0282360def/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Türkiye'de 5G abone sayısı 48 milyona yaklaştı</title>
-      <link>https://elitvizyon.net/haber/1cc9a1b6d24234aa/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/1cc9a1b6d24234aa/</guid>
-      <description>Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Türkiye'deki 5G kullanımına ilişkin güncel verileri paylaştı.</description>
-      <pubDate>Wed, 23 Dec 2026 09:04:54 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/1cc9a1b6d24234aa/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Emekliler Banka Değişikliğinde 3 Yıllık Taahhüt Süresini Beklemek Zorunda Değil</title>
-      <link>https://elitvizyon.net/haber/bd1af8819e1a5b6b/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/bd1af8819e1a5b6b/</guid>
-      <description>Banka değiştirmek isteyen emeklilerin 3 yıllık taahhüt süresinin dolmasını beklemesine gerek olmadığını belirten uzmanlar, promosyonun her yıl yenilenebileceğine dikkat çekti.</description>
-      <pubDate>Wed, 23 Dec 2026 09:04:35 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/bd1af8819e1a5b6b/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
