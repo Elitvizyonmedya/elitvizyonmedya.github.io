@@ -8,8 +8,19 @@
         <news:name>Elitvizyon Medya</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-23T06:17:58+03:00</news:publication_date>
+      <news:publication_date>2026-12-23T06:37:35+03:00</news:publication_date>
       <news:title>Clint Eastwood hayatını kaybetti</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/3a47163f8334f834/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T06:30:00+03:00</news:publication_date>
+      <news:title>Usta oyuncu ve yönetmen Clint Eastwood 96 yaşında hayatını kaybetti</news:title>
     </news:news>
   </url>
   <url>
@@ -1088,17 +1099,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T23:28:00+03:00</news:publication_date>
       <news:title>İran&#x27;dan Irak&#x27;taki saldırıya sert tepki: Güçlü şekilde karşılık verilecek</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/f462f3e8de150705/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:15:00+03:00</news:publication_date>
-      <news:title>Anthropic&#x27;ten 2027 beklentisi: Kendi kendini geliştiren yapay zeka</news:title>
     </news:news>
   </url>
   <url>
