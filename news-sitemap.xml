@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/0da3a9b0cb236d3e/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T05:19:51+03:00</news:publication_date>
+      <news:title>Clint Eastwood 96 yaşında hayatını kaybetti</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/4df34aec6d132ee7/</loc>
     <news:news>
       <news:publication>
@@ -2199,17 +2210,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T16:04:19+03:00</news:publication_date>
       <news:title>Yunanistan&#x27;ın savaş uçağı yatırımlarında personel krizi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/89024e56fbad0788/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T15:51:18+03:00</news:publication_date>
-      <news:title>İbb davasında esas hakkındaki mütalaa mahkemeye sunuldu</news:title>
     </news:news>
   </url>
   <url>
