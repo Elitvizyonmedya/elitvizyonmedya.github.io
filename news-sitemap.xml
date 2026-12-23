@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/d09265f50fd0ad83/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T03:02:47+03:00</news:publication_date>
+      <news:title>MasterChef Armağan Kırant ilk ceketi kazanan isim oldu</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/363a78302d08e471/</loc>
     <news:news>
       <news:publication>
@@ -9,7 +20,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-24T02:36:00+03:00</news:publication_date>
-      <news:title>Paraguay&#x27;da 120 gün &#x27;iklim felaketi&#x27; ilan edildi</news:title>
+      <news:title>Paraguay&#x27;da El Nino nedeniyle iklim felaketi ilan edildi</news:title>
     </news:news>
   </url>
   <url>
@@ -417,17 +428,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T00:08:43+03:00</news:publication_date>
       <news:title>Hazine ve Maliye Bakanlığı bünyesinde kritik görev değişikliği yapıldı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/d09265f50fd0ad83/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T00:02:47+03:00</news:publication_date>
-      <news:title>MasterChef Armağan Kırant ilk ceketi kazanan isim oldu</news:title>
     </news:news>
   </url>
   <url>
