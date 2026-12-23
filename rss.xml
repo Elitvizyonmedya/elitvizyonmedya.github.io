@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 02:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:00:30 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Katil Netanyahu'ya af pazarlığı! Herzog ve başsavcı gizli görüştü</title>
+      <link>https://elitvizyon.net/haber/ec49c194ff90682a/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/ec49c194ff90682a/</guid>
+      <description>İsrail Cumhurbaşkanı Isaac Herzog ile Başsavcı Gali Baharav-Miara, eski Başbakan Binyamin Netanyahu'nun yolsuzluk davalarını sonuçlandırmak için bir araya geldi. Netanyahu…</description>
+      <pubDate>Wed, 23 Dec 2026 02:51:15 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/ec49c194ff90682a/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Clint Eastwood 96 yaşında hayatını kaybetti</title>
       <link>https://elitvizyon.net/haber/0da3a9b0cb236d3e/</link>
@@ -106,6 +115,15 @@
       <pubDate>Wed, 23 Dec 2026 01:26:19 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/abffdd114ba3d3a1/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>CHP'de Nuri Aslan krizi! İmamoğlu'na yakın isimden genel merkeze rest mi? Kulislerde ihraç iddiaları</title>
+      <link>https://elitvizyon.net/haber/dc3e4dd89c8e5653/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/dc3e4dd89c8e5653/</guid>
+      <description>İstanbul Büyükşehir Belediyesi Başkan Vekili Nuri Aslan'ın CHP Genel Başkanı'nın toplantı davetine katılmayacağının genel merkeze iletilmesi, parti içinde yeni bir krizin fitilini…</description>
+      <pubDate>Wed, 23 Dec 2026 01:17:26 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/dc3e4dd89c8e5653/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Susuz Yaz 5. Bölüm Fragmanı Merak Konusu Oldu</title>
@@ -439,24 +457,6 @@
       <pubDate>Tue, 22 Dec 2026 21:41:17 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/6eecc3fe0972c04f/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Van'ın Muradiye ilçesinde deprem sonrası yaralar sarılıyor</title>
-      <link>https://elitvizyon.net/haber/741446b91da1fa1d/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/741446b91da1fa1d/</guid>
-      <description>Van'ın Muradiye ilçesinde meydana gelen peş peşe depremlerin ardından bölgede hasar tespit ve destek çalışmaları aralıksız devam ediyor.</description>
-      <pubDate>Tue, 22 Dec 2026 21:36:51 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/741446b91da1fa1d/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Antalya'nın trafiğini rahatlatacak 3 yeni kavşak ulaşıma açıldı</title>
-      <link>https://elitvizyon.net/haber/c11a3779d11c2065/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/c11a3779d11c2065/</guid>
-      <description>Antalya'nın kent içi trafiğini rahatlatmak amacıyla inşasına başlanan 3 yeni kavşak tamamlanarak hizmete girdi.</description>
-      <pubDate>Tue, 22 Dec 2026 21:32:14 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/c11a3779d11c2065/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
