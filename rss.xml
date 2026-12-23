@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 02:10:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:20:18 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>İletişim Başkanı Duran'dan Sudan'da hayatını kaybedenler için taziye mesajı</title>
+      <link>https://elitvizyon.net/haber/4df34aec6d132ee7/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/4df34aec6d132ee7/</guid>
+      <description>İletişim Başkanı Duran, Sudan'ın Kassala eyaletinde maden kazası sonucu hayatını kaybedenler için taziye mesajı yayımladı. 23/12/2026 05:11</description>
+      <pubDate>Wed, 23 Dec 2026 02:11:00 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/4df34aec6d132ee7/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Bursa'da otomobilin bisikletliye çarptığı kaza kamerada</title>
       <link>https://elitvizyon.net/haber/741c45c2fd2df7c3/</link>
@@ -25,6 +34,15 @@
       <pubDate>Wed, 23 Dec 2026 02:00:10 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/6d5b070c172e5f00/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>AB ülkelerinden Yemen'deki Husilerin Taiz kentini kuşatmasına kınama</title>
+      <link>https://elitvizyon.net/haber/26091827df75b8a3/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/26091827df75b8a3/</guid>
+      <description>Avrupa Birliği (AB) ülkeleri, Yemen'de İran destekli Husilerin Taiz kentini kuşatmasını kınayarak, ülkedeki insani durumdan "derin endişe duyulduğunu" açıkladı. 23/12/2026 04:58</description>
+      <pubDate>Wed, 23 Dec 2026 01:58:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/26091827df75b8a3/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>IMF'den Ukrayna'ya 1,6 milyar dolarlık finansman imkanı</title>
@@ -439,24 +457,6 @@
       <pubDate>Tue, 22 Dec 2026 21:27:00 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/7fe37c40a7d26ba2/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Türkiye'den Sudan'daki maden faciası için taziye mesajları</title>
-      <link>https://elitvizyon.net/haber/34efb14ef8277094/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/34efb14ef8277094/</guid>
-      <description>Sudan'ın Kassala eyaletinde yaşanan maden faciasının ardından Türkiye'den taziye mesajları yayımlandı.</description>
-      <pubDate>Tue, 22 Dec 2026 21:26:47 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/34efb14ef8277094/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>2027 yılı noterlik ücret tarifesi belirlendi</title>
-      <link>https://elitvizyon.net/haber/45cdca9e2866bbdf/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/45cdca9e2866bbdf/</guid>
-      <description>Adalet Bakanlığınca hazırlanan ve 1 Ocak 2027'den itibaren uygulanacak tarifeye göre, bir noterlik işleminde alınacak en düşük noter ücreti 77,64 lira, sayfa başına yazı ücreti…</description>
-      <pubDate>Tue, 22 Dec 2026 21:16:00 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/45cdca9e2866bbdf/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
