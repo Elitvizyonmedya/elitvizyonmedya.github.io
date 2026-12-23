@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 03:20:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:30:18 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Clint Eastwood hayatını kaybetti</title>
+      <link>https://elitvizyon.net/haber/147d1b7eaa76d435/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/147d1b7eaa76d435/</guid>
+      <description>Hollywood'un efsane ismi Clint Eastwood 96 yaşında hayatını kaybetti</description>
+      <pubDate>Wed, 23 Dec 2026 03:17:58 +0000</pubDate>
+      <category>MAGAZİN</category>
+      <media:content url="https://elitvizyon.net/haber/147d1b7eaa76d435/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>ABD'li Senatör, FBI'dan Nvidia CEO'sunun cihazlarına el konulmasını istedi</title>
       <link>https://elitvizyon.net/haber/291de9c153306be9/</link>
@@ -61,6 +70,15 @@
       <pubDate>Wed, 23 Dec 2026 02:51:15 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/ec49c194ff90682a/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Peru'da toprak kayması sonucu 23 kişi hayatını kaybetti</title>
+      <link>https://elitvizyon.net/haber/c16225ff95d49f12/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/c16225ff95d49f12/</guid>
+      <description>Peru'da meydana gelen toprak kaymasının nehir yakınındaki otobüs ve otomobilleri sürüklemesi sonucu ilk belirlemelere göre 23 kişi hayatını kaybetti, en az 100 kişi yaralandı.…</description>
+      <pubDate>Wed, 23 Dec 2026 02:22:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/c16225ff95d49f12/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Clint Eastwood 96 yaşında hayatını kaybetti</title>
@@ -439,24 +457,6 @@
       <pubDate>Tue, 22 Dec 2026 22:29:29 +0000</pubDate>
       <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/7a0dacd5f9849933/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Envantere iki yeni KIZILELMA daha katıldı</title>
-      <link>https://elitvizyon.net/haber/3fdb33b7f6c8a28b/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/3fdb33b7f6c8a28b/</guid>
-      <description>Türkiye’nin ilk insansız savaş uçağı KIZILELMA’da kabul testlerini başarıyla tamamlayan 2 uçak daha güvenlik güçlerinin envanterine girdi.</description>
-      <pubDate>Tue, 22 Dec 2026 22:24:03 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/3fdb33b7f6c8a28b/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Diego Armando Maradona'nın ölümüne ilişkin davada karar</title>
-      <link>https://elitvizyon.net/haber/9e3e7de02c1fd700/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/9e3e7de02c1fd700/</guid>
-      <description>Arjantinli efsane futbolcu Diego Armando Maradona'nın ölümüne ilişkin davada mahkeme kararını açıkladı.</description>
-      <pubDate>Tue, 22 Dec 2026 22:15:11 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/9e3e7de02c1fd700/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
