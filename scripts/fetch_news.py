@@ -2166,6 +2166,10 @@ def render_breaking_hub_page(rows):
 """
 
 
+# Korunan Son Dakika sayfaları: en yeni 60 dışında kalsa da silinmez (slider 5. sıra bağlantısı, X'te paylaşıldı)
+BREAKING_KEEP_SLUGS = {'son-dakika-2027-asgari-ucret-belli-oldu-net-36-521-tl-15d264'}
+
+
 def generate_breaking_news(root):
     """Supabase public.breaking_news verisiyle /son-dakika/index.html ve /son-dakika/<slug>/index.html üretir."""
     import shutil
@@ -2186,7 +2190,7 @@ def generate_breaking_news(root):
     pruned = 0
     for name in os.listdir(sd_dir):
         full = os.path.join(sd_dir, name)
-        if os.path.isdir(full) and name not in valid_slugs and re.match(r'^[a-z0-9-]+$', name):
+        if os.path.isdir(full) and name not in valid_slugs and name not in BREAKING_KEEP_SLUGS and re.match(r'^[a-z0-9-]+$', name):
             shutil.rmtree(full, ignore_errors=True)
             pruned += 1
     print(f'Son Dakika: {len(rows)} canlı haber işlendi ({changed} sayfa güncellendi, {pruned} eski klasör silindi).')
