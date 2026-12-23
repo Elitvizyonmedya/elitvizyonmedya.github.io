@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 20:25:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:30:18 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Var Mısın Yok Musun bu akşam var mı, neden yok?</title>
@@ -97,6 +97,15 @@
       <pubDate>Wed, 23 Dec 2026 19:54:28 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/e8012e9c70abfe83/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Galatasaray'da gençler parladı: İlklerin gecesinde golle tanıştılar!</title>
+      <link>https://elitvizyon.net/haber/76bc6c1d6ee01521/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/76bc6c1d6ee01521/</guid>
+      <description>Ziraat Türkiye Kupası 5. eleme turunda Muşspor’u 7-0 skorla mağlup ederek adını son 16 turuna yazdıran Galatasaray'da gençler gecenin öne çıkan isimleri oldu. Müsabakaya ilk 11'de…</description>
+      <pubDate>Wed, 23 Dec 2026 19:53:00 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/76bc6c1d6ee01521/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Milli piyango yılbaşı biletleri için mersin'de hareketlilik yaşanıyor</title>
@@ -448,15 +457,6 @@
       <pubDate>Wed, 23 Dec 2026 17:42:00 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/60d5fe9ff3ab5d48/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Samsunspor Ziraat Türkiye Kupası'nda tur atladı</title>
-      <link>https://elitvizyon.net/haber/2261897840730e3d/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/2261897840730e3d/</guid>
-      <description>Samsunspor, rakibi Sivasspor'u mağlup ederek Ziraat Türkiye Kupası'nda yoluna devam etme hakkı kazandı.</description>
-      <pubDate>Wed, 23 Dec 2026 17:41:15 +0000</pubDate>
-      <category>SPOR</category>
-      <media:content url="https://elitvizyon.net/haber/2261897840730e3d/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
