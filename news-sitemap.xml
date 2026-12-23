@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/85e69cd6eebaa94e/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T03:46:22+03:00</news:publication_date>
+      <news:title>Trump ve Eisenkot Mar-a-Lago&#x27;da bir araya geliyor</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/ce15f14f4de935fb/</loc>
     <news:news>
       <news:publication>
@@ -2551,17 +2562,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T12:04:00+03:00</news:publication_date>
       <news:title>Konya&#x27;da bina çökmesi olayında can kaybı yükseldi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/85e69cd6eebaa94e/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T11:53:24+03:00</news:publication_date>
-      <news:title>Trump ve Eisenkot Mar-a-Lago&#x27;da bir araya geliyor</news:title>
     </news:news>
   </url>
   <url>
