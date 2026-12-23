@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/710c20f0f288dfab/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T01:44:11+03:00</news:publication_date>
+      <news:title>Peru&#x27;daki Heyelan Felaketi İçin Türkiye&#x27;den Taziye Mesajı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/ca15cf3d9b6cd9a6/</loc>
     <news:news>
       <news:publication>
@@ -670,17 +681,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T22:44:57+03:00</news:publication_date>
       <news:title>Bakan Kacır&#x27;dan Avrupa&#x27;nın &#x27;Made in EU&#x27; Yaklaşımına Tepki</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/710c20f0f288dfab/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T22:44:11+03:00</news:publication_date>
-      <news:title>Peru&#x27;daki Heyelan Felaketi İçin Türkiye&#x27;den Taziye Mesajı</news:title>
     </news:news>
   </url>
   <url>
