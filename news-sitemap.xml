@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/6cc2723f8ec02e9f/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:49:38+03:00</news:publication_date>
+      <news:title>Siyasal Casusluk Davasında Dördüncü Duruşma</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/f02f93b49268efe0/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:48:52+03:00</news:publication_date>
+      <news:title>Eyüpsultan Belediye Başkanı Mithat Bülent Özmen hakkında tahliye kararı verildi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/sakarya-da-sagliksiz-kosullarda-tasinan-1-ton-sakatat-ele-gecirildi-6a765c/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:43:32+03:00</news:publication_date>
+      <news:title>Sakarya&#x27;da sağlıksız koşullarda taşınan 1 ton sakatat ele geçirildi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/dcf0f75337a40955/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:37:44+03:00</news:publication_date>
+      <news:title>Casusluk davasında Merdan Yanardağ hakkında tahliye kararı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/d5afb66152e20773/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:37:25+03:00</news:publication_date>
+      <news:title>Galatasaray Ziraat Türkiye Kupası&#x27;nda Muşspor&#x27;u Konuk Ediyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/gazeteci-merdan-yanardag-icin-tahliye-karari-cikti-ev-hapsi-uygulana-4c7513/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:36:36+03:00</news:publication_date>
+      <news:title>Gazeteci Merdan Yanardağ için tahliye kararı çıktı: Ev hapsi uygulanacak</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/9ab29b69edb9a093/</loc>
     <news:news>
       <news:publication>
@@ -10,6 +76,39 @@
       </news:publication>
       <news:publication_date>2026-12-23T19:36:06+03:00</news:publication_date>
       <news:title>Rams Park&#x27;ta zemin yenileme çalışmalarında çimler serilmeye başlandı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/be0a0888d71f96ee/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:34:34+03:00</news:publication_date>
+      <news:title>Galatasaray ve Muşspor bugün karşı karşıya geliyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/16928ff9fa93f485/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:34:21+03:00</news:publication_date>
+      <news:title>Galatasaray Ziraat Türkiye Kupası&#x27;nda Muşspor ile karşılaşacak</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/13cb53f36c203ef9/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T19:34:17+03:00</news:publication_date>
+      <news:title>Van&#x27;da av tüfeği saçmalarının isabet ettiği servis aracında hayatını kaybeden Sümeyye&#x27;nin ailesinden adalet çağrısı</news:title>
     </news:news>
   </url>
   <url>
@@ -43,17 +142,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T19:27:07+03:00</news:publication_date>
       <news:title>Bakanlıktan Antalya&#x27;daki çocuk evleri iddialarına hızlı yanıt ve inceleme</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/d5afb66152e20773/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T19:23:13+03:00</news:publication_date>
-      <news:title>Galatasaray Ziraat Türkiye Kupası&#x27;nda Muşspor&#x27;u Konuk Ediyor</news:title>
     </news:news>
   </url>
   <url>
@@ -145,17 +233,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/be0a0888d71f96ee/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T19:02:20+03:00</news:publication_date>
-      <news:title>Galatasaray ve Muşspor bugün karşı karşıya geliyor</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/8dc12cde4c9a190e/</loc>
     <news:news>
       <news:publication>
@@ -219,17 +296,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T18:45:29+03:00</news:publication_date>
       <news:title>İran&#x27;ın İHA üretiminde ABD çipleri kullandığı iddia edildi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/6cc2723f8ec02e9f/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T18:45:20+03:00</news:publication_date>
-      <news:title>Siyasal Casusluk Davasında Dördüncü Duruşma</news:title>
     </news:news>
   </url>
   <url>
@@ -604,17 +670,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T17:45:49+03:00</news:publication_date>
       <news:title>2027 Memur ve Emekli Zammı İçin Beş Aylık Enflasyon Verisi Kesinleşti</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/16928ff9fa93f485/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:45:45+03:00</news:publication_date>
-      <news:title>Galatasaray Ziraat Türkiye Kupası&#x27;nda Muşspor ile karşılaşacak</news:title>
     </news:news>
   </url>
   <url>
