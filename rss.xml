@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 19:53:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:00:17 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Oyuncu Yalçın Özden'den sağlık haberi</title>
@@ -25,6 +25,15 @@
       <pubDate>Wed, 23 Dec 2026 19:56:52 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/c44e83427107b482/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Siyasal Casusluk Davasında Dördüncü Duruşma</title>
+      <link>https://elitvizyon.net/haber/6cc2723f8ec02e9f/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/6cc2723f8ec02e9f/</guid>
+      <description>Görevden uzaklaştırılan İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu'nun siyasal casusluk suçlamasıyla yargılandığı davanın dördüncü duruşması bugün gerçekleştirilecek.</description>
+      <pubDate>Wed, 23 Dec 2026 19:56:06 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/6cc2723f8ec02e9f/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Milli piyango yılbaşı biletleri için mersin'de hareketlilik yaşanıyor</title>
@@ -342,15 +351,6 @@
       <media:content url="https://elitvizyon.net/haber/75190d0554db4c82/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Siyasal Casusluk Davasında Dördüncü Duruşma</title>
-      <link>https://elitvizyon.net/haber/6cc2723f8ec02e9f/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/6cc2723f8ec02e9f/</guid>
-      <description>Görevden uzaklaştırılan İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu'nun siyasal casusluk suçlamasıyla yargılandığı davanın dördüncü duruşması bugün gerçekleştirilecek.</description>
-      <pubDate>Wed, 23 Dec 2026 17:49:21 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/6cc2723f8ec02e9f/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>Fatih Karagümrük ve Çaykur Rizespor Türkiye Kupası'nda karşı karşıya geliyor</title>
       <link>https://elitvizyon.net/haber/3121755540fdca70/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/3121755540fdca70/</guid>
@@ -405,15 +405,6 @@
       <media:content url="https://elitvizyon.net/haber/ce60fa23a920e950/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Casusluk Davasında Merdan Yanardağ'a Ev Hapsi Kararı</title>
-      <link>https://elitvizyon.net/haber/dcf0f75337a40955/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/dcf0f75337a40955/</guid>
-      <description>Casusluk davasında yargılanan gazeteci Merdan Yanardağ ev hapsiyle tahliye edilirken, Ekrem İmamoğlu, Necati Özkan ve Hüseyin Gün'ün tutukluluğunun devamına hükmedildi.</description>
-      <pubDate>Wed, 23 Dec 2026 17:38:58 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/dcf0f75337a40955/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>Bakanlıktan Antalya'daki çocuk evleri açıklaması</title>
       <link>https://elitvizyon.net/haber/c800b44b14137ba0/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/c800b44b14137ba0/</guid>
@@ -457,6 +448,15 @@
       <pubDate>Wed, 23 Dec 2026 17:28:00 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/27e4380b57362a48/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Var Mısın Yok Musun bu akşam var mı, neden yok?</title>
+      <link>https://elitvizyon.net/haber/13d4ac5889ad28a1/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/13d4ac5889ad28a1/</guid>
+      <description>Esra Erol'un sunumuyla ekranlara gelen Var Mısın Yok Musun yarışmasının yeni bölümünün yayınlanıp yayınlanmadığı izleyiciler tarafından merak ediliyor.</description>
+      <pubDate>Wed, 23 Dec 2026 17:25:50 +0000</pubDate>
+      <category>MAGAZİN</category>
+      <media:content url="https://elitvizyon.net/haber/13d4ac5889ad28a1/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
