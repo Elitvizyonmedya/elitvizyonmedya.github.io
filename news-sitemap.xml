@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/b7f5bd7c2aae7a33/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T04:46:06+03:00</news:publication_date>
+      <news:title>Cumhurbaşkanlığı Kültür-Sanat Ödül Töreni düzenlendi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/abffdd114ba3d3a1/</loc>
     <news:news>
       <news:publication>
@@ -406,17 +417,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T01:46:29+03:00</news:publication_date>
       <news:title>Eski milli futbolcu Caner Erkin&#x27;in acı günü</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/b7f5bd7c2aae7a33/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T01:46:06+03:00</news:publication_date>
-      <news:title>Cumhurbaşkanlığı Kültür-Sanat Ödül Töreni düzenlendi</news:title>
     </news:news>
   </url>
   <url>
