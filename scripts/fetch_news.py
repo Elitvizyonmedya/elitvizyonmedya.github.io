@@ -1297,6 +1297,14 @@ def generate_news_sitemap(root, entries, now=None, breaking_rows=None):
         d = _parse_date(br.get('published_at'))
         if slug and title and d is not None:
             dated.append((d, f'{SITE}/son-dakika/{slug}/', title))
+    seen_locs = {x[1] for x in dated}
+    for sub, cur, nre in (('haber', {a for a, _, _ in entries}, SEO_ID_RE),
+                          ('son-dakika', {b.get('slug') for b in (breaking_rows or [])}, re.compile(r'^[a-z0-9-]+$'))):
+        for n, d, title in _retained_pages(root, sub, cur, nre):
+            loc_r = f'{SITE}/{sub}/{n}/'
+            if d is not None and title and loc_r not in seen_locs:
+                seen_locs.add(loc_r)
+                dated.append((d, loc_r, title))
     dated.sort(key=lambda x: x[0], reverse=True)
     # son 48 saat (saat farklarına karşı en fazla 2 saat ileri tarihli olanlar da kabul edilir)
     recent = [x for x in dated if -timedelta(hours=2) <= now - x[0] <= timedelta(hours=48)]
@@ -2166,6 +2174,125 @@ def render_breaking_hub_page(rows):
 """
 
 
+# ---------------------------------------------------------------------------
+# Sayfa saklama: listeden düşen /haber/ ve /son-dakika/ sayfaları 14 gün yayında kalır.
+# Yaş, sayfanın kendi <meta property="article:published_time"> değerinden okunur
+# (CI'da dosya tarihi checkout ile sıfırlandığı için mtime kullanılmaz).
+# Yaşı belirlenemeyen sayfa silinmez.
+# ---------------------------------------------------------------------------
+PAGE_RETENTION_DAYS = 14
+SITE_SIZE_LIMIT_BYTES = 800 * 1024 * 1024
+_PUB_META_RE = re.compile(r'<meta\s+property="article:published_time"\s+content="([^"]+)"')
+# listeden düşmüş ama hâlâ yayında olan sayfalar: (yayın tarihi | None, klasör) - boyut koruması için
+_RETENTION_CANDIDATES = []
+
+
+def _page_published_dt(folder):
+    try:
+        with open(os.path.join(folder, 'index.html'), encoding='utf-8', errors='replace') as f:
+            head = f.read(16384)
+    except OSError:
+        return None
+    m = _PUB_META_RE.search(head)
+    return _parse_date(m.group(1).strip()) if m else None
+
+
+def _folder_bytes(folder):
+    total = 0
+    for dp, _, fns in os.walk(folder):
+        for n in fns:
+            try: total += os.path.getsize(os.path.join(dp, n))
+            except OSError: pass
+    return total
+
+
+def _published_site_bytes(root):
+    total = 0
+    for dp, dns, fns in os.walk(root):
+        dns[:] = [d for d in dns if d != '.git']
+        for n in fns:
+            try: total += os.path.getsize(os.path.join(dp, n))
+            except OSError: pass
+    return total
+
+
+def prune_retained_pages(base, current, keep, name_re, label, now=None):
+    """Listede ve koruma listesinde olmayan sayfaları yalnızca yayın tarihinden itibaren
+    PAGE_RETENTION_DAYS günden eskiyse siler. Yaşı bilinmeyen sayfa tutulur."""
+    import shutil
+    now = now or datetime.now(timezone.utc)
+    pruned = kept = unknown = 0
+    if not os.path.isdir(base):
+        return 0
+    for name in sorted(os.listdir(base)):
+        full = os.path.join(base, name)
+        if not os.path.isdir(full) or not name_re.match(name):
+            continue
+        if name in current or name in keep:
+            continue
+        pub = _page_published_dt(full)
+        if pub is not None and (now - pub) > timedelta(days=PAGE_RETENTION_DAYS):
+            shutil.rmtree(full, ignore_errors=True)
+            pruned += 1
+            continue
+        kept += 1
+        if pub is None: unknown += 1
+        _RETENTION_CANDIDATES.append((pub, full))
+    print(f'{label}: listeden düşen {kept} sayfa {PAGE_RETENTION_DAYS} gün kuralıyla yayında tutuldu '
+          f'(yaşı belirlenemeyen {unknown}), {pruned} sayfa {PAGE_RETENTION_DAYS} günden eski olduğu için silindi.')
+    return pruned
+
+
+def enforce_site_size(root, limit=None):
+    """Site boyutu sınırı aşarsa, listeden düşmüş sayfaları en eskisinden başlayarak siler.
+    Güncel listelerdeki ve koruma listesindeki sayfalara dokunmaz."""
+    import shutil
+    limit = SITE_SIZE_LIMIT_BYTES if limit is None else limit
+    size = _published_site_bytes(root)
+    mb = lambda b: f'{b / 1024 / 1024:.1f} MB'
+    if size <= limit:
+        print(f'Boyut koruması: site {mb(size)}, sınır {mb(limit)}; silme gerekmedi.')
+        return 0
+    far = datetime.max.replace(tzinfo=timezone.utc)
+    removed = 0
+    for pub, full in sorted(_RETENTION_CANDIDATES, key=lambda x: x[0] or far):
+        if size <= limit:
+            break
+        if not os.path.isdir(full):
+            continue
+        sz = _folder_bytes(full)
+        shutil.rmtree(full, ignore_errors=True)
+        size -= sz
+        removed += 1
+    size = _published_site_bytes(root)
+    print(f'Boyut koruması: sınır ({mb(limit)}) aşıldı, listeden düşmüş en eski {removed} sayfa silindi; site şimdi {mb(size)}.'
+          + (' Hâlâ sınırın üstünde: güncel ve korunan sayfalar silinmedi.' if size > limit else ''))
+    return removed
+
+
+def _retained_pages(root, sub, current, name_re):
+    """sub/ altında olup güncel listede olmayan (saklanan) sayfaları (ad, yayın tarihi, başlık) olarak döndürür."""
+    base = os.path.join(root, sub)
+    out = []
+    if not os.path.isdir(base):
+        return out
+    for name in sorted(os.listdir(base)):
+        full = os.path.join(base, name)
+        if name in current or not os.path.isdir(full) or not name_re.match(name):
+            continue
+        idx = os.path.join(full, 'index.html')
+        if not os.path.isfile(idx):
+            continue
+        try:
+            with open(idx, encoding='utf-8', errors='replace') as f:
+                head = f.read(16384)
+        except OSError:
+            continue
+        t = re.search(r'<meta\s+property="og:title"\s+content="([^"]*)"', head)
+        out.append((name, _page_published_dt(full), html.unescape(t.group(1)) if t else ''))
+    return out
+
+
 # Korunan Son Dakika sayfaları: en yeni 60 dışında kalsa da silinmez (slider 5. sıra bağlantısı, X'te paylaşıldı)
 BREAKING_KEEP_SLUGS = {'son-dakika-2027-asgari-ucret-belli-oldu-net-36-521-tl-15d264'}
 
@@ -2187,12 +2314,7 @@ def generate_breaking_news(root):
         valid_slugs.add(slug)
         if _write_if_changed(os.path.join(sd_dir, slug, 'index.html'), render_breaking_article_page(r, rows)):
             changed += 1
-    pruned = 0
-    for name in os.listdir(sd_dir):
-        full = os.path.join(sd_dir, name)
-        if os.path.isdir(full) and name not in valid_slugs and name not in BREAKING_KEEP_SLUGS and re.match(r'^[a-z0-9-]+$', name):
-            shutil.rmtree(full, ignore_errors=True)
-            pruned += 1
+    pruned = prune_retained_pages(sd_dir, valid_slugs, BREAKING_KEEP_SLUGS, re.compile(r'^[a-z0-9-]+$'), 'Son Dakika saklama')
     print(f'Son Dakika: {len(rows)} canlı haber işlendi ({changed} sayfa güncellendi, {pruned} eski klasör silindi).')
     return rows
 
@@ -2228,11 +2350,8 @@ def generate_seo(root=None):
 
     seo_sanitize_news_json(root, news)
 
-    pruned = 0
-    for name in os.listdir(haber_dir):
-        p = os.path.join(haber_dir, name)
-        if name not in ids and name not in HABER_KEEP_IDS and SEO_ID_RE.match(name) and os.path.isdir(p):
-            shutil.rmtree(p); pruned += 1
+    _RETENTION_CANDIDATES.clear()
+    pruned = prune_retained_pages(haber_dir, ids, HABER_KEEP_IDS, SEO_ID_RE, 'Haber saklama')
 
     updated = _parse_date(news.get('updated')) or datetime.now(timezone.utc)
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -2277,14 +2396,31 @@ def generate_seo(root=None):
         lines += ['  <url>', f'    <loc>{_e(u)}</loc>', '    <priority>0.85</priority>', '  </url>']
     for u in roportaj_urls(root):
         lines += ['  <url>', f'    <loc>{_e(u)}</loc>', '    <priority>0.85</priority>', '  </url>']
+    # Saklanan (listeden düşmüş ama hâlâ yayında olan) sayfalar: gerçek yayın tarihiyle lastmod, tekrarsız
+    listed = set()
+    for ln in lines:
+        m = re.search(r'<loc>(.*?)</loc>', ln)
+        if m: listed.add(m.group(1))
+    n_ret = 0
+    ret = [('haber', n, d) for n, d, _ in _retained_pages(root, 'haber', ids, SEO_ID_RE)]
+    ret += [('son-dakika', n, d) for n, d, _ in _retained_pages(root, 'son-dakika', {b.get('slug') for b in breaking_rows}, re.compile(r'^[a-z0-9-]+$'))]
+    ret.sort(key=lambda x: x[2] or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
+    for sub, n, d in ret:
+        loc = f'{SITE}/{sub}/{_e(n)}/'
+        if loc in listed or len(listed) >= 50000:
+            continue
+        listed.add(loc)
+        lines += ['  <url>', f'    <loc>{loc}</loc>'] + ([f'    <lastmod>{_e(_iso(d))}</lastmod>'] if d else []) + ['    <priority>0.5</priority>', '  </url>']
+        n_ret += 1
     lines.append('</urlset>')
     _write_if_changed(os.path.join(root, 'sitemap.xml'), '\n'.join(lines) + '\n')
+    enforce_site_size(root)
     n_news = generate_news_sitemap(root, entries, breaking_rows=breaking_rows)
     n_rss = generate_rss(root, news, entries)
     _write_if_changed(os.path.join(root, 'robots.txt'),
                       'User-agent: *\nAllow: /\nSitemap: https://elitvizyon.net/sitemap.xml\nSitemap: https://elitvizyon.net/news-sitemap.xml\n')
     print(f'SEO: {len(CAT_HUBS)} kategori sayfası ({n_cat} güncellendi).')
-    print(f'SEO: {len(entries)} statik haber sayfası ({changed} güncellendi, {pruned} eski klasör silindi), sitemap.xml, news-sitemap.xml ({n_news} haber), rss.xml ({n_rss} haber) ve robots.txt hazır.')
+    print(f'SEO: {len(entries)} statik haber sayfası ({changed} güncellendi, {pruned} eski klasör silindi), sitemap.xml ({n_ret} saklanan sayfa dahil), news-sitemap.xml ({n_news} haber), rss.xml ({n_rss} haber) ve robots.txt hazır.')
     return len(entries)
 
 # ---------------------------------------------------------------------------
