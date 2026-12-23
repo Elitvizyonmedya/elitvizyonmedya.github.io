@@ -36,7 +36,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="preload" as="image" href="img/logo-512.webp" type="image/webp">
-<link rel="stylesheet" href="style.css?v=33">
+<link rel="stylesheet" href="style.css?v=34">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -81,10 +81,22 @@
 </head>
 <body>
 <noscript><style>#splash{display:none!important}html.splash-on{overflow:auto!important}</style></noscript>
-<div id="splash" class="splash" role="dialog" aria-label="Elit Vizyon Medya" aria-modal="true">
+<div id="splash" class="splash" role="dialog" aria-label="Elit Vizyon Medya — Powered by ELITX" aria-modal="true">
+  <span class="splash-bg" aria-hidden="true"></span>
   <button type="button" class="splash-hit" id="splashHit" aria-label="Tanıtımı atla">
-    <img class="splash-logo" src="img/logo-512.webp" width="220" height="220" alt="Elitvizyon">
-    <p class="splash-line">elitx software 2026</p>
+    <span class="splash-brand"><i aria-hidden="true"></i>Elitvizyon Medya<i aria-hidden="true"></i></span>
+    <span class="splash-stage">
+      <span class="splash-halo" aria-hidden="true"></span>
+      <span class="splash-orbit" aria-hidden="true"></span>
+      <img class="splash-logo" src="img/elitx-logo.webp?v=19" width="512" height="512" alt="ELITX Software &amp; Technology" fetchpriority="high">
+      <span class="splash-sweep" aria-hidden="true"></span>
+    </span>
+    <span class="splash-text">
+      <span class="splash-line">Powered by <b>ELITX</b></span>
+      <span class="splash-rule" aria-hidden="true"></span>
+      <span class="splash-copy"><span aria-hidden="true">©</span><span class="vh">Copyright </span> 2027</span>
+    </span>
+    <span class="splash-bar" aria-hidden="true"><i></i></span>
   </button>
   <span class="splash-skip" aria-hidden="true">Atla</span>
 </div>
@@ -697,7 +709,7 @@
   <h2>İletişim</h2>
   <p>Sorularınız için bize telefonla <a href="tel:+905322012227">+90 532 201 22 27</a> veya <a href="https://wa.me/905322012227" target="_blank" rel="noopener">WhatsApp ile yazın</a> üzerinden ulaşabilirsiniz.</p>
 </template>
-<script src="app.js?v=37" defer></script>
+<script src="app.js?v=38" defer></script>
 <script src="dergi.js?v=30" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js" defer></script>
 <script src="uyelik.js?v=30" defer></script>

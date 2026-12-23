@@ -31,7 +31,7 @@
       if (el.hidden) { document.removeEventListener('keydown', onKey); return; }
       if (e.key === 'Escape' || e.key === 'Enter' || e.key === ' ') { e.preventDefault(); hide(); }
     });
-    setTimeout(hide, reduce ? 500 : 2300);
+    setTimeout(hide, reduce ? 500 : 2000);
   })();
 
   var CONFIG_URL = 'https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/config.json';
