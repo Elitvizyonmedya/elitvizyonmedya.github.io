@@ -2323,6 +2323,177 @@ def generate_breaking_news(root):
 HABER_KEEP_IDS = {'6eecc3fe0972c04f', '0da3a9b0cb236d3e', '60d743e88f11b9e1', '552bd482c9c6e381', 'a685758f8a840b33'}
 
 
+
+# ---------------------------------------------------------------------------
+# Ana sayfa: ham HTML'e taranabilir haber bağlantıları (Google haberleri bulabilsin)
+# Bağlantılar app.js'in yüklenince innerHTML ile değiştirdiği kutuların içine yazılır;
+# ziyaretçi JS yüklendikten sonra aynı görünümü görür. JS yoksa bu liste görünür kalır.
+# ---------------------------------------------------------------------------
+HOME_CRAWL_START = '<!-- ANA-SAYFA-HABER-LINKLERI:BASLA -->'
+HOME_CRAWL_END = '<!-- ANA-SAYFA-HABER-LINKLERI:BITIR -->'
+HOME_CRAWL_SD_MAX = 8
+
+
+def _home_title(t):
+    t = clean(t or '')
+    if has_source_name(t):
+        t = strip_source_names(t)
+    return t.strip()
+
+
+def _home_breaking_items(root):
+    """Yerel /son-dakika/ listesindeki (en yeni önce) ve sayfası bulunan son dakika haberleri."""
+    hub = os.path.join(root, 'son-dakika', 'index.html')
+    try:
+        with open(hub, encoding='utf-8') as f:
+            h = f.read()
+    except Exception:
+        return []
+    out, seen = [], set()
+    for slug in re.findall(r'href="/son-dakika/([a-z0-9-]+)/"', h):
+        if slug in seen:
+            continue
+        seen.add(slug)
+        p = os.path.join(root, 'son-dakika', slug, 'index.html')
+        if not os.path.isfile(p):
+            continue
+        try:
+            with open(p, encoding='utf-8') as f:
+                page = f.read()
+        except Exception:
+            continue
+        m = re.search(r'<h1[^>]*>(.*?)</h1>', page, re.S)
+        if not m:
+            continue
+        title = _home_title(html.unescape(re.sub(r'<[^>]+>', '', m.group(1))))
+        if not title:
+            continue
+        d = re.search(r'article:published_time" content="([^"]+)"', page)
+        im = re.search(r'property="og:image" content="([^"]+)"', page)
+        out.append({'href': f'/son-dakika/{slug}/', 'title': title, 'date': d.group(1) if d else '',
+                    'image': html.unescape(im.group(1)) if im else 'img/logo-256.webp', 'tag': 'SON DAKİKA',
+                    'summary': '', 'sd': True})
+    return out
+
+
+def _home_card(x, big):
+    img = x.get('image') or 'img/logo-256.webp'
+    s = ('<a class="card-n" href="' + _e(x['href']) + '">'
+         '<span class="im"><img src="' + _e(img) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="640" height="400"'
+         + ('' if x.get('image') else ' class="ph-fallback"') + '></span>'
+         '<span class="tx"><h3>' + _e(x['title']) + '</h3>'
+         '<span class="tag">#' + _e(x.get('tag') or '') + '</span>')
+    if big and x.get('summary'):
+        s += '<p class="sum">' + _e(x['summary']) + '</p>'
+    s += '</span></a>'
+    return s
+
+
+def _home_hot(x):
+    w = x['title'].split(' ')
+    cut = min(len(w), 3)
+    return ('<a class="hc" href="' + _e(x['href']) + '"><img src="' + _e(x.get('image') or 'img/logo-256.webp')
+            + '" alt="" loading="lazy" referrerpolicy="no-referrer"><h3><em>' + _e(' '.join(w[:cut])) + '</em> '
+            + _e(' '.join(w[cut:])) + '</h3></a>')
+
+
+def _home_set_block(doc, open_re, content):
+    """open_re ile bulunan açılış etiketinin hemen ardına işaretler arasındaki bloğu yazar (varsa değiştirir)."""
+    m = re.search(open_re, doc)
+    if not m:
+        return doc
+    start = m.end()
+    blk = HOME_CRAWL_START + content + HOME_CRAWL_END
+    if doc.startswith(HOME_CRAWL_START, start):
+        e = doc.find(HOME_CRAWL_END, start)
+        if e != -1:
+            return doc[:start] + blk + doc[e + len(HOME_CRAWL_END):]
+    return doc[:start] + blk + doc[start:]
+
+
+def render_home_crawl_links(root):
+    path = os.path.join(root, 'index.html')
+    try:
+        with open(path, encoding='utf-8') as f:
+            doc = f.read()
+        with open(os.path.join(root, 'news.json'), encoding='utf-8') as f:
+            news = json.load(f)
+    except Exception as ex:
+        print(f'Ana sayfa bağlantıları: okunamadı ({ex}).')
+        return False
+    cats = news.get('categories') or {}
+    cat = lambda c: cats.get(c) or []
+    used = {}
+    key = lambda i: i.get('id') or (i.get('url') or '').split('?')[0]
+
+    def ok(i):
+        return bool(i.get('id')) and os.path.isfile(os.path.join(root, 'haber', str(i['id']), 'index.html')) and bool(_home_title(i.get('title')))
+
+    def pick(lst, n):
+        out = []
+        for i in lst:
+            if len(out) >= n:
+                break
+            if used.get(key(i)) or not i.get('image') or not ok(i):
+                continue
+            used[key(i)] = 1
+            out.append(i)
+        return out
+
+    def conv(i):
+        img = i.get('image') or ''
+        if img.startswith(SITE):
+            img = '/' + img[len(SITE):].lstrip('/')
+        return {'href': '/haber/' + i['id'] + '/', 'title': _home_title(i.get('title')), 'date': i.get('date') or '',
+                'image': img, 'tag': i.get('tag') or '', 'summary': clean(i.get('summary') or ''), 'sd': False}
+
+    # app.js render() ile aynı seçim sırası
+    slider = pick(cat('anasayfa'), 10)
+    hot = pick(cat('gundem'), 3)
+    side = pick(cat('anasayfa') + cat('ekonomi'), 4)
+    grids = {g: pick(cat(g), n) for g, n in (('gundem', 6), ('ekonomi', 4), ('spor', 4), ('teknoloji', 3), ('magazin', 6))}
+    pool = [conv(i) for i in slider + hot + side + sum(grids.values(), [])]
+    # Slider'da görünen haberler de listeye girsin; ayrıca en yeni son dakika haberleri
+    sd = _home_breaking_items(root)[:HOME_CRAWL_SD_MAX]
+    items, seen = [], set()
+    for x in pool + sd:
+        if x['href'] in seen or not x['title']:
+            continue
+        seen.add(x['href'])
+        items.append(x)
+    items.sort(key=lambda x: _parse_date(x['date']) or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
+    if not items:
+        print('Ana sayfa bağlantıları: haber yok, ana sayfa değiştirilmedi.')
+        return False
+
+    # Kutulara dağıt: her kutu app.js'in oraya koyduğu kartları alır (JS öncesi görünüm JS sonrası ile aynı olsun).
+    # Slider'daki ve son dakika haberleri, JS'in değiştirdiği magazin kutusunun sonuna eklenir.
+    placed = {'hot': [conv(i) for i in hot], 'side': [conv(i) for i in side]}
+    for g in grids:
+        placed[g] = [conv(i) for i in grids[g]]
+    shown = {x['href'] for v in placed.values() for x in v}
+    extra = [x for x in items if x['href'] not in shown]
+    placed['magazin'] = placed['magazin'] + extra
+
+    new = doc
+    new = _home_set_block(new, r'<div class="hot-row" id="hotRow">', ''.join(_home_hot(x) for x in placed['hot']))
+    new = _home_set_block(new, r'<div class="hero-side" id="side" data-news>', ''.join(_home_card(x, False) for x in placed['side']))
+    for g in ('gundem', 'ekonomi', 'spor', 'teknoloji', 'magazin'):
+        new = _home_set_block(new, r'<div class="grid g[23]" data-cat="' + g + r'" data-n="\d+">',
+                              ''.join(_home_card(x, True) for x in placed[g]))
+    # Önceden yazılmış haber varsa ilgili bölümler JS gelene kadar da görünsün (gizli bağlantı olmasın)
+    def unhide(m):
+        tag = m.group(0)
+        return tag.replace(' hidden', '', 1)
+    new = re.sub(r'<section class="wrap hot" id="hot" data-news(?: hidden)?>', unhide, new, count=1)
+    new = re.sub(r'<section class="wrap blk" data-news(?: hidden)?>(?=<div class="sh"><h2><a href="/(?:gundem|teknoloji|magazin)/">)', unhide, new)
+    new = re.sub(r'<div class="wrap two-col" data-news(?: hidden)?>', unhide, new, count=1)
+    if new != doc:
+        _write_if_changed(path, new)
+    n_sd = sum(1 for x in items if x['sd'])
+    print(f'Ana sayfa bağlantıları: {len(items)} haber ({n_sd} son dakika) index.html içine yazıldı{" (güncellendi)" if new != doc else ""}.')
+    return True
+
 def generate_seo(root=None):
     """news.json'dan /haber/<id>/index.html, sitemap.xml ve robots.txt üretir; eski haber klasörlerini siler."""
     import shutil
@@ -2419,6 +2590,7 @@ def generate_seo(root=None):
     n_rss = generate_rss(root, news, entries)
     _write_if_changed(os.path.join(root, 'robots.txt'),
                       'User-agent: *\nAllow: /\nSitemap: https://elitvizyon.net/sitemap.xml\nSitemap: https://elitvizyon.net/news-sitemap.xml\n')
+    render_home_crawl_links(root)
     print(f'SEO: {len(CAT_HUBS)} kategori sayfası ({n_cat} güncellendi).')
     print(f'SEO: {len(entries)} statik haber sayfası ({changed} güncellendi, {pruned} eski klasör silindi), sitemap.xml ({n_ret} saklanan sayfa dahil), news-sitemap.xml ({n_news} haber), rss.xml ({n_rss} haber) ve robots.txt hazır.')
     return len(entries)
