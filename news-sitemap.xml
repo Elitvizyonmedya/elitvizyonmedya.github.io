@@ -2,13 +2,46 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/a89a32af09679fce/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T00:02:03+03:00</news:publication_date>
+      <news:title>Eyüpsultan&#x27;da tuğla yüklü kamyonet devrildi: Sürücü kurtarıldı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/ebae150fb769f3ca/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T00:00:30+03:00</news:publication_date>
+      <news:title>Van&#x27;daki depremin ardından yeni yıkım görüntüleri ortaya çıktı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/birlesmis-milletler-de-kritik-atama-catherine-pollard-gorevine-basla-7914ca/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T23:56:23+03:00</news:publication_date>
+      <news:title>Birleşmiş Milletler&#x27;de kritik atama: Catherine Pollard görevine başladı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/60131f645092dda1/</loc>
     <news:news>
       <news:publication>
         <news:name>Elitvizyon Medya</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-23T23:49:35+03:00</news:publication_date>
+      <news:publication_date>2026-12-23T23:53:27+03:00</news:publication_date>
       <news:title>BM&#x27;de Guterres&#x27;in yerine Catherine Pollard geçici genel sekreter oldu</news:title>
     </news:news>
   </url>
@@ -673,17 +706,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/a89a32af09679fce/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T21:02:03+03:00</news:publication_date>
-      <news:title>Eyüpsultan&#x27;da tuğla yüklü kamyonet devrildi: Sürücü kurtarıldı</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/407777edcbdb61bb/</loc>
     <news:news>
       <news:publication>
@@ -692,17 +714,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T21:00:46+03:00</news:publication_date>
       <news:title>Bakan Ersoy&#x27;dan Moskova&#x27;da turizm ve vize teması</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/ebae150fb769f3ca/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T21:00:30+03:00</news:publication_date>
-      <news:title>Van&#x27;daki depremin ardından yeni yıkım görüntüleri ortaya çıktı</news:title>
     </news:news>
   </url>
   <url>
@@ -2565,17 +2576,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/son-dakika/japonya-da-sismik-veri-soku-nukleer-santralde-incelemeler-durduruldu-f7083a/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T16:08:00+03:00</news:publication_date>
-      <news:title>Japonya&#x27;da sismik veri şoku: Nükleer santralde incelemeler durduruldu</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/741f45e07d0a13c4/</loc>
     <news:news>
       <news:publication>
@@ -2584,6 +2584,17 @@
       </news:publication>
       <news:publication_date>2026-12-23T16:08:00+03:00</news:publication_date>
       <news:title>Japonya&#x27;da nükleer santralde güvenlik incelemeleri donduruldu</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/japonya-da-sismik-veri-soku-nukleer-santralde-incelemeler-durduruldu-f7083a/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:08:00+03:00</news:publication_date>
+      <news:title>Japonya&#x27;da sismik veri şoku: Nükleer santralde incelemeler durduruldu</news:title>
     </news:news>
   </url>
   <url>
