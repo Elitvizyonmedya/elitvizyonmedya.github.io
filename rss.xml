@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 11:29:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:30:19 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Yediemin otoparklarının 2027 yılı yeni ücret tarifesi açıklandı</title>
@@ -61,6 +61,15 @@
       <pubDate>Wed, 23 Dec 2026 11:24:54 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/85e69cd6eebaa94e/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Çevre ve şehircilik yatırımları 2026'da 2,3 trilyon lirayı geçti</title>
+      <link>https://elitvizyon.net/haber/4bc6b86d59bbb338/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/4bc6b86d59bbb338/</guid>
+      <description>Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, 2026 yılı boyunca sosyal konut, kentsel dönüşüm, sıfır atık ve iklim alanlarında 2,3 trilyon liranın üzerinde yatırım hayata geçirdi.</description>
+      <pubDate>Wed, 23 Dec 2026 11:24:00 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/4bc6b86d59bbb338/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>RAMS Park'ta zemin yenileme çalışmalarında yeni aşama</title>
@@ -448,15 +457,6 @@
       <pubDate>Wed, 23 Dec 2026 09:57:01 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/74e954558bff052e/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Bakan Gürlek'ten Tayfun Kahraman kararı değerlendirmesi</title>
-      <link>https://elitvizyon.net/haber/0c8f41f93310006d/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/0c8f41f93310006d/</guid>
-      <description>Adalet Bakanı Akın Gürlek, İstanbul 13. Ağır Ceza Mahkemesinin Tayfun Kahraman hakkında verdiği karara ilişkin yerel mahkemenin ihlal kararının gereğini yerine getirdiğini belirtti.</description>
-      <pubDate>Wed, 23 Dec 2026 09:53:00 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/0c8f41f93310006d/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
