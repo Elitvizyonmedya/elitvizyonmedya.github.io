@@ -35,17 +35,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/5cdaa8632da0a941/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T01:41:41+03:00</news:publication_date>
-      <news:title>Aralık ayı Süper Dolunayı ve Soğuk Ay için heyecan</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/53f9ece25ef591fd/</loc>
     <news:news>
       <news:publication>
@@ -54,6 +43,17 @@
       </news:publication>
       <news:publication_date>2026-12-24T01:41:27+03:00</news:publication_date>
       <news:title>MasterChef Türkiye&#x27;de üçüncü ceketi kazanan Muhammed Yahya Haliloğlu kimdir</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/e31a68dd4984f3c6/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T01:41:19+03:00</news:publication_date>
+      <news:title>MasterChef Türkiye&#x27;de üçüncü ceket rekabeti</news:title>
     </news:news>
   </url>
   <url>
@@ -219,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T00:46:54+03:00</news:publication_date>
       <news:title>Rusya&#x27;dan Fransa ve İngiltere&#x27;ye nükleer savaş hazırlığı suçlaması</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/e31a68dd4984f3c6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T00:36:57+03:00</news:publication_date>
-      <news:title>MasterChef Türkiye&#x27;de üçüncü ceket rekabeti</news:title>
     </news:news>
   </url>
   <url>
@@ -637,6 +626,17 @@
       </news:publication>
       <news:publication_date>2026-12-23T23:12:00+03:00</news:publication_date>
       <news:title>Türkiye&#x27;den Peru&#x27;ya taziye mesajı: Heyelan felaketi sonrası taziye iletildi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/5cdaa8632da0a941/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T23:06:46+03:00</news:publication_date>
+      <news:title>Aralık ayı Süper Dolunayı ve Soğuk Ay için heyecan</news:title>
     </news:news>
   </url>
   <url>
