@@ -2197,6 +2197,10 @@ def generate_breaking_news(root):
     return rows
 
 
+# Korunan /haber/ sayfaları: news.json'dan düşse de silinmez (paylaşılan / kullanıcıya verilen bağlantılar)
+HABER_KEEP_IDS = {'6eecc3fe0972c04f', '0da3a9b0cb236d3e', '60d743e88f11b9e1', '552bd482c9c6e381', 'a685758f8a840b33'}
+
+
 def generate_seo(root=None):
     """news.json'dan /haber/<id>/index.html, sitemap.xml ve robots.txt üretir; eski haber klasörlerini siler."""
     import shutil
@@ -2227,7 +2231,7 @@ def generate_seo(root=None):
     pruned = 0
     for name in os.listdir(haber_dir):
         p = os.path.join(haber_dir, name)
-        if name not in ids and SEO_ID_RE.match(name) and os.path.isdir(p):
+        if name not in ids and name not in HABER_KEEP_IDS and SEO_ID_RE.match(name) and os.path.isdir(p):
             shutil.rmtree(p); pruned += 1
 
     updated = _parse_date(news.get('updated')) or datetime.now(timezone.utc)
