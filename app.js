@@ -659,7 +659,7 @@
         seenSl[key(it)] = 1; sliderNews.push(it);
       }
     }
-    // Sabit manşet: 2027 asgari ücret işveren maliyeti (1.) ve 2027 asgari ücret haberi (2.) (süreli; bitiş tarihinden sonra kendiliğinden kalkar)
+    // Sabit manşet: 2027 asgari ücret işveren maliyeti (4.) ve 2027 asgari ücret haberi (5.) (süreli; bitiş tarihinden sonra kendiliğinden kalkar)
     var PIN_UNTIL = Date.parse('2026-12-24T21:30:00+03:00');
     if (Date.now() < PIN_UNTIL) {
       var pinWage = {
@@ -678,7 +678,15 @@
         image: 'img/asgari-ucret-isveren-maliyeti-2027.webp',
         tag: 'EKONOMİ'
       };
-      sliderNews = [pinCost, pinWage].concat(sliderNews);
+      // Sabit haberlerin kopyaları varsa ayıkla; ilk 3 sıra en yeni haberler, sabitler 4. ve 5. sırada
+      var pinPaths = [pinCost.href, pinWage.href];
+      var pinTitles = [pinCost.title, pinWage.title];
+      sliderNews = sliderNews.filter(function (i) {
+        var h = String(i.href || i.url || '');
+        return !pinPaths.some(function (p) { return h.indexOf(p) !== -1; }) && pinTitles.indexOf(i.title) === -1;
+      });
+      sliderNews = sliderNews.slice(0, 3).concat([pinCost, pinWage], sliderNews.slice(3));
+      if (sliderNews.length > 14) sliderNews = sliderNews.slice(0, 14);
     }
     buildSlider(sliderNews, []);
     if (tkItems.length) { tkShow(); clearInterval(tkTimer); tkTimer = setInterval(tkNext, 5000); } else { $('tkN').hidden = true; }
