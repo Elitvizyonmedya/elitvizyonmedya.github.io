@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 22:10:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:16:46 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Ukrayna ile Rusya arasında iki günlük Noel ateşkesi başladı</title>
+      <link>https://elitvizyon.net/haber/7995488e75f27057/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/7995488e75f27057/</guid>
+      <description>Rusya Savunma Bakanlığı, Perşembe günü erken saatlerde yaptığı açıklamada, Ukrayna ile savaşta Noel ve yılbaşı dönemi için kararlaştırılan üç ateşkesin ilkinin yürürlüğe girdiğini…</description>
+      <pubDate>Wed, 23 Dec 2026 22:14:58 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/7995488e75f27057/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Afad'dan van muradiye depremi açıklaması</title>
       <link>https://elitvizyon.net/haber/2e9819b5d7603a95/</link>
@@ -32,7 +41,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/51a826551baef97c/</guid>
       <description>Çocuklar Duymasın, Seksenler ve Türk Malı gibi yapımlarla tanınan oyuncu Yalçın Özden yeniden ameliyata alındı.</description>
       <pubDate>Wed, 23 Dec 2026 21:59:13 +0000</pubDate>
-      <category>MAGAZİN</category>
+      <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/51a826551baef97c/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -167,7 +176,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/2d505d5eb75efdc3/</guid>
       <description>Fransa Dışişleri Bakanı Jean-Noel Barrot'un Lübnan'daki görüşmede sergilediği rahat tavırlar kamuoyunda tepkilere yol açtı.</description>
       <pubDate>Wed, 23 Dec 2026 21:14:31 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/2d505d5eb75efdc3/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -448,15 +457,6 @@
       <pubDate>Wed, 23 Dec 2026 19:15:00 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/e982bdbe72588e5b/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Borsa İstanbul çarşamba gününü yükselişle kapattı</title>
-      <link>https://elitvizyon.net/haber/42166f248c49632d/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/42166f248c49632d/</guid>
-      <description>BIST 100 endeksi çarşamba gününü yüzde 0,18 artışla 10.949,43 puandan tamamlarken, sektör endeksleri arasında en çok kazancı bankacılık elde etti.</description>
-      <pubDate>Wed, 23 Dec 2026 19:13:23 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/42166f248c49632d/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
