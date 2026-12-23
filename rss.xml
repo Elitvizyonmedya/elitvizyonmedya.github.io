@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 03:40:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:50:18 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Maradona'nın sağlık ekibinden altı kişi taksirle öldürmekten suçlu bulundu</title>
+      <link>https://elitvizyon.net/haber/cec32a9be22851ae/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/cec32a9be22851ae/</guid>
+      <description>Arjantin'de bir mahkeme, futbol efsanesi Diego Maradona'nın ölümüyle ilgili yakından takip edilen davayı sonuçlandırarak salı günü sağlık ekibinden altı kişiyi ihmal sonucu ölüme…</description>
+      <pubDate>Wed, 23 Dec 2026 03:45:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/cec32a9be22851ae/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Clint Eastwood hayatını kaybetti</title>
       <link>https://elitvizyon.net/haber/147d1b7eaa76d435/</link>
@@ -16,6 +25,15 @@
       <pubDate>Wed, 23 Dec 2026 03:37:35 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/147d1b7eaa76d435/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>ABD ile Küba arasındaki gerilim neden tırmanıyor?</title>
+      <link>https://elitvizyon.net/haber/efa5acbee05db289/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/efa5acbee05db289/</guid>
+      <description>ABD Başkanı Donald Trump, yönetiminin ulusal güvenlik tehdidi olarak nitelendirdiği Küba'daki komünist yönetimi devirmek amacıyla askeri harekat düzenleme ihtimalini defalarca…</description>
+      <pubDate>Wed, 23 Dec 2026 03:36:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/efa5acbee05db289/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Usta oyuncu ve yönetmen Clint Eastwood 96 yaşında hayatını kaybetti</title>
@@ -439,24 +457,6 @@
       <pubDate>Tue, 22 Dec 2026 22:46:29 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/9a95d8da679c1994/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Giresun'da 13 yaşındaki çocuk 8. kattan düşerek ağır yaralandı</title>
-      <link>https://elitvizyon.net/haber/358883628a083c93/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/358883628a083c93/</guid>
-      <description>Giresun’un Tirebolu ilçesinde meydana gelen olayda 13 yaşındaki çocuk apartmanın 8. katından düşerek ağır yaralandı.</description>
-      <pubDate>Tue, 22 Dec 2026 22:45:53 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/358883628a083c93/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Amerikan Kongresi'nden yapay zeka çip ihracatına yasak</title>
-      <link>https://elitvizyon.net/haber/7fb06734d3aea5f4/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/7fb06734d3aea5f4/</guid>
-      <description>Teknoloji şirketi Nvidia'nın CEO'sunun adının karıştığı olayın ardından Amerikan Kongresi, yapay zeka çip ihracatını oybirliğiyle yasaklayan bir yasa çıkardı.</description>
-      <pubDate>Tue, 22 Dec 2026 22:41:22 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/7fb06734d3aea5f4/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
