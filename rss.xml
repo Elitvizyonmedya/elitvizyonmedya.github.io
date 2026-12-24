@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 18:30:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:40:18 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>MasterChef Türkiye'de üçüncü ceket rekabeti</title>
@@ -43,6 +43,15 @@
       <pubDate>Thu, 24 Dec 2026 18:28:46 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/69b1c0f29c88a198/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Yeniden Refah Partisi'nde Suat Kılıç da istifa etti</title>
+      <link>https://elitvizyon.net/haber/dde5a0b3a9719fb4/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/dde5a0b3a9719fb4/</guid>
+      <description>Yeniden Refah Partisi'nde, Konya Milletvekili Ali Yüksel'in ayrılığının ardından Genel Başkan Yardımcısı Suat Kılıç da partisinden istifa ettiğini duyurdu.</description>
+      <pubDate>Thu, 24 Dec 2026 18:28:40 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/dde5a0b3a9719fb4/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Hürmüz Boğazı'nda Petrol Tankeri Mayına Çarptı</title>
@@ -448,15 +457,6 @@
       <pubDate>Thu, 24 Dec 2026 16:34:03 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/588646ef5faf2b44/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>2027 Milli Piyango yılbaşı çekilişi için geri sayım</title>
-      <link>https://elitvizyon.net/haber/f812876bd06f356e/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/f812876bd06f356e/</guid>
-      <description>2027 Milli Piyango yılbaşı özel çekilişinde büyük ikramiye 1 milyar TL olarak belirlenirken bilet sahipleri sonuçları bekliyor.</description>
-      <pubDate>Thu, 24 Dec 2026 16:26:32 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/f812876bd06f356e/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
