@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/0f8f523e838d2a3b/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T02:38:35+03:00</news:publication_date>
+      <news:title>Hollanda&#x27;dan Meta’nın akıllı gözlüklerine yasak</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/fdc3d23c489f30f6/</loc>
     <news:news>
       <news:publication>
@@ -802,17 +813,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T23:40:00+03:00</news:publication_date>
       <news:title>Avrupa ve Kanada&#x27;da siber saldırı alarmı: 72 saatlik hazırlık çağrısı yapıldı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/0f8f523e838d2a3b/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T23:38:35+03:00</news:publication_date>
-      <news:title>Hollanda&#x27;dan Meta’nın akıllı gözlüklerine yasak</news:title>
     </news:news>
   </url>
   <url>
