@@ -37,6 +37,25 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="preload" as="image" href="img/logo-512.webp" type="image/webp">
 <link rel="stylesheet" href="style.css?v=35">
+<style>
+/* Premium ilgi kartı */
+.pr-card{background:#fff;border:1px solid var(--line);border-left:5px solid var(--red);border-radius:12px;padding:18px 20px;display:flex;align-items:center;gap:18px;box-shadow:0 8px 24px -18px rgba(0,0,0,.35)}
+.pr-tx{flex:1;min-width:0}
+.pr-k{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.12em;color:var(--red);margin-bottom:4px}
+.pr-card h3{margin:0 0 6px;font-size:1.15rem;color:var(--ink);line-height:1.25}
+.pr-card p{margin:0;color:var(--tx);font-size:.93rem;line-height:1.45}
+.pr-act{flex:none;display:flex;flex-direction:column;align-items:stretch;gap:6px;min-width:150px}
+.pr-btn{border:0;border-radius:8px;padding:11px 20px;background:var(--red);color:#fff;font-weight:700;font-size:.98rem;font-family:inherit;cursor:pointer}
+.pr-btn:hover{background:var(--red-d)}
+.pr-btn[disabled]{cursor:default}
+.pr-btn.is-saved{background:#146c32}
+.pr-msg{margin:0;font-size:.85rem;text-align:center}
+.pr-msg.is-err{color:var(--red-d)}
+.pr-acc{margin:18px 0 0;padding:14px 16px;flex-direction:column;align-items:stretch;gap:12px}
+.pr-acc .pr-act{min-width:0}
+.pr-note{margin:0 0 14px;padding:10px 12px;border-radius:8px;background:#fdecee;color:var(--red-d);font-weight:600;font-size:.92rem}
+@media(max-width:640px){.pr-card{flex-direction:column;align-items:stretch;padding:16px}.pr-act{min-width:0}}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -336,6 +355,20 @@
     </div>
   </section>
 
+  <section class="wrap blk" id="premiumIlgi" aria-label="Elitvizyon Premium">
+    <div class="pr-card" data-premium>
+      <div class="pr-tx">
+        <span class="pr-k">PREMIUM</span>
+        <h3>Elitvizyon Premium çok yakında</h3>
+        <p>Haberler hep ücretsiz kalacak. Premium için reklamsız okuma, dergi arşivi ve iş dünyasına özel haftalık rapor gibi seçenekleri düşünüyoruz.</p>
+      </div>
+      <div class="pr-act">
+        <button type="button" class="pr-btn">Haber ver</button>
+        <p class="pr-msg" role="status" aria-live="polite" hidden></p>
+      </div>
+    </div>
+  </section>
+
   <section class="wrap blk" id="iletisim">
     <div class="sh ev"><h2>İLETİŞİM</h2></div>
     <p class="blk-sub">Program, dergi, reklam ve iş birliği talepleriniz için bize ulaşın.</p>
@@ -525,6 +558,7 @@
       <p class="uy-loading" id="uyLoading">Yükleniyor…</p>
 
       <div id="uyAuth" hidden>
+        <p class="pr-note" id="prLoginNote" hidden>Premium için haber vermek istiyorsan önce ücretsiz üye olman gerekiyor. Giriş yap veya kayıt ol; sonra isteğini otomatik kaydedeceğiz.</p>
         <div class="uy-tabs" id="uyTabs" role="tablist" aria-label="Üyelik işlemleri">
           <button type="button" class="uy-tab on" id="uyTab-giris" role="tab" aria-selected="true" aria-controls="uyPane-giris">Giriş Yap</button>
           <button type="button" class="uy-tab" id="uyTab-kayit" role="tab" aria-selected="false" aria-controls="uyPane-kayit">Kayıt Ol</button>
@@ -588,6 +622,17 @@
           <div><dt>Kayıt Tarihi</dt><dd id="uyAccDate">–</dd></div>
         </dl>
         <span id="uyAccName" hidden></span>
+    <div class="pr-card pr-acc" data-premium>
+      <div class="pr-tx">
+        <span class="pr-k">PREMIUM</span>
+        <h3>Elitvizyon Premium çok yakında</h3>
+        <p>Haberler hep ücretsiz kalacak. Premium için reklamsız okuma, dergi arşivi ve iş dünyasına özel haftalık rapor gibi seçenekleri düşünüyoruz.</p>
+      </div>
+      <div class="pr-act">
+        <button type="button" class="pr-btn">Haber ver</button>
+        <p class="pr-msg" role="status" aria-live="polite" hidden></p>
+      </div>
+    </div>
         <button type="button" class="uy-btn uy-btn-o" id="uySignOut">Çıkış Yap</button>
       </div>
     </div>
@@ -713,6 +758,7 @@
 <script src="dergi.js?v=30" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js" defer></script>
 <script src="uyelik.js?v=30" defer></script>
+<script src="premium.js?v=1" defer></script>
 <script src="istatistik.js?v=30" defer></script>
 <script src="yorumlar.js?v=32" defer></script>
 </body>
