@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 04:10:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:20:26 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Nikah fotoğraflarını kaldırdı</title>
+      <link>https://elitvizyon.net/haber/b97aaf8ded061d46/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/b97aaf8ded061d46/</guid>
+      <description>Nesrin Cavadzade, mayıs ayında evlendiği Kadir Taner Uçar ile nikah fotoğraflarını sosyal medya hesabından kaldırdı. Oyuncunun bu hamlesi ayrılık iddialarını beraberinde getirdi</description>
+      <pubDate>Thu, 24 Dec 2026 04:09:51 +0000</pubDate>
+      <category>MAGAZİN</category>
+      <media:content url="https://elitvizyon.net/haber/b97aaf8ded061d46/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Asgari ücrete güçlü destek</title>
       <link>https://elitvizyon.net/haber/c5a7b1a6133c5087/</link>
@@ -23,6 +32,15 @@
       <description>Avrupa Birliği'nin, Türkiye ile ilişkilerinde giderek daha belirgin hale gelen büyük bir çelişkisi var! Güvenlik, savunma, enerji, göç ve jeopolitik dengeler söz konusu olduğunda…</description>
       <pubDate>Thu, 24 Dec 2026 04:08:04 +0000</pubDate>
       <category>GÜNDEM</category>
+    </item>
+    <item>
+      <title>Hafta sonu yağışlı geçecek: İşte bölge bölge hava durumu</title>
+      <link>https://elitvizyon.net/haber/99b3b52d68b892a1/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/99b3b52d68b892a1/</guid>
+      <description>Hafta sonu yurt genelinde yağışlı hava etkisini gösterecek. Batı ve güney bölgelerde yağmur beklenirken, Doğu Anadolu'nun doğusunda kar yağışı tahmin ediliyor. 24/12/2026 07:08</description>
+      <pubDate>Thu, 24 Dec 2026 04:08:00 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/99b3b52d68b892a1/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Mehmet Uçum bahane...</title>
@@ -62,7 +80,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/e811bb50721d9eee/</guid>
       <description>Kademeli emeklilik düzenlemesi, 2026 yılında da milyonlarca çalışanın gündemindeki yerini koruyor. Özellikle Emeklilikte Yaşa Takılanlar (EYT) düzenlemesinden yararlanamayan ve…</description>
       <pubDate>Thu, 24 Dec 2026 04:05:38 +0000</pubDate>
-      <category>EKONOMİ</category>
+      <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/e811bb50721d9eee/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -73,6 +91,15 @@
       <pubDate>Thu, 24 Dec 2026 04:04:18 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/8e3d31119cab4bd1/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Hava Durumu (24-12-2026)</title>
+      <link>https://elitvizyon.net/haber/94bdda55d3c019b6/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/94bdda55d3c019b6/</guid>
+      <description>Marmara Bölgesinde parçalı bulutlu bir hava hakim ancak Edirne dolaylarında sağanak yağışlar etkili oluyor. Gündüz sıcaklıkları İstanbul ve Edirne'de 13, Bursa'da 16, Kocaeli'de…</description>
+      <pubDate>Thu, 24 Dec 2026 04:01:47 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/94bdda55d3c019b6/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Oturma şeklimiz demans riskini azaltabilir</title>
@@ -224,7 +251,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/53f9ece25ef591fd/</guid>
       <description>MasterChef Türkiye'nin finaline yaklaşılırken 23 Aralık akşamı 3. ceketi kazanan Muhammed Yahya Haliloğlu'nun hayatı merak ediliyor.</description>
       <pubDate>Thu, 24 Dec 2026 01:41:27 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/53f9ece25ef591fd/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -314,7 +341,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/9d358297342822ec/</guid>
       <description>Rusya Devlet Duması Başkanı Volodin, Fransa ve İngiltere'yi nükleer savaş hazırlığı yapmakla suçlayarak Moskova ile Avrupa başkentleri arasındaki gerilimi tırmandırdı.</description>
       <pubDate>Thu, 24 Dec 2026 00:46:54 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/9d358297342822ec/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -332,7 +359,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/01165ea67246047c/</guid>
       <description>Asgari ücretin 36 bin 521 TL olarak açıklanmasının ardından milyonlarca emekli maaş zammı için bekleyişe geçti.</description>
       <pubDate>Thu, 24 Dec 2026 00:21:26 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/01165ea67246047c/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -424,33 +451,6 @@
       <pubDate>Wed, 23 Dec 2026 23:24:20 +0000</pubDate>
       <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/ab2d65927c0b8292/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Yunanistan'da dinleme skandalı: Miçotakis'in yeğeni gözaltına alındı</title>
-      <link>https://elitvizyon.net/haber/d608beff965b45e9/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/d608beff965b45e9/</guid>
-      <description>Yunanistan'da sarsıntı yaratan İsrail bağlantılı dinleme skandalında, dönemin Başbakanlık Genel Sekreteri Grigoris Dimitriadis gözaltına alındı.</description>
-      <pubDate>Wed, 23 Dec 2026 23:22:31 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/d608beff965b45e9/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Adalet Bakanı Gürlek'ten atama ve terfi açıklaması</title>
-      <link>https://elitvizyon.net/haber/7984edebb705335b/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/7984edebb705335b/</guid>
-      <description>Adalet Bakanı Akın Gürlek, Yargıda Birlik Derneğini ziyaretinde yaptığı açıklamada, atama ve terfi yönetmeliğinin değiştiğini ve doğu-batı ayrımının kaldırıldığını bildirdi.</description>
-      <pubDate>Wed, 23 Dec 2026 22:55:59 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/7984edebb705335b/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Peru'daki Heyelan Felaketi İçin Türkiye'den Taziye Mesajı</title>
-      <link>https://elitvizyon.net/haber/710c20f0f288dfab/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/710c20f0f288dfab/</guid>
-      <description>Dışişleri Bakanlığı, Peru'da meydana gelen heyelanlar nedeniyle hayatını kaybedenler için taziye mesajı yayımladı.</description>
-      <pubDate>Wed, 23 Dec 2026 22:44:11 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/710c20f0f288dfab/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
