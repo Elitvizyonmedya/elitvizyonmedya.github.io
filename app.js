@@ -292,6 +292,58 @@
       (y.ozet ? '<span class="kose-oz">' + esc(y.ozet) + '</span>' : '') +
       (meta ? '<small>' + meta + '</small>' : '') + '</span></a>';
   }
+  function yazarInitials(name) {
+    var skip = { av: 1, dr: 1, prof: 1, 'doç': 1, uzm: 1, 'öğr': 1, 'gör': 1 };
+    var w = String(name || '').replace(/\./g, ' ').split(/\s+/).filter(function (x) { return x && !skip[x.toLocaleLowerCase('tr-TR')]; });
+    return w.slice(0, 2).map(function (x) { return x.charAt(0).toLocaleUpperCase('tr-TR'); }).join('') || '✍';
+  }
+  // Ana sayfa Yazarlar bandı kartı: scripts/fetch_news.py _home_kose_card() ile aynı işaretleme
+  function yazarCard(y) {
+    var a = String(y.yazarSlug || '').trim(), sl = yaziSlug(y);
+    var href = /^[a-z0-9-]+$/.test(a) && /^[a-z0-9-]+$/.test(sl) ? '/kose-yazilari/' + a + '/' + sl + '/' : '#/yazi/' + encodeURIComponent(sl);
+    var ph = /^[a-z0-9-]+$/.test(a)
+      ? '<img src="/kose-yazilari/' + a + '/foto.webp" alt="" width="96" height="96" loading="lazy" decoding="async" data-ini="' + esc(yazarInitials(y.yazar)) + '">'
+      : '<span class="yz-ini" aria-hidden="true">' + esc(yazarInitials(y.yazar)) + '</span>';
+    return '<a class="yz-card" href="' + esc(href) + '"><span class="yz-ph">' + ph + '</span>' +
+      '<span class="yz-name">' + esc(y.yazar || '') + '</span>' +
+      (y.kurum ? '<span class="yz-role">' + esc(y.kurum) + '</span>' : '') +
+      '<b class="yz-title">' + esc(y.baslik || '') + '</b></a>';
+  }
+  function yazarFotoFallback(img) {
+    if (!img || img.tagName !== 'IMG' || !img.parentNode || !img.parentNode.classList.contains('yz-ph')) return;
+    var sp = document.createElement('span'); sp.className = 'yz-ini'; sp.setAttribute('aria-hidden', 'true');
+    sp.textContent = img.getAttribute('data-ini') || '✍';
+    img.parentNode.replaceChild(sp, img);
+  }
+  function yazarNav() {
+    var sec = $('koseYazilari'), t = $('koseHome');
+    if (!sec || !t) return;
+    var nav = qs('.yz-nav', sec), btns = qsa('.yz-arr', sec);
+    function upd() {
+      var max = t.scrollWidth - t.clientWidth;
+      if (nav) nav.hidden = max <= 2;
+      btns.forEach(function (b) {
+        var d = Number(b.getAttribute('data-dir'));
+        b.disabled = d < 0 ? t.scrollLeft <= 2 : t.scrollLeft >= max - 2;
+      });
+    }
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var c = t.querySelector('.yz-card');
+        var step = c ? (c.getBoundingClientRect().width + (parseFloat(getComputedStyle(t).columnGap) || 0)) : t.clientWidth;
+        var n = Math.max(1, Math.floor((t.clientWidth + 2) / step));
+        var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+        t.scrollBy({ left: Number(b.getAttribute('data-dir')) * step * n, behavior: reduce ? 'auto' : 'smooth' });
+      });
+    });
+    t.addEventListener('scroll', upd, { passive: true });
+    window.addEventListener('resize', upd);
+    if (window.ResizeObserver) new ResizeObserver(upd).observe(t);
+    t.addEventListener('error', function (e) { yazarFotoFallback(e.target); }, true);
+    qsa('img', t).forEach(function (im) { if (im.complete && !im.naturalWidth) yazarFotoFallback(im); });
+    upd();
+    sec._yzUpd = upd;
+  }
   function setYazilar(data) {
     var list = Array.isArray(data) ? data : (data && Array.isArray(data.yazilar) ? data.yazilar : []);
     YAZI = list.filter(function (y) { return y && typeof y === 'object' && (y.baslik || y.slug); });
@@ -299,7 +351,7 @@
     var home = $('koseYazilari');
     if (home) {
       // yazilar.json yüklenemezse sayfadaki hazır kartlar görünür kalsın
-      home.hidden = !YAZI.length && !qs('#koseHome .kose-card');
+      home.hidden = !YAZI.length && !qs('#koseHome .yz-card');
       if (YAZI.length) {
         // Her yazardan yalnızca en yeni yazı; YAZI en yeniden eskiye sıralı olduğu için ilk görülen en yenisidir
         var seenA = {}, homeY = [];
@@ -308,10 +360,12 @@
           if (seenA[k]) return;
           seenA[k] = 1; homeY.push(y);
         });
-        $('koseHome').innerHTML = homeY.map(koseCard).join('');
+        $('koseHome').innerHTML = homeY.map(yazarCard).join('');
+        if (home._yzUpd) home._yzUpd();
       }
     }
   }
+  yazarNav();
   function showKose() {
     hideViews(); vKose.hidden = false; setActive('kose');
     $('koseList').innerHTML = YAZI.map(koseCard).join('');

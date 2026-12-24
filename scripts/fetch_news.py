@@ -2478,7 +2478,7 @@ def _home_kose_items(root):
             img = ''
         if img and not img.startswith('https://'):
             img = '/' + img.lstrip('/')
-        out.append({'href': href, 'title': title, 'yazar': yazar, 'kurum': str(y.get('kurum') or '').strip(),
+        out.append({'href': href, 'title': title, 'yazar': yazar, 'author': author, 'kurum': str(y.get('kurum') or '').strip(),
                     'tarih': str(y.get('tarih') or '').strip(), 'ozet': ' '.join(str(y.get('ozet') or '').split()),
                     'image': img, 'i': i})
     out.sort(key=lambda x: x['i'])
@@ -2486,17 +2486,39 @@ def _home_kose_items(root):
     return out
 
 
-def _home_kose_card(x):
-    """app.js koseCard() ile aynı kart, bağlantı gerçek köşe yazısı sayfasına."""
-    meta = ' · '.join(_e(v) for v in (x['yazar'], x['kurum'], _home_kose_date(x['tarih'])) if v)
-    s = '<a class="kose-card" href="' + _e(x['href']) + '">'
-    s += ('<img src="' + _e(x['image']) + '" alt="" loading="lazy">') if x['image'] else '<span class="kose-noimg" aria-hidden="true">✍</span>'
-    s += '<span class="kose-tx"><b>' + _e(x['title']) + '</b>'
-    if x['ozet']:
-        s += '<span class="kose-oz">' + _e(x['ozet']) + '</span>'
-    if meta:
-        s += '<small>' + meta + '</small>'
-    return s + '</span></a>'
+def _home_kose_initials(name):
+    """Yazar adından baş harfler (Türkçe büyük harf): 'Av. Yusuf Mollaoğlu' -> 'YM'."""
+    words = [w for w in str(name or '').replace('.', ' ').split() if w and w.lower() not in ('av', 'dr', 'prof', 'doç', 'uzm', 'öğr', 'gör')]
+    up = lambda c: {'i': 'İ', 'ı': 'I'}.get(c, c.upper())
+    return ''.join(up(w[0]) for w in words[:2]) or '✍'
+
+
+def _home_kose_strip(items):
+    """Her yazardan yalnızca en yeni yazı (items en yeniden eskiye sıralı)."""
+    seen, out = set(), []
+    for x in items:
+        k = (x.get('author') or x['yazar']).strip().lower()
+        if k in seen:
+            continue
+        seen.add(k)
+        out.append(x)
+    return out
+
+
+def _home_kose_card(x, root=None):
+    """Ana sayfa Yazarlar bandı kartı; app.js yazarCard() ile aynı işaretleme. Tamamı gerçek köşe yazısı sayfasına bağlantı."""
+    author = x.get('author') or ''
+    foto = f'kose-yazilari/{author}/foto.webp'
+    if author and root and os.path.isfile(os.path.join(root, foto)):
+        ph = '<img src="/' + foto + '" alt="" width="96" height="96" loading="lazy" decoding="async">'
+    else:
+        ph = '<span class="yz-ini" aria-hidden="true">' + _e(_home_kose_initials(x['yazar'])) + '</span>'
+    s = '<a class="yz-card" href="' + _e(x['href']) + '"><span class="yz-ph">' + ph + '</span>'
+    s += '<span class="yz-name">' + _e(x['yazar']) + '</span>'
+    if x.get('kurum'):
+        s += '<span class="yz-role">' + _e(x['kurum']) + '</span>'
+    s += '<b class="yz-title">' + _e(x['title']) + '</b></a>'
+    return s
 
 
 def render_home_crawl_links(root):
@@ -2585,26 +2607,26 @@ def render_home_crawl_links(root):
     return True
 
 def render_home_kose_links(root):
-    """Ana sayfadaki #koseYazilari bölümüne /kose-yazilari/ ve tüm köşe yazılarının bağlantılarını yazar."""
+    """Ana sayfadaki Yazarlar bandına (#koseYazilari, SICAK GÜNDEM'in altında) her yazarın en yeni yazısının kartını yazar."""
     items = _home_kose_items(root)
     if not items:
         return False
+    items = _home_kose_strip(items)
     path = os.path.join(root, 'index.html')
     try:
         with open(path, encoding='utf-8') as f:
             doc = f.read()
     except Exception:
         return False
-    new = _home_set_block(doc, r'<div class="kose-grid" id="koseHome">', ''.join(_home_kose_card(x) for x in items))
+    new = _home_set_block(doc, r'<div class="yz-track" id="koseHome">', ''.join(_home_kose_card(x, root) for x in items))
     if new == doc and 'id="koseHome">' + HOME_CRAWL_START not in doc:
         return False
-    new = re.sub(r'<section class="wrap blk" id="koseYazilari"(?: hidden)?>.*?</section>',
-                 lambda m: m.group(0).replace('<section class="wrap blk" id="koseYazilari" hidden>',
-                                              '<section class="wrap blk" id="koseYazilari">', 1)
+    new = re.sub(r'<section class="[^"]*" id="koseYazilari"(?: hidden)?>.*?</section>',
+                 lambda m: m.group(0).replace('id="koseYazilari" hidden>', 'id="koseYazilari">', 1)
                  .replace('href="#/kose-yazilari"', 'href="/kose-yazilari/"'), new, count=1, flags=re.S)
     if new != doc:
         _write_if_changed(path, new)
-    print(f'Ana sayfa köşe yazıları: {len(items)} yazı index.html içine yazıldı{" (güncellendi)" if new != doc else ""}.')
+    print(f'Ana sayfa yazarlar bandı: {len(items)} yazar index.html içine yazıldı{" (güncellendi)" if new != doc else ""}.')
     return True
 
 
