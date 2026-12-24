@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/fdc3d23c489f30f6/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T02:33:33+03:00</news:publication_date>
+      <news:title>Vincenzo Italiano&#x27;dan maç sonu açıklaması</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/43eda82a046f2d94/</loc>
     <news:news>
       <news:publication>
@@ -835,17 +846,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T23:34:45+03:00</news:publication_date>
       <news:title>Savunma sistemlerinde kritik sevkiyat: S-400 hava savunma bataryaları Endonezya&#x27;ya gidiyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/fdc3d23c489f30f6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T23:33:33+03:00</news:publication_date>
-      <news:title>Vincenzo Italiano&#x27;dan maç sonu açıklaması</news:title>
     </news:news>
   </url>
   <url>
