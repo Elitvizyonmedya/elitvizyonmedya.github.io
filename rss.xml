@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 17:11:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:20:25 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Küba'da ABD tatbikatı endişesi</title>
@@ -162,15 +162,6 @@
       <media:content url="https://elitvizyon.net/haber/06c5e06bf330a5a8/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>TUSAŞ'tan Dikkat Çeken İkinci Paylaşım</title>
-      <link>https://elitvizyon.net/haber/89a19af36ad06e83/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/89a19af36ad06e83/</guid>
-      <description>Cumhurbaşkanı Erdoğan'ın KAAN sembollü kravatıyla dikkat çekmesinin ardından TUSAŞ, arka arkaya yaptığı paylaşımlarla gündem yarattı.</description>
-      <pubDate>Thu, 24 Dec 2026 16:39:39 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/89a19af36ad06e83/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>Beşiktaş ve Eskişehirspor Türkiye Kupası'nda karşı karşıya geliyor</title>
       <link>https://elitvizyon.net/haber/8af458a068b42275/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/8af458a068b42275/</guid>
@@ -205,15 +196,6 @@
       <pubDate>Thu, 24 Dec 2026 16:34:03 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/588646ef5faf2b44/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>24 Aralık 2026 Gelişmeleri</title>
-      <link>https://elitvizyon.net/haber/80ebe2e6aca19a40/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/80ebe2e6aca19a40/</guid>
-      <description>24 Aralık 2026 Perşembe günü Türkiye'de ve dünyada öne çıkan gelişmeler yaşandı.</description>
-      <pubDate>Thu, 24 Dec 2026 16:27:44 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/80ebe2e6aca19a40/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>2027 Milli Piyango yılbaşı çekilişi için geri sayım</title>
@@ -457,6 +439,24 @@
       <pubDate>Thu, 24 Dec 2026 15:08:31 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/e8b23371a2a523e7/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Hollanda'da Meta'nın akıllı gözlüğüne satış yasağı</title>
+      <link>https://elitvizyon.net/haber/9809056a3a3b02f3/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/9809056a3a3b02f3/</guid>
+      <description>Hollanda mahkemesi, özel hayatın gizliliğini ihlal ettiği gerekçesiyle Meta'nın akıllı gözlüğünün ülkede satışını yasakladı.</description>
+      <pubDate>Thu, 24 Dec 2026 15:01:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/9809056a3a3b02f3/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>ak parti sözcüsü çelikten kılıçdaroğluna tepki</title>
+      <link>https://elitvizyon.net/haber/cbd19951b2c1a24f/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/cbd19951b2c1a24f/</guid>
+      <description>ak parti genel başkan yardımcısı ve parti sözcüsü ömer çelik, chp genel başkanı kemal kılıçdaroğlu'nun il ve ilçe başkanlarına yönelik sözlerine tepki gösterdi.</description>
+      <pubDate>Thu, 24 Dec 2026 14:55:00 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/cbd19951b2c1a24f/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
