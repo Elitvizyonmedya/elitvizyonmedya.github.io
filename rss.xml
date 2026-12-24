@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 02:30:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:40:19 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Arap Koalisyonu: Husilerin Suudi Arabistana fırlattığı balistik füze imha edildi</title>
+      <link>https://elitvizyon.net/haber/2c5d20e4ef16b739/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/2c5d20e4ef16b739/</guid>
+      <description>Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, İran destekli Husilerin Suudi Arabistan'ın doğu bölgesine balistik füzeyle düzenlediği…</description>
+      <pubDate>Thu, 24 Dec 2026 02:28:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/2c5d20e4ef16b739/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Bakan Kacır: Türkiye'ye tersine beyin göçü yaşanıyor</title>
       <link>https://elitvizyon.net/haber/d7144671eee2b562/</link>
@@ -448,15 +457,6 @@
       <pubDate>Wed, 23 Dec 2026 20:02:40 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/862d59d774b9bdec/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Türk Devletleri Teşkilatı Sivil Koruma Mekanizması Meclis'ten geçti</title>
-      <link>https://elitvizyon.net/haber/e8012e9c70abfe83/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/e8012e9c70abfe83/</guid>
-      <description>Türk dünyasında dayanışmayı güçlendirmeyi amaçlayan Türk Devletleri Teşkilatı Sivil Koruma Mekanizmasının kurulmasına ilişkin anlaşma TBMM Genel Kurulunda onaylandı.</description>
-      <pubDate>Wed, 23 Dec 2026 19:54:28 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/e8012e9c70abfe83/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>

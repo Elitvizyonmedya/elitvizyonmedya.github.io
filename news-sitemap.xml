@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/2c5d20e4ef16b739/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T05:28:00+03:00</news:publication_date>
+      <news:title>Arap Koalisyonu: Husilerin Suudi Arabistana fırlattığı balistik füze imha edildi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/suudi-arabistan-a-yonelik-balistik-fuze-saldirisi-havada-imha-edildi-ff77ef/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T05:28:00+03:00</news:publication_date>
+      <news:title>Suudi Arabistan&#x27;a yönelik balistik füze saldırısı havada imha edildi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/rusya-ile-vize-muafiyeti-gundemde-bakanliktan-surecle-ilgili-kritik-55fdc5/</loc>
     <news:news>
       <news:publication>
@@ -1630,17 +1652,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/ca26ec82d629dc0b/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T20:04:00+03:00</news:publication_date>
-      <news:title>Batı Şeria&#x27;da iki haftada yaklaşık 900 gözaltı ve saha sorgusu yapıldı</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/son-dakika/bati-seria-da-yogun-operasyon-iki-haftada-yaklasik-900-gozalti-af6340/</loc>
     <news:news>
       <news:publication>
@@ -1649,6 +1660,17 @@
       </news:publication>
       <news:publication_date>2026-12-23T20:04:00+03:00</news:publication_date>
       <news:title>Batı Şeria&#x27;da Yoğun Operasyon: İki Haftada Yaklaşık 900 Gözaltı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/ca26ec82d629dc0b/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T20:04:00+03:00</news:publication_date>
+      <news:title>Batı Şeria&#x27;da iki haftada yaklaşık 900 gözaltı ve saha sorgusu yapıldı</news:title>
     </news:news>
   </url>
   <url>
