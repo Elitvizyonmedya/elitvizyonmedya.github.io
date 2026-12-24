@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 13:10:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:20:17 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Türkiye Sağlık Vadisi Endüstri Bölgesi kuruluyor</title>
+      <link>https://elitvizyon.net/haber/aec115efa8c8b3c3/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/aec115efa8c8b3c3/</guid>
+      <description>Ankara'nın Kızılcahamam ilçesindeki bazı alanlar, Türkiye Sağlık Vadisi Endüstri Bölgesi olarak ilan edildi.</description>
+      <pubDate>Thu, 24 Dec 2026 13:29:50 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/aec115efa8c8b3c3/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Alperen Şengün'den Philadelphia karşısında tarihi performans</title>
       <link>https://elitvizyon.net/haber/a7c952247b99bf65/</link>
@@ -25,6 +34,15 @@
       <pubDate>Thu, 24 Dec 2026 13:10:04 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/98d55ca2c0c9e07b/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Tanap 1811 kilometrelik boru hattının dijital ikizini oluşturdu</title>
+      <link>https://elitvizyon.net/haber/7189b3e63e144c33/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/7189b3e63e144c33/</guid>
+      <description>Trans Anadolu Doğal Gaz Boru Hattı, 1811 kilometrelik hattın dijital ikizini hayata geçirdi. Yeni altyapı risk değerlendirmesi ve bakım planlamasında kullanılacak.</description>
+      <pubDate>Thu, 24 Dec 2026 13:03:00 +0000</pubDate>
+      <category>EKONOMİ</category>
+      <media:content url="https://elitvizyon.net/haber/7189b3e63e144c33/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Sağlık Bakanlığı'ndan salgın iddialarına açıklama</title>
@@ -77,7 +95,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/8bdb9785765ad3d5/</guid>
       <description>Trabzonspor, Tottenham Hotspur forması giyen Richarlison’un transferi için kulübü ve oyuncuyla anlaşmaya vardığını duyurdu.</description>
       <pubDate>Thu, 24 Dec 2026 12:46:09 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/8bdb9785765ad3d5/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -133,15 +151,6 @@
       <pubDate>Thu, 24 Dec 2026 12:32:18 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/12865685b3205bbd/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Suşehri'nde özel gereksinimli öğrenciler için farkındalık etkinliği</title>
-      <link>https://elitvizyon.net/haber/3e9d4534d7156a68/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/3e9d4534d7156a68/</guid>
-      <description>Suşehri'nde özel gereksinimli öğrencilerin katılımıyla çeşitli farkındalık etkinlikleri düzenlendi.</description>
-      <pubDate>Thu, 24 Dec 2026 12:30:56 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/3e9d4534d7156a68/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Sabri'nin hayatını kaybettiği trafik kazasında sürücüye hapis cezası</title>
@@ -446,15 +455,6 @@
       <pubDate>Thu, 24 Dec 2026 11:07:52 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/7692618a13e57164/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>ABD'de Küba mesaisi ve yönetim içi anlaşmazlık iddiası</title>
-      <link>https://elitvizyon.net/haber/690cfaba5e769b6f/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/690cfaba5e769b6f/</guid>
-      <description>ABD'nin Küba üzerindeki baskıyı artırmak için hazırlık yaptığı ve Washington yönetiminde izlenecek yol konusunda anlaşmazlık yaşandığı öne sürüldü.</description>
-      <pubDate>Thu, 24 Dec 2026 11:07:44 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/690cfaba5e769b6f/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
