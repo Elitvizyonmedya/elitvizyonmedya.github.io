@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 15:40:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:41:18 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>MEB'den uzman ve başöğretmenlik başvuruları için kılavuz</title>
@@ -34,6 +34,24 @@
       <pubDate>Thu, 24 Dec 2026 15:32:31 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/53f9ece25ef591fd/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Borsa günü yükselişle tamamladı</title>
+      <link>https://elitvizyon.net/haber/20df858d07778317/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/20df858d07778317/</guid>
+      <description>Borsa İstanbul'da BIST 100 endeksi günü değer kazancıyla kapattı.</description>
+      <pubDate>Thu, 24 Dec 2026 15:31:45 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/20df858d07778317/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>117 yıllık Cevat Bey Konağı restore edildi</title>
+      <link>https://elitvizyon.net/haber/a9450a2b29496022/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/a9450a2b29496022/</guid>
+      <description>Ordu'nun Çamaş ilçesinde bulunan tarihi Cevat Bey Konağı'nın restorasyon çalışmaları tamamlandı.</description>
+      <pubDate>Thu, 24 Dec 2026 15:25:38 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/a9450a2b29496022/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Altın piyasasında gün sonu fiyatları açıklandı</title>
@@ -117,29 +135,12 @@
       <media:content url="https://elitvizyon.net/haber/9809056a3a3b02f3/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Düzce'de uyuşturucu operasyonu</title>
-      <link>https://elitvizyon.net/haber/16cea86f93952379/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/16cea86f93952379/</guid>
-      <description>Düzce'de gerçekleştirilen uyuşturucu operasyonunda bir şüpheli gözaltına alındı.</description>
-      <pubDate>Thu, 24 Dec 2026 14:59:47 +0000</pubDate>
-      <category>GÜNDEM</category>
-    </item>
-    <item>
       <title>Mersin'de kanala yuvarlanan otomobildeki dayı ve yeğeni hayatını kaybetti</title>
       <link>https://elitvizyon.net/haber/b83efb4020cdadc1/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/b83efb4020cdadc1/</guid>
       <description>Mersin'de bir otomobilin kanala yuvarlanması sonucu araçta bulunan dayı ile yeğeni yaşamını yitirdi.</description>
       <pubDate>Thu, 24 Dec 2026 14:59:46 +0000</pubDate>
       <category>GÜNDEM</category>
-    </item>
-    <item>
-      <title>Kanala yuvarlanan otomobildeki dayı ve yeğeni hayatını kaybetti</title>
-      <link>https://elitvizyon.net/haber/da792870abcfe4e9/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/da792870abcfe4e9/</guid>
-      <description>Kanala yuvarlanan otomobilin içindeki dayı ve yeğeni yaşamını yitirdi.</description>
-      <pubDate>Thu, 24 Dec 2026 14:59:46 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/da792870abcfe4e9/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Kaan P1 ilk uçuşunu başarıyla gerçekleştirdi</title>
@@ -176,15 +177,6 @@
       <pubDate>Thu, 24 Dec 2026 14:48:59 +0000</pubDate>
       <category>TEKNOLOJİ</category>
       <media:content url="https://elitvizyon.net/haber/dc7868c5e5d74be1/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Büyükşehirlerde 2027 yılbaşı pazarları kuruluyor</title>
-      <link>https://elitvizyon.net/haber/1ce4f3dd25ac4e3c/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/1ce4f3dd25ac4e3c/</guid>
-      <description>İstanbul, Ankara ve İzmir başta olmak üzere çeşitli şehirlerde kurulan 2027 yılbaşı pazarları vatandaşların ilgisini çekiyor.</description>
-      <pubDate>Thu, 24 Dec 2026 14:47:29 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/1ce4f3dd25ac4e3c/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Beşiktaş ve Eskişehirspor Ziraat Türkiye Kupası'nda karşı karşıya geliyor</title>
@@ -455,6 +447,15 @@
       <pubDate>Thu, 24 Dec 2026 13:43:10 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/f1193d7727954236/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Gaziantep FK Ziraat Türkiye Kupası'nda turladı</title>
+      <link>https://elitvizyon.net/haber/d2b7d42e013387e1/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/d2b7d42e013387e1/</guid>
+      <description>Balıkesirspor'u farklı mağlup eden Gaziantep FK, Ziraat Türkiye Kupası'nda bir sonraki tura yükseldi.</description>
+      <pubDate>Thu, 24 Dec 2026 13:42:20 +0000</pubDate>
+      <category>SPOR</category>
+      <media:content url="https://elitvizyon.net/haber/d2b7d42e013387e1/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
