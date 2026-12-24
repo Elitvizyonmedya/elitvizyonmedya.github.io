@@ -2431,6 +2431,74 @@ def _home_set_block(doc, open_re, content):
     return doc[:start] + blk + doc[start:]
 
 
+KOSE_MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık']
+KOSE_SLUG_RE = re.compile(r'^[a-z0-9-]+$')
+
+
+def _home_kose_date(t):
+    """app.js yaziDate() ile aynı görünüm: '24 Aralık 2026'."""
+    t = str(t or '').strip()
+    m = re.match(r'^(\d{4})-(\d{2})-(\d{2})', t)
+    if not m:
+        return t
+    y, mo, d = int(m.group(1)), int(m.group(2)), int(m.group(3))
+    if not 1 <= mo <= 12:
+        return t
+    return f'{d} {KOSE_MONTHS[mo - 1]} {y}'
+
+
+def _home_kose_items(root):
+    """yazilar.json'daki köşe yazıları (en yeni önce); dosya yoksa/bozuksa None, eksik kayıtlar atlanır."""
+    try:
+        with open(os.path.join(root, 'yazilar.json'), encoding='utf-8') as f:
+            data = json.load(f)
+    except Exception:
+        return None
+    lst = data if isinstance(data, list) else (data.get('yazilar') if isinstance(data, dict) else None)
+    if not isinstance(lst, list):
+        return None
+    out, seen = [], set()
+    for i, y in enumerate(lst):
+        if not isinstance(y, dict):
+            continue
+        slug = str(y.get('slug') or '').strip()
+        author = str(y.get('yazarSlug') or '').strip()
+        title = str(y.get('baslik') or '').strip()
+        yazar = str(y.get('yazar') or '').strip()
+        if not (slug and author and title and yazar):
+            continue
+        if not (KOSE_SLUG_RE.match(slug) and KOSE_SLUG_RE.match(author)):
+            continue
+        href = f'/kose-yazilari/{author}/{slug}/'
+        if href in seen or not os.path.isfile(os.path.join(root, 'kose-yazilari', author, slug, 'index.html')):
+            continue
+        seen.add(href)
+        img = str(y.get('kapak') or '').strip()
+        if img and not (re.match(r'^https://', img, re.I) or (re.match(r'^[\w./-]+$', img) and '..' not in img)):
+            img = ''
+        if img and not img.startswith('https://'):
+            img = '/' + img.lstrip('/')
+        out.append({'href': href, 'title': title, 'yazar': yazar, 'kurum': str(y.get('kurum') or '').strip(),
+                    'tarih': str(y.get('tarih') or '').strip(), 'ozet': ' '.join(str(y.get('ozet') or '').split()),
+                    'image': img, 'i': i})
+    out.sort(key=lambda x: x['i'])
+    out.sort(key=lambda x: x['tarih'], reverse=True)
+    return out
+
+
+def _home_kose_card(x):
+    """app.js koseCard() ile aynı kart, bağlantı gerçek köşe yazısı sayfasına."""
+    meta = ' · '.join(_e(v) for v in (x['yazar'], x['kurum'], _home_kose_date(x['tarih'])) if v)
+    s = '<a class="kose-card" href="' + _e(x['href']) + '">'
+    s += ('<img src="' + _e(x['image']) + '" alt="" loading="lazy">') if x['image'] else '<span class="kose-noimg" aria-hidden="true">✍</span>'
+    s += '<span class="kose-tx"><b>' + _e(x['title']) + '</b>'
+    if x['ozet']:
+        s += '<span class="kose-oz">' + _e(x['ozet']) + '</span>'
+    if meta:
+        s += '<small>' + meta + '</small>'
+    return s + '</span></a>'
+
+
 def render_home_crawl_links(root):
     path = os.path.join(root, 'index.html')
     try:
@@ -2510,9 +2578,35 @@ def render_home_crawl_links(root):
     new = re.sub(r'<div class="wrap two-col" data-news(?: hidden)?>', unhide, new, count=1)
     if new != doc:
         _write_if_changed(path, new)
+    # Köşe yazıları: ana sayfadaki Köşe Yazıları bölümüne gerçek sayfa bağlantıları (JS gelene kadar görünür olsun)
+    render_home_kose_links(root)
     n_sd = sum(1 for x in items if x['sd'])
     print(f'Ana sayfa bağlantıları: {len(items)} haber ({n_sd} son dakika) index.html içine yazıldı{" (güncellendi)" if new != doc else ""}.')
     return True
+
+def render_home_kose_links(root):
+    """Ana sayfadaki #koseYazilari bölümüne /kose-yazilari/ ve tüm köşe yazılarının bağlantılarını yazar."""
+    items = _home_kose_items(root)
+    if not items:
+        return False
+    path = os.path.join(root, 'index.html')
+    try:
+        with open(path, encoding='utf-8') as f:
+            doc = f.read()
+    except Exception:
+        return False
+    new = _home_set_block(doc, r'<div class="kose-grid" id="koseHome">', ''.join(_home_kose_card(x) for x in items))
+    if new == doc and 'id="koseHome">' + HOME_CRAWL_START not in doc:
+        return False
+    new = re.sub(r'<section class="wrap blk" id="koseYazilari"(?: hidden)?>.*?</section>',
+                 lambda m: m.group(0).replace('<section class="wrap blk" id="koseYazilari" hidden>',
+                                              '<section class="wrap blk" id="koseYazilari">', 1)
+                 .replace('href="#/kose-yazilari"', 'href="/kose-yazilari/"'), new, count=1, flags=re.S)
+    if new != doc:
+        _write_if_changed(path, new)
+    print(f'Ana sayfa köşe yazıları: {len(items)} yazı index.html içine yazıldı{" (güncellendi)" if new != doc else ""}.')
+    return True
+
 
 def generate_seo(root=None):
     """news.json'dan /haber/<id>/index.html, sitemap.xml ve robots.txt üretir; eski haber klasörlerini siler."""
