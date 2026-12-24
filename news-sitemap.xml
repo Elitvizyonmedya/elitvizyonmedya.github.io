@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/d7144671eee2b562/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T04:50:15+03:00</news:publication_date>
+      <news:title>Bakan Kacır: Türkiye&#x27;ye tersine beyin göçü yaşanıyor</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/5cdaa8632da0a941/</loc>
     <news:news>
       <news:publication>
@@ -329,17 +340,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T01:55:59+03:00</news:publication_date>
       <news:title>Adalet Bakanı Gürlek&#x27;ten atama ve terfi açıklaması</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/d7144671eee2b562/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T01:50:15+03:00</news:publication_date>
-      <news:title>Bakan Kacır: Türkiye&#x27;ye tersine beyin göçü yaşanıyor</news:title>
     </news:news>
   </url>
   <url>
