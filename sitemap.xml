@@ -2,15 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://elitvizyon.net/</loc>
-    <lastmod>2026-12-24T04:50:20+00:00</lastmod>
+    <lastmod>2026-12-24T05:00:21+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/son-dakika/</loc>
-    <lastmod>2026-12-24T04:50:20+00:00</lastmod>
+    <lastmod>2026-12-24T05:00:21+00:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/bursa-da-eski-ve-yeni-sevgili-kavgasi-sokak-ortasinda-bicakli-hesapl-696ade/</loc>
+    <lastmod>2026-12-24T04:51:28+00:00</lastmod>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/son-dakika/openai-ceo-su-sam-altman-dan-yapay-zeka-icin-federal-denetim-kurumu-285ffb/</loc>
@@ -308,43 +313,38 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://elitvizyon.net/son-dakika/afad-van-muradiye-ye-205-yasam-konteyneri-sevk-edildi-2210e1/</loc>
-    <lastmod>2026-12-23T18:35:00+00:00</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/gundem/</loc>
-    <lastmod>2026-12-24T04:50:20+00:00</lastmod>
+    <lastmod>2026-12-24T05:00:21+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/dunya/</loc>
-    <lastmod>2026-12-24T04:50:20+00:00</lastmod>
+    <lastmod>2026-12-24T05:00:21+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/ekonomi/</loc>
-    <lastmod>2026-12-24T04:50:20+00:00</lastmod>
+    <lastmod>2026-12-24T05:00:21+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/spor/</loc>
-    <lastmod>2026-12-24T04:50:20+00:00</lastmod>
+    <lastmod>2026-12-24T05:00:21+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/teknoloji/</loc>
-    <lastmod>2026-12-24T04:50:20+00:00</lastmod>
+    <lastmod>2026-12-24T05:00:21+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/magazin/</loc>
-    <lastmod>2026-12-24T04:50:20+00:00</lastmod>
+    <lastmod>2026-12-24T05:00:21+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -1410,85 +1410,85 @@
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/</loc>
-    <lastmod>2026-12-24T04:46:49+00:00</lastmod>
+    <lastmod>2026-12-24T04:50:50+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/koc/</loc>
-    <lastmod>2026-12-24T04:46:49+00:00</lastmod>
+    <lastmod>2026-12-24T04:50:50+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/boga/</loc>
-    <lastmod>2026-12-24T04:46:49+00:00</lastmod>
+    <lastmod>2026-12-24T04:50:50+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/ikizler/</loc>
-    <lastmod>2026-12-24T04:46:49+00:00</lastmod>
+    <lastmod>2026-12-24T04:50:50+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/yengec/</loc>
-    <lastmod>2026-12-24T04:46:49+00:00</lastmod>
+    <lastmod>2026-12-24T04:50:50+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/aslan/</loc>
-    <lastmod>2026-12-24T04:46:49+00:00</lastmod>
+    <lastmod>2026-12-24T04:50:50+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/basak/</loc>
-    <lastmod>2026-12-24T04:46:49+00:00</lastmod>
+    <lastmod>2026-12-24T04:50:50+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/terazi/</loc>
-    <lastmod>2026-12-24T04:46:49+00:00</lastmod>
+    <lastmod>2026-12-24T04:50:50+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/akrep/</loc>
-    <lastmod>2026-12-24T04:46:49+00:00</lastmod>
+    <lastmod>2026-12-24T04:50:50+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/yay/</loc>
-    <lastmod>2026-12-24T04:46:49+00:00</lastmod>
+    <lastmod>2026-12-24T04:50:50+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/oglak/</loc>
-    <lastmod>2026-12-24T04:46:49+00:00</lastmod>
+    <lastmod>2026-12-24T04:50:50+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/kova/</loc>
-    <lastmod>2026-12-24T04:46:49+00:00</lastmod>
+    <lastmod>2026-12-24T04:50:50+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/balik/</loc>
-    <lastmod>2026-12-24T04:46:49+00:00</lastmod>
+    <lastmod>2026-12-24T04:50:50+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/son-depremler/</loc>
-    <lastmod>2026-12-24T04:50:48+00:00</lastmod>
+    <lastmod>2026-12-24T05:00:51+00:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1752,6 +1752,11 @@
   <url>
     <loc>https://elitvizyon.net/haber/68d32017caad9178/</loc>
     <lastmod>2026-12-23T18:47:15+00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/afad-van-muradiye-ye-205-yasam-konteyneri-sevk-edildi-2210e1/</loc>
+    <lastmod>2026-12-23T18:35:00+00:00</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
