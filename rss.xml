@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 19:52:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:00:33 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Bakan Kacır'dan Kalkınma Yolu Açıklaması</title>
+      <link>https://elitvizyon.net/haber/88e5e9b320894ea4/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/88e5e9b320894ea4/</guid>
+      <description>Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Kalkınma Yolu Projesi kapsamında yeni sanayi hatları oluşturacaklarını açıkladı.</description>
+      <pubDate>Thu, 24 Dec 2026 20:05:50 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/88e5e9b320894ea4/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Cumhurbaşkanı Erdoğan'dan Kabul</title>
       <link>https://elitvizyon.net/haber/d6a41ac6b1616cc3/</link>
@@ -448,15 +457,6 @@
       <pubDate>Thu, 24 Dec 2026 17:45:15 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/2f0003df6ad43e6f/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>2027 Memur ve Emekli Zammı İçin Gözler Aralık Enflasyonunda</title>
-      <link>https://elitvizyon.net/haber/485d7fb9e1e47177/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/485d7fb9e1e47177/</guid>
-      <description>Milyonlarca vatandaşı ilgilendiren 2027 emekli zammı ve en düşük emekli maaşı hesaplamaları aralık ayı enflasyon verisi bekleniyor.</description>
-      <pubDate>Thu, 24 Dec 2026 17:45:11 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/485d7fb9e1e47177/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
