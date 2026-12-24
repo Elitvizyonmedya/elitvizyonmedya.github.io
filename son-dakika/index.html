@@ -254,7 +254,7 @@
   }
   function renderSingle(row){
     if(!singleEl || !row) return;
-    var shareUrl = location.origin + (STATIC_SLUGS.has(row.slug) ? '/son-dakika/' + row.slug + '/' : '/son-dakika/?haber=' + encodeURIComponent(row.slug));
+    var shareUrl = location.origin + '/son-dakika/' + encodeURIComponent(row.slug) + '/';
     singleEl.hidden = false;
     singleEl.innerHTML =
       '<a class="sd-back" href="/son-dakika/">← Tüm Son Dakika Akışına Dön</a>' +
@@ -279,7 +279,7 @@
       return;
     }
     var html = filtered.map(function(r){
-      var href = STATIC_SLUGS.has(r.slug) ? '/son-dakika/' + encodeURIComponent(r.slug) + '/' : '/son-dakika/?haber=' + encodeURIComponent(r.slug);
+      var href = '/son-dakika/' + encodeURIComponent(r.slug) + '/';
       var shareUrl = location.origin + href;
       return '<article class="sd-card" data-cat="' + esc(r.category) + '" data-slug="' + esc(r.slug) + '">' +
         '<div class="sd-time"><span class="sd-clock">' + esc(fmtClock(r.published_at)) + '</span><span class="sd-rel">' + esc(fmtRel(r.published_at)) + '</span><span class="sd-date">' + esc(fmtDate(r.published_at)) + '</span></div>' +
@@ -296,6 +296,29 @@
     listEl.innerHTML = html;
     wireToggles(listEl);
   }
+  var queryHandled = false;
+  // Eski /son-dakika/?haber=<slug> bağlantıları: haberin kendi sayfası yayındaysa oraya yönlendirilir
+  // (paylaşım önizlemesi haberin başlığını ve görselini göstersin); sayfa henüz yoksa haber burada gösterilir
+  // ve adres çubuğu /son-dakika/<slug>/ olarak güncellenir.
+  function openQueryItem(qSlug, rows){
+    if(!/^[a-z0-9-]+$/.test(qSlug)) return;
+    var path = '/son-dakika/' + encodeURIComponent(qSlug) + '/';
+    function showHere(row){
+      if(!row) return;
+      renderSingle(row);
+      try{ history.replaceState(null, '', path); }catch(e){}
+    }
+    function showFromData(){
+      var found = rows.find(function(x){return x.slug === qSlug;});
+      if(found){ showHere(found); return; }
+      fetch(SB_URL + '/rest/v1/breaking_news?select=id,slug,title,summary,body,category,published_at,image_url&slug=eq.' + encodeURIComponent(qSlug) + '&limit=1', {
+        headers: { 'apikey': SB_KEY, 'Accept': 'application/json' }
+      }).then(function(r){ return r.ok ? r.json() : []; }).then(function(one){ if(Array.isArray(one) && one[0]) showHere(one[0]); }).catch(function(){});
+    }
+    fetch(path, { method: 'HEAD', cache: 'no-store' }).then(function(res){
+      if(res.ok) location.replace(path); else showFromData();
+    }).catch(showFromData);
+  }
   function loadLive(){
     fetch(SB_URL + '/rest/v1/breaking_news?select=id,slug,title,summary,body,category,published_at,image_url&order=published_at.desc&limit=40', {
       headers: { 'apikey': SB_KEY, 'Accept': 'application/json' }
@@ -304,10 +327,7 @@
       latestRows = rows;
       renderList(rows);
       var qSlug = new URLSearchParams(location.search).get('haber');
-      if(qSlug){
-        var found = rows.find(function(x){return x.slug === qSlug;});
-        if(found) renderSingle(found);
-      }
+      if(qSlug && !queryHandled){ queryHandled = true; openQueryItem(qSlug, rows); }
       if(statusEl){
         var nowT = new Date().toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Istanbul'});
         statusEl.textContent = 'Son kontrol: ' + nowT + ' TSİ · 60 sn\'de bir güncellenir';
