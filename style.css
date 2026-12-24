@@ -260,6 +260,8 @@ img.ph-fallback{object-fit:contain!important;background:#000;padding:18%}
 .ads{columns:2;column-gap:10px}
 .ad{break-inside:avoid;margin-bottom:10px;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
 .ad img{width:100%}
+.ad-bos{background:#f6f6f6}
+.ad-bos::after{content:"";display:block;aspect-ratio:9/16}
 .ad::before{content:"REKLAM";display:block;font-size:.58rem;letter-spacing:.2em;color:#999;padding:3px 8px;background:#fafafa}
 
 /* ---------- about / contact ---------- */
@@ -598,6 +600,8 @@ html.splash-on{overflow:hidden}
 /* ---------- anasayfa üst yatay reklam alanı (masthead) ---------- */
 .mast{margin-top:14px}
 .mast-ad{display:block;line-height:0}
+.mast-bos{aspect-ratio:1237/100;background:#f6f6f6;border:1px solid var(--line);border-radius:6px;box-sizing:border-box}
+@media(max-width:699px){.mast-bos{aspect-ratio:1312/426}}
 .mast-ad img{width:100%;height:auto;display:block}
 @media(min-width:1024px){.mast{margin-top:16px}}
 

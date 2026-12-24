@@ -929,6 +929,7 @@
     }
     if (c && Array.isArray(c.reklamlar) && c.reklamlar.length) {
       var ah = c.reklamlar.map(function (a) {
+        if (a && /reklam2-beko/.test(String(a.gorsel || ''))) return '<figure class="ad ad-bos" aria-hidden="true"></figure>'; // boş reklam alanı
         var img = localImg(a && a.gorsel); if (!img) return '';
         return '<figure class="ad"><img src="' + esc(img) + '" loading="lazy" alt="' + esc(a.baslik || 'Reklam') + ' reklam görseli"></figure>';
       }).filter(Boolean).join('');
