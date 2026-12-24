@@ -796,3 +796,16 @@ html.splash-on{overflow:hidden}
 .cats a.sd .sd-dot{width:8px;height:8px;border-radius:50%;background:var(--red);flex:none;box-shadow:0 0 0 0 rgba(227,6,19,.55);animation:sdPulse 1.8s infinite}
 @keyframes sdPulse{0%{box-shadow:0 0 0 0 rgba(227,6,19,.55)}70%{box-shadow:0 0 0 7px rgba(227,6,19,0)}100%{box-shadow:0 0 0 0 rgba(227,6,19,0)}}
 .drawer-b a.dr-sd{color:var(--red);font-weight:700}
+
+/* Ana sayfa köşe yazıları: her yazardan bir kart; son satırda tek/eksik kart kalırsa ortalanır, kart genişliği değişmez */
+@media(min-width:700px) and (max-width:999px){
+  #koseHome{grid-template-columns:repeat(4,minmax(0,1fr))}
+  #koseHome>.kose-card{grid-column:span 2}
+  #koseHome>.kose-card:last-child:nth-child(odd){grid-column:2 / span 2}
+}
+@media(min-width:1000px){
+  #koseHome{grid-template-columns:repeat(6,minmax(0,1fr))}
+  #koseHome>.kose-card{grid-column:span 2}
+  #koseHome>.kose-card:nth-last-child(2):nth-child(3n+1){grid-column:2 / span 2}
+  #koseHome>.kose-card:last-child:nth-child(3n+1){grid-column:3 / span 2}
+}

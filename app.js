@@ -299,7 +299,16 @@
     var home = $('koseYazilari');
     if (home) {
       home.hidden = !YAZI.length;
-      if (YAZI.length) $('koseHome').innerHTML = YAZI.slice(0, 3).map(koseCard).join('');
+      if (YAZI.length) {
+        // Her yazardan yalnızca en yeni yazı; YAZI en yeniden eskiye sıralı olduğu için ilk görülen en yenisidir
+        var seenA = {}, homeY = [];
+        YAZI.forEach(function (y) {
+          var k = String(y.yazarSlug || y.yazar || yaziSlug(y)).trim().toLocaleLowerCase('tr-TR');
+          if (seenA[k]) return;
+          seenA[k] = 1; homeY.push(y);
+        });
+        $('koseHome').innerHTML = homeY.map(koseCard).join('');
+      }
     }
   }
   function showKose() {
