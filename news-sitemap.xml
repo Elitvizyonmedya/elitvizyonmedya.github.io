@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/89a19af36ad06e83/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T19:39:39+03:00</news:publication_date>
+      <news:title>TUSAŞ&#x27;tan Dikkat Çeken İkinci Paylaşım</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/a7c952247b99bf65/</loc>
     <news:news>
       <news:publication>
@@ -109,6 +120,17 @@
       </news:publication>
       <news:publication_date>2026-12-24T19:21:57+03:00</news:publication_date>
       <news:title>Beşiktaş ve Eskişehirspor Türkiye Kupası&#x27;nda karşı karşıya geliyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/b872645c737978eb/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T19:20:47+03:00</news:publication_date>
+      <news:title>Başkan Erdoğan&#x27;dan Anayasa Mahkemesi Başkanı İnce&#x27;ye kabul</news:title>
     </news:news>
   </url>
   <url>
@@ -251,7 +273,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-24T19:00:13+03:00</news:publication_date>
-      <news:title>Küresel piyasalarda gözler ABD&#x27;den gelecek kritik verilere çevrildi</news:title>
+      <news:title>Küresel piyasalarda gözler ABD&#x27;den gelecek büyüme ve enflasyon verilerinde</news:title>
     </news:news>
   </url>
   <url>
@@ -1264,17 +1286,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T16:42:20+03:00</news:publication_date>
       <news:title>Gaziantep FK Ziraat Türkiye Kupası&#x27;nda turladı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/89a19af36ad06e83/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T16:39:39+03:00</news:publication_date>
-      <news:title>TUSAŞ&#x27;tan Dikkat Çeken İkinci Paylaşım</news:title>
     </news:news>
   </url>
   <url>
@@ -10988,17 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T13:49:50+03:00</news:publication_date>
       <news:title>Bakan Şimşek&#x27;ten tarla ile market fiyatları arasındaki uçuruma eleştiri</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/b85ed522ae9f4b13/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T13:47:15+03:00</news:publication_date>
-      <news:title>Ziraat Türkiye Kupası 5. Eleme Turu&#x27;nda Sivasspor ve Samsunspor karşılaşacak</news:title>
     </news:news>
   </url>
 </urlset>
