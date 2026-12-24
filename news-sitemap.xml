@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/cbd19951b2c1a24f/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T17:55:00+03:00</news:publication_date>
+      <news:title>ak parti sözcüsü çelikten kılıçdaroğluna tepki</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/ozel-egitim-merkezindeki-siddet-davasinda-karar-aciklandi-617456/</loc>
     <news:news>
       <news:publication>
@@ -21,17 +32,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T17:49:49+03:00</news:publication_date>
       <news:title>Ömer Çelik&#x27;ten Kılıçdaroğlu&#x27;na Tepki</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/45782cd932227e47/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T17:49:23+03:00</news:publication_date>
-      <news:title>Kaan P1 ilk uçuşunu başarıyla gerçekleştirdi</news:title>
     </news:news>
   </url>
   <url>
@@ -222,6 +222,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://elitvizyon.net/haber/45782cd932227e47/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T17:31:50+03:00</news:publication_date>
+      <news:title>Kaan P1 ilk uçuşunu başarıyla gerçekleştirdi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/5181bc3ebd7990c9/</loc>
     <news:news>
       <news:publication>
@@ -350,7 +361,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-24T17:11:57+03:00</news:publication_date>
-      <news:title>Bakan Çiftçi&#x27;ye Şanlıurfa&#x27;da def eşliğinde şarkılı karşılama</news:title>
+      <news:title>şanlıurfada defli terörsüz türkiye şarkısı</news:title>
     </news:news>
   </url>
   <url>
@@ -10988,17 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T12:45:50+03:00</news:publication_date>
       <news:title>Tahran&#x27;daki saldırıda hayatını kaybeden kimyagerin gizli görevi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/6a92d3de78794a36/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T12:45:00+03:00</news:publication_date>
-      <news:title>İletişim Başkanlığı&#x27;ndan Türk kültürü ve sanatının uluslararası erişimine dair veriler açıklandı</news:title>
     </news:news>
   </url>
 </urlset>
