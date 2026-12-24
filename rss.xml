@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 13:00:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:10:20 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Alperen Şengün'den Philadelphia karşısında tarihi performans</title>
+      <link>https://elitvizyon.net/haber/a7c952247b99bf65/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/a7c952247b99bf65/</guid>
+      <description>Amerikan Basketbol Ligi'ndeki temsilcimiz Alperen Şengün, Philadelphia karşısında kaydettiği 27 sayı, 11 ribaund ve 7 asistle takımını sırtladı.</description>
+      <pubDate>Thu, 24 Dec 2026 13:11:30 +0000</pubDate>
+      <category>SPOR</category>
+      <media:content url="https://elitvizyon.net/haber/a7c952247b99bf65/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Kastamonu'da otomobil ile TIR çarpıştı: 1 yaralı</title>
       <link>https://elitvizyon.net/haber/98d55ca2c0c9e07b/</link>
@@ -18,22 +27,31 @@
       <media:content url="https://elitvizyon.net/haber/98d55ca2c0c9e07b/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Gaziantep'te iki aracın çarpıştığı kaza güvenlik kamerasına yansıdı</title>
-      <link>https://elitvizyon.net/haber/8134264ece078c84/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/8134264ece078c84/</guid>
-      <description>Gaziantep'te ara sokaktan çıkan araca çarpan otomobilin yan yatarak metrelerce savrulduğu kaza güvenlik kameralarınca kaydedildi.</description>
-      <pubDate>Thu, 24 Dec 2026 13:08:36 +0000</pubDate>
+      <title>Sağlık Bakanlığı'ndan salgın iddialarına açıklama</title>
+      <link>https://elitvizyon.net/haber/c793daaa20b67c94/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/c793daaa20b67c94/</guid>
+      <description>Son günlerde artan grip vakaları üzerine ortaya atılan salgın iddialarına Sağlık Bakanlığı'ndan yanıt geldi.</description>
+      <pubDate>Thu, 24 Dec 2026 12:57:28 +0000</pubDate>
       <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/8134264ece078c84/kapak.webp" medium="image" type="image/webp" />
+      <media:content url="https://elitvizyon.net/haber/c793daaa20b67c94/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>ASELSAN'dan GÖKBAĞI Haberleşme Uydu Takımı Projesi</title>
-      <link>https://elitvizyon.net/haber/7c021184f5d405ec/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/7c021184f5d405ec/</guid>
-      <description>Türkiye'nin uzaydaki haberleşme kabiliyetini artırmak amacıyla ASELSAN tarafından hayata geçirilen projede ilk uydunun 2028'de fırlatılması hedefleniyor.</description>
-      <pubDate>Thu, 24 Dec 2026 12:55:56 +0000</pubDate>
+      <title>Anadolu Otoyolu'nda şerit daraltması uyarısı</title>
+      <link>https://elitvizyon.net/haber/ad4dde4e664bae8c/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/ad4dde4e664bae8c/</guid>
+      <description>Anadolu Otoyolu'nun belirli bir kesiminde yapılacak alt geçit çalışması nedeniyle Ankara istikametinde şerit daraltmasına gidilecek.</description>
+      <pubDate>Thu, 24 Dec 2026 12:55:00 +0000</pubDate>
       <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/7c021184f5d405ec/kapak.webp" medium="image" type="image/webp" />
+      <media:content url="https://elitvizyon.net/haber/ad4dde4e664bae8c/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Ziraat Türkiye Kupası'nda Göztepe ve Çorum FK karşılaşıyor</title>
+      <link>https://elitvizyon.net/haber/6464c8af745a28a9/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/6464c8af745a28a9/</guid>
+      <description>Ziraat Türkiye Kupası 5. Eleme Turu'nda Göztepe ile Çorum FK tur mücadelesi için sahaya çıkıyor.</description>
+      <pubDate>Thu, 24 Dec 2026 12:53:26 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/6464c8af745a28a9/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Rusya'nın aradığı 3 kişi Antalya'da yakalandı</title>
@@ -241,15 +259,6 @@
       <media:content url="https://elitvizyon.net/haber/c1e3610ce0d671b9/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Yapay zeka çağında yükseköğretimin geleceği masada</title>
-      <link>https://elitvizyon.net/haber/4cedb4e387061c31/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/4cedb4e387061c31/</guid>
-      <description>Yapay zeka teknolojilerinin hızlı gelişimi üniversite eğitimini tartışmaya açarken, Enstitü Sosyal yeni bir araştırma yayımladı.</description>
-      <pubDate>Thu, 24 Dec 2026 11:58:36 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/4cedb4e387061c31/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>Harry Potter serisi televizyon dizisi olarak yeniden uyarlanıyor</title>
       <link>https://elitvizyon.net/haber/339915f1e096ffae/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/339915f1e096ffae/</guid>
@@ -446,15 +455,6 @@
       <pubDate>Thu, 24 Dec 2026 11:07:44 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/690cfaba5e769b6f/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Elektrik sayaçlarında 2027 son tarih düzenlemesi</title>
-      <link>https://elitvizyon.net/haber/fce49d10e11d6621/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/fce49d10e11d6621/</guid>
-      <description>Elektrik sayaçlarında 10 yıllık süreyi dolduran cihazlar için yeni bir düzenleme hayata geçirildi. Kapsamdaki sayaçların 2027 yılı sonuna kadar muayene edilmesi veya değiştirilmesi gerekiyor.</description>
-      <pubDate>Thu, 24 Dec 2026 11:04:48 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/fce49d10e11d6621/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
