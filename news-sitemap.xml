@@ -52,7 +52,7 @@
         <news:name>Elitvizyon Medya</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-24T07:32:52+03:00</news:publication_date>
+      <news:publication_date>2026-12-24T07:34:11+03:00</news:publication_date>
       <news:title>BUGÜN (24 ARALIK) HAVA NASIL OLACAK? İstanbul, Ankara, İzmir MGM Hava Durumu Tahmini</news:title>
     </news:news>
   </url>
@@ -1091,6 +1091,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://elitvizyon.net/haber/45b35f494d85a193/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T02:44:00+03:00</news:publication_date>
+      <news:title>Almanyada grip ve COVID19 vakaları arttı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/almanya-da-kis-hastaliklari-alarmi-covid-19-ve-grip-vakalarinda-hizl-a15e29/</loc>
     <news:news>
       <news:publication>
@@ -1099,17 +1110,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T02:44:00+03:00</news:publication_date>
       <news:title>Almanya&#x27;da kış hastalıkları alarmı: COVID-19 ve grip vakalarında hızlı yükseliş</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/45b35f494d85a193/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T02:44:00+03:00</news:publication_date>
-      <news:title>Almanya&#x27;da grip ve COVID-19 vakalarında artış yaşandı</news:title>
     </news:news>
   </url>
   <url>

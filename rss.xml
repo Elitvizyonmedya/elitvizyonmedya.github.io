@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 04:46:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:50:20 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>OpenAI CEO'su Altman, yapay zeka için federal kurum kurulmasını önerdi</title>
@@ -31,7 +31,7 @@
       <link>https://elitvizyon.net/haber/0bfb1f17984934f0/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/0bfb1f17984934f0/</guid>
       <description>Meteoroloji Genel Müdürlüğü, 24 Aralık 2026 Perşembe gününe ilişkin hava durumu tahminlerini paylaştı. Türkiye genelinde sıcaklıkların mevsim normallerinin 5 ila 8 derece üzerinde…</description>
-      <pubDate>Thu, 24 Dec 2026 04:32:52 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 04:34:11 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/0bfb1f17984934f0/kapak.webp" medium="image" type="image/webp" />
     </item>
@@ -235,15 +235,6 @@
       <pubDate>Thu, 24 Dec 2026 03:33:00 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/a302f8e2d0e05bec/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Ukrayna ile Rusya arasında iki günlük Noel ateşkesi başladı</title>
-      <link>https://elitvizyon.net/haber/a21ea722773ee3e1/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/a21ea722773ee3e1/</guid>
-      <description>Yetkililerin açıklamalarına göre, Rusya'nın son 24 saatte düzenlediği yoğun saldırılarda en az 16 kişinin hayatını kaybetmesi ve çok sayıda kişinin yaralanmasının ardından Ukrayna…</description>
-      <pubDate>Thu, 24 Dec 2026 03:31:00 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/a21ea722773ee3e1/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>2026'nın son ve en büyük süper Ay'ı dünya genelinde gece gökyüzünü aydınlattı</title>
@@ -451,6 +442,15 @@
       <pubDate>Thu, 24 Dec 2026 00:21:26 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/01165ea67246047c/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Bilim insanları yeni hayvan türlerini tanımladı</title>
+      <link>https://elitvizyon.net/haber/ae0abbc79cbd290e/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/ae0abbc79cbd290e/</guid>
+      <description>Bolivya'da evcil hayvan olarak beslenen yaban kedisinden popüler kültüre benzetilen böceklere kadar birçok yeni tür bilim dünyasına kazandırıldı.</description>
+      <pubDate>Thu, 24 Dec 2026 00:18:34 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/ae0abbc79cbd290e/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
