@@ -75,7 +75,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-24T07:08:00+03:00</news:publication_date>
-      <news:title>Hafta sonu yağışlı geçecek: İşte bölge bölge hava durumu</news:title>
+      <news:title>Hafta sonu yurt genelinde yağış bekleniyor</news:title>
     </news:news>
   </url>
   <url>
@@ -152,7 +152,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-24T07:05:38+03:00</news:publication_date>
-      <news:title>KADEMELİ EMEKLİLİK 2026 SON DURUM | Erken Emeklilik Meclis&#x27;ten Geçti Mi? 1999-2008 Sigorta Girişi Olanlar Erken Emekli Olabilecek Mi?</news:title>
+      <news:title>Kademeli emeklilik düzenlemesinde 2026 beklentileri sürüyor</news:title>
     </news:news>
   </url>
   <url>
@@ -185,7 +185,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-24T07:04:18+03:00</news:publication_date>
-      <news:title>Ekrem İmamoğlu İstanbul’un metro parasını fondaşa, reklama ve organizasyona harcadı</news:title>
+      <news:title>İstanbul Cumhuriyet Başsavcılığı&#x27;ndan İBB mütalaası</news:title>
     </news:news>
   </url>
   <url>
@@ -196,7 +196,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-24T07:01:47+03:00</news:publication_date>
-      <news:title>Hava Durumu (24-12-2026)</news:title>
+      <news:title>Marmara&#x27;da parçalı bulutlu hava ve Edirne&#x27;de sağanak etkili</news:title>
     </news:news>
   </url>
   <url>
@@ -219,6 +219,39 @@
       </news:publication>
       <news:publication_date>2026-12-24T07:01:00+03:00</news:publication_date>
       <news:title>Hareketsiz yaşam tarzı ve demans riski: Oturma alışkanlıkları sağlığı nasıl etkiliyor?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/85d7cc13cea7c134/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:00:00+03:00</news:publication_date>
+      <news:title>Evde gürültü cezası: 17 bin 700 lira</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/6812e6cfd7621a5e/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:00:00+03:00</news:publication_date>
+      <news:title>Pet bardak silah sayıldı... Taraftarın 4.5 yıl hapsi istendi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/0fd3a610a9ca1c87/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T07:00:00+03:00</news:publication_date>
+      <news:title>Erva öğretmenin bazada sır ölümü</news:title>
     </news:news>
   </url>
   <url>
@@ -9228,17 +9261,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T08:34:24+03:00</news:publication_date>
       <news:title>Konya&#x27;da çöken binanın enkazından bir kişi sağ çıkarıldı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/76e07430a67be18d/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T07:40:28+03:00</news:publication_date>
-      <news:title>22 Aralık Hava Durumu: İstanbul ve Batı Bölgelerinde Yağış Bekleniyor</news:title>
     </news:news>
   </url>
 </urlset>
