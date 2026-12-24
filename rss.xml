@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 07:37:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:40:24 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>MasterChef Türkiye'de üçüncü ceket rekabeti</title>
+      <link>https://elitvizyon.net/haber/e31a68dd4984f3c6/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/e31a68dd4984f3c6/</guid>
+      <description>MasterChef Türkiye'de finale doğru heyecan sürerken, yarışmacılar üçüncü ceket sahibi olabilmek için 23 Aralık akşamı kıyasıya bir mücadele verdi.</description>
+      <pubDate>Thu, 24 Dec 2026 07:48:04 +0000</pubDate>
+      <category>MAGAZİN</category>
+      <media:content url="https://elitvizyon.net/haber/e31a68dd4984f3c6/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Soruşturma tamamlandı: Ekrem İmamoğlu'nun "YDK" yargılaması 25 Aralık'ta başlıyor</title>
       <link>https://elitvizyon.net/haber/7c41c0cd1d9bd613/</link>
@@ -448,15 +457,6 @@
       <pubDate>Thu, 24 Dec 2026 06:27:00 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/9bf3f6be21f2c3df/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>UZMAN ÇAVUŞ MAAŞI 2027: Enflasyon Farkıyla Yeni Uzman Çavuş Maaşı Kaç TL? Ocak Zamlı Maaş Hesaplama</title>
-      <link>https://elitvizyon.net/haber/6e462d4eaf6effa5/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/6e462d4eaf6effa5/</guid>
-      <description>2027 uzman çavuş maaşı, Ocak 2027 uzman çavuş zammı ve zamlı uzman çavuş maaşı hesaplama araştırmaları hız kazandı. Yeni yılda net asgari ücretin 36 bin 521 TL, brüt asgari…</description>
-      <pubDate>Thu, 24 Dec 2026 06:26:59 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/6e462d4eaf6effa5/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
