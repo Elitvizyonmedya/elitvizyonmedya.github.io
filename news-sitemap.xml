@@ -20,7 +20,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-25T00:23:04+03:00</news:publication_date>
-      <news:title>Atama kararları Resmi Gazete&#x27;de! AFAD&#x27;da 3 isim görevden alındı</news:title>
+      <news:title>Atama kararları Resmi Gazete&#x27;de yayımlandı</news:title>
     </news:news>
   </url>
   <url>
@@ -90,6 +90,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://elitvizyon.net/haber/8b2e7105267895cf/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T00:14:38+03:00</news:publication_date>
+      <news:title>Meteoroloji&#x27;den altı il için kuvvetli sağanak uyarısı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/ce56d7a44fed757e/</loc>
     <news:news>
       <news:publication>
@@ -97,7 +108,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-25T00:14:03+03:00</news:publication_date>
-      <news:title>Bakan Güler’den Terörsüz Türkiye mesajı: Ekonomiye nefes aldıracak!</news:title>
+      <news:title>Bakan Güler&#x27;den iş dünyasına terörsüz Türkiye mesajı</news:title>
     </news:news>
   </url>
   <url>
@@ -130,7 +141,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-25T00:06:35+03:00</news:publication_date>
-      <news:title>Hollanda&#x27;da Meta&#x27;nın akıllı gözlüklerine satış yasağı</news:title>
+      <news:title>Hollanda&#x27;da Meta&#x27;nın akıllı gözlüklerine satış yasağı getirildi</news:title>
     </news:news>
   </url>
   <url>
@@ -167,47 +178,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/b363c8b2fc87ed56/</loc>
+    <loc>https://elitvizyon.net/haber/ceff4b56a77e079a/</loc>
     <news:news>
       <news:publication>
         <news:name>Elitvizyon Medya</news:name>
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-25T00:00:42+03:00</news:publication_date>
-      <news:title>İSTANBUL İL MİLLİ EĞİTİM MÜDÜRLÜĞÜ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/2bb2b4f5fd330433/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T00:00:42+03:00</news:publication_date>
-      <news:title>ÖDEMİŞ İCRA DAİRESİ MÜDÜRLÜĞÜ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/459fb1c2c5acc54b/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T00:00:42+03:00</news:publication_date>
-      <news:title>BÜNYAN ASLİYE HUKUK MAHKEMESİ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/4ca2b16727f4819e/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T00:00:42+03:00</news:publication_date>
-      <news:title>İST.ÇEVRE ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ İL MÜDÜRLÜĞÜ AVRUPA YAKASI MİLLİ EMLAK DAİRESİ BAŞKANLIĞI</news:title>
+      <news:title>BURSA 2. ASLİYE TİCARET MAHKEMESİ</news:title>
     </news:news>
   </url>
   <url>
@@ -222,14 +200,58 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/ceff4b56a77e079a/</loc>
+    <loc>https://elitvizyon.net/haber/4ca2b16727f4819e/</loc>
     <news:news>
       <news:publication>
         <news:name>Elitvizyon Medya</news:name>
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-25T00:00:42+03:00</news:publication_date>
-      <news:title>BURSA 2. ASLİYE TİCARET MAHKEMESİ</news:title>
+      <news:title>İST.ÇEVRE ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ İL MÜDÜRLÜĞÜ AVRUPA YAKASI MİLLİ EMLAK DAİRESİ BAŞKANLIĞI</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/459fb1c2c5acc54b/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T00:00:42+03:00</news:publication_date>
+      <news:title>BÜNYAN ASLİYE HUKUK MAHKEMESİ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/2bb2b4f5fd330433/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T00:00:42+03:00</news:publication_date>
+      <news:title>ÖDEMİŞ İCRA DAİRESİ MÜDÜRLÜĞÜ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/b363c8b2fc87ed56/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T00:00:42+03:00</news:publication_date>
+      <news:title>İSTANBUL İL MİLLİ EĞİTİM MÜDÜRLÜĞÜ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/72ad07861c378b6f/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T00:00:00+03:00</news:publication_date>
+      <news:title>SEFERİHİSAR SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU</news:title>
     </news:news>
   </url>
   <url>
@@ -10977,28 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T17:39:54+03:00</news:publication_date>
       <news:title>Sakarya&#x27;daki Sevda Ayhan cinayeti soruşturmasında 5 kişi gözaltına alındı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/9eb3f60503554d57/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:39:41+03:00</news:publication_date>
-      <news:title>Dinozorlar çağından yeni keşif! Fosiller bilinmeyenleri ortaya çıkardı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/f1302908355b3c7d/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T17:39:24+03:00</news:publication_date>
-      <news:title>23 Aralık deprem araştırmaları ve son depremler listesi</news:title>
     </news:news>
   </url>
 </urlset>
