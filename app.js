@@ -298,7 +298,8 @@
     YAZI.sort(function (a, b) { return String(b.tarih || '').localeCompare(String(a.tarih || '')); });
     var home = $('koseYazilari');
     if (home) {
-      home.hidden = !YAZI.length;
+      // yazilar.json yüklenemezse sayfadaki hazır kartlar görünür kalsın
+      home.hidden = !YAZI.length && !qs('#koseHome .kose-card');
       if (YAZI.length) {
         // Her yazardan yalnızca en yeni yazı; YAZI en yeniden eskiye sıralı olduğu için ilk görülen en yenisidir
         var seenA = {}, homeY = [];
