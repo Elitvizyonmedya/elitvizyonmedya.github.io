@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 14:40:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:50:32 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Beşiktaş ve Eskişehirspor Ziraat Türkiye Kupası'nda karşı karşıya geliyor</title>
+      <link>https://elitvizyon.net/haber/4e53579312dca7de/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/4e53579312dca7de/</guid>
+      <description>Ziraat Türkiye Kupası 5. eleme turunda Beşiktaş, Eskişehirspor'u konuk ediyor. Mücadele Tüpraş Stadyumu'nda oynanırken karşılaşmayı hakem Davut Dakul Çelik yönetiyor.</description>
+      <pubDate>Thu, 24 Dec 2026 14:50:40 +0000</pubDate>
+      <category>SPOR</category>
+      <media:content url="https://elitvizyon.net/haber/4e53579312dca7de/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Büyükşehirlerde 2027 yılbaşı pazarları kuruluyor</title>
       <link>https://elitvizyon.net/haber/1ce4f3dd25ac4e3c/</link>
@@ -16,6 +25,33 @@
       <pubDate>Thu, 24 Dec 2026 14:47:29 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/1ce4f3dd25ac4e3c/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Şam'da seyir halindeki araçta patlama: 2 yaralı</title>
+      <link>https://elitvizyon.net/haber/47df7fc408c75917/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/47df7fc408c75917/</guid>
+      <description>Suriye'nin başkenti Şam'da Mezze 86 bölgesi yakınlarında seyir halindeki bir araçta meydana gelen patlamada en az 2 kişi yaralandı.</description>
+      <pubDate>Thu, 24 Dec 2026 14:42:38 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/47df7fc408c75917/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Sonra Gözler Görür dizisinin çekim yeri ve konusu merak ediliyor</title>
+      <link>https://elitvizyon.net/haber/12269c3f7ced3631/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/12269c3f7ced3631/</guid>
+      <description>Netflix'te yayınlanan ve oyuncu kadrosunda Şevval Sam ile Mert Fırat'ın yer aldığı Sonra Gözler Görür dizisinin çekim mekanları ve konusu izleyicilerin gündeminde.</description>
+      <pubDate>Thu, 24 Dec 2026 14:40:26 +0000</pubDate>
+      <category>MAGAZİN</category>
+      <media:content url="https://elitvizyon.net/haber/12269c3f7ced3631/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Yunanistan'da ödeme sistemine yapay zeka destekli siber saldırı</title>
+      <link>https://elitvizyon.net/haber/472a6f3e5f66e421/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/472a6f3e5f66e421/</guid>
+      <description>Yunanistan'da bankalar arası ödeme sistemini işleten DIAS şirketine yapay zeka araçlarıyla siber saldırı gerçekleştirildi ve kişisel veriler çalındı.</description>
+      <pubDate>Thu, 24 Dec 2026 14:40:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/472a6f3e5f66e421/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Bakan Kacır'dan 'Made in Europe' düzenlemesi açıklaması</title>
@@ -58,7 +94,7 @@
       <link>https://elitvizyon.net/haber/45782cd932227e47/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/45782cd932227e47/</guid>
       <description>Türkiye'nin 5. nesil savaş uçağı KAAN P1 Prototipi, ilk uçuşunu başarıyla tamamladı.</description>
-      <pubDate>Thu, 24 Dec 2026 14:29:18 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 14:31:50 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/45782cd932227e47/kapak.webp" medium="image" type="image/webp" />
     </item>
@@ -167,7 +203,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/5098045ca74c3f9c/</guid>
       <description>Rus enerji şirketi Gazprom, Çin'e yönelik doğal gaz ihracatında bu yıl rekor seviyeye ulaşılmasının beklendiğini bildirdi.</description>
       <pubDate>Thu, 24 Dec 2026 14:06:04 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/5098045ca74c3f9c/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -421,42 +457,6 @@
       <pubDate>Thu, 24 Dec 2026 12:57:28 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/c793daaa20b67c94/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Anadolu Otoyolu'nda şerit daraltması uyarısı</title>
-      <link>https://elitvizyon.net/haber/ad4dde4e664bae8c/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/ad4dde4e664bae8c/</guid>
-      <description>Anadolu Otoyolu'nun belirli bir kesiminde yapılacak alt geçit çalışması nedeniyle Ankara istikametinde şerit daraltmasına gidilecek.</description>
-      <pubDate>Thu, 24 Dec 2026 12:55:00 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/ad4dde4e664bae8c/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Rusya'nın aradığı 3 kişi Antalya'da yakalandı</title>
-      <link>https://elitvizyon.net/haber/1c75890769b5b2b6/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/1c75890769b5b2b6/</guid>
-      <description>Rusya adli makamlarınca uluslararası seviyede aranan üç kişi Antalya'da güvenlik güçlerince yakalandı.</description>
-      <pubDate>Thu, 24 Dec 2026 12:52:49 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/1c75890769b5b2b6/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Antalya'da uluslararası seviyede aranan üç şahıs yakalandı</title>
-      <link>https://elitvizyon.net/haber/47c24b81dd23634d/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/47c24b81dd23634d/</guid>
-      <description>Kırmızı bültenle ve difüzyon mesajıyla aranan üç yabancı uyruklu şüpheli Antalya'da yakalanarak gözaltına alındı.</description>
-      <pubDate>Thu, 24 Dec 2026 12:48:00 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/47c24b81dd23634d/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Yeni James Bond filminde Bond kızı arayışı başladı</title>
-      <link>https://elitvizyon.net/haber/f1fce344dff288d5/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/f1fce344dff288d5/</guid>
-      <description>Robert Pattinson'ın yeni James Bond olarak ilan edilmesinin ardından yapımcılar yeni Bond kızı için görüşmelere başladı.</description>
-      <pubDate>Thu, 24 Dec 2026 12:41:33 +0000</pubDate>
-      <category>MAGAZİN</category>
-      <media:content url="https://elitvizyon.net/haber/f1fce344dff288d5/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
