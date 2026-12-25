@@ -1093,8 +1093,8 @@ def render_article_page(aid, it, cat_id, entries):
 
     # Daha fazla haber: önce aynı kategoriden, sonra en yeni diğer haberler
     my_hub = _hub_slug(tag, cat_id)
-    same = [(a, x) for a, x, c in entries if a != aid and my_hub and _hub_slug(x.get('tag'), c) == my_hub]
-    others = [(a, x) for a, x, c in entries if a != aid and c != cat_id]
+    same = [(a, x) for a, x, c in entries if a != aid and not is_hidden_haber(a) and my_hub and _hub_slug(x.get('tag'), c) == my_hub]
+    others = [(a, x) for a, x, c in entries if a != aid and not is_hidden_haber(a) and c != cat_id]
     keyf = lambda p: (_parse_date(p[1].get('date')) or datetime.min.replace(tzinfo=timezone.utc))
     pool = sorted(same, key=keyf, reverse=True) + sorted(others, key=keyf, reverse=True)
     more = []
@@ -2124,6 +2124,13 @@ def render_breaking_hub_page(rows):
       headers: { 'apikey': SB_KEY, 'Accept': 'application/json' }
     }).then(function(r){ return r.ok ? r.json() : Promise.reject(r.status); }).then(function(rows){
       if(!Array.isArray(rows) || !rows.length) return;
+      return fetch('/redirects.json', {cache:'no-cache'}).then(function(rr){ return rr.ok ? rr.json() : {}; }).catch(function(){ return {}; }).then(function(rd){
+      var hide = {};
+      var mp = (rd && rd.redirects) || {};
+      Object.keys(mp).forEach(function(k){ hide[k] = 1; });
+      ((rd && rd.unlisted) || []).forEach(function(k){ hide[k] = 1; });
+      rows = rows.filter(function(x){ return !hide['/son-dakika/' + x.slug + '/']; });
+      if(!rows.length) return;
       latestRows = rows;
       renderList(rows);
       var qSlug = new URLSearchParams(location.search).get('haber');
@@ -2132,6 +2139,7 @@ def render_breaking_hub_page(rows):
         var nowT = new Date().toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Istanbul'});
         statusEl.textContent = 'Son kontrol: ' + nowT + ' TSİ · 60 sn\\'de bir güncellenir';
       }
+      });
     }).catch(function(){});
   }
   filterBtns.forEach(function(btn){
@@ -2364,15 +2372,19 @@ def generate_breaking_news(root):
     if rows is None:
         return []
     changed = 0
-    if _write_if_changed(os.path.join(sd_dir, 'index.html'), render_breaking_hub_page(rows)):
+    hub_rows = [r for r in rows if not is_hidden_sd(r['slug'])]
+    if _write_if_changed(os.path.join(sd_dir, 'index.html'), render_breaking_hub_page(hub_rows)):
         changed += 1
     valid_slugs = set()
     for r in rows:
         slug = r['slug']
         valid_slugs.add(slug)
-        if _write_if_changed(os.path.join(sd_dir, slug, 'index.html'), render_breaking_article_page(r, rows)):
+        if is_hidden_sd(slug):
+            valid_slugs.add(slug)
+            continue
+        if _write_if_changed(os.path.join(sd_dir, slug, 'index.html'), render_breaking_article_page(r, [x for x in rows if not is_hidden_sd(x['slug'])])):
             changed += 1
-    pruned = prune_retained_pages(sd_dir, valid_slugs, BREAKING_KEEP_SLUGS, re.compile(r'^[a-z0-9-]+$'), 'Son Dakika saklama')
+    pruned = prune_retained_pages(sd_dir, valid_slugs, set(BREAKING_KEEP_SLUGS) | _redirect_target_keep_names('son-dakika'), re.compile(r'^[a-z0-9-]+$'), 'Son Dakika saklama')
     print(f'Son Dakika: {len(rows)} canlı haber işlendi ({changed} sayfa güncellendi, {pruned} eski klasör silindi).')
     return rows
 
@@ -2676,6 +2688,306 @@ def render_home_kose_links(root):
     return True
 
 
+# ---------- WEB-95: aynı olayın kopya adresleri -> ilk yayımlanan adres (redirects.json) ----------
+REDIRECTS_FILE = 'redirects.json'
+PROTECTED_PATHS = {
+    '/son-dakika/son-dakika-2027-asgari-ucret-belli-oldu-net-36-521-tl-15d264/',
+    '/haber/292ac3b2f3316934/',
+    '/haber/da98a44710f10069/',
+}
+REDIRECTS = {}          # kaynak yol -> korunan yol
+REDIRECT_TARGETS = set()
+UNPUBLISHED = set()     # hiç yayımlanmadan kopya olduğu anlaşılan yeni adresler (sayfa yazılmaz, listelenmez)
+_PREEXISTING = {}       # bu çalışmadan önce diskte olan sayfalar: yol -> yönlendirme mi
+
+def _redir_norm_title(t):
+    t = re.sub(r'^\s*SON DAKİKA:\s*', '', t or '', flags=re.I)
+    return re.sub(r'\W+', '', t.lower())
+
+def _path_of(sub, name):
+    return f'/{sub}/{name}/'
+
+def load_redirects(root):
+    try:
+        with open(os.path.join(root, REDIRECTS_FILE), encoding='utf-8') as f:
+            data = json.load(f)
+    except FileNotFoundError:
+        data = {}
+    except Exception as e:
+        print('UYARI: redirects.json okunamadı, yönlendirme uygulanmadı:', type(e).__name__)
+        data = {}
+    d = data.get('redirects') or {}
+    out = {}
+    for src, dst in d.items():
+        if src in PROTECTED_PATHS or src == dst: continue
+        seen = {src}
+        while dst in d and dst not in seen:
+            seen.add(dst); dst = d[dst]
+        if dst in seen: continue  # döngü
+        out[src] = dst
+    REDIRECTS.clear(); REDIRECTS.update(out)
+    REDIRECT_TARGETS.clear(); REDIRECT_TARGETS.update(out.values())
+    UNPUBLISHED.clear(); UNPUBLISHED.update(x for x in (data.get('unlisted') or []) if x not in PROTECTED_PATHS)
+    return out
+
+def snapshot_existing_pages(root):
+    _PREEXISTING.clear()
+    for sub in ('haber', 'son-dakika'):
+        base = os.path.join(root, sub)
+        if not os.path.isdir(base): continue
+        for n in os.listdir(base):
+            fp = os.path.join(base, n, 'index.html')
+            if not os.path.isfile(fp): continue
+            try:
+                with open(fp, encoding='utf-8', errors='replace') as f:
+                    head = f.read(4096)
+            except OSError:
+                continue
+            _PREEXISTING[_path_of(sub, n)] = 'http-equiv="refresh"' in head
+
+def is_hidden_haber(aid):
+    return _path_of('haber', aid) in REDIRECTS or _path_of('haber', aid) in UNPUBLISHED
+
+def is_hidden_sd(slug):
+    return _path_of('son-dakika', slug) in REDIRECTS or _path_of('son-dakika', slug) in UNPUBLISHED
+
+def drop_redirect_sources_from_news(news):
+    """Kopya /haber/ adreslerini news.json'dan çıkarır (ana sayfa ve uygulama listeleri iki kopyayı göstermesin)."""
+    removed = 0
+    for k, items in ((news or {}).get('categories') or {}).items():
+        if not isinstance(items, list): continue
+        keep = [it for it in items if not (isinstance(it, dict) and isinstance(it.get('id'), str) and is_hidden_haber(it['id']))]
+        removed += len(items) - len(keep)
+        items[:] = keep
+    return removed
+
+def _redirect_target_keep_names(sub):
+    # hedef, kendisine yönlenen kaynak diskte durduğu sürece silinmez
+    names = set()
+    for src, dst in REDIRECTS.items():
+        if dst.startswith('/' + sub + '/'):
+            names.add(dst.split('/')[2])
+    return names
+
+def render_redirect_page(src, dst, published=None):
+    full = SITE + dst
+    pub = f'<meta property="article:published_time" content="{_e(published)}">' if published else ''
+    return f"""<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haber taşındı | {SEO_BRAND}</title>
+<link rel="canonical" href="{_e(full)}">
+{pub}
+<meta http-equiv="refresh" content="0; url={_e(dst)}">
+<script>location.replace({json.dumps(dst)});</script>
+</head>
+<body>
+<p>Bu haberin güncel adresi: <a href="{_e(dst)}">{_e(full)}</a></p>
+</body>
+</html>
+"""
+
+def _page_info(root, path):
+    fp = os.path.join(root, path.strip('/'), 'index.html')
+    if not os.path.isfile(fp): return None
+    s = open(fp, encoding='utf-8', errors='replace').read()
+    if 'http-equiv="refresh"' in s: return None
+    t = re.search(r'<h1[^>]*>(.*?)</h1>', s, re.S)
+    d = _PUB_META_RE.search(s)
+    m = re.search(r'<div class="(?:art-body|sd-art-body)">(.*?)</div>', s, re.S)
+    body = html.unescape(re.sub(r'<[^>]+>', ' ', m.group(1))) if m else ''
+    return {'title': html.unescape(t.group(1)).strip() if t else '', 'date': _parse_date(d.group(1)) if d else None,
+            'body': body, 'published': d.group(1) if d else None}
+
+_PROGRESS_GROUPS = [
+    r'ilk yarı|devre ara', r'maç sonucu|maçı kazandı|galip|yenildi|berabere|skor',
+    r'cenaze|toprağa verildi|son yolculuğ|defnedil', r'tutuklan|tutuklama', r'tahliye', r'gözalt',
+    r'can kaybı|hayatını kaybedenlerin sayısı|ölü sayısı', r'istifa', r'açıklandı|belli oldu',
+]
+_MONTHS_RE = r'(?:ocak|şubat|mart|nisan|mayıs|haziran|temmuz|ağustos|eylül|ekim|kasım|aralık)'
+
+def _numbers(text):
+    t = (text or '').lower()
+    return set(x.replace('.', '').replace(',', '') for x in re.findall(r'\d+(?:[.,]\d+)*', t))
+
+def _dates(text):
+    t = (text or '').lower()
+    out = set(re.findall(r'\b\d{1,2}\s+' + _MONTHS_RE, t))
+    out |= set(re.findall(r'\b\d{1,2}[./]\d{1,2}(?:[./]\d{2,4})?\b', t))
+    out |= set(re.findall(r'\b(?:pazartesi|salı|çarşamba|perşembe|cuma|cumartesi|pazar)\b', t))
+    return out
+
+def _progress(text):
+    t = (text or '').lower()
+    return {i for i, pat in enumerate(_PROGRESS_GROUPS) if re.search(pat, t)}
+
+def _places(text):
+    # kesme işaretiyle ek almış özel adlar (Van'ın, Konya'da) yer/kişi göstergesi sayılır
+    return set(w.lower() for w in re.findall(r"\b([A-ZÇĞİÖŞÜ][a-zçğıöşü]{2,})['’]", text or ''))
+
+def same_event(a, b):
+    """Yüksek güvenli aynı-olay kontrolü. Başlıklar noktalama ve büyük harf dışında birebir aynı olmalı,
+    yayınlar en fazla 12 saat arayla olmalı; sayı, tarih, yer veya gelişme sözcükleri farklıysa ayrı haber sayılır."""
+    if not a or not b: return False
+    ta, tb = _redir_norm_title(a['title']), _redir_norm_title(b['title'])
+    if not ta or ta != tb: return False
+    if not a['date'] or not b['date']: return False
+    if abs((a['date'] - b['date']).total_seconds()) > 12 * 3600: return False
+    for fn in (_numbers, _dates, _progress):
+        if fn(a['title'] + ' ' + a['body']) != fn(b['title'] + ' ' + b['body']): return False
+    pa, pb = _places(a['body']), _places(b['body'])
+    if pa and pb and not (pa <= pb or pb <= pa): return False
+    # iki metin de doluysa ortak kelime oranı düşükse şüpheli: ikisini de yayımla
+    wa = set(re.findall(r'\w{4,}', a['body'].lower()))
+    wb = set(re.findall(r'\w{4,}', b['body'].lower()))
+    if wa and wb and len(wa & wb) / max(1, min(len(wa), len(wb))) < 0.35: return False
+    return True
+
+def detect_new_duplicates(root, current_haber, current_sd):
+    """Bu çalışmada yeni oluşan sayfaları daha önce yayımlanmış sayfalarla karşılaştırır.
+    İlk yayımlanan adres kalır; yeni adres zaten yayındaysa yönlendirmeye çevrilir, değilse yayımlanmaz."""
+    added, unlisted = {}, []
+    if not _PREEXISTING:
+        print('Kopya kontrolü: önceki sayfa listesi yok, yeni kopya aranmadı.')
+        return added
+    pages = []
+    for sub in ('haber', 'son-dakika'):
+        base = os.path.join(root, sub)
+        if not os.path.isdir(base): continue
+        for n in sorted(os.listdir(base)):
+            p = _path_of(sub, n)
+            if p in REDIRECTS or p in UNPUBLISHED or not os.path.isdir(os.path.join(base, n)): continue
+            info = _page_info(root, p)
+            if info and info['title'] and info['date']:
+                pages.append((p, info))
+    by_title = {}
+    for p, info in pages:
+        by_title.setdefault(_redir_norm_title(info['title']), []).append((p, info))
+    for group in by_title.values():
+        if len(group) < 2: continue
+        for p, info in group:
+            if p in _PREEXISTING or p in added or p in UNPUBLISHED or p in PROTECTED_PATHS:
+                continue  # yalnızca bu çalışmada ilk kez oluşan sayfalar yeni kopya olabilir
+            older = [(q, qi) for q, qi in group if q != p and q in _PREEXISTING and not _PREEXISTING.get(q)
+                     and q not in added and q not in UNPUBLISHED and qi['date'] <= info['date'] and same_event(info, qi)]
+            if not older: continue
+            older.sort(key=lambda x: x[1]['date'])
+            dst = older[0][0]
+            if dst in REDIRECTS: dst = REDIRECTS[dst]
+            added[p] = dst
+            print(f'Kopya kontrolü: aynı olay | yeni "{info["title"]}" ({p}) -> ilk yayımlanan "{older[0][1]["title"]}" ({dst})')
+    if added:
+        fp = os.path.join(root, REDIRECTS_FILE)
+        try:
+            with open(fp, encoding='utf-8') as f: data = json.load(f)
+        except Exception:
+            data = {}
+        data.setdefault('redirects', {}).update(added)
+        with open(fp, 'w', encoding='utf-8') as f:
+            json.dump(data, f, ensure_ascii=False, indent=1)
+        REDIRECTS.update(added); REDIRECT_TARGETS.update(added.values())
+    print(f'Kopya kontrolü: {len(added)} yeni kopya bulundu, {len(REDIRECTS)} yönlendirme kayıtlı.')
+    return added
+
+def apply_redirect_pages(root):
+    import shutil
+    n = 0
+    for src, dst in sorted(REDIRECTS.items()):
+        tgt = os.path.join(root, dst.strip('/'), 'index.html')
+        if not os.path.isfile(tgt):
+            print('UYARI: yönlendirme hedefi yok, kaynak sayfa değiştirilmedi:', src, '->', dst)
+            continue
+        folder = os.path.join(root, src.strip('/'))
+        existed = src in _PREEXISTING
+        if not existed and not os.path.isdir(folder):
+            UNPUBLISHED.add(src)  # yeni ve hiç yayımlanmamış: sayfa oluşturulmaz
+            continue
+        if not existed and src not in UNPUBLISHED:
+            # bu çalışmada oluştu ama daha önce yayında değildi: yayımlama
+            shutil.rmtree(folder, ignore_errors=True)
+            UNPUBLISHED.add(src)
+            continue
+        os.makedirs(folder, exist_ok=True)
+        info_pub = None
+        idx = os.path.join(folder, 'index.html')
+        if os.path.isfile(idx):
+            try:
+                m = _PUB_META_RE.search(open(idx, encoding='utf-8', errors='replace').read(16384))
+                info_pub = m.group(1) if m else None
+            except OSError:
+                pass
+        if _write_if_changed(idx, render_redirect_page(src, dst, info_pub)):
+            n += 1
+    for p in sorted(UNPUBLISHED):
+        folder = os.path.join(root, p.strip('/'))
+        if os.path.isdir(folder) and p not in _PREEXISTING:
+            shutil.rmtree(folder, ignore_errors=True)
+    if UNPUBLISHED:
+        fp = os.path.join(root, REDIRECTS_FILE)
+        try:
+            with open(fp, encoding='utf-8') as f: data = json.load(f)
+        except Exception:
+            data = {}
+        data['unlisted'] = sorted(UNPUBLISHED)
+        with open(fp, 'w', encoding='utf-8') as f:
+            json.dump(data, f, ensure_ascii=False, indent=1)
+    print(f'Yönlendirmeler: {len(REDIRECTS)} kayıt, {n} sayfa yazıldı/yenilendi, yayımlanmayan kopya {len(UNPUBLISHED)}.')
+    return n
+
+def relink_hidden_sources(root):
+    """Saklanan eski sayfalardaki kopya adres bağlantıları korunan adrese çevrilir."""
+    hidden = dict(REDIRECTS)
+    if not hidden: return 0
+    changed = 0
+    for sub in ('haber', 'son-dakika', 'gundem', 'dunya', 'ekonomi', 'spor', 'teknoloji', 'magazin'):
+        base = os.path.join(root, sub)
+        if not os.path.isdir(base): continue
+        paths = [os.path.join(base, 'index.html')] if sub not in ('haber', 'son-dakika') else [os.path.join(base, n, 'index.html') for n in os.listdir(base)]
+        for fp in paths:
+            if not os.path.isfile(fp): continue
+            try:
+                txt = open(fp, encoding='utf-8').read()
+            except OSError:
+                continue
+            if 'http-equiv="refresh"' in txt: continue
+            new = txt
+            for src, dst in hidden.items():
+                if 'href="' + src + '"' in new:
+                    new = new.replace('href="' + src + '"', 'href="' + dst + '"')
+            if new != txt:
+                open(fp, 'w', encoding='utf-8').write(new)
+                changed += 1
+    if changed:
+        print(f'Kopya bağlantıları: {changed} sayfada korunan adrese çevrildi.')
+    return changed
+
+def strip_redirect_locs_from_xml(root):
+    hidden = set(REDIRECTS) | set(UNPUBLISHED)
+    if not hidden: return
+    for fn in ('sitemap.xml', 'news-sitemap.xml'):
+        fp = os.path.join(root, fn)
+        if not os.path.isfile(fp): continue
+        s = open(fp, encoding='utf-8').read()
+        def drop(m):
+            loc = re.search(r'<loc>(.*?)</loc>', m.group(0))
+            if loc and loc.group(1).replace(SITE, '') in hidden: return ''
+            return m.group(0)
+        s2 = re.sub(r'[ \t]*<url>.*?</url>\n?', drop, s, flags=re.S)
+        if s2 != s:
+            open(fp, 'w', encoding='utf-8').write(s2)
+    fp = os.path.join(root, 'rss.xml')
+    if os.path.isfile(fp):
+        s = open(fp, encoding='utf-8').read()
+        def dropi(m):
+            loc = re.search(r'<link>(.*?)</link>', m.group(0))
+            if loc and loc.group(1).replace(SITE, '') in hidden: return ''
+            return m.group(0)
+        s2 = re.sub(r'[ \t]*<item>.*?</item>\n?', dropi, s, flags=re.S)
+        if s2 != s:
+            open(fp, 'w', encoding='utf-8').write(s2)
+
 def generate_seo(root=None):
     """news.json'dan /haber/<id>/index.html, sitemap.xml ve robots.txt üretir; eski haber klasörlerini siler."""
     import shutil
@@ -2686,6 +2998,15 @@ def generate_seo(root=None):
     if len(entries) < 5:
         print('SEO: çok az haber var, statik sayfalar değiştirilmedi.')
         return 0
+    try:
+        load_redirects(root)
+        snapshot_existing_pages(root)
+    except Exception as e:
+        print('UYARI: yönlendirme listesi yüklenemedi:', type(e).__name__, e)
+    if drop_redirect_sources_from_news(news):
+        with open(os.path.join(root, 'news.json'), 'w', encoding='utf-8') as f:
+            json.dump(news, f, ensure_ascii=False, separators=(',', ':'))
+    entries = seo_collect(news)
     haber_dir = os.path.join(root, 'haber')
     os.makedirs(haber_dir, exist_ok=True)
     LOCAL_IMG.clear()
@@ -2704,7 +3025,7 @@ def generate_seo(root=None):
     seo_sanitize_news_json(root, news)
 
     _RETENTION_CANDIDATES.clear()
-    pruned = prune_retained_pages(haber_dir, ids, HABER_KEEP_IDS, SEO_ID_RE, 'Haber saklama')
+    pruned = prune_retained_pages(haber_dir, ids, set(HABER_KEEP_IDS) | _redirect_target_keep_names('haber'), SEO_ID_RE, 'Haber saklama')
 
     updated = _parse_date(news.get('updated')) or datetime.now(timezone.utc)
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -2776,6 +3097,28 @@ def generate_seo(root=None):
     n_rss = generate_rss(root, news, entries)
     _write_if_changed(os.path.join(root, 'robots.txt'),
                       'User-agent: *\nAllow: /\nSitemap: https://elitvizyon.net/sitemap.xml\nSitemap: https://elitvizyon.net/news-sitemap.xml\n')
+    try:
+        added = detect_new_duplicates(root, ids, {b.get('slug') for b in breaking_rows})
+        apply_redirect_pages(root)
+        if added or drop_redirect_sources_from_news(news):
+            with open(os.path.join(root, 'news.json'), 'w', encoding='utf-8') as f:
+                json.dump(news, f, ensure_ascii=False, separators=(',', ':'))
+        # listeler yönlendirmeler uygulandıktan sonra yeniden yazılır
+        entries2 = [e for e in seo_collect(news) if not is_hidden_haber(e[0])]
+        for aid, it, cid in entries2:
+            _write_if_changed(os.path.join(haber_dir, aid, 'index.html'), render_article_page(aid, it, cid, entries2))
+        for slug, _, _ in CAT_HUBS:
+            _write_if_changed(os.path.join(root, slug, 'index.html'), render_category_page(slug, news, entries2))
+        rows2 = [b for b in breaking_rows if not is_hidden_sd(b.get('slug') or '')]
+        _write_if_changed(os.path.join(root, 'son-dakika', 'index.html'), render_breaking_hub_page(rows2))
+        for b in rows2:
+            _write_if_changed(os.path.join(root, 'son-dakika', b['slug'], 'index.html'), render_breaking_article_page(b, rows2))
+        generate_rss(root, news, entries2)
+        apply_redirect_pages(root)
+        relink_hidden_sources(root)
+        strip_redirect_locs_from_xml(root)
+    except Exception as e:
+        print('UYARI: kopya kontrolü/yönlendirme adımı atlandı:', type(e).__name__, e)
     render_home_crawl_links(root)
     print(f'SEO: {len(CAT_HUBS)} kategori sayfası ({n_cat} güncellendi).')
     print(f'SEO: {len(entries)} statik haber sayfası ({changed} güncellendi, {pruned} eski klasör silindi), sitemap.xml ({n_ret} saklanan sayfa dahil), news-sitemap.xml ({n_news} haber), rss.xml ({n_rss} haber) ve robots.txt hazır.')
