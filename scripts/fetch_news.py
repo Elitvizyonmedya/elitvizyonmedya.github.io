@@ -1549,6 +1549,20 @@ def roportaj_urls(root):
     return urls
 
 
+def biyografi_urls(root):
+    """biyografi/ klasörünü tarar: /biyografi/ ve her /biyografi/<slug>/ (index.html içeren) URL'leri döndürür."""
+    base = os.path.join(root, 'biyografi')
+    if not os.path.isfile(os.path.join(base, 'index.html')):
+        return []
+    urls = [f'{SITE}/biyografi/']
+    for name in sorted(os.listdir(base)):
+        if not re.match(r'^[a-z0-9-]+$', name):
+            continue
+        if os.path.isfile(os.path.join(base, name, 'index.html')):
+            urls.append(f'{SITE}/biyografi/{name}/')
+    return urls
+
+
 def _cat_items(news, slug, entries):
     """Kategori sayfası için haberler: news.json'daki kategori listesi + aynı etiketli diğer haberler; yeniden eskiye."""
     cats = (news or {}).get('categories') or {}
@@ -2813,6 +2827,14 @@ def render_home_crawl_links(root):
             build_roportaj.render_home(build_roportaj.load(), root)
     except Exception as e:
         print(f'Ana sayfa röportaj bandı güncellenemedi: {e}')
+    # Biyografiler: ana sayfadaki BİYOGRAFİLER bandı (Röportajlar bandının altında) biyografiler.json'dan yenilenir
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import build_biyografi
+        if os.path.isfile(os.path.join(root, 'biyografiler.json')):
+            build_biyografi.render_home(build_biyografi.load(root), root)
+    except Exception as e:
+        print(f'Ana sayfa biyografi bandı güncellenemedi: {e}')
     n_sd = sum(1 for x in items if x['sd'])
     print(f'Ana sayfa bağlantıları: {len(items)} haber ({n_sd} son dakika) index.html içine yazıldı{" (güncellendi)" if new != doc else ""}.')
     return True
@@ -3421,6 +3443,8 @@ def generate_seo(root=None):
     for u in kose_urls(root):
         lines += ['  <url>', f'    <loc>{_e(u)}</loc>', '    <priority>0.85</priority>', '  </url>']
     for u in roportaj_urls(root):
+        lines += ['  <url>', f'    <loc>{_e(u)}</loc>', '    <priority>0.85</priority>', '  </url>']
+    for u in biyografi_urls(root):
         lines += ['  <url>', f'    <loc>{_e(u)}</loc>', '    <priority>0.85</priority>', '  </url>']
     # Saklanan (listeden düşmüş ama hâlâ yayında olan) sayfalar: gerçek yayın tarihiyle lastmod, tekrarsız
     listed = set()
