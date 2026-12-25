@@ -3141,6 +3141,50 @@ def strip_redirect_locs_from_xml(root):
         if s2 != s:
             open(fp, 'w', encoding='utf-8').write(s2)
 
+
+def apply_text_overrides(root):
+    """Kalıcı metin düzeltmeleri: kesik veya yer tutucu sayfalar üretici tarafından geri getirilmesin."""
+    path = os.path.join(root, 'text_overrides.json')
+    if not os.path.isfile(path):
+        return 0
+    try:
+        data = json.load(open(path, encoding='utf-8'))
+    except Exception as e:
+        print('UYARI: text_overrides.json okunamadı:', type(e).__name__)
+        return 0
+    changed = 0
+    for rel, ov in (data or {}).items():
+        if not isinstance(ov, dict):
+            continue
+        body = (ov.get('body') or '').strip()
+        if not body:
+            continue
+        folder = rel.strip('/')
+        page = os.path.join(root, folder, 'index.html')
+        if not os.path.isfile(page):
+            continue
+        html = open(page, encoding='utf-8').read()
+        if 'http-equiv="refresh"' in html:
+            continue
+        cls = 'sd-art-body' if folder.startswith('son-dakika/') else 'art-body'
+        paras = [p.strip() for p in re.split(r'\n\s*\n', body) if p.strip()]
+        inner = '\n'.join('<p>' + _e(p).replace('\n', '<br>') + '</p>' for p in paras)
+        new_html, n = re.subn(r'(<div class="' + cls + r'"[^>]*>)(.*?)(</div>)', lambda m: m.group(1) + '\n' + inner + '\n    ' + m.group(3), html, count=1, flags=re.S)
+        if not n:
+            continue
+        desc = (ov.get('description') or '').strip()
+        if desc:
+            esc = _e(desc)
+            new_html = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + esc + m.group(2), new_html, count=1)
+            new_html = re.sub(r'(<meta property="og:description" content=")[^"]*(")', lambda m: m.group(1) + esc + m.group(2), new_html, count=1)
+            new_html = re.sub(r'(<meta name="twitter:description" content=")[^"]*(")', lambda m: m.group(1) + esc + m.group(2), new_html, count=1)
+            new_html = re.sub(r'("description":")(?:\\.|[^"\\])*(")', lambda m: m.group(1) + json.dumps(desc, ensure_ascii=False)[1:-1] + m.group(2), new_html, count=1)
+        if new_html != html:
+            open(page, 'w', encoding='utf-8').write(new_html)
+            changed += 1
+    print(f'Metin düzeltmeleri: {changed} sayfa uygulandı.')
+    return changed
+
 def generate_seo(root=None):
     """news.json'dan /haber/<id>/index.html, sitemap.xml ve robots.txt üretir; eski haber klasörlerini siler."""
     import shutil
@@ -3272,6 +3316,10 @@ def generate_seo(root=None):
         strip_redirect_locs_from_xml(root)
     except Exception as e:
         print('UYARI: kopya kontrolü/yönlendirme adımı atlandı:', type(e).__name__, e)
+    try:
+        apply_text_overrides(root)
+    except Exception as e:
+        print('UYARI: metin düzeltmeleri uygulanamadı:', type(e).__name__, e)
     render_home_crawl_links(root)
     print(f'SEO: {len(CAT_HUBS)} kategori sayfası ({n_cat} güncellendi).')
     print(f'SEO: {len(entries)} statik haber sayfası ({changed} güncellendi, {pruned} eski klasör silindi), sitemap.xml ({n_ret} saklanan sayfa dahil), news-sitemap.xml ({n_news} haber), rss.xml ({n_rss} haber) ve robots.txt hazır.')
