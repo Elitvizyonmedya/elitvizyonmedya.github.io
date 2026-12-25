@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 05:39:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:40:33 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Samsun'da zincirleme kaza: Araçlar bu hale geldi</title>
@@ -23,7 +23,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/0914e3f94fd68de5/</guid>
       <description>Süper Lig'de verilen araya liderlik koltuğunda giren Galatasaray ara transfer döneminin çalışmalarına başladı. Santrfor bölgesine takviye yapmak isteyen sarı-kırmızılılara…</description>
       <pubDate>Fri, 25 Dec 2026 05:26:10 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/0914e3f94fd68de5/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -81,12 +81,20 @@
       <media:content url="https://elitvizyon.net/haber/fce59ff084cf3853/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
+      <title>(ANALİZ- Destek Direnç Tablosu (Ahlatcı Yatırım))</title>
+      <link>https://elitvizyon.net/haber/9f2ab16f352bc6eb/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/9f2ab16f352bc6eb/</guid>
+      <description>(ANALİZ- Destek Direnç Tablosu (Ahlatcı Yatırım))</description>
+      <pubDate>Fri, 25 Dec 2026 04:33:50 +0000</pubDate>
+      <category>GÜNDEM</category>
+    </item>
+    <item>
       <title>İsrail'de Netanyahu kargaşası: "İç savaşa sürükleyeceksiniz"</title>
       <link>https://elitvizyon.net/haber/ca36b3d4c1aecdec/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/ca36b3d4c1aecdec/</guid>
       <description>İsrail Meclisi'nde Dürzi bir otobüs şoförüne yönelik saldırı tartışması gerginliğe neden oldu. Kürsüyü yumruklayan İsrail Savunma Bakan Yardımcısı Hamad Amar, eski Başbakan…</description>
       <pubDate>Fri, 25 Dec 2026 04:28:31 +0000</pubDate>
-      <category>DÜNYA</category>
+      <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/ca36b3d4c1aecdec/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -443,15 +451,6 @@
       <pubDate>Thu, 24 Dec 2026 23:53:18 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/8ef6b6eaa2311e56/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Avrupa Merkez Bankası'ndan “Nakit para bulundurun” uyarısı</title>
-      <link>https://elitvizyon.net/haber/5a630a0207698a8a/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/5a630a0207698a8a/</guid>
-      <description>Avrupa’da bankacılık sistemine yönelik siber saldırılar iki katına çıkınca, alarm zilleri bu kez Avrupa Merkez Bankası’ndan çaldı. Birçok Avrupa hükümetinin ardından merkez…</description>
-      <pubDate>Thu, 24 Dec 2026 23:46:32 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/5a630a0207698a8a/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
