@@ -733,6 +733,7 @@ SEO_BRAND = 'Elitvizyon Medya'
 SEO_LOGO = SITE + '/img/icon-512.png'
 SEO_DEFAULT_IMG = SITE + '/img/og-image.jpg'
 SEO_MORE = 6
+SEO_HESAPLAMA_PAGES = ('hesaplama/netten-brute-maas-2027',)
 SEO_STATIC_PAGES = ('hakkimizda', 'iletisim', 'gizlilik-politikasi', 'cerez-politikasi', 'kullanim-kosullari')
 TR_MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık']
 IST = timezone(timedelta(hours=3))
@@ -2699,6 +2700,10 @@ def generate_seo(root=None):
                   '    <changefreq>always</changefreq>', '    <priority>0.9</priority>', '  </url>']
     for slug in SEO_STATIC_PAGES:
         lines += ['  <url>', f'    <loc>{SITE}/{slug}/</loc>', '    <priority>0.5</priority>', '  </url>']
+    # Elle eklenen hesaplama sayfaları (her yeniden üretimde sitemap'e yazılır)
+    for yol in SEO_HESAPLAMA_PAGES:
+        if os.path.isfile(os.path.join(root, yol, 'index.html')):
+            lines += ['  <url>', f'    <loc>{SITE}/{yol}/</loc>', '    <priority>0.7</priority>', '  </url>']
     for u in kose_urls(root):
         lines += ['  <url>', f'    <loc>{_e(u)}</loc>', '    <priority>0.85</priority>', '  </url>']
     for u in roportaj_urls(root):
