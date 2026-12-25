@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 11:00:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:10:23 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Arda Güler'den dünya listesinde büyük başarı</title>
@@ -45,6 +45,15 @@
       <media:content url="https://elitvizyon.net/haber/2e1c106df5460ac0/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
+      <title>Yunanistan basınından Türkiye'nin savunma hamlelerine yakın takip</title>
+      <link>https://elitvizyon.net/haber/26cde25a64949fa3/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/26cde25a64949fa3/</guid>
+      <description>Türkiye'nin savunma sanayisinde attığı adımlar komşu Yunanistan'da geniş yankı uyandırırken, basın bu gelişmeleri yakından izliyor.</description>
+      <pubDate>Fri, 25 Dec 2026 10:53:44 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/26cde25a64949fa3/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
       <title>Şevval Şahin şantaj davasında yeni gelişme</title>
       <link>https://elitvizyon.net/haber/dc6d3d87dc199a31/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/dc6d3d87dc199a31/</guid>
@@ -63,13 +72,13 @@
       <media:content url="https://elitvizyon.net/haber/ca447bfa26d26e7c/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Yunanistan basınından Türkiye'nin savunma hamlelerine yakın takip</title>
-      <link>https://elitvizyon.net/haber/26cde25a64949fa3/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/26cde25a64949fa3/</guid>
-      <description>Türkiye'nin savunma sanayisinde attığı adımlar komşu Yunanistan'da geniş yankı uyandırırken, basın bu gelişmeleri yakından izliyor.</description>
-      <pubDate>Fri, 25 Dec 2026 10:47:38 +0000</pubDate>
+      <title>Konya'daki bina faciasında firma sahibinin ifadesi ortaya çıktı</title>
+      <link>https://elitvizyon.net/haber/1c346356cb8fe97c/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/1c346356cb8fe97c/</guid>
+      <description>Konya'da 3 kişinin yaşamını yitirdiği, 10 kişinin yaralandığı olayla ilgili gözaltına alınan 6 şüphelinin emniyetteki işlemleri devam ediyor.</description>
+      <pubDate>Fri, 25 Dec 2026 10:45:52 +0000</pubDate>
       <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/26cde25a64949fa3/kapak.webp" medium="image" type="image/webp" />
+      <media:content url="https://elitvizyon.net/haber/1c346356cb8fe97c/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Tüketicinin korunması kanununda idari para cezaları artırıldı</title>
@@ -448,15 +457,6 @@
       <pubDate>Fri, 25 Dec 2026 09:23:04 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/94a3f92512a5f42a/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Fransa'da trafik cezası ödeme sistemi geçici olarak kapatıldı</title>
-      <link>https://elitvizyon.net/haber/cdb5c5630a83a9ee/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/cdb5c5630a83a9ee/</guid>
-      <description>Fransa'da olası bir siber saldırı şüphesi üzerine, trafik cezası işlemlerinin yürütüldüğü kurumun çevrim içi ödeme sistemi tedbiren devre dışı bırakıldı.</description>
-      <pubDate>Fri, 25 Dec 2026 09:21:00 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/cdb5c5630a83a9ee/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
