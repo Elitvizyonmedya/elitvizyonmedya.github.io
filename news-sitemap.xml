@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/9c7e6db70a56d0e1/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T04:40:47+03:00</news:publication_date>
+      <news:title>Şehit Eren Bülbül ve annesine hakaret eden şüpheli İstanbul&#x27;da yakalandı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/d44083bcb84f061c/</loc>
     <news:news>
       <news:publication>
@@ -362,17 +373,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T01:45:00+03:00</news:publication_date>
       <news:title>Kayseri&#x27;de feci kaza: Park halindeki kamyona çarpan otomobilde 1 can kaybı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/9c7e6db70a56d0e1/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T01:40:47+03:00</news:publication_date>
-      <news:title>Şehit Eren Bülbül ve annesine hakaret eden şüpheli İstanbul&#x27;da yakalandı</news:title>
     </news:news>
   </url>
   <url>
