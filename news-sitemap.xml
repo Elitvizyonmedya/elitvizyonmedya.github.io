@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/eb48f1254106ebdd/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:38:47+03:00</news:publication_date>
+      <news:title>Ziraat Türkiye Kupası son 16 turunda kura heyecanı: İşte seri başı takımlar</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/e3a1acfa562cb983/</loc>
     <news:news>
       <news:publication>
@@ -10988,17 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T22:40:48+03:00</news:publication_date>
       <news:title>Galatasaray ve Muşspor bugün karşı karşıya geliyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/47454a01d2841624/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T22:36:00+03:00</news:publication_date>
-      <news:title>Irak Başbakanı&#x27;ndan komşu ülke açıklaması</news:title>
     </news:news>
   </url>
 </urlset>
