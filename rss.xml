@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 02:00:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:10:24 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>İletişim Başkanı Duran'dan Pakistan'daki terör saldırısında hayatını kaybedenler için taziye</title>
+      <link>https://elitvizyon.net/haber/7089dd1b23346d61/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/7089dd1b23346d61/</guid>
+      <description>İletişim Başkanı Duran, Pakistan'ın Hayber Pahtunhva eyaletinde bir cenaze namazı sırasında gerçekleştirilen terör saldırısında hayatını kaybedenler için taziye mesajı yayımladı.…</description>
+      <pubDate>Fri, 25 Dec 2026 01:55:00 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/7089dd1b23346d61/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Bursa'da silahlı kavga çıktı: 1 kişi yaralandı</title>
       <link>https://elitvizyon.net/haber/e6d5b4498e2e8568/</link>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 24 Dec 2026 20:43:44 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/05e299cd5169bbf1/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Avrupa ve Kanada'da 72 saatlik siber kriz alarmı</title>
-      <link>https://elitvizyon.net/haber/0c2e2b3d73be2aa3/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/0c2e2b3d73be2aa3/</guid>
-      <description>Siber saldırıların kritik altyapıları hedef alması, Avrupa ve Kanada'da endişeleri artırdı. Olası kesintilere karşı vatandaşlara en az 72 saat yetecek temel ihtiyaç malzemesi ve nakit para bulundurma çağrısı yapıldı.</description>
-      <pubDate>Thu, 24 Dec 2026 20:40:00 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/0c2e2b3d73be2aa3/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
