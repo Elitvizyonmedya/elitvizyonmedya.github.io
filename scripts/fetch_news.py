@@ -189,7 +189,7 @@ def sort_newest_first(items):
 # Çıkarılan metin news.json'a yazılmaz; yalnızca yeniden yazım girdisi olarak kullanılır.
 # ---------------------------------------------------------------------------
 PAGE_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36'
-PAGE_INPUT_MAX = 9000     # Gemini'ye gönderilen kaynak metin üst sınırı (karakter)
+PAGE_INPUT_MAX = 5000     # Gemini'ye gönderilen kaynak metin üst sınırı (karakter); tam metin gelince istem büyümesin diye 9000'den düşürüldü
 PAGE_FETCH_WORKERS = 6
 PAGE_FETCH_TIMEOUT = 15
 PAGE_TIME_BUDGET = 150    # saniye
@@ -265,10 +265,15 @@ def _paras_from(root):
         out.append(txt)
     return out
 
+PARSER_MISSING = []
+
 def extract_article_text(html_text, url):
     try:
         from bs4 import BeautifulSoup
-    except Exception:
+        import lxml  # noqa: F401  (ayrıştırıcı kurulu mu?)
+    except Exception as e:
+        # Sessizce 0 kelime dönmek yerine günlükte açıkça görünsün
+        PARSER_MISSING.append(type(e).__name__ + ': ' + str(e))
         return ''
     soup = BeautifulSoup(html_text, 'lxml')
     host = _host(url)
@@ -328,6 +333,8 @@ def fetch_full_texts(items):
             except Exception:
                 t = ''
             if t: out[futs[f]] = t
+    if PARSER_MISSING:
+        print('HATA: HTML ayrıştırıcı (beautifulsoup4/lxml) yüklenemedi, kaynak sayfa metni alınamıyor:', PARSER_MISSING[0])
     got = len(out)
     words = sorted(len(t.split()) for t in out.values())
     print(f'Kaynak sayfa metni: {got}/{len(todo)} haber için alındı' + (f', medyan {words[len(words)//2]} kelime' if words else '') + f' ({time.time()-start:.0f} sn)')
@@ -344,10 +351,10 @@ import time, urllib.error
 AI_MODEL = os.environ.get('GEMINI_MODEL', 'gemini-3.5-flash-lite')
 AI_URL = 'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent'
 AI_BATCH = 4            # tek istekte gönderilen haber sayısı (uzun gövdeler için küçültüldü)
-AI_MAX_PER_RUN = 240    # bir çalışmada Gemini'ye gönderilecek en fazla (yeni) haber
+AI_MAX_PER_RUN = 48     # bir çalışmada Gemini'ye gönderilecek en fazla (yeni) haber; 429 (kota/hız) durumunda yığılmayı sınırlar
 AI_TIME_BUDGET = 330    # saniye; iş akışının 10 dakikalık sınırına takılmamak için
 AI_PAUSE = 2            # istekler arası bekleme (saniye)
-AI_UPGRADE_PER_RUN = int(os.environ.get('AI_UPGRADE_PER_RUN', '60'))  # eski sürüm haberlerden bir çalışmada yükseltilecek en fazla sayı
+AI_UPGRADE_PER_RUN = int(os.environ.get('AI_UPGRADE_PER_RUN', '12'))  # eski sürüm haberlerden bir çalışmada yükseltilecek en fazla sayı
 AI_VERSION = 3          # istem/kurallar değişirse artırılır (2: kaynak sayfa tam metni + ayrıntılı ters piramit)
 
 # Haber kaynağı / ajans / gazete adları (metinde geçmemeli)
@@ -399,6 +406,23 @@ def strip_rss_noise(text):
         t = DATE_TAIL_RE.sub('', t).strip()
         t = MORE_RE.sub('', t).strip()
     return t
+
+def trim_truncated_ending(text):
+    """'...' / '…' ile yarıda kesilmiş metni son tam cümlede bitirir.
+    Tam cümle kalmıyorsa boş döner (yarım parça yayımlanmaz). Kesilmemiş metne dokunmaz."""
+    if not text: return text
+    t = text.rstrip()
+    if not (t.endswith('...') or t.endswith('…')): return text
+    t = re.sub(r'(?:\s*(?:\.\.\.|…))+\s*$', '', t).rstrip(' ,;:-–')
+    last = -1
+    for m in re.finditer(r"[.!?](?=\s|$)", t):
+        if m.group(0)[0] == '.':
+            wm = re.search(r'([\wÇĞİÖŞÜçğıöşü.]+)$', t[:m.start()])
+            w = (wm.group(1) if wm else '').rstrip('.')
+            if w.lower() in _PARA_ABBR or w.isdigit() or (len(w) == 1 and w.isalpha()):
+                continue
+        last = m.end()
+    return t[:last].strip() if last > 0 else ''
 
 def strip_source_names(text):
     """Yedek (yeniden yazılmamış) metinden kaynak adı geçen ifadeleri temizler."""
@@ -549,6 +573,9 @@ def _valid_rewrite(src, r):
     if any(has_source_name(x) for x in (title, summary, body)): return None
     if re.search(r'(?i)kaynak\s*:', title + ' ' + summary + ' ' + body): return None
     if isinstance(src, dict) and not _numbers_supported(src, title + ' ' + summary + ' ' + body): return None
+    if body.rstrip().endswith(('...', '…')):
+        body = trim_truncated_ending(body)
+        if not body: return None
     return {'title': title, 'summary': summary, 'body': body}
 
 def _num_tokens(text):
@@ -604,6 +631,7 @@ def apply_ai_rewrites(out, old):
         start = time.time()
         # önce yeni haberler, sonra en yeni eski-sürüm haberler (kalanlar sonraki çalışmalarda)
         up = sorted(upgrade, key=lambda x: x.get('date') or '', reverse=True)
+        todo.sort(key=lambda x: x.get('date') or '', reverse=True)  # önce en yeni haberler
         queue = (todo + up[:AI_UPGRADE_PER_RUN])[:AI_MAX_PER_RUN]
         if queue:
             pages = fetch_full_texts(queue)
@@ -650,7 +678,11 @@ def apply_ai_rewrites(out, old):
             rewritten += 1
             if was_upgrade: upgraded += 1
         else:
-            it['body'] = strip_rss_noise(it.get('body', ''))
+            # Yedek: yalnızca kısa, temizlenmiş RSS özeti. Kaynak sayfanın tam metni (page_body) asla olduğu gibi yayımlanmaz.
+            # ai_rewritten işaretlenmediği için haber sonraki çalışmalarda yeniden denenir (akışta kaldığı sürece).
+            it['body'] = trim_truncated_ending(strip_rss_noise(it.get('rss_body', it.get('body', ''))))
+            it['summary'] = it.get('rss_summary', it.get('summary', ''))
+            it['title'] = it.get('rss_title', it.get('title', ''))
             for k in ('title', 'summary', 'body'):
                 it[k] = strip_source_names(it.get(k, ''))
             fallback += 1
@@ -697,6 +729,8 @@ def main():
         print('Gemini yeniden yazım adımında beklenmeyen hata, RSS metni korunuyor:', type(e).__name__)
         for items in out['categories'].values():
             for it in items:
+                if not it.get('ai_rewritten'):
+                    it['body'] = strip_source_names(trim_truncated_ending(strip_rss_noise(it.get('body', ''))))
                 for k in ('rss_title', 'rss_summary', 'rss_body'): it.pop(k, None)
     for items in out['categories'].values():
         for it in items:
@@ -733,7 +767,7 @@ SEO_BRAND = 'Elitvizyon Medya'
 SEO_LOGO = SITE + '/img/icon-512.png'
 SEO_DEFAULT_IMG = SITE + '/img/og-image.jpg'
 SEO_MORE = 6
-SEO_HESAPLAMA_PAGES = ('hesaplama/netten-brute-maas-2027',)
+SEO_HESAPLAMA_PAGES = ('hesaplama/netten-brute-maas-2027', 'ekonomi/2027-asgari-ucret-isveren-maliyeti')
 SEO_STATIC_PAGES = ('hakkimizda', 'iletisim', 'gizlilik-politikasi', 'cerez-politikasi', 'kullanim-kosullari')
 TR_MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık']
 IST = timezone(timedelta(hours=3))
@@ -1739,6 +1773,9 @@ def fetch_breaking_news_rows(limit=BREAKING_MAX_STATIC):
 
 
 def _breaking_paragraphs_html(body):
+    # '...' / '…' ile yarıda kesilmiş son dakika metni son tam cümlede bitirilir
+    if body and body.rstrip().endswith(('...', '…')):
+        body = trim_truncated_ending(body)
     parts = [p.strip() for p in re.split(r'\n{2,}', body or '') if p.strip()]
     if not parts:
         parts = [body.strip()] if body and body.strip() else []
@@ -2341,7 +2378,7 @@ def generate_breaking_news(root):
 
 
 # Korunan /haber/ sayfaları: news.json'dan düşse de silinmez (paylaşılan / kullanıcıya verilen bağlantılar)
-HABER_KEEP_IDS = {'6eecc3fe0972c04f', '0da3a9b0cb236d3e', '60d743e88f11b9e1', '552bd482c9c6e381', 'a685758f8a840b33'}
+HABER_KEEP_IDS = {'6eecc3fe0972c04f', '0da3a9b0cb236d3e', '60d743e88f11b9e1', '552bd482c9c6e381', 'a685758f8a840b33', '4026bb6226208b0d'}
 
 
 

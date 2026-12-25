@@ -27,6 +27,9 @@ jobs:
         continue-on-error: true
         run: python3 -m pip install --quiet --disable-pip-version-check pillow
 
+      - name: Kaynak haber metni için BeautifulSoup ve lxml kur
+        run: python3 -m pip install --quiet --disable-pip-version-check beautifulsoup4 lxml && python3 -c "import bs4, lxml; print('beautifulsoup4 ve lxml hazır')"
+
       - name: RSS haberlerini derle (news.json)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
