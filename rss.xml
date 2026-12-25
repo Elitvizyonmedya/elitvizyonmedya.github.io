@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 10:30:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:38:53 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Yeniden Refah Partisi'nde üst düzey istifa dalgası ve parti yönetiminden açıklama</title>
+      <link>https://elitvizyon.net/haber/a5c5df4321328eff/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/a5c5df4321328eff/</guid>
+      <description>Yeniden Refah Partisi yönetimindeki üst düzey istifaların ardından Genel Başkan Fatih Erdoğan, davanın baki olduğunu vurguladı. Kulislere yansıyan bilgilere göre krizin arkasında parti içi anlaşmazlıklar yer alıyor.</description>
+      <pubDate>Fri, 25 Dec 2026 10:33:57 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/a5c5df4321328eff/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Apple'ın yeni modellerinde ekran ve tasarım iddiası</title>
       <link>https://elitvizyon.net/haber/e9813e10422ce39b/</link>
@@ -25,6 +34,15 @@
       <pubDate>Fri, 25 Dec 2026 10:28:16 +0000</pubDate>
       <category>TEKNOLOJİ</category>
       <media:content url="https://elitvizyon.net/haber/48444bc2b61abab0/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Ekrem İmamoğlu'nun sahte diploma davasında dosya mütalaa için savcıya gönderildi</title>
+      <link>https://elitvizyon.net/haber/eab8f12e00bcf326/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/eab8f12e00bcf326/</guid>
+      <description>Üniversite diplomasının sahte olduğu iddiasıyla yargılanan ve görevinden uzaklaştırılan Ekrem İmamoğlu davasında dosya, esas hakkındaki mütalaanın hazırlanması amacıyla savcılığa sevk edildi.</description>
+      <pubDate>Fri, 25 Dec 2026 10:28:00 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/eab8f12e00bcf326/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Bakan Şimşek'ten emekli maaşı açıklaması</title>
@@ -439,24 +457,6 @@
       <pubDate>Fri, 25 Dec 2026 08:38:00 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/21c92718e0e9b2f7/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Hüseyin Yayman'dan 2027 açıklaması: Süreç çok daha hızlanacak</title>
-      <link>https://elitvizyon.net/haber/2bd78d75c7b20aab/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/2bd78d75c7b20aab/</guid>
-      <description>AK Parti Genel Başkan Yardımcısı Hüseyin Yayman, katıldığı bir panelde yaptığı açıklamada terörsüz Türkiye sürecinin 2027 yılında ivme kazanacağını belirtti.</description>
-      <pubDate>Fri, 25 Dec 2026 08:36:15 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/2bd78d75c7b20aab/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Sosyal Güvenlik Kurumu'nun geri ödeme listesine yeni ilaçlar eklendi</title>
-      <link>https://elitvizyon.net/haber/8bb54c1a3168bdec/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/8bb54c1a3168bdec/</guid>
-      <description>Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 66 ilacın daha geri ödeme listesine dahil edildiğini açıkladı.</description>
-      <pubDate>Fri, 25 Dec 2026 08:33:22 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/8bb54c1a3168bdec/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>

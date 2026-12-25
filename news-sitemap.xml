@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/a5c5df4321328eff/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T13:33:57+03:00</news:publication_date>
+      <news:title>Yeniden Refah Partisi&#x27;nde üst düzey istifa dalgası ve parti yönetiminden açıklama</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/e9813e10422ce39b/</loc>
     <news:news>
       <news:publication>
@@ -21,6 +32,28 @@
       </news:publication>
       <news:publication_date>2026-12-25T13:28:16+03:00</news:publication_date>
       <news:title>Yazılım geliştiriciler için kodlama dünyasından ilham alan yeni donanımlar</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/eab8f12e00bcf326/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T13:28:00+03:00</news:publication_date>
+      <news:title>Ekrem İmamoğlu&#x27;nun sahte diploma davasında dosya mütalaa için savcıya gönderildi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/ekrem-imamoglu-nun-sahte-diploma-davasinda-kritik-gelisme-dosya-savc-55c71d/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T13:28:00+03:00</news:publication_date>
+      <news:title>Ekrem İmamoğlu&#x27;nun sahte diploma davasında kritik gelişme: Dosya savcıya gitti</news:title>
     </news:news>
   </url>
   <url>
@@ -5455,17 +5488,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T23:04:17+03:00</news:publication_date>
       <news:title>Selçuk Bayraktar&#x27;dan KAAN&#x27;ın Başarılı Uçuşuna VİLEDA Akrostişli Gönderme</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/a5c5df4321328eff/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T23:02:52+03:00</news:publication_date>
-      <news:title>Yeniden Refah Partisi&#x27;nde istifa iddiaları ve kriz</news:title>
     </news:news>
   </url>
   <url>
@@ -10977,28 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T11:06:28+03:00</news:publication_date>
       <news:title>Galatasaray ve Fenerbahçe transferde yeniden karşı karşıya</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/ae2f00c4d4fb16eb/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T11:06:23+03:00</news:publication_date>
-      <news:title>Oy çuvalları krizi sürüyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/cocuklar-icin-fantastik-film-rehberi-hangi-yasta-hangi-yapimlar-izle-0a22d9/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T11:03:41+03:00</news:publication_date>
-      <news:title>Çocuklar İçin Fantastik Film Rehberi: Hangi Yaşta Hangi Yapımlar İzlenmeli?</news:title>
     </news:news>
   </url>
 </urlset>
