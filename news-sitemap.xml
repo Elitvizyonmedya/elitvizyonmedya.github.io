@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/676a6cb107d576cb/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T06:11:00+03:00</news:publication_date>
+      <news:title>Belçika&#x27;nın en büyük telekomünikasyon şirketi siber saldırıya uğradı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/belcika-nin-dev-telekomunikasyon-sirketine-siber-saldiri-soku-2f8320/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T06:11:00+03:00</news:publication_date>
+      <news:title>Belçika&#x27;nın Dev Telekomünikasyon Şirketine Siber Saldırı Şoku</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/izmir-foca-aciklarinda-lastik-botla-kacmaya-calisan-40-duzensiz-gocm-960729/</loc>
     <news:news>
       <news:publication>
@@ -3324,17 +3346,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/d2bca207e0917fe4/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T16:32:00+03:00</news:publication_date>
-      <news:title>Yunanistan&#x27;da COVID-19 ve grip can aldı</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/023007c26103555a/</loc>
     <news:news>
       <news:publication>
@@ -3343,6 +3354,17 @@
       </news:publication>
       <news:publication_date>2026-12-24T16:32:00+03:00</news:publication_date>
       <news:title>Yunanistan&#x27;da Kovid-19 ve grip bir haftada 33 can aldı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/d2bca207e0917fe4/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T16:32:00+03:00</news:publication_date>
+      <news:title>Yunanistan&#x27;da COVID-19 ve grip can aldı</news:title>
     </news:news>
   </url>
   <url>
@@ -10977,28 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T19:07:23+03:00</news:publication_date>
       <news:title>Cumhurbaşkanı Erdoğan&#x27;dan Dış Politika Mesajı: Türkiye&#x27;yi Dışlayamazlar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/f717d74f7505f6b8/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T19:06:50+03:00</news:publication_date>
-      <news:title>Van&#x27;ın Muradiye ilçesindeki depreme ait yeni görüntüler yayımlandı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/8dc12cde4c9a190e/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T18:57:18+03:00</news:publication_date>
-      <news:title>2027 MSÜ Sınav ve Başvuru Takvimi Açıklandı</news:title>
     </news:news>
   </url>
 </urlset>

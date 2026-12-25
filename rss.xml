@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 03:13:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:20:23 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Belçika'nın en büyük telekomünikasyon şirketi siber saldırıya uğradı</title>
+      <link>https://elitvizyon.net/haber/676a6cb107d576cb/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/676a6cb107d576cb/</guid>
+      <description>Belçika merkezli en büyük telekomünikasyon şirketi Proximus, internet sitesinin siber saldırının hedefi olduğunu, müşterilerin kişisel bilgilerini içeren bazı dosyalara yetkisiz…</description>
+      <pubDate>Fri, 25 Dec 2026 03:11:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/676a6cb107d576cb/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Bakan Güler’den Terörsüz Türkiye mesajı: Ekonomiye nefes aldıracak!</title>
       <link>https://elitvizyon.net/haber/ad17cb157a87b871/</link>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 24 Dec 2026 20:58:28 +0000</pubDate>
       <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/4e53579312dca7de/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Beşiktaş ve Eskişehirspor 10 sezon aradan sonra karşı karşıya geliyor</title>
-      <link>https://elitvizyon.net/haber/0f415a88d6cb8ee3/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/0f415a88d6cb8ee3/</guid>
-      <description>Türk futbolunun iki köklü kulübü Beşiktaş ile Eskişehirspor, 10 sezonluk aranın ardından yeniden kozlarını paylaşmaya hazırlanıyor.</description>
-      <pubDate>Thu, 24 Dec 2026 20:58:16 +0000</pubDate>
-      <category>SPOR</category>
-      <media:content url="https://elitvizyon.net/haber/0f415a88d6cb8ee3/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
