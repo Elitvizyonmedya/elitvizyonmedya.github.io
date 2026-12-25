@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 03:40:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:50:20 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Gazze'deki yenidoğan servisinde yaşam, ölüm ve umut</title>
+      <link>https://elitvizyon.net/haber/bea13acf9cfa3254/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/bea13acf9cfa3254/</guid>
+      <description>Gazze'de faaliyet gösteren az sayıdaki yenidoğan yoğun bakım ünitesinden el-Sahaba'da küvöz, solunum cihazı ve oksijen yetersizliği yaşanıyor. Ünitelere kabul edilen bebek…</description>
+      <pubDate>Fri, 25 Dec 2026 03:33:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/bea13acf9cfa3254/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>KAAN'ın başarısı dünya basınında yankı uyandırdı</title>
       <link>https://elitvizyon.net/haber/9647461b626ddb29/</link>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 24 Dec 2026 21:18:00 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/689880882c8ce42c/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Tarihi arşivlere yapay zeka ablukası: İngilterede müze ve kütüphane siteleri çöküyor</title>
-      <link>https://elitvizyon.net/haber/385fb4a113a9995d/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/385fb4a113a9995d/</guid>
-      <description>İngiltere’deki müze, kütüphane ve ulusal arşivler, yapay zeka modellerini eğitmek için kontrolsüz veri toplayan "kötü botların" yarattığı yoğun trafik nedeniyle çökme noktasına…</description>
-      <pubDate>Thu, 24 Dec 2026 21:12:00 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/385fb4a113a9995d/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>

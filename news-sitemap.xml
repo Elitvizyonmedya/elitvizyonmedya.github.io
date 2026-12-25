@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/bea13acf9cfa3254/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T06:33:00+03:00</news:publication_date>
+      <news:title>Gazze&#x27;deki yenidoğan servisinde yaşam, ölüm ve umut</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/gazze-deki-yenidogan-servisinde-yasam-olum-ve-umut-1c531e/</loc>
     <news:news>
       <news:publication>
@@ -10988,17 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T19:43:32+03:00</news:publication_date>
       <news:title>Sakarya&#x27;da sağlıksız koşullarda taşınan 1 ton sakatat ele geçirildi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/gazeteci-merdan-yanardag-icin-tahliye-karari-cikti-ev-hapsi-uygulana-4c7513/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T19:36:36+03:00</news:publication_date>
-      <news:title>Gazeteci Merdan Yanardağ için tahliye kararı çıktı: Ev hapsi uygulanacak</news:title>
     </news:news>
   </url>
 </urlset>
