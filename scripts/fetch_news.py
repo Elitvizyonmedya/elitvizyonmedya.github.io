@@ -3142,6 +3142,157 @@ def strip_redirect_locs_from_xml(root):
             open(fp, 'w', encoding='utf-8').write(s2)
 
 
+
+# ---------- İç bağlantılar: konu eşleşmeli ilgili haberler ve konu bağlantıları ----------
+_TOPIC_STOP = set('bir bu şu ve veya ile için gibi daha çok olan olarak sonra önce kadar göre ise de da ki mi mı mu mü ne son dakika haber haberleri yeni dedi diye var yok oldu olanları verildi açıklandı edildi yapılan yapan süre aylık türkiye türkiyede türk yılı yılının başkanı başkan bakanı bakan bakanlığı görüştü önemli açıklamalar açıklaması karar çıktı davasında davası davanın kritik uyarı operasyon yakalandı çıkarıldı masada askeri kasım ayında çocuk çocukların erken karşı hakkında ilişkin yönelik sonrası bugün işte belli oldu uzmanlardan uzman uzmanlar bilim dünyasını şaşırttı şaşırtan yeniden belirlendi geri sayım seyir halindeki hapis istemi milyonluk detayı geride bıraktı dehşet anları hedef alan paniğe açtı olay acı ortaya çıktı destekli sayısı yükseldi şüpheli genelinde'.split())
+
+def _topic_tokens(title):
+    t = _fold_tr(html.unescape(title or ''))
+    words = re.findall(r'[a-zçğıöşü0-9]{4,}', t)
+    return {w for w in words if w not in _TOPIC_STOP and not w.isdigit() and not re.fullmatch(r'20\d{2}', w)}
+
+def _page_title(html_text):
+    m = re.search(r'<title>(.*?)</title>', html_text, re.S)
+    t = html.unescape(re.sub(r'<[^>]+>', '', m.group(1) if m else ''))
+    t = re.sub(r'\s*\|\s*Elitvizyon Medya\s*$', '', t)
+    t = re.sub(r'\s*–\s*Son Dakika\s*\|\s*Elit Vizyon Medya\s*$', '', t)
+    return t.strip()
+
+def _page_image(html_text, path):
+    m = re.search(r'<meta property="og:image" content="([^"]+)"', html_text)
+    if m:
+        u = m.group(1)
+        if u.startswith(SITE):
+            u = u[len(SITE):]
+        return u
+    return '/img/og-image.jpg'
+
+def _is_redirect_html(html_text):
+    return 'http-equiv="refresh"' in html_text
+
+def _collect_link_pages(root):
+    pages = []
+    for sub in ('haber', 'son-dakika'):
+        base = os.path.join(root, sub)
+        if not os.path.isdir(base):
+            continue
+        for name in os.listdir(base):
+            page = os.path.join(base, name, 'index.html')
+            if not os.path.isfile(page):
+                continue
+            html_text = open(page, encoding='utf-8').read()
+            if _is_redirect_html(html_text):
+                continue
+            path = f'/{sub}/{name}/'
+            if is_hidden_haber(name) if sub == 'haber' else is_hidden_sd(name):
+                continue
+            title = _page_title(html_text)
+            pages.append({
+                'path': path,
+                'sub': sub,
+                'title': title,
+                'tokens': _topic_tokens(title),
+                'image': _page_image(html_text, path),
+                'mtime': os.path.getmtime(page),
+            })
+    return pages
+
+def _related_for(page, pages, limit=6):
+    scored = []
+    for other in pages:
+        if other['path'] == page['path']:
+            continue
+        shared = page['tokens'] & other['tokens']
+        if shared <= {'yapay', 'zeka', 'destekli'}:
+            continue
+        if len(shared) >= 2:
+            scored.append((len(shared), other['mtime'], other))
+    scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    return [x[2] for x in scored[:limit]]
+
+def _related_list_html(items):
+    lis = []
+    for it in items:
+        lis.append(
+            f'<li><a href="{_e(it["path"])}"><img src="{_e(it["image"])}" alt="" loading="lazy" decoding="async" width="112" height="70">'
+            f'<span><h3>{_e(it["title"])}</h3></span></a></li>'
+        )
+    return ''.join(lis)
+
+_WAGE_RE = re.compile(r'asgari\s+ücret|işveren\s+maliyet|\bmaaş', re.I)
+_WAGE_BLOCK_RE = re.compile(r'futbol|futbolcu|transfer|gol\b|\bmaç|süper lig|cinayet|gözalt|tutuk|suç örgüt|hırsız', re.I)
+_LABOUR_RE = re.compile(r'\bkıdem|ihbar\s+tazminat|iş\s+kanunu|işçi\s+hak|çalışan\s+hak|part[- ]time', re.I)
+_FINANCE_RE = re.compile(r'\bmuhasebe|mali\s+iş|\bvergi|\bbankacılık|\bkredi', re.I)
+_FINANCE_BLOCK_RE = re.compile(r'hutbe|diyanet|siber', re.I)
+
+def _topic_links_html(title, body_text):
+    blob = title or ''
+    links = []
+    if _WAGE_RE.search(blob) and not _WAGE_BLOCK_RE.search(blob):
+        links.append(('<a href="/hesaplama/netten-brute-maas-2027/">2027 maaş hesaplama</a>', 'calc'))
+        links.append(('<a href="/ekonomi/2027-asgari-ucret-isveren-maliyeti/">2027 asgari ücret işveren maliyeti</a>', 'wage'))
+    if _LABOUR_RE.search(blob):
+        links.append(('<a href="/kose-yazilari/yusuf-mollaoglu/part-time-calisanlarin-kidem-tazminati-hakki-var/">Kıdem tazminatı hakkında köşe yazısı</a>', 'labour'))
+    if _FINANCE_RE.search(blob) and not _FINANCE_BLOCK_RE.search(blob):
+        links.append(('<a href="/kose-yazilari/ercan-kezer/mali-isler/">Mali işler köşe yazısı</a>', 'finance'))
+    if not links:
+        return ''
+    # en fazla 3 bağlantı, tekrar yok
+    seen = set()
+    parts = []
+    for html_a, key in links:
+        if key in seen:
+            continue
+        seen.add(key)
+        parts.append(html_a)
+        if len(parts) >= 3:
+            break
+    return '<p class="ev-topic-links">İlgili sayfalar: ' + ' · '.join(parts) + '</p>'
+
+def apply_internal_links(root):
+    try:
+        load_redirects(root)
+    except Exception:
+        pass
+    pages = _collect_link_pages(root)
+    changed = 0
+    calc_pages = 0
+    for page in pages:
+        path = os.path.join(root, page['path'].strip('/'), 'index.html')
+        html_text = open(path, encoding='utf-8').read()
+        original = html_text
+        related = _related_for(page, pages)
+        if page['sub'] == 'haber':
+            if related and 'sh-related' in html_text:
+                html_text = re.sub(
+                    r'(<section class="wrap sh-more sh-related"[^>]*>.*?<ul>).*?(</ul>)',
+                    lambda m: m.group(1) + _related_list_html(related) + m.group(2),
+                    html_text, count=1, flags=re.S)
+        else:
+            if related:
+                block = ('<section class="wrap sh-more sh-related" aria-label="İlgili Haberler"><div class="sh"><h2>İLGİLİ HABERLER</h2></div><ul>'
+                         + _related_list_html(related) + '</ul></section>')
+                if 'sh-related' in html_text:
+                    html_text = re.sub(r'<section class="wrap sh-more sh-related".*?</section>', block, html_text, count=1, flags=re.S)
+                elif '</main>' in html_text:
+                    html_text = html_text.replace('</main>', block + '\n</main>', 1)
+        body_m = re.search(r'<div class="(?:art-body|sd-art-body)"[^>]*>(.*?)</div>', html_text, re.S)
+        body_text = html.unescape(re.sub(r'<[^>]+>', ' ', body_m.group(1))) if body_m else ''
+        topic = _topic_links_html(page['title'], body_text)
+        html_text = re.sub(r'<p class="ev-topic-links">.*?</p>', '', html_text, count=1, flags=re.S)
+        if topic and body_m:
+            html_text = re.sub(
+                r'(<div class="(?:art-body|sd-art-body)"[^>]*>.*?</div>)',
+                lambda m: m.group(1) + '\n' + topic,
+                html_text, count=1, flags=re.S)
+        if '/hesaplama/netten-brute-maas-2027/' in html_text:
+            calc_pages += 1
+        if html_text != original:
+            open(path, 'w', encoding='utf-8').write(html_text)
+            changed += 1
+    print(f'İç bağlantılar: {changed} sayfa güncellendi, hesaplama bağlantısı olan haber/son dakika sayfası {calc_pages}.')
+    return changed
+
 def apply_text_overrides(root):
     """Kalıcı metin düzeltmeleri: kesik veya yer tutucu sayfalar üretici tarafından geri getirilmesin."""
     path = os.path.join(root, 'text_overrides.json')
@@ -3318,6 +3469,7 @@ def generate_seo(root=None):
         print('UYARI: kopya kontrolü/yönlendirme adımı atlandı:', type(e).__name__, e)
     try:
         apply_text_overrides(root)
+        apply_internal_links(root)
     except Exception as e:
         print('UYARI: metin düzeltmeleri uygulanamadı:', type(e).__name__, e)
     render_home_crawl_links(root)
