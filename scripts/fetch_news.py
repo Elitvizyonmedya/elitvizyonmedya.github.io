@@ -437,16 +437,16 @@ def strip_source_names(text):
     t = re.sub(r'\(\s*\)', '', t)
     return t.strip(' -–|,;:')
 
-PROMPT_RULES = """Sen deneyimli bir Türk haber editörüsün ve bir haber ajansı editörü titizliğiyle çalışırsın. Sana JSON dizisi olarak haberler verilecek (başlık, özet ve kaynak haber metni). Her haberi Türkçe, doğal ve profesyonel bir haber diliyle AYRINTILI TERS PİRAMİT (inverted pyramid) biçiminde yeniden yaz.
+PROMPT_RULES = """Sen deneyimli bir Türk haber editörüsün ve bir haber ajansı editörü titizliğiyle çalışırsın. Sana JSON dizisi olarak haberler verilecek (başlık, özet ve kaynak haber metni). Her haberi Türkçe, doğal ve profesyonel bir haber diliyle, kendi cümlelerinle yeniden yaz. Kaynak metni olduğu gibi kopyalama.
 
-TERS PİRAMİT YAPISI:
+YAPI:
 - 1. paragraf (5N1K girişi / çekirdek): Olayın en kritik bilgisini ver — kim, ne, nerede, ne zaman, nasıl/neden (metinde olanlar) — tek akıcı paragrafta net biçimde. Açık, sade ve olgusal olsun; tıklama tuzağı (clickbait) veya abartı kullanma.
 - 2.–3. paragraflar (temel detaylar): Somut bilgiler, kararlar, rakamlar, resmi açıklamalar, doğrudan alıntılar ve doğrudan etkiler.
 - 4.–6. paragraflar (bağlam ve arka plan): Konunun geçmişi, ilgili gelişmeler, tarafların görüşleri ve sonraki adımlar — yalnızca kaynak metinde varsa.
 - Paragrafları önem sırasına göre azalan düzende sırala; her paragraf yeni ve somut bilgi taşısın, aynı bilgiyi tekrarlama, dolgu cümle yazma.
 
 AYRINTI DÜZEYİ:
-- Bu bir özet değil, haberin ayrıntılı tam metnidir. Kaynak metindeki somut bilgilerin (isimler, unvanlar, rakamlar, tarihler, yerler, kararlar, gerekçeler, doğrudan alıntılar, sonraki adımlar) büyük çoğunluğunu koru; kaynakta olan önemli bir ayrıntıyı atarak metni kısaltma. Yine de yalnızca kaynakta bulunan bilgileri kullan.
+- Bu bir özet değil, haberin ayrıntılı tam metnidir. Kaynaktaki somut olguları, rakamları, isimleri, unvanları, tarihleri, yerleri, kararları, gerekçeleri, doğrudan alıntıları, sonraki adımları ve bağlamı kendi cümlelerinle aktar. Kaynakta olan önemli bir ayrıntıyı atarak metni kısa bir özete indirme. Yalnızca kaynakta bulunan bilgileri kullan; dolgu cümle, genel yorum veya kaynakta olmayan arka plan ekleme.
 - Kaynak metin 150 kelimeden uzunsa çıktı yaklaşık kaynak uzunluğunun %60–90 kadarı olsun (en fazla ~330 kelime). Kaynak metin kısaysa yalnızca kaynaktaki bilgiyi kullan ve uzatma.
 - Gövdeyi MUTLAKA en az 3, kaynak elveriyorsa 4–6 ayrı paragraf olarak yaz; her paragraf 2–4 cümle olsun. Tüm haberi tek bir uzun paragraf halinde yazma.
 
@@ -572,11 +572,136 @@ def _valid_rewrite(src, r):
     if len(summary) > 320: summary = clean(summary, 300)
     if any(has_source_name(x) for x in (title, summary, body)): return None
     if re.search(r'(?i)kaynak\s*:', title + ' ' + summary + ' ' + body): return None
-    if isinstance(src, dict) and not _numbers_supported(src, title + ' ' + summary + ' ' + body): return None
+    if isinstance(src, dict):
+        ok, why = _facts_supported(src, title, summary, body)
+        if not ok:
+            _FACT_REJECTS.append((src.get('id'), why))
+            return None
     if body.rstrip().endswith(('...', '…')):
         body = trim_truncated_ending(body)
         if not body: return None
     return {'title': title, 'summary': summary, 'body': body}
+
+
+_FACT_REJECTS = []
+
+_ABBR_EXPAND = {
+    'ibb': ['istanbul', 'büyükşehir', 'buyuksehir', 'belediye', 'başkanlığı', 'baskanligi', 'başkanı', 'baskani'],
+    'tbmm': ['türkiye', 'turkiye', 'büyük', 'buyuk', 'millet', 'meclisi', 'meclis'],
+    'abd': ['amerika', 'birleşik', 'birlesik', 'devletleri'],
+    'ab': ['avrupa', 'birliği', 'birligi'],
+    'tcmb': ['merkez', 'bankası', 'bankasi'],
+    'tüik': ['istatistik', 'kurumu'],
+    'tuik': ['istatistik', 'kurumu'],
+    'ysk': ['yüksek', 'yuksek', 'seçim', 'secim', 'kurulu'],
+    'mgk': ['milli', 'güvenlik', 'guvenlik', 'kurulu'],
+    'msb': ['milli', 'savunma', 'bakanlığı', 'bakanligi'],
+    'içişleri': [],
+}
+
+def _fold_tr(s):
+    return (s or '').replace('İ', 'i').replace('I', 'ı').lower()
+
+def _canon_num(raw):
+    s = raw.strip()
+    if re.fullmatch(r'\d{1,3}(?:\.\d{3})+(?:,\d+)?', s):
+        s = s.replace('.', '').replace(',', '.')
+    elif re.fullmatch(r'\d{1,3}(?:,\d{3})+(?:\.\d+)?', s) and ',' in s:
+        s = s.replace(',', '')
+    else:
+        s = s.replace(',', '.')
+    if '.' in s:
+        whole, frac = s.split('.', 1)
+        frac = frac.rstrip('0')
+        s = whole + ('.' + frac if frac else '')
+    return s.lstrip('0') or '0'
+
+_MONTHS_NUM = {
+    'ocak': '1', 'şubat': '2', 'subat': '2', 'mart': '3', 'nisan': '4', 'mayıs': '5', 'mayis': '5',
+    'haziran': '6', 'temmuz': '7', 'ağustos': '8', 'agustos': '8', 'eylül': '9', 'eylul': '9',
+    'ekim': '10', 'kasım': '11', 'kasim': '11', 'aralık': '12', 'aralik': '12',
+}
+_SMALL_NUM = {'bir': 1, 'iki': 2, 'üç': 3, 'uc': 3, 'dört': 4, 'dort': 4, 'beş': 5, 'bes': 5, 'altı': 6, 'alti': 6, 'yedi': 7, 'sekiz': 8, 'dokuz': 9}
+_TENS_NUM = {'on': 10, 'yirmi': 20, 'otuz': 30, 'kırk': 40, 'kirk': 40, 'elli': 50, 'altmış': 60, 'altmis': 60, 'yetmiş': 70, 'yetmis': 70, 'seksen': 80, 'doksan': 90}
+
+def _number_values(text):
+    t = text or ''
+    vals = set()
+    masked = re.sub(r'(?i)\b(bin|milyon|milyar)\s+\d+(?:[.,]\d+)?', lambda m: m.group(1), t)
+    masked = re.sub(r'(?i)\d+(?:[.,]\d+)?\s+(bin|milyon|milyar)\b', lambda m: m.group(1), masked)
+    for m in re.finditer(r'\d{1,3}(?:[.]\d{3})+(?:,\d+)?|\d+(?:[.,]\d+)?', masked):
+        vals.add(_canon_num(m.group(0)))
+    for m in re.finditer(r'\b(\d{1,2})[./](\d{1,2})[./](\d{2,4})\b', t):
+        vals.add(str(int(m.group(1))))
+        vals.add(str(int(m.group(2))))
+        vals.add(str(int(m.group(3))))
+    low = _fold_tr(t)
+    words = r'(?:' + '|'.join(sorted(list(_SMALL_NUM) + list(_TENS_NUM), key=len, reverse=True)) + r')'
+    for m in re.finditer(r'(?:(\d+(?:[.,]\d+)?)|(' + words + r'(?:\s+' + words + r')?))?\s*(bin|milyon|milyar)\b(?:\s+(\d+(?:[.,]\d+)?))?', low):
+        mult = {'bin': 1000, 'milyon': 1000000, 'milyar': 1000000000}[m.group(3)]
+        base = 1.0
+        if m.group(1):
+            try: base = float(_canon_num(m.group(1)))
+            except Exception: base = 1.0
+        elif m.group(2):
+            base = 0
+            for p in m.group(2).split():
+                base += _SMALL_NUM.get(p, _TENS_NUM.get(p, 0))
+            if base == 0: base = 1
+        total = base * mult
+        if m.group(4):
+            try: total += float(_canon_num(m.group(4)))
+            except Exception: pass
+        vals.add(str(int(total)) if float(total).is_integer() else str(total))
+    for name, num in _MONTHS_NUM.items():
+        if re.search(r'\b' + name + r'\b', low):
+            vals.add(num)
+    return vals
+
+_NAME_SKIP = set('acaba açıkçası ayrıca ancak artık aslında bazı belki bile biraz böyle böylece burada bunun çünkü daha dahi dair dek diye dolayı eğer evet fakat gerek gibi göre halbuki hatta hele hem henüz hep her iken ile ilgili ise işte kadar karşın ki lakin nasıl neden nedeniyle nitekim oysa rağmen sanki sadece sonra şöyle tabi tabii tekrar üstelik üzere veya ya yani yine yoksa zaten zira bir bu şu ve için pazartesi salı çarşamba perşembe cuma cumartesi pazar ocak şubat mart nisan mayıs haziran temmuz ağustos eylül ekim kasım aralık'.split())
+
+def _proper_names_mid(text):
+    t = text or ''
+    found = set()
+    for m in re.finditer(r"[A-ZÇĞİÖŞÜ][A-Za-zÇĞİÖŞÜçğıöşü'’\-]{1,}", t):
+        before = t[:m.start()].rstrip()
+        if not before or before[-1] in '.!?…\n':
+            continue
+        stem = re.split(r"['’]", m.group(0).strip('.,;:!?()[]{}"“”'))[0].strip('.-')
+        if len(stem) < 3:
+            continue
+        folded = _fold_tr(stem)
+        if folded in _NAME_SKIP:
+            continue
+        found.add(folded)
+    return found
+
+def _facts_supported(it, title, summary, body):
+    """Çıktıdaki sayılar ve cümle ortasındaki özel adlar kaynakta bulunmalı."""
+    src = ' '.join([
+        it.get('rss_title', it.get('title', '')) or '',
+        it.get('rss_summary', '') or '',
+        it.get('rss_body', '') or '',
+        it.get('page_body', '') or '',
+    ])
+    src_nums = _number_values(src)
+    bad_nums = [n for n in _number_values(' '.join([title or '', summary or '', body or ''])) if n not in src_nums]
+    src_fold = _fold_tr(src)
+    allowed = set()
+    for abbr, words in _ABBR_EXPAND.items():
+        if re.search(r'(?<!\w)' + re.escape(abbr) + r'(?!\w)', src_fold):
+            allowed.update(words)
+    bad_names = []
+    for name in _proper_names_mid(' '.join([summary or '', body or ''])):
+        if name in src_fold or name in allowed:
+            continue
+        # Fransız/Fransa, Kanadalı/Kanada gibi uyruk ve kök farkları
+        if len(name) >= 4 and name[:4] in src_fold:
+            continue
+        bad_names.append(name)
+    if bad_nums or bad_names:
+        return False, {'numbers': bad_nums[:8], 'names': bad_names[:8]}
+    return True, {}
 
 def _num_tokens(text):
     return set(t.replace('.', '').replace(',', '') for t in re.findall(r'\d+(?:[.,]\d+)*', text or ''))
@@ -661,6 +786,34 @@ def apply_ai_rewrites(out, old):
                     print(f'Gemini: hata {type(e).__name__} (grup {b // AI_BATCH + 1}, deneme {attempt + 1})')
                     time.sleep(4)
             time.sleep(AI_PAUSE)
+
+        # Sayı/ad kontrolünden dönenleri bir kez daha dene; 48 haber sınırının dışına çıkılmaz.
+        retry_items = [it for it in queue if it['id'] not in results and any(rid == it['id'] for rid, _ in _FACT_REJECTS)]
+        if retry_items and not stop and time.time() - start <= AI_TIME_BUDGET:
+            print(f'Olgu kontrolü: {len(retry_items)} haber bir kez daha denenecek.')
+            for b in range(0, len(retry_items), AI_BATCH):
+                if stop or time.time() - start > AI_TIME_BUDGET: break
+                batch = retry_items[b:b + AI_BATCH]
+                ids = {it['id']: it for it in batch}
+                try:
+                    calls += 1
+                    arr = _ai_request(batch, key)
+                    for r in arr:
+                        rid = str((r or {}).get('id', '')) if isinstance(r, dict) else ''
+                        if rid in ids:
+                            v = _valid_rewrite(ids[rid], r)
+                            if v: results[rid] = v
+                except urllib.error.HTTPError as e:
+                    print(f'Gemini: HTTP {e.code} (olgu kontrolü tekrarı)')
+                    if e.code == 429: stop = True
+                except Exception as e:
+                    print(f'Gemini: hata {type(e).__name__} (olgu kontrolü tekrarı)')
+                time.sleep(AI_PAUSE)
+        if _FACT_REJECTS:
+            left = [x for x in _FACT_REJECTS if x[0] not in results]
+            print(f'Olgu kontrolü: {len(_FACT_REJECTS)} ret, tekrar sonrası kalan {len(left)}.')
+            for rid, why in left[:12]:
+                print(f'Olgu kontrolü: reddedildi {rid} {why}')
 
     rewritten = fallback = upgraded = 0
     for it in all_items:
