@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 04:40:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 04:50:21 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>1 Ocak Galata Köprüsü yürüyüşünün muhatabı kim? Zulme karşı ilkeli duruş!</title>
+      <link>https://elitvizyon.net/haber/fce59ff084cf3853/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/fce59ff084cf3853/</guid>
+      <description>gazetesi yazarı Hilal Kaplan bugünkü köşesinde, 1 Ocak sabahı saat 08.30'da İstanbul Galata Köprüsü'nde düzenlenecek Gazze yürüyüşünü kaleme aldı. Yürüyüşe yöneltilen…</description>
+      <pubDate>Fri, 25 Dec 2026 04:47:56 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/fce59ff084cf3853/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>İsrail'de Netanyahu kargaşası: "İç savaşa sürükleyeceksiniz"</title>
       <link>https://elitvizyon.net/haber/ca36b3d4c1aecdec/</link>
@@ -439,15 +448,6 @@
       <pubDate>Thu, 24 Dec 2026 23:18:05 +0000</pubDate>
       <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/43eda82a046f2d94/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Selçuk Bayraktar'dan TUSAŞ tebriği ve 'Vileda' akrostişi</title>
-      <link>https://elitvizyon.net/haber/5e7f8faf50bf8fe4/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/5e7f8faf50bf8fe4/</guid>
-      <description>BAYKAR Yönetim Kurulu Başkanı Selçuk Bayraktar, sanal medya hesabından yaptığı paylaşımda "Emeği geçen tüm TUSAŞ ailesini yürekten tebrik ediyorum." diyerek 'VİLEDA' akrostişli şiir yazdı.</description>
-      <pubDate>Thu, 24 Dec 2026 23:17:50 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/5e7f8faf50bf8fe4/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
