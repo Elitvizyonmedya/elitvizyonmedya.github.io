@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 09:40:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:50:21 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Milli savaş uçağı KAAN ilk uçuşunu gerçekleştirdi</title>
@@ -18,6 +18,15 @@
       <media:content url="https://elitvizyon.net/haber/316017ce318ed8da/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
+      <title>Ekrem imamoğlu bugün iki ayrı davada hakim karşısına çıkıyor</title>
+      <link>https://elitvizyon.net/haber/5161303328d095e7/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/5161303328d095e7/</guid>
+      <description>Görevden uzaklaştırılan İstanbul Büyükşehir Belediye Başkanı ve cumhurbaşkanı adayı Ekrem İmamoğlu, Silivri'de iki ayrı davada hakim karşısına çıkacak.</description>
+      <pubDate>Fri, 25 Dec 2026 09:47:53 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/5161303328d095e7/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
       <title>Rize dünya kar motosikleti şampiyonasına ev sahipliği yapacak</title>
       <link>https://elitvizyon.net/haber/9fc1d668aa7d8485/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/9fc1d668aa7d8485/</guid>
@@ -27,13 +36,40 @@
       <media:content url="https://elitvizyon.net/haber/9fc1d668aa7d8485/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Bilal Erdoğan rusya devlet başkanı putin ile moskova'da bir araya geldi</title>
-      <link>https://elitvizyon.net/haber/b42a50e284dd6a8f/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/b42a50e284dd6a8f/</guid>
-      <description>Dünya Etnospor Birliği Başkanı Bilal Erdoğan, Rusya Devlet Başkanı Putin ile Moskova'da görüştü ve festival için anlaşma imzaladı.</description>
+      <title>İmamoğlu davası mütalaasında Boğaziçi İmar yapılanması yer aldı</title>
+      <link>https://elitvizyon.net/haber/e8ac636659ad6776/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/e8ac636659ad6776/</guid>
+      <description>İmamoğlu çıkar amaçlı suç örgütü davasında savcının esas hakkındaki mütalaası açıklandı; mütalaada örgütün Boğaziçi İmar Müdürlüğündeki yapılanması ve yöntemleri detaylandırıldı.</description>
       <pubDate>Fri, 25 Dec 2026 09:43:00 +0000</pubDate>
       <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/b42a50e284dd6a8f/kapak.webp" medium="image" type="image/webp" />
+      <media:content url="https://elitvizyon.net/haber/e8ac636659ad6776/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Akkuyu Nükleer Güç Santrali'nin ikinci ünitesinde yeni montaj</title>
+      <link>https://elitvizyon.net/haber/7a7f2d5959fb32fe/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/7a7f2d5959fb32fe/</guid>
+      <description>Akkuyu Nükleer Güç Santrali'nin 2'nci ünitesinde taşıma portalının ana taşıyıcı elemanı olan yatay kirişlerin montajı tamamlandı.</description>
+      <pubDate>Fri, 25 Dec 2026 09:39:00 +0000</pubDate>
+      <category>EKONOMİ</category>
+      <media:content url="https://elitvizyon.net/haber/7a7f2d5959fb32fe/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Akkuyu nükleer santralinde kritik montaj aşaması tamamlandı</title>
+      <link>https://elitvizyon.net/haber/6640a2bcd1b3bbf9/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/6640a2bcd1b3bbf9/</guid>
+      <description>Akkuyu Nükleer Güç Santrali'nin ikinci ünitesinde taşıma portalının ana taşıyıcı elemanları arasında bulunan yatay kirişlerin montajı başarıyla gerçekleştirildi.</description>
+      <pubDate>Fri, 25 Dec 2026 09:35:18 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/6640a2bcd1b3bbf9/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>İkinci el araç satışında 6 ay 6 bin kilometre düzenlemesi değiştirildi</title>
+      <link>https://elitvizyon.net/haber/426e8f16817b1753/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/426e8f16817b1753/</guid>
+      <description>Ticaret Bakanlığı ikinci el otomobil piyasasındaki pazarlama ve satış kısıtlamasını 4 aya düşürdü, 6 bin kilometre şartını ise kaldırdı.</description>
+      <pubDate>Fri, 25 Dec 2026 09:33:52 +0000</pubDate>
+      <category>EKONOMİ</category>
+      <media:content url="https://elitvizyon.net/haber/426e8f16817b1753/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>2027 Milli Piyango yılbaşı çekilişi için geri sayım</title>
@@ -179,15 +215,6 @@
       <category>GÜNDEM</category>
     </item>
     <item>
-      <title>Didim'de Yeni Yıl Şenliği Coşkusu Sürüyor</title>
-      <link>https://elitvizyon.net/haber/b47bff77c0d28c02/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/b47bff77c0d28c02/</guid>
-      <description>Didim'de düzenlenen yeni yıl şenlikleri çeşitli etkinliklerle coşku içinde devam ediyor.</description>
-      <pubDate>Fri, 25 Dec 2026 09:13:00 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/b47bff77c0d28c02/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>Şeyh Hamdullah'ın Hattıyla Hazırlanan Eserin Tıpkıbasımı Erdoğan'a Takdim Edildi</title>
       <link>https://elitvizyon.net/haber/5c8a51a9dddaad40/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/5c8a51a9dddaad40/</guid>
@@ -276,15 +303,6 @@
       <pubDate>Fri, 25 Dec 2026 08:42:00 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/4addc084faeada5e/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Ekrem imamoğlu bugün iki ayrı davada hakim karşısına çıkıyor</title>
-      <link>https://elitvizyon.net/haber/5161303328d095e7/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/5161303328d095e7/</guid>
-      <description>Görevden uzaklaştırılan İstanbul Büyükşehir Belediye Başkanı ve cumhurbaşkanı adayı Ekrem İmamoğlu, Silivri'de iki ayrı davada hakim karşısına çıkacak.</description>
-      <pubDate>Fri, 25 Dec 2026 08:39:26 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/5161303328d095e7/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>İtalya'da bir haftada yaklaşık 835 bin solunum yolu enfeksiyonu vakası kaydedildi</title>
@@ -395,15 +413,6 @@
       <media:content url="https://elitvizyon.net/haber/b78f6153f995a9ab/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>İkinci el araç satışında 6 ay 6 bin kilometre düzenlemesi değiştirildi</title>
-      <link>https://elitvizyon.net/haber/426e8f16817b1753/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/426e8f16817b1753/</guid>
-      <description>Ticaret Bakanlığı ikinci el otomobil piyasasındaki pazarlama ve satış kısıtlamasını 4 aya düşürdü, 6 bin kilometre şartını ise kaldırdı.</description>
-      <pubDate>Fri, 25 Dec 2026 08:18:57 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/426e8f16817b1753/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>TÜBİTAK'tan Türk yapay zekası BİLGE temelli yeni yarışmalar</title>
       <link>https://elitvizyon.net/haber/7ec3f19591f99d00/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/7ec3f19591f99d00/</guid>
@@ -447,15 +456,6 @@
       <pubDate>Fri, 25 Dec 2026 08:04:58 +0000</pubDate>
       <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/7004afebb12bdecd/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Kanada havalimanında iki uçak çarpıştı</title>
-      <link>https://elitvizyon.net/haber/a2cb3232e073f34f/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/a2cb3232e073f34f/</guid>
-      <description>Kanada'da kalkış hazırlığı yapan bir uçak, havalimanında park halinde bulunan başka bir uçağa çarptı. Yaşanan kaza nedeniyle her iki hava taşıtı da hizmet dışı bırakıldı.</description>
-      <pubDate>Fri, 25 Dec 2026 08:04:30 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/a2cb3232e073f34f/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
