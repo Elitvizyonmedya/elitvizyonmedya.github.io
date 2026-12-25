@@ -2603,6 +2603,14 @@ def render_home_crawl_links(root):
         _write_if_changed(path, new)
     # Köşe yazıları: ana sayfadaki Köşe Yazıları bölümüne gerçek sayfa bağlantıları (JS gelene kadar görünür olsun)
     render_home_kose_links(root)
+    # Röportajlar: ana sayfadaki RÖPORTAJLAR bandı (Yazarlar bandının altında) roportajlar.json'dan yenilenir
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import build_roportaj
+        if os.path.isfile(os.path.join(root, 'roportajlar.json')):
+            build_roportaj.render_home(build_roportaj.load(), root)
+    except Exception as e:
+        print(f'Ana sayfa röportaj bandı güncellenemedi: {e}')
     n_sd = sum(1 for x in items if x['sd'])
     print(f'Ana sayfa bağlantıları: {len(items)} haber ({n_sd} son dakika) index.html içine yazıldı{" (güncellendi)" if new != doc else ""}.')
     return True
