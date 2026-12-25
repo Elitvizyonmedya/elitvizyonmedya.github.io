@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/a82ace451a89ab69/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T02:49:30+03:00</news:publication_date>
+      <news:title>İki kardeşin feryadı yürekleri dağladı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/247b5d7e6039ae9f/</loc>
     <news:news>
       <news:publication>
@@ -714,17 +725,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T23:52:50+03:00</news:publication_date>
       <news:title>Hastaneden paylaştı! İmparator İbrahim Tatlıses&#x27;in son hali şaşırttı! Verdiği kilolarla dikkat çekti</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/a82ace451a89ab69/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T23:49:30+03:00</news:publication_date>
-      <news:title>İki kardeşin feryadı yürekleri dağladı</news:title>
     </news:news>
   </url>
   <url>
