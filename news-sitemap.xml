@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/9c2a5ef39a4ff61d/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T22:27:57+03:00</news:publication_date>
+      <news:title>Çin&#x27;den ABD&#x27;ye Küba tepkisi: Yaptırımları ve ablukayı sonlandırın</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/22b189619db62883/</loc>
     <news:news>
       <news:publication>
@@ -65,6 +76,28 @@
       </news:publication>
       <news:publication_date>2026-12-25T22:04:27+03:00</news:publication_date>
       <news:title>Ala Tokel&#x27;den Abdurrahman Aydın açıklaması: Cahilliğime verin</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/ad8decc46612d5cd/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T22:04:00+03:00</news:publication_date>
+      <news:title>Yemen, Husilerin Taiz kuşatmasının kaldırılması için acil uluslararası adım atılmasını istedi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/yemen-den-taiz-icin-dunyaya-acil-cagri-kusatma-bir-an-once-son-bulma-9d169c/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T22:04:00+03:00</news:publication_date>
+      <news:title>Yemen&#x27;den Taiz için dünyaya acil çağrı: Kuşatma bir an önce son bulmalı</news:title>
     </news:news>
   </url>
   <url>
@@ -1165,17 +1198,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T19:33:46+03:00</news:publication_date>
       <news:title>Türkiye&#x27;den Kongo Demokratik Cumhuriyeti&#x27;ndeki sel felaketi için taziye mesajı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/9c2a5ef39a4ff61d/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T19:27:57+03:00</news:publication_date>
-      <news:title>Çin&#x27;den ABD&#x27;ye Küba tepkisi: Yaptırımları ve ablukayı sonlandırın</news:title>
     </news:news>
   </url>
   <url>
@@ -10977,28 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T16:58:18+03:00</news:publication_date>
       <news:title>Antalya&#x27;da Dereye Düşen İki Kardeşten Acı Haber</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/d9c091e97764b3cc/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T16:56:00+03:00</news:publication_date>
-      <news:title>Tarım ve Orman Bakanlığı&#x27;ndan bir yılda 1 milyon 346 bin gıda denetimi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/milyonlarca-liralik-ceza-gida-denetimlerinde-rekor-rakama-ulasildi-941bb4/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T16:56:00+03:00</news:publication_date>
-      <news:title>Milyonlarca liralık ceza: Gıda denetimlerinde rekor rakama ulaşıldı</news:title>
     </news:news>
   </url>
 </urlset>
