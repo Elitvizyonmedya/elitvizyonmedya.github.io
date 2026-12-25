@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 14:10:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:11:27 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Beyaz’la Joker bu akşam izleyiciyle buluşuyor</title>
+      <link>https://elitvizyon.net/haber/bccad4956cd840cd/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/bccad4956cd840cd/</guid>
+      <description>Kanal D'nin sevilen yarışma programı Beyaz’la Joker, renkli yarışmacıları ve eğlenceli anlarıyla bu akşam ekrana geliyor.</description>
+      <pubDate>Fri, 25 Dec 2026 14:10:07 +0000</pubDate>
+      <category>MAGAZİN</category>
+      <media:content url="https://elitvizyon.net/haber/bccad4956cd840cd/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Istanbulspor'da Aytaç Kara ayrılığı</title>
       <link>https://elitvizyon.net/haber/f197d61b902cb415/</link>
@@ -446,15 +455,6 @@
       <pubDate>Fri, 25 Dec 2026 12:01:00 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/6308665573cbe8bb/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>AK Parti Sözcüsü Çelik'ten Şam'daki saldırıya tepki</title>
-      <link>https://elitvizyon.net/haber/c167143513d15b1c/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/c167143513d15b1c/</guid>
-      <description>AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, Şam'daki terör saldırısını lanetlediklerini belirtti.</description>
-      <pubDate>Fri, 25 Dec 2026 11:59:00 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/c167143513d15b1c/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
