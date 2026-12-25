@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/e3a1acfa562cb983/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:33:49+03:00</news:publication_date>
+      <news:title>Samsun&#x27;da zincirleme kaza: Araçlar bu hale geldi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/son-dakika-kalkisa-dakikalar-kala-buyuk-sok-havalimaninda-ucaklar-ca-8ae4ad/</loc>
     <news:news>
       <news:publication>
@@ -10,6 +21,17 @@
       </news:publication>
       <news:publication_date>2026-12-25T08:29:07+03:00</news:publication_date>
       <news:title>Son dakika...Kalkışa dakikalar kala büyük şok! Havalimanında uçaklar çarpıştı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/0914e3f94fd68de5/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:26:10+03:00</news:publication_date>
+      <news:title>Galatasaray&#x27;da Abraham sürprizi</news:title>
     </news:news>
   </url>
   <url>
@@ -10977,28 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T22:15:00+03:00</news:publication_date>
       <news:title>Bakan Kacır&#x27;dan Otomotiv Sektörü İçin Stratejik Mesaj: Türkiye Vazgeçilmez Bir Üs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/42166f248c49632d/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T22:13:23+03:00</news:publication_date>
-      <news:title>Borsa İstanbul çarşamba gününü yükselişle kapattı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/558fdea3053b6c88/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T22:12:00+03:00</news:publication_date>
-      <news:title>Muğla Valisi Yavuz&#x27;dan Datça&#x27;da incelemeler</news:title>
     </news:news>
   </url>
 </urlset>
