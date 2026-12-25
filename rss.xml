@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 15:29:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:30:25 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>İsrail'de Başbakan Eisenkot'a yönelik suikast girişimi iddiası</title>
@@ -16,6 +16,15 @@
       <pubDate>Fri, 25 Dec 2026 15:32:30 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/62ea1a92719df4b3/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Konya'daki bina çökmesi soruşturmasında güçlendirme firmasının sahibi tutuklandı</title>
+      <link>https://elitvizyon.net/haber/d047d3e0bf8a1031/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/d047d3e0bf8a1031/</guid>
+      <description>Konya'da 6 katlı bir binanın kısmen çökmesiyle ilgili yürütülen soruşturmada gözaltına alınan güçlendirme firması sahibi çıkarıldığı mahkemece tutuklandı.</description>
+      <pubDate>Fri, 25 Dec 2026 15:25:49 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/d047d3e0bf8a1031/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>İstanbul'daki kamu hastanelerinde Hastanem Temiz uygulamasıyla sorunlar karekodla çözülüyor</title>
@@ -166,7 +175,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/ce4598ad90981a6e/</guid>
       <description>Yeni yıl hazırlıklarının başlamasıyla birlikte marketlerin hazırladığı 2027 yılbaşı sepetleri ve gıda setleri raflardaki yerini aldı.</description>
       <pubDate>Fri, 25 Dec 2026 14:42:57 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/ce4598ad90981a6e/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -363,7 +372,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/16cae7e96456a273/</guid>
       <description>Kadir İnanır'ın tüm mal varlığını hayat arkadaşı Jülide Kural'a bıraktığı 2022 tarihli vasiyetnamesi, mirasçıların iptal talebiyle mahkemeye başvurmasına yol açtı.</description>
       <pubDate>Fri, 25 Dec 2026 13:48:47 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/16cae7e96456a273/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -445,15 +454,6 @@
       <pubDate>Fri, 25 Dec 2026 13:19:51 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/f76b3ac39f120f2b/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Casper Excalibur serisinden oyun dizüstü bilgisayarı seçme rehberi</title>
-      <link>https://elitvizyon.net/haber/b44bb7052ed66a55/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/b44bb7052ed66a55/</guid>
-      <description>Full HD ekran tercih edenler için Casper Excalibur G870, geniş arşiv ve QHD ekran isteyenler için Casper Excalibur G915, 12 GB grafik belleği arayanlar için ise Casper Excalibur G920 öne çıkıyor.</description>
-      <pubDate>Fri, 25 Dec 2026 13:19:45 +0000</pubDate>
-      <category>TEKNOLOJİ</category>
-      <media:content url="https://elitvizyon.net/haber/b44bb7052ed66a55/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
