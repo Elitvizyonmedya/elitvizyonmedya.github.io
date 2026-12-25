@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 16:30:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:40:21 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Küba üzerinden yeni ABD-Çin gerilimi mi doğuyor?</title>
+      <link>https://elitvizyon.net/haber/9c2a5ef39a4ff61d/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/9c2a5ef39a4ff61d/</guid>
+      <description>ABD'nin Küba'ya olası askeri operasyon iddialarına Çin'den tepki geldi. Pekin, Washington'a askeri tehditleri, petrol ablukasını ve yaptırımları sona erdirme çağrısı yaptı. Çin…</description>
+      <pubDate>Fri, 25 Dec 2026 16:27:57 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/9c2a5ef39a4ff61d/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>2027 yılı tüketici cezaları ve yeni tarifeler açıklandı</title>
       <link>https://elitvizyon.net/haber/f76b3ac39f120f2b/</link>
@@ -32,7 +41,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/810174108bb137d3/</guid>
       <description>Yılbaşı temalı yapım Evde Tek Başına filminin konusu ve oyuncuları merak ediliyor. 1990 yapımı film, ailesinin evde unuttuğu küçük bir çocuğun hırsızlara karşı mücadelesini anlatıyor.</description>
       <pubDate>Fri, 25 Dec 2026 16:18:32 +0000</pubDate>
-      <category>MAGAZİN</category>
+      <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/810174108bb137d3/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -445,15 +454,6 @@
       <pubDate>Fri, 25 Dec 2026 14:29:14 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/543f089c19ff0404/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Kim Milyoner Olmak İster hafta sonu yeni bölümleriyle ekrana geliyor</title>
-      <link>https://elitvizyon.net/haber/236abe7351e69044/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/236abe7351e69044/</guid>
-      <description>Sunuculuğunu Cem Öğretir'in üstlendiği bilgi yarışması Kim Milyoner Olmak İster, hafta sonu iki gün boyunca izleyicilerle buluşacak.</description>
-      <pubDate>Fri, 25 Dec 2026 14:21:10 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/236abe7351e69044/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
