@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 22:31:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:40:21 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Meclis'te Suriye ile ilişkiler için dostluk grubu kuruluyor</title>
+      <link>https://elitvizyon.net/haber/99ebfc3194853064/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/99ebfc3194853064/</guid>
+      <description>Türkiye ile Suriye arasındaki normalleşme süreci kapsamında parlamentolar arası ilişkileri geliştirmek amacıyla Meclis'te dostluk grubu kuruluyor. Kurul için 10 milletvekilinden oluşan kurucular kurulu belirlendi.</description>
+      <pubDate>Fri, 25 Dec 2026 22:45:47 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/99ebfc3194853064/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Aralık ayı enflasyon rakamları ve memur maaşı zam senaryoları</title>
       <link>https://elitvizyon.net/haber/d61e9637bf9072ee/</link>
@@ -205,15 +214,6 @@
       <pubDate>Fri, 25 Dec 2026 21:01:00 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/15a452e1172285ae/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>AKHİSAR 2. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ</title>
-      <link>https://elitvizyon.net/haber/d51092a2cc939d52/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/d51092a2cc939d52/</guid>
-      <description>AKHİSAR 2. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ</description>
-      <pubDate>Fri, 25 Dec 2026 21:00:42 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/d51092a2cc939d52/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>ADALAR ASLİYE HUKUK MAHKEMESİ</title>
@@ -423,15 +423,6 @@
       <media:content url="https://elitvizyon.net/haber/e9d1db3f73444ab4/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Meclis'te Suriye ile ilişkiler için dostluk grubu kuruluyor</title>
-      <link>https://elitvizyon.net/haber/99ebfc3194853064/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/99ebfc3194853064/</guid>
-      <description>Türkiye ile Suriye arasındaki normalleşme süreci kapsamında parlamentolar arası ilişkileri geliştirmek amacıyla Meclis'te dostluk grubu kuruluyor. Kurul için 10 milletvekilinden oluşan kurucular kurulu belirlendi.</description>
-      <pubDate>Fri, 25 Dec 2026 19:45:47 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/99ebfc3194853064/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>Evde Tek Başına filminin konusu ve oyuncu kadrosu</title>
       <link>https://elitvizyon.net/haber/810174108bb137d3/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/810174108bb137d3/</guid>
@@ -457,6 +448,15 @@
       <pubDate>Fri, 25 Dec 2026 19:27:57 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/9c2a5ef39a4ff61d/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Deneyop Kış Okulu başvuruları başladı</title>
+      <link>https://elitvizyon.net/haber/fedd64fc5e216d64/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/fedd64fc5e216d64/</guid>
+      <description>Sanayi ve Teknoloji Bakanlığı, 5. ve 6. sınıf öğrencilerine yönelik Tasarım Odaklı Düşünme Temel Beceriler Kış Okulu programını başlattı.</description>
+      <pubDate>Fri, 25 Dec 2026 19:18:00 +0000</pubDate>
+      <category>TEKNOLOJİ</category>
+      <media:content url="https://elitvizyon.net/haber/fedd64fc5e216d64/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>

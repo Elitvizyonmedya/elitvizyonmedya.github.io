@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/99ebfc3194853064/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T01:45:47+03:00</news:publication_date>
+      <news:title>Meclis&#x27;te Suriye ile ilişkiler için dostluk grubu kuruluyor</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/d61e9637bf9072ee/</loc>
     <news:news>
       <news:publication>
@@ -10,6 +21,17 @@
       </news:publication>
       <news:publication_date>2026-12-26T01:34:46+03:00</news:publication_date>
       <news:title>Aralık ayı enflasyon rakamları ve memur maaşı zam senaryoları</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/inegol-de-babasultan-baraji-alarmi-doluluk-orani-yuzde-90-a-dayandi-ed35da/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T01:34:38+03:00</news:publication_date>
+      <news:title>İnegöl&#x27;de Babasultan Barajı alarmı: Doluluk oranı yüzde 90&#x27;a dayandı</news:title>
     </news:news>
   </url>
   <url>
@@ -442,17 +464,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/d51092a2cc939d52/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T00:00:42+03:00</news:publication_date>
-      <news:title>AKHİSAR 2. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/ab93ebeb572e9f9f/</loc>
     <news:news>
       <news:publication>
@@ -461,6 +472,17 @@
       </news:publication>
       <news:publication_date>2026-12-26T00:00:42+03:00</news:publication_date>
       <news:title>ADALAR ASLİYE HUKUK MAHKEMESİ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/d51092a2cc939d52/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T00:00:42+03:00</news:publication_date>
+      <news:title>AKHİSAR 2. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ</news:title>
     </news:news>
   </url>
   <url>
@@ -978,17 +1000,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T22:49:30+03:00</news:publication_date>
       <news:title>Kayserispor&#x27;dan teknik direktör iddialarına yalanlama</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/99ebfc3194853064/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T22:45:47+03:00</news:publication_date>
-      <news:title>Meclis&#x27;te Suriye ile ilişkiler için dostluk grubu kuruluyor</news:title>
     </news:news>
   </url>
   <url>
@@ -10988,17 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T20:16:00+03:00</news:publication_date>
       <news:title>Cumhurbaşkanı Erdoğan: Türkiye Yüzyılı KAAN’ın kanatlarında yükselecek</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/cumhurbaskani-erdogan-dan-kaan-mesaji-turkiye-yuzyili-onunla-yuksele-48d824/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T20:16:00+03:00</news:publication_date>
-      <news:title>Cumhurbaşkanı Erdoğan&#x27;dan KAAN mesajı: Türkiye Yüzyılı onunla yükselecek</news:title>
     </news:news>
   </url>
 </urlset>
