@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 00:40:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:50:40 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Trabzonspor'dan Richarlison hamlesi</title>
@@ -16,6 +16,15 @@
       <pubDate>Fri, 25 Dec 2026 00:47:01 +0000</pubDate>
       <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/8bdb9785765ad3d5/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Dünyanın sarsılmaz görünen güçleri neden sanıldığından daha kırılgan olabilir?</title>
+      <link>https://elitvizyon.net/haber/9dff6fb7f358626f/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/9dff6fb7f358626f/</guid>
+      <description>Dünya Haberleri Editörü John Simpson, 60 yıllık meslek hayatındaki tanıklıklarından yola çıkarak dünyanın en güçlü siyasi sistemlerinin neden sanıldığından daha kırılgan…</description>
+      <pubDate>Fri, 25 Dec 2026 00:46:12 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/9dff6fb7f358626f/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Doğum yardımı ödemelerinde yeni düzenleme</title>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 24 Dec 2026 20:40:00 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/0c2e2b3d73be2aa3/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Van'da deprem seferberliği! Bakan Çiftçi duyurdu: 230 yaşam konteyneri gönderildi</title>
-      <link>https://elitvizyon.net/haber/7c070b0090778ffc/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/7c070b0090778ffc/</guid>
-      <description>Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından bölgede başlatılan iyileştirme çalışmaları sürüyor. İçişleri Bakanı Mustafa Çiftçi, AFAD koordinasyonunda yürütülen…</description>
-      <pubDate>Thu, 24 Dec 2026 20:31:56 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/7c070b0090778ffc/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
