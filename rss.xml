@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 22:14:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 22:20:29 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Son dakika: Pendik'te gece yarısı doğalg az patlaması! Yaralılar var</title>
+      <link>https://elitvizyon.net/haber/040e5bc36972adc9/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/040e5bc36972adc9/</guid>
+      <description>İstanbul'un Pendik ilçesine bağlı Kavakpınar Mahallesi'nde gece saatlerinde bir binada doğal gaz patlaması meydana geldi. İhbar üzerine olay yerine çok sayıda itfaiye ve sağlık…</description>
+      <pubDate>Sat, 26 Dec 2026 22:10:59 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/040e5bc36972adc9/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Diyarbakır'da fabrikaya silahlı saldırı: 1 ölü, 2 yaralı</title>
       <link>https://elitvizyon.net/haber/109aa4ceea1b0063/</link>
@@ -16,15 +25,6 @@
       <pubDate>Sat, 26 Dec 2026 22:08:11 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/109aa4ceea1b0063/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Son dakika: Pendik'te gece yarısı doğalgaz patlaması! Yaralılar var</title>
-      <link>https://elitvizyon.net/haber/040e5bc36972adc9/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/040e5bc36972adc9/</guid>
-      <description>İstanbul'un Pendik ilçesine bağlı Kavakpınar Mahallesi'nde gece saatlerinde bir binada doğalgaz patlaması meydana geldi. İhbar üzerine olay yerine çok sayıda itfaiye ve sağlık…</description>
-      <pubDate>Sat, 26 Dec 2026 22:05:39 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/040e5bc36972adc9/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Kız arkadaş meselesi kanlı bitti! Samsun'da 1 kişi öldü, 5 kişi yaralandı</title>
@@ -315,15 +315,6 @@
       <media:content url="https://elitvizyon.net/haber/82c76a4024bd8409/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Van Muradiye'de deprem hasar tespit çalışmaları sürüyor</title>
-      <link>https://elitvizyon.net/haber/331e0b9055b17b69/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/331e0b9055b17b69/</guid>
-      <description>Van'ın Muradiye ilçesinde meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin ardından başlatılan hasar tespit çalışmaları devam ediyor. Yaklaşık 300 ekibin incelediği 12 bin binada, 1308 bağımsız bölümün ağır hasarlı ve yıkık olduğu belirlendi.</description>
-      <pubDate>Sat, 26 Dec 2026 19:31:26 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/331e0b9055b17b69/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>Şarkıcı Mert Demir 33 yaşına girdi</title>
       <link>https://elitvizyon.net/haber/4704e18d401bba8a/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/4704e18d401bba8a/</guid>
@@ -457,6 +448,15 @@
       <pubDate>Sat, 26 Dec 2026 16:26:11 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/2900376f98dfd88b/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Karadeniz'de palamut sezonu sona ererken hamsi tezgahlarda öne çıkmaya başladı</title>
+      <link>https://elitvizyon.net/haber/be96ac710b75b84c/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/be96ac710b75b84c/</guid>
+      <description>Palamut miktarının azalmasıyla birlikte Karadeniz'de hamsi, istavrit ve çinekop gibi küçük balık türleri tezgahlarda ağırlık kazanmaya başladı.</description>
+      <pubDate>Sat, 26 Dec 2026 16:21:00 +0000</pubDate>
+      <category>EKONOMİ</category>
+      <media:content url="https://elitvizyon.net/haber/be96ac710b75b84c/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
