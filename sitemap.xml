@@ -2,15 +2,35 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://elitvizyon.net/</loc>
-    <lastmod>2026-12-26T12:00:23+00:00</lastmod>
+    <lastmod>2026-12-26T12:10:37+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/son-dakika/</loc>
-    <lastmod>2026-12-26T12:00:23+00:00</lastmod>
+    <lastmod>2026-12-26T12:10:37+00:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/uluslararasi-uyusturucu-aginda-nine-cetesi-soku-torunlarini-bile-dah-50d69b/</loc>
+    <lastmod>2026-12-26T12:05:07+00:00</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/atakoy-deki-cifte-cinayette-firari-supheliler-kacarken-yakalandi-4cb9a8/</loc>
+    <lastmod>2026-12-26T12:04:53+00:00</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/sosyal-medya-kavgasi-cinayetle-bitti-tetikci-izmir-de-yakalandi-5dbfa3/</loc>
+    <lastmod>2026-12-26T12:04:17+00:00</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/ankara-universitesi-ogrencilerinden-meclis-ziyareti-95e808/</loc>
+    <lastmod>2026-12-26T12:00:00+00:00</lastmod>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/son-dakika/akinci-dan-sahinsomb1-fuzesiyle-basarili-atis-testi-612a85/</loc>
@@ -293,58 +313,38 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://elitvizyon.net/son-dakika/zehir-ticaretinde-hava-yolu-denemesi-polise-takildi-441c5d/</loc>
-    <lastmod>2026-12-26T07:16:00+00:00</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/amasra-da-300-yillik-su-degirmeni-a3f5ee/</loc>
-    <lastmod>2026-12-26T07:15:00+00:00</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/son-kaldi-pes-etmedi-300-senedir-burasi-calisiyor-679409/</loc>
-    <lastmod>2026-12-26T07:14:18+00:00</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/avcilar-da-4-katli-is-haninin-catisinda-gece-yarisi-yangin-panigi-c24822/</loc>
-    <lastmod>2026-12-26T07:06:04+00:00</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/gundem/</loc>
-    <lastmod>2026-12-26T12:00:23+00:00</lastmod>
+    <lastmod>2026-12-26T12:10:37+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/dunya/</loc>
-    <lastmod>2026-12-26T12:00:23+00:00</lastmod>
+    <lastmod>2026-12-26T12:10:37+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/ekonomi/</loc>
-    <lastmod>2026-12-26T12:00:23+00:00</lastmod>
+    <lastmod>2026-12-26T12:10:37+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/spor/</loc>
-    <lastmod>2026-12-26T12:00:23+00:00</lastmod>
+    <lastmod>2026-12-26T12:10:37+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/teknoloji/</loc>
-    <lastmod>2026-12-26T12:00:23+00:00</lastmod>
+    <lastmod>2026-12-26T12:10:37+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/magazin/</loc>
-    <lastmod>2026-12-26T12:00:23+00:00</lastmod>
+    <lastmod>2026-12-26T12:10:37+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -755,7 +755,7 @@
   </url>
   <url>
     <loc>https://elitvizyon.net/haber/810ccd4d04c1084a/</loc>
-    <lastmod>2026-12-26T09:14:43+00:00</lastmod>
+    <lastmod>2026-12-26T12:14:43+00:00</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -1360,85 +1360,85 @@
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/</loc>
-    <lastmod>2026-12-26T11:50:53+00:00</lastmod>
+    <lastmod>2026-12-26T12:00:45+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/koc/</loc>
-    <lastmod>2026-12-26T11:50:53+00:00</lastmod>
+    <lastmod>2026-12-26T12:00:45+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/boga/</loc>
-    <lastmod>2026-12-26T11:50:53+00:00</lastmod>
+    <lastmod>2026-12-26T12:00:45+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/ikizler/</loc>
-    <lastmod>2026-12-26T11:50:53+00:00</lastmod>
+    <lastmod>2026-12-26T12:00:45+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/yengec/</loc>
-    <lastmod>2026-12-26T11:50:53+00:00</lastmod>
+    <lastmod>2026-12-26T12:00:45+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/aslan/</loc>
-    <lastmod>2026-12-26T11:50:53+00:00</lastmod>
+    <lastmod>2026-12-26T12:00:45+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/basak/</loc>
-    <lastmod>2026-12-26T11:50:53+00:00</lastmod>
+    <lastmod>2026-12-26T12:00:45+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/terazi/</loc>
-    <lastmod>2026-12-26T11:50:53+00:00</lastmod>
+    <lastmod>2026-12-26T12:00:45+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/akrep/</loc>
-    <lastmod>2026-12-26T11:50:53+00:00</lastmod>
+    <lastmod>2026-12-26T12:00:45+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/yay/</loc>
-    <lastmod>2026-12-26T11:50:53+00:00</lastmod>
+    <lastmod>2026-12-26T12:00:45+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/oglak/</loc>
-    <lastmod>2026-12-26T11:50:53+00:00</lastmod>
+    <lastmod>2026-12-26T12:00:45+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/kova/</loc>
-    <lastmod>2026-12-26T11:50:53+00:00</lastmod>
+    <lastmod>2026-12-26T12:00:45+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/balik/</loc>
-    <lastmod>2026-12-26T11:50:53+00:00</lastmod>
+    <lastmod>2026-12-26T12:00:45+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/son-depremler/</loc>
-    <lastmod>2026-12-26T12:00:39+00:00</lastmod>
+    <lastmod>2026-12-26T12:10:51+00:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1833,6 +1833,21 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://elitvizyon.net/son-dakika/zehir-ticaretinde-hava-yolu-denemesi-polise-takildi-441c5d/</loc>
+    <lastmod>2026-12-26T07:16:00+00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/amasra-da-300-yillik-su-degirmeni-a3f5ee/</loc>
+    <lastmod>2026-12-26T07:15:00+00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/son-kaldi-pes-etmedi-300-senedir-burasi-calisiyor-679409/</loc>
+    <lastmod>2026-12-26T07:14:18+00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/751c49413a5a89b2/</loc>
     <lastmod>2026-12-26T07:12:44+00:00</lastmod>
     <priority>0.5</priority>
@@ -1844,6 +1859,11 @@
   </url>
   <url>
     <loc>https://elitvizyon.net/haber/374632683c557e7f/</loc>
+    <lastmod>2026-12-26T07:06:04+00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/avcilar-da-4-katli-is-haninin-catisinda-gece-yarisi-yangin-panigi-c24822/</loc>
     <lastmod>2026-12-26T07:06:04+00:00</lastmod>
     <priority>0.5</priority>
   </url>
