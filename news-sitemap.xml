@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/dbdbc0cc8bd67e3d/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:11:27+03:00</news:publication_date>
+      <news:title>Rafet El Roman 3. kez evleniyor! Rahime Haciyeva ile düğün hazırlığı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/b329916c9d4cbfc1/</loc>
     <news:news>
       <news:publication>
@@ -10977,17 +10988,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T23:31:00+03:00</news:publication_date>
       <news:title>Trump&#x27;tan Küba&#x27;ya olası askeri müdahale açıklaması</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/trump-tan-kuba-aciklamasi-askeri-mudahale-karari-icin-geri-sayim-bas-42a804/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T23:31:00+03:00</news:publication_date>
-      <news:title>Trump&#x27;tan Küba Açıklaması: Askeri Müdahale Kararı İçin Geri Sayım Başladı</news:title>
     </news:news>
   </url>
 </urlset>
