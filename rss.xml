@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 14:10:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:12:02 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Bakan Kurum'dan İzmir için kalıcı çözümler ve projeler açıklaması</title>
@@ -25,6 +25,15 @@
       <pubDate>Sat, 26 Dec 2026 14:03:37 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/52c4f95b1b69c33c/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Yasa dışı ödeme altyapısına operasyon</title>
+      <link>https://elitvizyon.net/haber/e9df421f1a4b11be/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/e9df421f1a4b11be/</guid>
+      <description>Suç gelirlerinin transferinde kullanılan AlfaSystems adlı yasa dışı ödeme sistemi deşifre edildi, iki şüpheli yakalandı.</description>
+      <pubDate>Sat, 26 Dec 2026 14:01:02 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/e9df421f1a4b11be/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Yasa dışı bahis ve dolandırıcılık şebekesine operasyon</title>
@@ -49,7 +58,7 @@
       <link>https://elitvizyon.net/haber/fefb514c18c6e7d3/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/fefb514c18c6e7d3/</guid>
       <description>Borsa İstanbul, döviz kurları ve altın haftalık bazda yatırımcısına kazandırdı.</description>
-      <pubDate>Sat, 26 Dec 2026 13:54:27 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 13:55:33 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/fefb514c18c6e7d3/kapak.webp" medium="image" type="image/webp" />
     </item>
@@ -448,15 +457,6 @@
       <pubDate>Sat, 26 Dec 2026 10:32:00 +0000</pubDate>
       <category>TEKNOLOJİ</category>
       <media:content url="https://elitvizyon.net/haber/6936762389084ce0/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Cumhurbaşkanı Erdoğan'dan İzmir'e yatırım ve 'Yarısı Bizden' kampanyası müjdesi</title>
-      <link>https://elitvizyon.net/haber/aeabc6578236a7fd/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/aeabc6578236a7fd/</guid>
-      <description>Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir'de düzenlendiği programda 'Yarısı Bizden' kampanyasının şehre başlatıldığını duyurarak son 24 yılda 1 trilyon 985 milyar liralık kamu yatırımı yapıldığını açıkladı.</description>
-      <pubDate>Sat, 26 Dec 2026 10:31:00 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/aeabc6578236a7fd/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>

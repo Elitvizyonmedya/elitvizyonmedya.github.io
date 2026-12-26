@@ -46,6 +46,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://elitvizyon.net/haber/e9df421f1a4b11be/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T17:01:02+03:00</news:publication_date>
+      <news:title>Yasa dışı ödeme altyapısına operasyon</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/mit-ten-siber-suc-cetesine-operasyon-2-gozalti-ve-18-siteye-erisim-e-464209/</loc>
     <news:news>
       <news:publication>
@@ -107,7 +118,7 @@
         <news:name>Elitvizyon Medya</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-26T16:54:27+03:00</news:publication_date>
+      <news:publication_date>2026-12-26T16:55:33+03:00</news:publication_date>
       <news:title>Yatırım araçları haftayı yükselişle kapattı</news:title>
     </news:news>
   </url>
@@ -10988,17 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T10:17:00+03:00</news:publication_date>
       <news:title>SGK geri ödeme listesine yeni ilaçlar eklendi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/sgk-66-ilaci-daha-geri-odeme-listesine-ekledi-33f971/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T10:17:00+03:00</news:publication_date>
-      <news:title>SGK, 66 ilacı daha geri ödeme listesine ekledi</news:title>
     </news:news>
   </url>
 </urlset>
