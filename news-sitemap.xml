@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/9812adf592a586b5/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T03:26:00+03:00</news:publication_date>
+      <news:title>Endonezya&#x27;da 5,5 büyüklüğünde deprem</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/pasifik-ates-cemberi-sallandi-endonezya-da-korkutan-deprem-ae2e6a/</loc>
     <news:news>
       <news:publication>
@@ -10988,17 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T21:02:42+03:00</news:publication_date>
       <news:title>Cumhurbaşkanı Erdoğan&#x27;dan KAAN paylaşımı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/116a7ecac980a375/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T20:59:39+03:00</news:publication_date>
-      <news:title>Bakan Şimşek&#x27;ten milyonlarca emekliye zam mesajı: &quot;Maaş artışı enflasyonun epey üzerinde olacak&quot;</news:title>
     </news:news>
   </url>
 </urlset>
