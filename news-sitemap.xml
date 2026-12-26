@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/5a6cf8f205b38914/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T22:06:18+03:00</news:publication_date>
+      <news:title>ABD savaş gemisi Küba kıyılarına yaklaştı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/afyonkarahisar-daglarinda-mahsur-kalan-dagcilardan-ikisi-kurtarildi-a2c8c8/</loc>
     <news:news>
       <news:publication>
@@ -10,6 +21,17 @@
       </news:publication>
       <news:publication_date>2026-12-26T21:54:47+03:00</news:publication_date>
       <news:title>Afyonkarahisar dağlarında mahsur kalan dağcılardan ikisi kurtarıldı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/558be4d6f8e0358c/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T21:51:40+03:00</news:publication_date>
+      <news:title>İran&#x27;dan ABD’ye yeni saldırı tehdidi</news:title>
     </news:news>
   </url>
   <url>
@@ -725,17 +747,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T19:10:09+03:00</news:publication_date>
       <news:title>Dışişleri Bakanlığı&#x27;ndan Çad&#x27;daki terör saldırısına kınama</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/5a6cf8f205b38914/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T19:06:18+03:00</news:publication_date>
-      <news:title>ABD savaş gemisi Küba kıyılarına yaklaştı</news:title>
     </news:news>
   </url>
   <url>
@@ -10988,17 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T12:23:34+03:00</news:publication_date>
       <news:title>25 Aralık 2026 Cuma namazı saatleri ve detaylar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/ismet-inonu-vefatinin-53-yil-donumunde-anitkabir-de-duzenlenen-toren-35d78c/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:22:12+03:00</news:publication_date>
-      <news:title>İsmet İnönü vefatının 53. yıl dönümünde Anıtkabir&#x27;de düzenlenen törenle anıldı</news:title>
     </news:news>
   </url>
 </urlset>
