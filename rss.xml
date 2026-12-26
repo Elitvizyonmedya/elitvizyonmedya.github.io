@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 11:46:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:50:22 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Gazze'de Hamas'a silahsızlanma için 2027 takvimi</title>
@@ -387,6 +387,15 @@
       <media:content url="https://elitvizyon.net/haber/a7b44d10c582c694/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
+      <title>Uludag'da mahsur kalan 64 kisi kurtarildi</title>
+      <link>https://elitvizyon.net/haber/347fbac9804e4151/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/347fbac9804e4151/</guid>
+      <description>Bursa'nin Uludag Kayak Merkezi'nde bir otele ait telesiyejde meydana gelen arıza nedeniyle havada mahsur kalan 64 kişinin tamamı kurtarıldı.</description>
+      <pubDate>Sat, 26 Dec 2026 09:37:42 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/347fbac9804e4151/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
       <title>Uludağ'da telesiyej arızası nedeniyle mahsur kalanlar kurtarılıyor</title>
       <link>https://elitvizyon.net/haber/568587f81f2aa2b4/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/568587f81f2aa2b4/</guid>
@@ -448,15 +457,6 @@
       <pubDate>Sat, 26 Dec 2026 09:26:50 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/2f9540a3626af546/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Kisisel Verileri Koruma Kurumu basvurularin yuzde 95'ini sonuclandirdi</title>
-      <link>https://elitvizyon.net/haber/0991db5bc1d016bd/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/0991db5bc1d016bd/</guid>
-      <description>Kurulusundan bu yana 76 bin 951 basvuru alan Kurum, bunlarin yuzde 95'inden fazlasini sonuclandirdi. Incelemeler sonucunda ilgililere idari para cezasi uygulandi.</description>
-      <pubDate>Sat, 26 Dec 2026 09:26:00 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/0991db5bc1d016bd/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
