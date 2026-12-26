@@ -31,7 +31,18 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-26T12:37:42+03:00</news:publication_date>
-      <news:title>Uludağ&#x27;da telesiyej arızası: 72 tatilci havada mahsur kaldı</news:title>
+      <news:title>Uludağ&#x27;da telesiyej arızası nedeniyle 72 tatilci mahsur kaldı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/5102a047b00289f9/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:36:00+03:00</news:publication_date>
+      <news:title>İstanbul Havalimanı&#x27;nda yılda 110120 bin eşya unutuluyor</news:title>
     </news:news>
   </url>
   <url>
@@ -46,6 +57,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://elitvizyon.net/haber/5fca71fe810b6a4a/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:35:49+03:00</news:publication_date>
+      <news:title>Teoman&#x27;dan yarı emeklilik açıklaması: 2027 herkes için zor olacak</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/6d13e23d20f02dac/</loc>
     <news:news>
       <news:publication>
@@ -53,7 +75,18 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-26T12:32:24+03:00</news:publication_date>
-      <news:title>Geleceğin petrolü artık çipler: Dünyada oyunun kurallarını değiştiren minik dev</news:title>
+      <news:title>Geleceğin petrolü olarak görülen çip teknolojisi küresel rekabetin merkezinde</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/1a8db2341bd96675/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:31:09+03:00</news:publication_date>
+      <news:title>Rekabet Kurumu&#x27;ndan 27 yiyecek ve içecek şirketine soruşturma</news:title>
     </news:news>
   </url>
   <url>
@@ -109,17 +142,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T12:26:00+03:00</news:publication_date>
       <news:title>Kişisel Verileri Koruma Kurumu başvuruların yüzde 95&#x27;ini bitirdi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/1a8db2341bd96675/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T12:24:42+03:00</news:publication_date>
-      <news:title>Rekabet Kurumu&#x27;ndan 27 restoran ve kahve zincirine soruşturma!</news:title>
     </news:news>
   </url>
   <url>
@@ -1495,17 +1517,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T09:22:00+03:00</news:publication_date>
       <news:title>İzmir&#x27;de kentsel dönüşüme 1 milyon 750 bin liraya kadar destek</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/5fca71fe810b6a4a/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T09:21:31+03:00</news:publication_date>
-      <news:title>Teoman&#x27;dan yarı emeklilik açıklaması: 2027 herkes için zor olacak</news:title>
     </news:news>
   </url>
   <url>
@@ -10977,17 +10988,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T07:01:51+03:00</news:publication_date>
       <news:title>İstanbul&#x27;da suç örgütlerine büyük darbe: 161 tutuklama</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/citir-citir-yiyebilecegi-bir-muhalefet-istiyor-328806/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T07:01:50+03:00</news:publication_date>
-      <news:title>‘Çıtır çıtır yiyebileceği bir muhalefet istiyor’</news:title>
     </news:news>
   </url>
 </urlset>
