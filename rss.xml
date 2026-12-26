@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 09:10:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:17:50 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Beyrut'ta Kritik Gelişmeler ve Nasrallah'ın Hedef Alındığı Nokta</title>
+      <link>https://elitvizyon.net/haber/2f9540a3626af546/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/2f9540a3626af546/</guid>
+      <description>Hizbullah'ın eski lideri Hasan Nasrallah'ın öldürüldüğü Dahiye bölgesi görüntülendi.</description>
+      <pubDate>Sat, 26 Dec 2026 09:26:50 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/2f9540a3626af546/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>26 Aralık altın fiyatları: Gram, çeyrek ve Cumhuriyet altını ne kadar?</title>
       <link>https://elitvizyon.net/haber/d35ea8292a85a3ac/</link>
@@ -448,15 +457,6 @@
       <pubDate>Sat, 26 Dec 2026 06:49:08 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/a7b44d10c582c694/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Mevsim takvimi araştırması doğanın ritmini gözler önüne serdi</title>
-      <link>https://elitvizyon.net/haber/441324acd224da1f/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/441324acd224da1f/</guid>
-      <description>Bilim insanları 20 yıllık uydu verilerini inceleyerek Dünya'nın kara ekosistemlerine ait mevsimsel zamanlama haritasını çıkardı ve geçişlerin bölgelere göre büyük farklılıklar gösterdiğini belirledi.</description>
-      <pubDate>Sat, 26 Dec 2026 06:48:00 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/441324acd224da1f/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
