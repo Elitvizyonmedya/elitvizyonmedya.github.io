@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/b29cfb1b7553f391/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T02:56:40+03:00</news:publication_date>
+      <news:title>İsrail Başbakanı Eisenkot&#x27;tan küstah açıklama: Suriye&#x27;nin güneyindeki işgal devam edecek!</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/2e5a04a2cbd9dc20/</loc>
     <news:news>
       <news:publication>
@@ -351,17 +362,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T23:58:15+03:00</news:publication_date>
       <news:title>Hamas duyurdu: Siyasi Büro üyesi Şekib Bahir el-Uveyvi öldürüldü</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/b29cfb1b7553f391/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:56:40+03:00</news:publication_date>
-      <news:title>İsrail Başbakanı Eisenkot&#x27;tan küstah açıklama: Suriye&#x27;nin güneyindeki işgal devam edecek!</news:title>
     </news:news>
   </url>
   <url>
