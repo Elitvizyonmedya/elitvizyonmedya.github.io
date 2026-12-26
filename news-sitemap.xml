@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/a27da49dbf04aeb6/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:16:57+03:00</news:publication_date>
+      <news:title>Yozgat&#x27;ta kediye çarpmamak için manevra yapan otomobil menfeze çarptı: 2 ölü, 1 yaralı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/kilis-te-yagma-sucundan-14-yil-kesinlesmis-hapis-cezasi-olan-firari-0d641a/</loc>
     <news:news>
       <news:publication>
@@ -10,6 +21,17 @@
       </news:publication>
       <news:publication_date>2026-12-26T18:10:24+03:00</news:publication_date>
       <news:title>Kilis&#x27;te yağma suçundan 14 yıl kesinleşmiş hapis cezası olan firari yakalandı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/0081235acfe1b1b5/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T18:10:13+03:00</news:publication_date>
+      <news:title>Cumhurbaşkanı Erdoğan&#x27;dan İzmir Büyükşehir Belediyesine ziyaret</news:title>
     </news:news>
   </url>
   <url>
@@ -10977,28 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T10:58:00+03:00</news:publication_date>
       <news:title>Kripto para piyasasında hareketlilik: Bitcoin 50 bin dolar kapısında</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/137be83c0143e9c9/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T10:54:51+03:00</news:publication_date>
-      <news:title>İklim ve doğa alanında öne çıkan olumlu gelişmeler</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/izmir-de-iki-kisinin-oldugu-elektrik-faciasinda-yeni-gelisme-1196a7/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T10:54:28+03:00</news:publication_date>
-      <news:title>İzmir’de iki kişinin öldüğü elektrik faciasında yeni gelişme</news:title>
     </news:news>
   </url>
 </urlset>
