@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/c2cd9c6ada852491/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T14:19:44+03:00</news:publication_date>
+      <news:title>Antalya&#x27;nın endemik bitkileri için koruma çalışması başlatıldı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/fdcb427167cd4792/</loc>
     <news:news>
       <news:publication>
@@ -68,17 +79,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/44d8161219629688/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T13:53:51+03:00</news:publication_date>
-      <news:title>SON DAKİKA... Cumhurbaşkanı Erdoğan&#x27;dan İzmir&#x27;de açıklamalar</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/son-dakika/sanliurfa-merkezli-11-ilde-siber-dolandiricilik-operasyonu-16-tutukl-96f652/</loc>
     <news:news>
       <news:publication>
@@ -120,6 +120,17 @@
       </news:publication>
       <news:publication_date>2026-12-26T13:47:24+03:00</news:publication_date>
       <news:title>Diyarbakır&#x27;da yarım asırlık kaset arşivi yaşatılıyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/44d8161219629688/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T13:45:51+03:00</news:publication_date>
+      <news:title>SON DAKİKA... Cumhurbaşkanı Erdoğan&#x27;dan İzmir&#x27;de açıklamalar</news:title>
     </news:news>
   </url>
   <url>
@@ -1322,17 +1333,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/c2cd9c6ada852491/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T11:19:44+03:00</news:publication_date>
-      <news:title>Antalya&#x27;nın endemik bitkileri için koruma çalışması başlatıldı</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/51ce5f458d20c079/</loc>
     <news:news>
       <news:publication>
@@ -1362,7 +1362,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-26T11:16:11+03:00</news:publication_date>
-      <news:title>Rusya&#x27;nın uluslararası seviyede aradığı Sergey Magin Antalya&#x27;da yakalandı!</news:title>
+      <news:title>Uluslararası seviyede aranan Sergey Magin Antalya&#x27;da yakalandı</news:title>
     </news:news>
   </url>
   <url>
@@ -2583,7 +2583,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-26T07:08:52+03:00</news:publication_date>
-      <news:title>Haftanın notları: Hangi yıl gelip geçmiş ki...</news:title>
+      <news:title>Zamanın akışı ve takvimler üzerine bir değerlendirme</news:title>
     </news:news>
   </url>
   <url>
