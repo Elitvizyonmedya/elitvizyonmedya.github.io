@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 11:10:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:17:26 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Antalya'nın endemik bitkileri için koruma çalışması başlatıldı</title>
@@ -25,6 +25,24 @@
       <pubDate>Sat, 26 Dec 2026 11:06:10 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/fdcb427167cd4792/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Cumhurbaşkanı Erdoğan'dan İzmir'de önemli açıklamalar</title>
+      <link>https://elitvizyon.net/haber/44d8161219629688/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/44d8161219629688/</guid>
+      <description>Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir'de düzenlenen eğitim yatırımları toplu açılış töreninde konuşarak kente oy oranları üzerinden bakmadıklarını vurguladı ve şehre yapılan yatırımları değerlendirdi.</description>
+      <pubDate>Sat, 26 Dec 2026 11:02:19 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/44d8161219629688/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Uludağ'da telesiyej arızası nedeniyle tatilciler mahsur kaldı</title>
+      <link>https://elitvizyon.net/haber/d7027b8433f0a968/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/d7027b8433f0a968/</guid>
+      <description>Bursa'nın Uludağ kış turizm merkezinde yaşanan telesiyej arızası sebebiyle yaklaşık 72 tatilci havada mahsur kaldı.</description>
+      <pubDate>Sat, 26 Dec 2026 11:00:47 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/d7027b8433f0a968/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Hakkari'de kış şartlarında sağlık hizmeti veren hemşire köylülerin umudu oldu</title>
@@ -99,15 +117,6 @@
       <media:content url="https://elitvizyon.net/haber/1e0a6b19e3420184/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>SON DAKİKA... Cumhurbaşkanı Erdoğan'dan İzmir'de açıklamalar</title>
-      <link>https://elitvizyon.net/haber/44d8161219629688/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/44d8161219629688/</guid>
-      <description>Son dakika haberine göre; Cumhurbaşkanı Recep Tayyip Erdoğan, Konak Meydanı’nda "İzmir Eğitim Yatırımları Toplu Açılış Töreni"nde konuşuyor</description>
-      <pubDate>Sat, 26 Dec 2026 10:45:51 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/44d8161219629688/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>İstanbul açıklarında ağlara takılan sevimli fok kameralara yansıdı</title>
       <link>https://elitvizyon.net/haber/56d536418064e908/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/56d536418064e908/</guid>
@@ -115,15 +124,6 @@
       <pubDate>Sat, 26 Dec 2026 10:45:26 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/56d536418064e908/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Uludağ'da telesiyej arızası nedeniyle tatilciler mahsur kaldı</title>
-      <link>https://elitvizyon.net/haber/d7027b8433f0a968/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/d7027b8433f0a968/</guid>
-      <description>Bursa'nın Uludağ kış turizm merkezinde yaşanan telesiyej arızası sebebiyle yaklaşık 72 tatilci havada mahsur kaldı.</description>
-      <pubDate>Sat, 26 Dec 2026 10:43:21 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/d7027b8433f0a968/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Başkan Erdoğan'dan İzmir'de eğitim yatırımları açıklaması</title>
@@ -437,7 +437,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/810ccd4d04c1084a/</guid>
       <description>Türkiye'nin yerli imkanlarla geliştirdiği milli hızlı tren seti, doğrulama testleri kapsamında 36 bin 200 kilometre yol kat ederek belgelendirme aşamasına geçti.</description>
       <pubDate>Sat, 26 Dec 2026 09:14:43 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/810ccd4d04c1084a/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
