@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/109aa4ceea1b0063/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T01:08:11+03:00</news:publication_date>
+      <news:title>Diyarbakır&#x27;da fabrikaya silahlı saldırı: 1 ölü, 2 yaralı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/de1107d5edfd5ccc/</loc>
     <news:news>
       <news:publication>
@@ -32,6 +43,17 @@
       </news:publication>
       <news:publication_date>2026-12-27T00:51:40+03:00</news:publication_date>
       <news:title>İran&#x27;dan ABD&#x27;ye yapay zeka tesisleri tehdidi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/disisleri-bakanligi-ndan-riyad-a-yonelik-saldiriya-sert-tepki-d63a44/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T00:51:06+03:00</news:publication_date>
+      <news:title>Dışişleri Bakanlığı&#x27;ndan Riyad&#x27;a yönelik saldırıya sert tepki</news:title>
     </news:news>
   </url>
   <url>
@@ -582,17 +604,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T22:09:00+03:00</news:publication_date>
       <news:title>2027 ramazan imsakiyeleri erişime açıldı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/109aa4ceea1b0063/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T22:08:11+03:00</news:publication_date>
-      <news:title>Diyarbakır&#x27;da fabrikaya silahlı saldırı: 1 ölü, 2 yaralı</news:title>
     </news:news>
   </url>
   <url>
@@ -10988,17 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T13:16:00+03:00</news:publication_date>
       <news:title>Yeniden Refah Partisi&#x27;nde istifa rüzgarları: Fatih Erbakan&#x27;dan ilk açıklama</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/fc2715f9001891fa/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T13:14:10+03:00</news:publication_date>
-      <news:title>Yılbaşı öncesi hindi satışlarında hareketlilik yaşanıyor</news:title>
     </news:news>
   </url>
 </urlset>
