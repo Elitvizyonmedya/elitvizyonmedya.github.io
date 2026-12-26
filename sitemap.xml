@@ -2,15 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://elitvizyon.net/</loc>
-    <lastmod>2026-12-26T05:11:27+00:00</lastmod>
+    <lastmod>2026-12-26T05:20:28+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/son-dakika/</loc>
-    <lastmod>2026-12-26T05:11:27+00:00</lastmod>
+    <lastmod>2026-12-26T05:20:28+00:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/ankara-da-sanal-tetik-operasyonlarinda-11-kisi-gozaltina-alindi-8b67f8/</loc>
+    <lastmod>2026-12-26T05:01:00+00:00</lastmod>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/son-dakika/israil-i-endiselendiren-turkiye-ihtimali-kritik-noktaya-isaret-ettil-aa2350/</loc>
@@ -303,43 +308,38 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://elitvizyon.net/son-dakika/kuveyt-teki-abd-askeri-ussune-yonelik-saldiri-gerceklestirildi-892684/</loc>
-    <lastmod>2026-12-25T20:20:45+00:00</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/gundem/</loc>
-    <lastmod>2026-12-26T05:11:27+00:00</lastmod>
+    <lastmod>2026-12-26T05:20:28+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/dunya/</loc>
-    <lastmod>2026-12-26T05:11:27+00:00</lastmod>
+    <lastmod>2026-12-26T05:20:28+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/ekonomi/</loc>
-    <lastmod>2026-12-26T05:11:27+00:00</lastmod>
+    <lastmod>2026-12-26T05:20:28+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/spor/</loc>
-    <lastmod>2026-12-26T05:11:27+00:00</lastmod>
+    <lastmod>2026-12-26T05:20:28+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/teknoloji/</loc>
-    <lastmod>2026-12-26T05:11:27+00:00</lastmod>
+    <lastmod>2026-12-26T05:20:28+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/magazin/</loc>
-    <lastmod>2026-12-26T05:11:27+00:00</lastmod>
+    <lastmod>2026-12-26T05:20:28+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -1380,85 +1380,85 @@
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/</loc>
-    <lastmod>2026-12-26T05:10:41+00:00</lastmod>
+    <lastmod>2026-12-26T05:12:04+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/koc/</loc>
-    <lastmod>2026-12-26T05:10:41+00:00</lastmod>
+    <lastmod>2026-12-26T05:12:04+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/boga/</loc>
-    <lastmod>2026-12-26T05:10:41+00:00</lastmod>
+    <lastmod>2026-12-26T05:12:04+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/ikizler/</loc>
-    <lastmod>2026-12-26T05:10:41+00:00</lastmod>
+    <lastmod>2026-12-26T05:12:04+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/yengec/</loc>
-    <lastmod>2026-12-26T05:10:41+00:00</lastmod>
+    <lastmod>2026-12-26T05:12:04+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/aslan/</loc>
-    <lastmod>2026-12-26T05:10:41+00:00</lastmod>
+    <lastmod>2026-12-26T05:12:04+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/basak/</loc>
-    <lastmod>2026-12-26T05:10:41+00:00</lastmod>
+    <lastmod>2026-12-26T05:12:04+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/terazi/</loc>
-    <lastmod>2026-12-26T05:10:41+00:00</lastmod>
+    <lastmod>2026-12-26T05:12:04+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/akrep/</loc>
-    <lastmod>2026-12-26T05:10:41+00:00</lastmod>
+    <lastmod>2026-12-26T05:12:04+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/yay/</loc>
-    <lastmod>2026-12-26T05:10:41+00:00</lastmod>
+    <lastmod>2026-12-26T05:12:04+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/oglak/</loc>
-    <lastmod>2026-12-26T05:10:41+00:00</lastmod>
+    <lastmod>2026-12-26T05:12:04+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/kova/</loc>
-    <lastmod>2026-12-26T05:10:41+00:00</lastmod>
+    <lastmod>2026-12-26T05:12:04+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/balik/</loc>
-    <lastmod>2026-12-26T05:10:41+00:00</lastmod>
+    <lastmod>2026-12-26T05:12:04+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/son-depremler/</loc>
-    <lastmod>2026-12-26T05:11:59+00:00</lastmod>
+    <lastmod>2026-12-26T05:21:07+00:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1780,6 +1780,11 @@
   <url>
     <loc>https://elitvizyon.net/haber/524728f99c1177df/</loc>
     <lastmod>2026-12-25T20:20:49+00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/kuveyt-teki-abd-askeri-ussune-yonelik-saldiri-gerceklestirildi-892684/</loc>
+    <lastmod>2026-12-25T20:20:45+00:00</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
