@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/b85165cdea704d49/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T06:10:34+03:00</news:publication_date>
+      <news:title>Endonezya&#x27;da Sulawesi Adası açıklarında 5,5 büyüklüğünde deprem!</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/avcilar-da-5-katli-is-haninin-catisinda-yangin-464a6a/</loc>
     <news:news>
       <news:publication>
@@ -10988,17 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T21:39:28+03:00</news:publication_date>
       <news:title>Meta&#x27;ya Hollanda&#x27;da ağır darbe! Akıllı gözlüklerin satışı durduruldu</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/16fad94f3f5a07a2/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T21:39:28+03:00</news:publication_date>
-      <news:title>Hollanda Mahkemesinden Meta&#x27;nın Akıllı Gözlüklerine Satış Yasağı</news:title>
     </news:news>
   </url>
 </urlset>
