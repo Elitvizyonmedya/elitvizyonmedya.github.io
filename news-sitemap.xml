@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/a5db709e88a3c846/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T13:02:21+03:00</news:publication_date>
+      <news:title>Nothing’in yeni ürün yol haritasında dizüstü bilgisayar ve katlanabilir telefon sinyali</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/527dab455034b366/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T13:00:55+03:00</news:publication_date>
+      <news:title>Açık internette yayıncılık ve otonom yapay zekâ ajanlarının trafiği</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/a7b44d10c582c694/</loc>
     <news:news>
       <news:publication>
@@ -10,6 +32,17 @@
       </news:publication>
       <news:publication_date>2026-12-26T12:49:08+03:00</news:publication_date>
       <news:title>Lisanslı depolarda denetimler artıyor ve 3D radar sistemi geliyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/milli-hizli-tren-testleri-basariyla-tamamladi-ve-belgelendirme-asama-ae476e/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:45:01+03:00</news:publication_date>
+      <news:title>Milli Hızlı Tren Testleri Başarıyla Tamamladı ve Belgelendirme Aşamasında</news:title>
     </news:news>
   </url>
   <url>
@@ -218,7 +251,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-26T12:14:43+03:00</news:publication_date>
-      <news:title>Milli hızlı trende tüm testler tamamlandı! 36 bin 200 kilometre yol katetti</news:title>
+      <news:title>Milli hızlı tren setinde tüm testler başarıyla tamamlandı</news:title>
     </news:news>
   </url>
   <url>
@@ -1091,17 +1124,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/a5db709e88a3c846/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T10:02:21+03:00</news:publication_date>
-      <news:title>Nothing’in yeni ürün yol haritasında dizüstü bilgisayar ve katlanabilir telefon sinyali</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/son-dakika/kaan-p1-in-ilk-ucusunda-havelsan-imzali-grafik-kutuphanesi-kullanild-ce8d5a/</loc>
     <news:news>
       <news:publication>
@@ -1110,17 +1132,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T10:01:00+03:00</news:publication_date>
       <news:title>KAAN P1&#x27;in ilk uçuşunda HAVELSAN imzalı grafik kütüphanesi kullanıldı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/527dab455034b366/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T10:00:55+03:00</news:publication_date>
-      <news:title>Açık internette yayıncılık ve otonom yapay zekâ ajanlarının trafiği</news:title>
     </news:news>
   </url>
   <url>
@@ -10977,17 +10988,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T07:01:51+03:00</news:publication_date>
       <news:title>Gök vatanda yeni seviye! KAAN’dan tarihi uçuş</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/istanbul-da-suc-orgutlerine-buyuk-darbe-161-tutuklama-b12256/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T07:01:51+03:00</news:publication_date>
-      <news:title>İstanbul&#x27;da suç örgütlerine büyük darbe: 161 tutuklama</news:title>
     </news:news>
   </url>
 </urlset>
