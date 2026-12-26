@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/17bb8832afb6c2c4/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T21:18:19+03:00</news:publication_date>
+      <news:title>Başkan Erdoğan&#x27;ın İzmir ziyareti ve yeni dönem mesajları değerlendirildi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/0081235acfe1b1b5/</loc>
     <news:news>
       <news:publication>
@@ -10261,7 +10272,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-25T13:26:15+03:00</news:publication_date>
-      <news:title>Kullanıcıların %58,35’i Spam aramaların hedefi oldu</news:title>
+      <news:title>Türkiye&#x27;deki kullanıcıların yarısından fazlası spam aramalarla karşılaştı</news:title>
     </news:news>
   </url>
   <url>
@@ -10988,17 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T12:13:00+03:00</news:publication_date>
       <news:title>Çeşme&#x27;de Gülşah Durbay Fikir Banyosu açıldı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/b47bff77c0d28c02/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:13:00+03:00</news:publication_date>
-      <news:title>Didim&#x27;de Yeni Yıl Şenliği Coşkusu Sürüyor</news:title>
     </news:news>
   </url>
 </urlset>
