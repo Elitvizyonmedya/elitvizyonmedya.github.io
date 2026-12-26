@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 11:40:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:46:37 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Gazze'de Hamas'a silahsızlanma için 2027 takvimi</title>
+      <link>https://elitvizyon.net/haber/d21a893024efecfc/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/d21a893024efecfc/</guid>
+      <description>İsrail'de yeni hükümetin Gazze'de Hamas'ın silahsızlandırılması için 15 Nisan 2027 tarihini belirlediği, aksi takdirde büyük çaplı saldırıların yeniden başlayabileceği bildirildi.</description>
+      <pubDate>Sat, 26 Dec 2026 11:52:30 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/d21a893024efecfc/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>25 Aralık Cuma reyting sonuçları açıklandı mı?</title>
       <link>https://elitvizyon.net/haber/dcd5cac2cf99ca94/</link>
@@ -448,15 +457,6 @@
       <pubDate>Sat, 26 Dec 2026 09:26:00 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/0991db5bc1d016bd/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Deniz Baysal'ın acı günü: Annesi Canan İve hayatını kaybetti</title>
-      <link>https://elitvizyon.net/haber/7125e59c8082fcdb/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/7125e59c8082fcdb/</guid>
-      <description>Ünlü oyuncu Deniz Baysal’ın uzun süredir kanser tedavisi gören annesi Canan İve yaşamını yitirdi.</description>
-      <pubDate>Sat, 26 Dec 2026 09:23:17 +0000</pubDate>
-      <category>MAGAZİN</category>
-      <media:content url="https://elitvizyon.net/haber/7125e59c8082fcdb/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
