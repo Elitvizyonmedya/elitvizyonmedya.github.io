@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/26f4ea2bc7d7a40e/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T08:40:18+03:00</news:publication_date>
+      <news:title>Kadir İnanır&#x27;ın mirası ve vasiyetname davası</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/abd-nin-hedefindeki-ulkeye-operasyonuna-saatler-mi-kaldi-ucus-rotala-2bc83f/</loc>
     <news:news>
       <news:publication>
@@ -1616,17 +1627,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T23:48:32+03:00</news:publication_date>
       <news:title>Bağcılar&#x27;da Metro İstasyonu Girişinde Elektrik Kabloları Alev Aldı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/26f4ea2bc7d7a40e/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T23:48:17+03:00</news:publication_date>
-      <news:title>Kadir İnanır&#x27;ın mirası ve vasiyetname davası</news:title>
     </news:news>
   </url>
   <url>

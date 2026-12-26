@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 05:40:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:45:04 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Kadir İnanır'ın mirası ve vasiyetname davası</title>
+      <link>https://elitvizyon.net/haber/26f4ea2bc7d7a40e/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/26f4ea2bc7d7a40e/</guid>
+      <description>Kadir İnanır'ın tüm mirasını hayat arkadaşı Jülide Kural'a bırakmasının ardından başlayan tartışmalar sürüyor. Levent İnanır, Jülide Kural'ın açtığı 1 liralık manevi tazminat davasına tepki gösterdi.</description>
+      <pubDate>Sat, 26 Dec 2026 05:40:18 +0000</pubDate>
+      <category>MAGAZİN</category>
+      <media:content url="https://elitvizyon.net/haber/26f4ea2bc7d7a40e/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>İsrail'de Başbakan Eisenkot'a yönelik suikast girişimi iddiası</title>
       <link>https://elitvizyon.net/haber/62ea1a92719df4b3/</link>
@@ -441,15 +450,6 @@
       <pubDate>Fri, 25 Dec 2026 22:55:15 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/39b4c9743b5c70b6/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Meclis'te Suriye ile ilişkiler için dostluk grubu kuruluyor</title>
-      <link>https://elitvizyon.net/haber/99ebfc3194853064/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/99ebfc3194853064/</guid>
-      <description>Türkiye ile Suriye arasındaki normalleşme süreci kapsamında parlamentolar arası ilişkileri geliştirmek amacıyla Meclis'te dostluk grubu kuruluyor. Kurul için 10 milletvekilinden oluşan kurucular kurulu belirlendi.</description>
-      <pubDate>Fri, 25 Dec 2026 22:45:47 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/99ebfc3194853064/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
