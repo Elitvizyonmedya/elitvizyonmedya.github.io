@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/a834822d9ac0e58c/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T01:03:33+03:00</news:publication_date>
+      <news:title>Crystal Palace ile Arsenal Premier Lig&#x27;de karşı karşıya geliyor</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/a54e36d858d6d8b5/</loc>
     <news:news>
       <news:publication>
@@ -10,6 +21,17 @@
       </news:publication>
       <news:publication_date>2026-12-28T00:56:56+03:00</news:publication_date>
       <news:title>İngiliz uçaklarında Rusya kaynaklı GPS manipülasyonu</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/ea2680cd6753ded6/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T00:53:38+03:00</news:publication_date>
+      <news:title>Sovyetler Birliği&#x27;nin Çöküşünü Tetikleyen Tarihsel Süreç ve Nedenleri</news:title>
     </news:news>
   </url>
   <url>
@@ -145,36 +167,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/d8a92f9ed85fa6f8/</loc>
+    <loc>https://elitvizyon.net/haber/82e207c268814cd5/</loc>
     <news:news>
       <news:publication>
         <news:name>Elitvizyon Medya</news:name>
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T00:00:41+03:00</news:publication_date>
-      <news:title>Sarıoğlan Asliye Hukuk Mahkemesinden kamulaştırma ilanı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/08d8a276bb567078/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T00:00:41+03:00</news:publication_date>
-      <news:title>Kayseri&#x27;de yargılanan şahsa gerekçeli karar ve istinaf tebligatı ilan yoluyla yapıldı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/f9c32d70900dac3b/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T00:00:41+03:00</news:publication_date>
-      <news:title>Botaş&#x27;tan Bitlis merkezde çok sayıda taşınmaz için kamulaştırma davası</news:title>
+      <news:title>KARASU 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ</news:title>
     </news:news>
   </url>
   <url>
@@ -189,14 +189,36 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/82e207c268814cd5/</loc>
+    <loc>https://elitvizyon.net/haber/f9c32d70900dac3b/</loc>
     <news:news>
       <news:publication>
         <news:name>Elitvizyon Medya</news:name>
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T00:00:41+03:00</news:publication_date>
-      <news:title>KARASU 3. ASLİYE HUKUK MAHKEMESİ HAKİMLİĞİ</news:title>
+      <news:title>Botaş&#x27;tan Bitlis merkezde çok sayıda taşınmaz için kamulaştırma davası</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/08d8a276bb567078/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T00:00:41+03:00</news:publication_date>
+      <news:title>Kayseri&#x27;de yargılanan şahsa gerekçeli karar ve istinaf tebligatı ilan yoluyla yapıldı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/d8a92f9ed85fa6f8/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T00:00:41+03:00</news:publication_date>
+      <news:title>Sarıoğlan Asliye Hukuk Mahkemesinden kamulaştırma ilanı</news:title>
     </news:news>
   </url>
   <url>
@@ -670,17 +692,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T22:08:12+03:00</news:publication_date>
       <news:title>Yunanistan&#x27;da grip ve Kovid-19 vakaları artıyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/a834822d9ac0e58c/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T22:03:33+03:00</news:publication_date>
-      <news:title>Crystal Palace ile Arsenal Premier Lig&#x27;de karşı karşıya geliyor</news:title>
     </news:news>
   </url>
   <url>
@@ -10988,17 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T09:36:00+03:00</news:publication_date>
       <news:title>Terör örgütleriyle bağlantılı 9 kişi ve 11 kuruluşun mal varlığı donduruldu</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/e847f6f7f5f5faf6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T09:35:21+03:00</news:publication_date>
-      <news:title>Televizyon izleme sürelerinde son 4 yılın kasım rekoru kırıldı</news:title>
     </news:news>
   </url>
 </urlset>
