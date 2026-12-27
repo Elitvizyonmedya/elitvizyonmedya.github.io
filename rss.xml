@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 05:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:30:24 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Hava Durumu (27-12-2026)</title>
@@ -16,6 +16,15 @@
       <pubDate>Sun, 27 Dec 2026 04:58:28 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/f880647cad14b937/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Taksisinde 5 kaçak göçmenle yakalanan şoförden dikkat çeken savunma: Kaçacak olsam istasyona girmezdim</title>
+      <link>https://elitvizyon.net/haber/a018cd1093ab69a3/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/a018cd1093ab69a3/</guid>
+      <description>Kayseri-Malatya Karayolu'nda uyarıya uymayıp yoluna devam eden M.F.B.'nin kullandığı taksi Melikgazi'de durduruldu. Aracı otoparka çekilen ve gözaltına alınan şoför, yolcuları…</description>
+      <pubDate>Sun, 27 Dec 2026 04:46:48 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/a018cd1093ab69a3/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Özel hastaneye emsal doğum ücreti freni: 60 bin lira aldı, 46 bin 380 lirayı iade edecek</title>
@@ -443,15 +452,6 @@
       <pubDate>Sat, 26 Dec 2026 19:50:36 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/97fdc7540c0b312f/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Şarkıcı Mert Demir 33 yaşına girdi</title>
-      <link>https://elitvizyon.net/haber/4704e18d401bba8a/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/4704e18d401bba8a/</guid>
-      <description>Geniş bir hayran kitlesine sahip olan şarkıcı Mert Demir, 33üncü yaş gününü sosyal medya hesabından yaptığı duygu dolu paylaşımla kutladı.</description>
-      <pubDate>Sat, 26 Dec 2026 19:15:05 +0000</pubDate>
-      <category>MAGAZİN</category>
-      <media:content url="https://elitvizyon.net/haber/4704e18d401bba8a/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
