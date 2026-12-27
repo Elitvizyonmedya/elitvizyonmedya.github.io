@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 12:00:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:01:05 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Van'ın Muradiye ilçesi afet bölgesi ilan edildi</title>
@@ -16,6 +16,24 @@
       <pubDate>Sun, 27 Dec 2026 12:05:57 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/7915b2461e9c6282/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Lojistik sektöründe "Dijital Dönüşüm" dönemi!</title>
+      <link>https://elitvizyon.net/haber/33b52f8bdd07597b/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/33b52f8bdd07597b/</guid>
+      <description>Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, lojistik sektörünü ilgilendiren yeni bir sürecin detaylarını paylaştı. " Dijital Dönüşüm Programını başlatıyoruz" diyen Kacır, 226…</description>
+      <pubDate>Sun, 27 Dec 2026 11:57:44 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/33b52f8bdd07597b/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Bakan Yumaklı, Van'da depremden etkilenen aileleri ziyaret etti</title>
+      <link>https://elitvizyon.net/haber/a08e828d08d1f6b8/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/a08e828d08d1f6b8/</guid>
+      <description>Tarım ve Orman Bakanı İbrahim Yumaklı, Van'ın Muradiye ilçesinde meydana gelen depremlere ilişkin, "Herkes, 'Tamam artık, tüm ihtiyaçlarımız karşılandı, evimize girdik…</description>
+      <pubDate>Sun, 27 Dec 2026 11:51:00 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/a08e828d08d1f6b8/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Ekonomi Koordinasyon Kurulu toplanıyor: Made in Europe yasa teklifi görüşülecek</title>
@@ -122,7 +140,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/3c2286410b455154/</guid>
       <description>İsrail ordusunun Beyrut'un güneyinde düzenlediği hava saldırısında Hizbullah'ın en üst düzey askeri komutanı Bilal Ebu İsa hayatını kaybetti. Bölgede tansiyon yeniden yükseldi.</description>
       <pubDate>Sun, 27 Dec 2026 11:17:35 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/3c2286410b455154/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -439,24 +457,6 @@
       <pubDate>Sun, 27 Dec 2026 09:23:01 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/da98a44710f10069/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>2027 emekli ve memur maaşı zammı için beklentiler ve hesaplamalar</title>
-      <link>https://elitvizyon.net/haber/485d7fb9e1e47177/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/485d7fb9e1e47177/</guid>
-      <description>SSK, Bağ-Kur ve memur emeklileri için 2027 Ocak zammı hesaplamaları sürerken, aralık ayı enflasyon verileri bekleniyor.</description>
-      <pubDate>Sun, 27 Dec 2026 09:22:57 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/485d7fb9e1e47177/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Sonra Gözler Görür dizisinin çekim yerleri ve konusu</title>
-      <link>https://elitvizyon.net/haber/12269c3f7ced3631/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/12269c3f7ced3631/</guid>
-      <description>Netflix'te yayınlanan Sonra Gözler Görür dizisinin çekimleri Balıkesir ve İstanbul'da gerçekleştirildi. Hikâyenin geçtiği Yenibelde kasabası ise gerçekte var olmayan hayalî bir yerleşim yeri.</description>
-      <pubDate>Sun, 27 Dec 2026 09:22:53 +0000</pubDate>
-      <category>MAGAZİN</category>
-      <media:content url="https://elitvizyon.net/haber/12269c3f7ced3631/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
