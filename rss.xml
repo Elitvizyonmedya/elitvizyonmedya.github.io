@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 08:10:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:12:53 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Türkiye'den Hamas liderine suikast koruması</title>
@@ -79,6 +79,15 @@
       <pubDate>Sun, 27 Dec 2026 07:35:43 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/bcedf0a81e8d2720/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Kamerun'da konserde izdiham: 10 ölü</title>
+      <link>https://elitvizyon.net/haber/b2dd759efbb61551/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/b2dd759efbb61551/</guid>
+      <description>Kamerun'un başkenti Yaounde'de düzenlenen bir konserde yaşanan izdiham nedeniyle en az 10 kişi hayatını kaybetti, çok sayıda kişi de yaralandı.</description>
+      <pubDate>Sun, 27 Dec 2026 07:35:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/b2dd759efbb61551/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>2026 yilinda öne çikan bilimsel kesifler aciklandi</title>
@@ -448,15 +457,6 @@
       <pubDate>Sun, 27 Dec 2026 04:40:00 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/70cb71d06546a149/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Geespace'den yeni nesnelerin interneti uydularına başarılı fırlatış</title>
-      <link>https://elitvizyon.net/haber/bacce921afa9a956/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/bacce921afa9a956/</guid>
-      <description>Çinli otomobil üreticisi Geely'nin iştiraki Geespace, nesnelerin interneti sistemlerine hizmet verecek 12 yeni uyduyu yörüngeye fırlattı.</description>
-      <pubDate>Sun, 27 Dec 2026 04:35:00 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/bacce921afa9a956/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
