@@ -6,16 +6,25 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 11:31:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:40:29 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Melisa Aslı Pamuk ve Yusuf Yazıcı çiftinden ikinci çocuk adımı</title>
       <link>https://elitvizyon.net/haber/ce2bfa8316a20b46/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/ce2bfa8316a20b46/</guid>
       <description>Olympiakos'ta top koşturan milli futbolcu Yusuf Yazıcı ile oyuncu eşi Melisa Aslı Pamuk, ikinci bebeklerinin cinsiyetini öğrendikleri anları takipçileriyle paylaştı.</description>
-      <pubDate>Sun, 27 Dec 2026 11:23:32 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 11:29:47 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/ce2bfa8316a20b46/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>İran'dan nükleer çalışmalar ve denetim açıklaması</title>
+      <link>https://elitvizyon.net/haber/7b54ec2ce5c2d2f2/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/7b54ec2ce5c2d2f2/</guid>
+      <description>İran Atom Enerjisi Kurumu Başkanı Muhammed İslami, ülkesinin nükleer çalışmalarını kararlılıkla sürdüreceğini belirterek, nükleer tesislerin güvenliği sağlanana kadar Uluslararası Atom Enerjisi Ajansı denetimlerine izin verilmeyeceğini açıkladı.</description>
+      <pubDate>Sun, 27 Dec 2026 11:28:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/7b54ec2ce5c2d2f2/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>MrBeast'in milyarlık Squid Game videosunun geliri açıklandı</title>
@@ -41,7 +50,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/009f7c0c27715e2a/</guid>
       <description>Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, orman vasfını yitiren 2B arazilerinde 5 milyon kişinin tapu almasının önündeki engelleri kaldırdı.</description>
       <pubDate>Sun, 27 Dec 2026 11:21:50 +0000</pubDate>
-      <category>EKONOMİ</category>
+      <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/009f7c0c27715e2a/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -52,6 +61,33 @@
       <pubDate>Sun, 27 Dec 2026 11:21:28 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/e0514a521b116a4a/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>O Ses Türkiye yılbaşı özel programı için hazırlıklar başladı</title>
+      <link>https://elitvizyon.net/haber/28dee5aa859a1bb9/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/28dee5aa859a1bb9/</guid>
+      <description>TV8 ekranlarında 31 Aralık 2026 gecesi yayınlanacak O Ses Türkiye Yılbaşı Özel programının konukları ve jüri kadrosu izleyicilerin merak konusu olurken, sanal medyada yarışmacı listesi yer almaya başladı.</description>
+      <pubDate>Sun, 27 Dec 2026 11:21:11 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/28dee5aa859a1bb9/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Yarısı Bizden kampanyası İzmir'de de başlatıldı</title>
+      <link>https://elitvizyon.net/haber/131ee6164df8f463/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/131ee6164df8f463/</guid>
+      <description>İstanbul'da uygulanan kentsel dönüşüm odaklı "Yarısı Bizden" kampanyası İzmir'i de kapsayacak şekilde Resmi Gazete'de yayımlandı.</description>
+      <pubDate>Sun, 27 Dec 2026 11:18:10 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/131ee6164df8f463/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>İsrail'in Lübnan'a düzenlediği hava saldırısında üst düzey komutan öldürüldü</title>
+      <link>https://elitvizyon.net/haber/3c2286410b455154/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/3c2286410b455154/</guid>
+      <description>İsrail ordusunun Beyrut'un güneyinde düzenlediği hava saldırısında Hizbullah'ın en üst düzey askeri komutanı Bilal Ebu İsa hayatını kaybetti. Bölgede tansiyon yeniden yükseldi.</description>
+      <pubDate>Sun, 27 Dec 2026 11:17:35 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/3c2286410b455154/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Dijital platformların reklam gelirleri tartışması</title>
@@ -99,15 +135,6 @@
       <media:content url="https://elitvizyon.net/haber/30a4063836472d1e/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>İsrail'in Lübnan'a düzenlediği hava saldırısında üst düzey komutan öldürüldü</title>
-      <link>https://elitvizyon.net/haber/3c2286410b455154/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/3c2286410b455154/</guid>
-      <description>İsrail ordusunun Beyrut'un güneyinde düzenlediği hava saldırısında Hizbullah'ın en üst düzey askeri komutanı Bilal Ebu İsa hayatını kaybetti. Bölgede tansiyon yeniden yükseldi.</description>
-      <pubDate>Sun, 27 Dec 2026 11:05:28 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/3c2286410b455154/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>2027 Ocak memur zammı hesaplamaları: 5 aylık enflasyon farkı netleşti</title>
       <link>https://elitvizyon.net/haber/58821d1ee0600e69/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/58821d1ee0600e69/</guid>
@@ -144,15 +171,6 @@
       <media:content url="https://elitvizyon.net/haber/5872070fc055236f/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Yarısı Bizden kampanyası İzmir'de de başlatıldı</title>
-      <link>https://elitvizyon.net/haber/131ee6164df8f463/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/131ee6164df8f463/</guid>
-      <description>İstanbul'da uygulanan kentsel dönüşüm odaklı "Yarısı Bizden" kampanyası İzmir'i de kapsayacak şekilde Resmi Gazete'de yayımlandı.</description>
-      <pubDate>Sun, 27 Dec 2026 10:49:47 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/131ee6164df8f463/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>Yunus Akgün'e Rusya'dan 30 milyon euroluk teklif</title>
       <link>https://elitvizyon.net/haber/904aa50e16944a4c/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/904aa50e16944a4c/</guid>
@@ -171,14 +189,6 @@
       <media:content url="https://elitvizyon.net/haber/1d8396bd3794605e/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Antalya'da sağanak etkili oldu</title>
-      <link>https://elitvizyon.net/haber/82fd2003f8f0b6a7/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/82fd2003f8f0b6a7/</guid>
-      <description>Antalya'da sağanak etkili oldu</description>
-      <pubDate>Sun, 27 Dec 2026 10:45:38 +0000</pubDate>
-      <category>GÜNDEM</category>
-    </item>
-    <item>
       <title>Samsun'da Deneyap Proje Şenliği'nde öğrenciler projelerini sergiledi</title>
       <link>https://elitvizyon.net/haber/c0548ccee55bbb08/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/c0548ccee55bbb08/</guid>
@@ -186,15 +196,6 @@
       <pubDate>Sun, 27 Dec 2026 10:45:35 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/c0548ccee55bbb08/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Tokat'ta izinsiz kazı sırasında patlama meydana geldi: 1'i ağır 3 yaralı</title>
-      <link>https://elitvizyon.net/haber/af5e3f8b6a9a5f85/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/af5e3f8b6a9a5f85/</guid>
-      <description>Tokat'ın Artova ilçesinde kırsal alanda gerçekleştirilen izinsiz kazı sırasında yaşanan patlamada 3 kişi yaralandı, olayla ilgili soruşturma başlatıldı.</description>
-      <pubDate>Sun, 27 Dec 2026 10:45:35 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/af5e3f8b6a9a5f85/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Hürmüz Boğazı'nda petrol tankerleri mayına çarptı</title>
