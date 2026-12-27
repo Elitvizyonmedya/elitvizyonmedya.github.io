@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 18:04:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:10:29 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Ak Parti myk toplantısında emekli düzenlemesi ve dış politika başlıkları ele alınacak</title>
@@ -34,6 +34,15 @@
       <pubDate>Sun, 27 Dec 2026 17:57:13 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/7285d1394e6a709e/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Sudan'dan Etiyopya kararı: Saldırgan devlet ilan edildi</title>
+      <link>https://elitvizyon.net/haber/fa0b16e7d7c28f0c/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/fa0b16e7d7c28f0c/</guid>
+      <description>Sudan Güvenlik ve Savunma Konseyi, Etiyopya'yı ülkeye yönelik saldırılar düzenlemekle suçlayarak saldırgan devlet ilan ettiğini duyurdu.</description>
+      <pubDate>Sun, 27 Dec 2026 17:56:08 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/fa0b16e7d7c28f0c/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>2027 yılbaşı pazarları üç büyükşehirde kapılarını açtı</title>
@@ -239,7 +248,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/a505ff97ae560e9d/</guid>
       <description>Afrika’nın Çad Gölü bölgesinde Boko Haram’ın askeri devriyeye düzenlediği pusu ve çatışmalarda 56 Çad askeri yaşamını yitirdi, 145 asker yaralandı.</description>
       <pubDate>Sun, 27 Dec 2026 16:50:29 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/a505ff97ae560e9d/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -448,15 +457,6 @@
       <pubDate>Sun, 27 Dec 2026 15:07:16 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/99b802f679133758/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Cumhurbaşkanı Erdoğan'dan Mehmet Akif Ersoy mesajı</title>
-      <link>https://elitvizyon.net/haber/c55d7afb01a6216f/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/c55d7afb01a6216f/</guid>
-      <description>Cumhurbaşkanı Recep Tayyip Erdoğan, İstiklal Marşı'nın şairi Mehmet Akif Ersoy'un vefatının 90. yılı dolayısıyla bir mesaj yayımladı.</description>
-      <pubDate>Sun, 27 Dec 2026 15:07:00 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/c55d7afb01a6216f/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
