@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 17:11:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:20:25 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Türkşeker 14 ildeki fabrikaları için 259 sürekli işçi alacak</title>
@@ -25,6 +25,15 @@
       <pubDate>Sun, 27 Dec 2026 17:02:01 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/d941db5570214fd7/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Yılbaşında hava durumu nasıl olacak?</title>
+      <link>https://elitvizyon.net/haber/823a56e4cadcd429/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/823a56e4cadcd429/</guid>
+      <description>Yalancı baharın ardından yurt genelinde kış etkisini gösterirken, uzmanlar yılbaşında kar yağışı beklenmediğini açıkladı.</description>
+      <pubDate>Sun, 27 Dec 2026 16:59:15 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/823a56e4cadcd429/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Çad'da Boko Haram saldırısı: 56 asker hayatını kaybetti</title>
@@ -104,7 +113,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/4eb4743b503d0c9b/</guid>
       <description>Yunanistan'da grip ve Kovid-19 vakalarındaki hızlı artış sağlık sistemindeki baskıyı artırırken, uzmanlar son 8 yılın en yoğun grip döneminin yaşanabileceği uyarısında bulundu.</description>
       <pubDate>Sun, 27 Dec 2026 16:08:12 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/4eb4743b503d0c9b/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -448,15 +457,6 @@
       <pubDate>Sun, 27 Dec 2026 14:34:00 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/498bbb1995ceaacb/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Emma watson oxford üniversitesi'nden mezun oldu</title>
-      <link>https://elitvizyon.net/haber/d22871ac016723ec/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/d22871ac016723ec/</guid>
-      <description>Harry Potter serisiyle tanınan oyuncu Emma Watson, Oxford Üniversitesi'nde yaratıcı yazarlık alanında yüksek lisansını tamamladı.</description>
-      <pubDate>Sun, 27 Dec 2026 14:28:32 +0000</pubDate>
-      <category>MAGAZİN</category>
-      <media:content url="https://elitvizyon.net/haber/d22871ac016723ec/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
