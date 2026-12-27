@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 18:20:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:30:26 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Milli muharip uçak KAAN'ın P1 prototipi göklerle buluştu</title>
+      <link>https://elitvizyon.net/haber/7de1cf1f64884153/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/7de1cf1f64884153/</guid>
+      <description>Türkiye'nin ilk milli muharip savaş uçağı KAAN'ın yeni prototipi P1 versiyonu taksi testlerini geçerek ilk uçuşunu başarıyla tamamladı.</description>
+      <pubDate>Sun, 27 Dec 2026 18:33:49 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/7de1cf1f64884153/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Cumhurbaşkanı Erdoğan'dan Mehmet Akif Ersoy'u anma mesajı</title>
       <link>https://elitvizyon.net/haber/f6c13948999cbb02/</link>
@@ -70,15 +79,6 @@
       <pubDate>Sun, 27 Dec 2026 18:05:32 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/782dc989fb6867d1/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Usulsüz vatandaşlık soruşturmasında milyonlarca dolar kamu zararı tespit edildi</title>
-      <link>https://elitvizyon.net/haber/73b036266e005bd0/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/73b036266e005bd0/</guid>
-      <description>İstanbul Cumhuriyet Başsavcılığınca yürütülen usulsüz Türk vatandaşlığı soruşturmasında, şirketler üzerinden yapılan hayali satışlarla devletin 102 milyon 250 bin dolar zarara uğratıldığı belirlendi.</description>
-      <pubDate>Sun, 27 Dec 2026 18:04:59 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/73b036266e005bd0/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>CHP'li Belediye Başkanları Toplantısı Sonrasında İhraç Tartışması</title>
@@ -414,15 +414,6 @@
       <media:content url="https://elitvizyon.net/haber/1c6281f64c572f2d/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Milli muharip uçak KAAN'ın P1 prototipi göklerle buluştu</title>
-      <link>https://elitvizyon.net/haber/7de1cf1f64884153/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/7de1cf1f64884153/</guid>
-      <description>Türkiye'nin ilk milli muharip savaş uçağı KAAN'ın yeni prototipi P1 versiyonu taksi testlerini geçerek ilk uçuşunu başarıyla tamamladı.</description>
-      <pubDate>Sun, 27 Dec 2026 15:33:49 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/7de1cf1f64884153/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>Putin'den Trump açıklaması: Aramızda belli bir uyum var</title>
       <link>https://elitvizyon.net/haber/5c1b8dfdb1bd8801/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/5c1b8dfdb1bd8801/</guid>
@@ -457,6 +448,15 @@
       <pubDate>Sun, 27 Dec 2026 15:11:32 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/4fd4d9ff981aff3f/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Dahiye'de İsrail Saldırılarının İzleri İncelendi</title>
+      <link>https://elitvizyon.net/haber/99b802f679133758/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/99b802f679133758/</guid>
+      <description>Hizbullah'ın kalesi olarak bilinen Dahiye bölgesinde İsrail saldırılarının bıraktığı ağır hasar yerinde görüntülendi.</description>
+      <pubDate>Sun, 27 Dec 2026 15:07:16 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/99b802f679133758/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>

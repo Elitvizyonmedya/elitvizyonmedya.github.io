@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/7de1cf1f64884153/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T21:33:49+03:00</news:publication_date>
+      <news:title>Milli muharip uçak KAAN&#x27;ın P1 prototipi göklerle buluştu</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/f6c13948999cbb02/</loc>
     <news:news>
       <news:publication>
@@ -758,17 +769,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T18:41:35+03:00</news:publication_date>
       <news:title>Kocaeli&#x27;de apartman boşluğunda mahsur kalan martı kurtarıldı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/7de1cf1f64884153/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T18:33:49+03:00</news:publication_date>
-      <news:title>Milli muharip uçak KAAN&#x27;ın P1 prototipi göklerle buluştu</news:title>
     </news:news>
   </url>
   <url>
