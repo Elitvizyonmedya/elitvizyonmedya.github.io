@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T16:30:54Z",
+  "updated": "2026-12-27T16:39:00Z",
   "observed": "2026-12-27T19:30",
   "source": "Open-Meteo",
   "sourceUrl": "https://open-meteo.com/",
@@ -51,8 +51,8 @@
     {
       "city": "Antalya",
       "temp": 12.4,
-      "code": 61,
-      "desc": "Hafif yağmur",
+      "code": 80,
+      "desc": "Hafif sağanak",
       "icon": "🌦️",
       "isDay": false,
       "min": 11.1,
@@ -172,9 +172,9 @@
     {
       "city": "Van",
       "temp": 0.4,
-      "code": 1,
-      "desc": "Az bulutlu",
-      "icon": "🌙",
+      "code": 3,
+      "desc": "Kapalı",
+      "icon": "☁️",
       "isDay": false,
       "min": -2.5,
       "max": 4.1,
