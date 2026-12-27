@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 11:20:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:30:05 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>MHP lideri Bahçeli'den 2027 yılı için barış ve güvenlik mesajı</title>
@@ -16,6 +16,24 @@
       <pubDate>Sun, 27 Dec 2026 11:27:17 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/e0514a521b116a4a/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Melisa Aslı Pamuk ve Yusuf Yazıcı çiftinden ikinci çocuk adımı</title>
+      <link>https://elitvizyon.net/haber/ce2bfa8316a20b46/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/ce2bfa8316a20b46/</guid>
+      <description>Olympiakos'ta top koşturan milli futbolcu Yusuf Yazıcı ile oyuncu eşi Melisa Aslı Pamuk, ikinci bebeklerinin cinsiyetini öğrendikleri anları takipçileriyle paylaştı.</description>
+      <pubDate>Sun, 27 Dec 2026 11:23:32 +0000</pubDate>
+      <category>MAGAZİN</category>
+      <media:content url="https://elitvizyon.net/haber/ce2bfa8316a20b46/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>MrBeast'in milyarlık Squid Game videosunun geliri açıklandı</title>
+      <link>https://elitvizyon.net/haber/e488fc3ab9f7ba9c/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/e488fc3ab9f7ba9c/</guid>
+      <description>YouTube'un en çok izlenen içeriklerinden biri olan Squid Game videosunun reklam gelirleri ve toplam maliyeti netleşti.</description>
+      <pubDate>Sun, 27 Dec 2026 11:22:46 +0000</pubDate>
+      <category>MAGAZİN</category>
+      <media:content url="https://elitvizyon.net/haber/e488fc3ab9f7ba9c/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Nijerya'daki Noel etkinliklerinde iki ayrı izdiham: 39 ölü</title>
@@ -52,15 +70,6 @@
       <pubDate>Sun, 27 Dec 2026 11:12:00 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/200a0897139aa943/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Melisa Aslı Pamuk ve Yusuf Yazıcı çiftinden ikinci çocuk adımı</title>
-      <link>https://elitvizyon.net/haber/ce2bfa8316a20b46/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/ce2bfa8316a20b46/</guid>
-      <description>Olympiakos'ta top koşturan milli futbolcu Yusuf Yazıcı ile oyuncu eşi Melisa Aslı Pamuk, ikinci bebeklerinin cinsiyetini öğrendikleri anları takipçileriyle paylaştı.</description>
-      <pubDate>Sun, 27 Dec 2026 11:06:30 +0000</pubDate>
-      <category>MAGAZİN</category>
-      <media:content url="https://elitvizyon.net/haber/ce2bfa8316a20b46/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>F-35 Uçaklarını Görünmez Kılan Türk Mühendis Konuştu</title>
@@ -447,15 +456,6 @@
       <pubDate>Sun, 27 Dec 2026 09:12:53 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/1fb1e89b59025083/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Van Muradiye Afet Bölgesi İlan Edildi</title>
-      <link>https://elitvizyon.net/haber/c19b7ff726464c57/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/c19b7ff726464c57/</guid>
-      <description>Tarım ve Orman Bakanı İbrahim Yumaklı, Van'ın Muradiye ilçesinde yaşanan depremlerin ardından kırsal ve merkez mahallelerinin tamamının Genel Hayata Etkili Afet Bölgesi ilan edildiğini açıkladı.</description>
-      <pubDate>Sun, 27 Dec 2026 09:10:00 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/c19b7ff726464c57/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
