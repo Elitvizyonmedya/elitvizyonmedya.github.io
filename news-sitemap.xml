@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://elitvizyon.net/haber/e0514a521b116a4a/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T14:27:17+03:00</news:publication_date>
-      <news:title>MHP lideri Bahçeli&#x27;den 2027 yılı için barış ve güvenlik mesajı</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/ce2bfa8316a20b46/</loc>
     <news:news>
       <news:publication>
@@ -43,6 +32,28 @@
       </news:publication>
       <news:publication_date>2026-12-27T14:22:41+03:00</news:publication_date>
       <news:title>Nijerya&#x27;daki Noel etkinliklerinde iki ayrı izdiham: 39 ölü</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/009f7c0c27715e2a/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T14:21:50+03:00</news:publication_date>
+      <news:title>2B arazilerinde tapu sevinci: 5 milyon kişiye engel kaldırıldı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/e0514a521b116a4a/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T14:21:28+03:00</news:publication_date>
+      <news:title>MHP lideri Bahçeli&#x27;den 2027 yılı için barış ve güvenlik mesajı</news:title>
     </news:news>
   </url>
   <url>
@@ -109,6 +120,17 @@
       </news:publication>
       <news:publication_date>2026-12-27T14:08:19+03:00</news:publication_date>
       <news:title>Kızgın yağla kocasını öldüren kadına mahkemeden haksız tahrik kararı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/9d01ada6e397ca51/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T14:08:00+03:00</news:publication_date>
+      <news:title>Batı Şeria&#x27;da baskınlar: 14 Filistinli gözaltına alındı</news:title>
     </news:news>
   </url>
   <url>
@@ -1450,7 +1472,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-27T11:21:11+03:00</news:publication_date>
-      <news:title>Avustralya&#x27;da 90 yıllık gizem: Köpekbalığının kustuğu kol cinayeti</news:title>
+      <news:title>90 yıllık gizem: Köpekbalığının kustuğu kol cinayeti</news:title>
     </news:news>
   </url>
   <url>
@@ -10977,28 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T21:23:00+03:00</news:publication_date>
       <news:title>Bakan Bolat: AB ile ticaret ortaklığının korunması için çalışıyoruz</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/bakan-bolat-tan-avrupa-birligi-ile-ticari-iliskiler-hakkinda-kritik-070980/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T21:23:00+03:00</news:publication_date>
-      <news:title>Bakan Bolat&#x27;tan Avrupa Birliği ile Ticari İlişkiler Hakkında Kritik Mesaj</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/esenyurt-ta-okulda-aci-olay-ucuncu-kattan-dusen-ogrenci-yasamini-yit-1e9c5a/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T21:16:00+03:00</news:publication_date>
-      <news:title>Esenyurt&#x27;ta okulda acı olay: Üçüncü kattan düşen öğrenci yaşamını yitirdi</news:title>
     </news:news>
   </url>
 </urlset>
