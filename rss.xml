@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 03:00:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:10:28 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Tartıştığı kişilere kurşun yağdırdı: 1 ölü, 4 yaralı</title>
+      <link>https://elitvizyon.net/haber/645e969764883da4/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/645e969764883da4/</guid>
+      <description>Samsun'un Vezirköprü ilçesinde meydana gelen silahlı kavgada 1 kişi öldü, 4 kişi yaralandı.</description>
+      <pubDate>Sun, 27 Dec 2026 03:03:32 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/645e969764883da4/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Kaza sonrası araç bu hale geldi, ehliyetine el konuldu</title>
       <link>https://elitvizyon.net/haber/a819c6b32173f3db/</link>
@@ -151,15 +160,6 @@
       <pubDate>Sat, 26 Dec 2026 23:08:49 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/2cad6d0aedaab66c/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Mısırda feci tren kazası</title>
-      <link>https://elitvizyon.net/haber/bc664ef695a6d6eb/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/bc664ef695a6d6eb/</guid>
-      <description>Mısır'ın Dekahliye kentinde iki trenin çarpışması sonucu ilk belirlemelere göre 1 kişinin hayatını kaybettiği, 1 kişinin...</description>
-      <pubDate>Sat, 26 Dec 2026 23:00:30 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/bc664ef695a6d6eb/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>2027 Yılı Ramazan İmsakiyesi Yayımlandı</title>
@@ -441,15 +441,6 @@
       <media:content url="https://elitvizyon.net/haber/2f15e6a8a59ade7c/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Sınıfta yaşananları duyan veliler harekete geçti: İddialar sonrası öğretmen açığa alındı</title>
-      <link>https://elitvizyon.net/haber/9f543f507b08e743/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/9f543f507b08e743/</guid>
-      <description>Elazığ’da bir ortaokulda görev yapan öğretmen hakkında ortaya atılan iddialar kan dondurdu. Sınıfa dürbün ve iki çantayl...</description>
-      <pubDate>Sat, 26 Dec 2026 17:48:34 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/9f543f507b08e743/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>Çad'da Boko Haram saldırısı: 56 asker yaşamını yitirdi</title>
       <link>https://elitvizyon.net/haber/10c8fc686ffc89ca/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/10c8fc686ffc89ca/</guid>
@@ -457,6 +448,15 @@
       <pubDate>Sat, 26 Dec 2026 17:32:00 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/10c8fc686ffc89ca/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Burçin Orhon'dan evinin dağınık olduğu yönündeki eleştirilere tepki</title>
+      <link>https://elitvizyon.net/haber/5bfd259579dcf1cb/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/5bfd259579dcf1cb/</guid>
+      <description>Evlilik yıl dönümlerini esprili bir paylaşımla kutlayan Burçin Orhon, evin dağınık olduğu yönündeki eleştirilere tepki göstererek, "Orası benim evim; dağınık da olur, toplu da" dedi.</description>
+      <pubDate>Sat, 26 Dec 2026 17:31:00 +0000</pubDate>
+      <category>MAGAZİN</category>
+      <media:content url="https://elitvizyon.net/haber/5bfd259579dcf1cb/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>

@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/645e969764883da4/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T06:03:32+03:00</news:publication_date>
+      <news:title>Tartıştığı kişilere kurşun yağdırdı: 1 ölü, 4 yaralı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/istanbul-sariyer-de-zincirleme-trafik-kazasi-9-kisi-yaralandi-22f90f/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T06:03:00+03:00</news:publication_date>
+      <news:title>İstanbul Sarıyer&#x27;de zincirleme trafik kazası: 9 kişi yaralandı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/sariyer-de-zincirleme-kaza-uc-arac-birbirine-girdi-9-kisi-yaralandi-137890/</loc>
     <news:news>
       <news:publication>
@@ -10977,28 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T13:45:00+03:00</news:publication_date>
       <news:title>Tüketiciyi koruyan idari para cezalarında yeni dönem: Zamlı tarifeler yürürlükte</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/4d90b50f627701d6/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T13:43:37+03:00</news:publication_date>
-      <news:title>Bebekler anne karnında etrafı böyle görüyormuş</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/konya-daki-olumlu-bina-cokmesi-sorusturmasinda-firma-sahibinden-carp-30a31e/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T13:41:00+03:00</news:publication_date>
-      <news:title>Konya&#x27;daki Ölümlü Bina Çökmesi Soruşturmasında Firma Sahibinden Çarpıcı İfade</news:title>
     </news:news>
   </url>
 </urlset>
