@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 12:10:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:20:29 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Ocak ayı kira artış oranı ne zaman açıklanacak?</title>
@@ -27,6 +27,24 @@
       <media:content url="https://elitvizyon.net/haber/2b365181603a7e54/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
+      <title>Lübnan'da Gerilim: Hizbullah Destekçileri Havalimanı Yolunu Kapattı</title>
+      <link>https://elitvizyon.net/haber/c164851af6def033/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/c164851af6def033/</guid>
+      <description>Lübnan'ın başkenti Beyrut'ta gerginlik sürerken, Hizbullah destekçileri Dahiye yakınlarındaki havalimanı yolunu trafiğe kapattı.</description>
+      <pubDate>Sun, 27 Dec 2026 12:13:40 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/c164851af6def033/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Dahiye'de İsrail Saldırılarının İzleri İncelendi</title>
+      <link>https://elitvizyon.net/haber/99b802f679133758/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/99b802f679133758/</guid>
+      <description>Hizbullah'ın kalesi olarak bilinen Dahiye bölgesinde İsrail saldırılarının bıraktığı ağır hasar yerinde görüntülendi.</description>
+      <pubDate>Sun, 27 Dec 2026 12:07:16 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/99b802f679133758/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
       <title>Van'ın Muradiye ilçesi afet bölgesi ilan edildi</title>
       <link>https://elitvizyon.net/haber/7915b2461e9c6282/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/7915b2461e9c6282/</guid>
@@ -43,6 +61,15 @@
       <pubDate>Sun, 27 Dec 2026 12:05:56 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/e8311c8d1eb78d09/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Tel Aviv'deki Gösterilerde Çatışma: 100'den Fazla Yaralı</title>
+      <link>https://elitvizyon.net/haber/6f89c5911c62036e/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/6f89c5911c62036e/</guid>
+      <description>Tel Aviv'de Netanyahu destekçisi göstericilerle polis arasında çıkan çatışmalarda 123 kişi yaralandı, 29 kişi gözaltına alındı.</description>
+      <pubDate>Sun, 27 Dec 2026 12:01:47 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/6f89c5911c62036e/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Lojistik sektöründe dijital dönüşüm dönemi ve yeni hibe desteği</title>
@@ -149,7 +176,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/28dee5aa859a1bb9/</guid>
       <description>TV8 ekranlarında 31 Aralık 2026 gecesi yayınlanacak O Ses Türkiye Yılbaşı Özel programının konukları ve jüri kadrosu izleyicilerin merak konusu olurken, sanal medyada yarışmacı listesi yer almaya başladı.</description>
       <pubDate>Sun, 27 Dec 2026 11:21:11 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/28dee5aa859a1bb9/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -221,7 +248,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/58821d1ee0600e69/</guid>
       <description>Türkiye İstatistik Kurumunun kasım ayı enflasyon verilerini duyurmasıyla birlikte memur ve memur emeklilerinin 2027 Ocak zammında beş aylık tablo netleşti. Gözler aralık ayı rakamlarına çevrildi.</description>
       <pubDate>Sun, 27 Dec 2026 11:03:27 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/58821d1ee0600e69/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -430,33 +457,6 @@
       <pubDate>Sun, 27 Dec 2026 09:31:30 +0000</pubDate>
       <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/ee32c6383813f202/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Harry Potter ve Felsefe Taşı dizisi yayınlandı</title>
-      <link>https://elitvizyon.net/haber/83aad870cec2f799/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/83aad870cec2f799/</guid>
-      <description>J.K. Rowling'in romanından uyarlanan Harry Potter ve Felsefe Taşı dizisinin ilk iki bölümü yayınlandı. Yedi sezon sürmesi planlanan yapımın ilk sezonu sekiz bölümden oluşuyor.</description>
-      <pubDate>Sun, 27 Dec 2026 09:24:58 +0000</pubDate>
-      <category>MAGAZİN</category>
-      <media:content url="https://elitvizyon.net/haber/83aad870cec2f799/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Çılgın Sayısal Loto çekilişi için geri sayım</title>
-      <link>https://elitvizyon.net/haber/895ddce4ff524d98/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/895ddce4ff524d98/</guid>
-      <description>Milli Piyango Online üzerinden bu akşam gerçekleştirilecek Çılgın Sayısal Loto çekilişinde büyük ikramiye 360,4 milyon TL olarak belirlendi. Çarşamba günkü çekilişte 6 bilen çıkmayınca devreden ikramiye heyecanı artırdı.</description>
-      <pubDate>Sun, 27 Dec 2026 09:24:18 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/895ddce4ff524d98/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Güller ve Günahlar 47. bölüm izleme ekranı ve yaşanan gelişmeler</title>
-      <link>https://elitvizyon.net/haber/2cad6d0aedaab66c/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/2cad6d0aedaab66c/</guid>
-      <description>Murat Yıldırım ve Cemre Baysel'in başrollerini üstlendiği Güller ve Günahlar dizisinin 47. bölümü izleyicilerin markajında. Serhat'ın serbest kalması sonrası yaşananlar merak ediliyor.</description>
-      <pubDate>Sun, 27 Dec 2026 09:24:11 +0000</pubDate>
-      <category>MAGAZİN</category>
-      <media:content url="https://elitvizyon.net/haber/2cad6d0aedaab66c/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
