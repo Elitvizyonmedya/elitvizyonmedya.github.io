@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/0cfd1b1651f11027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T15:42:35+03:00</news:publication_date>
+      <news:title>İran&#x27;dan Küba&#x27;ya Destek Mesajı: ABD&#x27;nin Politikalarına Tepki</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/esenyurt-ta-4-katli-binada-dehset-anlari-alevlerin-arasinda-kalan-co-7f4e0b/</loc>
     <news:news>
       <news:publication>
@@ -10,6 +21,17 @@
       </news:publication>
       <news:publication_date>2026-12-27T15:25:07+03:00</news:publication_date>
       <news:title>Esenyurt&#x27;ta 4 katlı binada dehşet anları: Alevlerin arasında kalan çocuklar kurtarıldı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/izmir-de-trafikte-tartisma-kavgaya-donustu-rekor-ceza-kesildi-bb7215/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T15:19:38+03:00</news:publication_date>
+      <news:title>İzmir&#x27;de trafikte tartışma kavgaya dönüştü: Rekor ceza kesildi</news:title>
     </news:news>
   </url>
   <url>
@@ -956,17 +978,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T12:45:26+03:00</news:publication_date>
       <news:title>Uludağ&#x27;da arızalanan telesiyejde mahsur kalan 64 kişi kurtarıldı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/0cfd1b1651f11027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:42:35+03:00</news:publication_date>
-      <news:title>İran&#x27;dan Küba&#x27;ya Destek Mesajı: ABD&#x27;nin Politikalarına Tepki</news:title>
     </news:news>
   </url>
   <url>
@@ -10988,17 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T22:04:00+03:00</news:publication_date>
       <news:title>Yemen&#x27;den Husilerin Taiz Kuşatmasının Kaldırılması İçin Çağrı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/yemen-den-taiz-icin-dunyaya-acil-cagri-kusatma-bir-an-once-son-bulma-9d169c/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T22:04:00+03:00</news:publication_date>
-      <news:title>Yemen&#x27;den Taiz için dünyaya acil çağrı: Kuşatma bir an önce son bulmalı</news:title>
     </news:news>
   </url>
 </urlset>
