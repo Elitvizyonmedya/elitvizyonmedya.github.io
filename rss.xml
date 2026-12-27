@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 08:40:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:50:29 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Apartman ve sitelerde fazla aidat tahsilatı için 2027 mahsubu önerisi</title>
+      <link>https://elitvizyon.net/haber/a1224cf8cded5212/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/a1224cf8cded5212/</guid>
+      <description>Tesis Yöneticileri Konfederasyonu Genel Başkanı Yahya Sağır, 2026 yılı hesaplarının titizlikle denetlenmesini ve fazla tahsil edilen tutarların 2027 aidatlarından düşülmesini önerdi.</description>
+      <pubDate>Sun, 27 Dec 2026 08:36:00 +0000</pubDate>
+      <category>EKONOMİ</category>
+      <media:content url="https://elitvizyon.net/haber/a1224cf8cded5212/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Aydın belediye başkanından Cumhurbaşkanı Erdoğan'a incir hediyesi</title>
       <link>https://elitvizyon.net/haber/e7f14cd1bb0ca056/</link>
@@ -97,6 +106,15 @@
       <pubDate>Sun, 27 Dec 2026 08:16:37 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/bfc37b85a230d974/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Türkiye genelinde arkeoloji seferberliği: Bir yılda 795 kazı ve araştırma</title>
+      <link>https://elitvizyon.net/haber/fccfba834701aa64/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/fccfba834701aa64/</guid>
+      <description>Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, 2026 yılında Türkiye genelinde 795 arkeolojik kazı ve araştırma gerçekleştirildiğini, müzelere 11 bin 300 eser kazandırıldığını açıkladı.</description>
+      <pubDate>Sun, 27 Dec 2026 08:16:00 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/fccfba834701aa64/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Mustafa Kemal Paşa'nın Ankara'ya gelişinin 107. yılı</title>
@@ -435,24 +453,6 @@
       <pubDate>Sun, 27 Dec 2026 06:31:30 +0000</pubDate>
       <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/ee32c6383813f202/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Harry Potter ve Felsefe Taşı dizisi yayınlandı</title>
-      <link>https://elitvizyon.net/haber/83aad870cec2f799/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/83aad870cec2f799/</guid>
-      <description>J.K. Rowling'in romanından uyarlanan Harry Potter ve Felsefe Taşı dizisinin ilk iki bölümü yayınlandı. Yedi sezon sürmesi planlanan yapımın ilk sezonu sekiz bölümden oluşuyor.</description>
-      <pubDate>Sun, 27 Dec 2026 06:24:58 +0000</pubDate>
-      <category>MAGAZİN</category>
-      <media:content url="https://elitvizyon.net/haber/83aad870cec2f799/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Çılgın Sayısal Loto çekilişi için geri sayım</title>
-      <link>https://elitvizyon.net/haber/895ddce4ff524d98/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/895ddce4ff524d98/</guid>
-      <description>Milli Piyango Online üzerinden bu akşam gerçekleştirilecek Çılgın Sayısal Loto çekilişinde büyük ikramiye 360,4 milyon TL olarak belirlendi. Çarşamba günkü çekilişte 6 bilen çıkmayınca devreden ikramiye heyecanı artırdı.</description>
-      <pubDate>Sun, 27 Dec 2026 06:24:18 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/895ddce4ff524d98/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
