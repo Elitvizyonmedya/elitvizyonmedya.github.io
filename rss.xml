@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 03:40:22 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:50:28 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Soykırımcı Netanyahu yandaşları İsrail'i karıştırdı</title>
+      <link>https://elitvizyon.net/haber/0951e5400f062f1d/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/0951e5400f062f1d/</guid>
+      <description>Katil İsrail'de sokaklar karıştı. İktidarı kaybeden eli kanlı Netanyahu ve aşırı sağcı ortaklarının kışkırtmalarıyla soykırım destekçileri sokaklara döküldü. Eisenkot…</description>
+      <pubDate>Sun, 27 Dec 2026 03:31:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/0951e5400f062f1d/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Bursa'da gece yarısı korku dolu anlar! Direksiyon başında uyuyakalan sürücü beton refüje çarptı</title>
       <link>https://elitvizyon.net/haber/928c6b9e0a2504f8/</link>
@@ -448,15 +457,6 @@
       <pubDate>Sat, 26 Dec 2026 16:33:05 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/6fe4473e99a782bb/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Milli hızlı tren setinde tüm testler başarıyla tamamlandı</title>
-      <link>https://elitvizyon.net/haber/810ccd4d04c1084a/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/810ccd4d04c1084a/</guid>
-      <description>Türkiye'nin yerli imkanlarla geliştirdiği milli hızlı tren seti, doğrulama testleri kapsamında 36 bin 200 kilometre yol kat ederek belgelendirme aşamasına geçti.</description>
-      <pubDate>Sat, 26 Dec 2026 16:26:36 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/810ccd4d04c1084a/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
