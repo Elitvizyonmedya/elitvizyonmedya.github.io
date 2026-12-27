@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 16:00:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:06:28 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>İran'dan Küba'ya Destek Mesajı: ABD'nin Politikalarına Tepki</title>
@@ -25,6 +25,15 @@
       <pubDate>Sun, 27 Dec 2026 16:07:21 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/1d8396bd3794605e/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>27 Aralık Süper Loto sonuçları için bekleyiş sürüyor</title>
+      <link>https://elitvizyon.net/haber/213dacfa0d71af23/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/213dacfa0d71af23/</guid>
+      <description>Kupon dolduran vatandaşlar 27 Aralık Süper Loto sonuçlarının açıklanıp açıklanmadığını ve devir miktarını araştırıyor. Çekiliş saat 21.30'da gerçekleştirildi.</description>
+      <pubDate>Sun, 27 Dec 2026 15:54:02 +0000</pubDate>
+      <category>EKONOMİ</category>
+      <media:content url="https://elitvizyon.net/haber/213dacfa0d71af23/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Suriye'de askeri entegrasyon süreci devam ediyor</title>
@@ -448,15 +457,6 @@
       <pubDate>Sun, 27 Dec 2026 13:55:25 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/2f2ae95471539028/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Uluslararası Uzay İstasyonu'ndaki arıza için astronotlar yeniden uzay yürüyüşünde</title>
-      <link>https://elitvizyon.net/haber/0836d37a9d6eabb6/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/0836d37a9d6eabb6/</guid>
-      <description>Uluslararası Uzay İstasyonu'nda arızalanan soğutma pompasının değiştirilmesi için astronotlar üç gün içinde ikinci kez uzay yürüyüşüne çıktı.</description>
-      <pubDate>Sun, 27 Dec 2026 13:37:39 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/0836d37a9d6eabb6/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
