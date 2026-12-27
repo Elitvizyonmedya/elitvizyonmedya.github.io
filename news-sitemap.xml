@@ -20,7 +20,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-27T19:09:19+03:00</news:publication_date>
-      <news:title>Karşıyaka evinde TOFAŞ&#x27;a mağlup oldu! Üst üste üçüncü yenilgi</news:title>
+      <news:title>Karşıyaka evinde TOFAŞ&#x27;a mağlup oldu</news:title>
     </news:news>
   </url>
   <url>
@@ -54,6 +54,28 @@
       </news:publication>
       <news:publication_date>2026-12-27T19:07:21+03:00</news:publication_date>
       <news:title>Ekvador&#x27;da sel ve toprak kaymaları can aldı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/5f18f705d519c3a1/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T19:06:06+03:00</news:publication_date>
+      <news:title>Şans Topu sonuçları merak ediliyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/yalova-sahilinde-iha-panigi-ekipler-kontrollu-sekilde-imha-etti-1fd9ca/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T19:03:48+03:00</news:publication_date>
+      <news:title>Yalova sahilinde İHA paniği: Ekipler kontrollü şekilde imha etti</news:title>
     </news:news>
   </url>
   <url>
@@ -5333,7 +5355,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-27T02:56:40+03:00</news:publication_date>
-      <news:title>İsrail&#x27;den Suriye&#x27;nin Güneyindeki İşgalin Süreceği Mesajı</news:title>
+      <news:title>Suriye&#x27;nin güneyindeki işgal sürecek</news:title>
     </news:news>
   </url>
   <url>
@@ -10977,28 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T05:06:54+03:00</news:publication_date>
       <news:title>Seslere uyanan ev sahibi hırsızla burun buruna geldi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/2859c52039b8f670/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T05:00:13+03:00</news:publication_date>
-      <news:title>ABD ile Küba Arasındaki Siyasi ve Ekonomik Gerilim Tırmanıyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/avcilar-da-gece-yarisi-korkutan-yangin-alevler-yan-binanin-catisina-0e989d/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T04:56:54+03:00</news:publication_date>
-      <news:title>Avcılar&#x27;da gece yarısı korkutan yangın! Alevler yan binanın çatısına sıçradı</news:title>
     </news:news>
   </url>
 </urlset>
