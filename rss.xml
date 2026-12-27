@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 06:26:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:30:24 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Ankara’da duran TIR'a çarpan baba ile oğlunun feci sonu</title>
+      <link>https://elitvizyon.net/haber/3dfb45e207aa0467/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/3dfb45e207aa0467/</guid>
+      <description>Ankara'nın Haymana ilçesinde arıza nedeniyle yol kenarında bekleyen TIR'a çarpan otomobilin sürücüsü Emre Aytaç ile 12 yaşındaki oğlu Recep hayatını kaybetti. Yaralanan İkra Aytaç…</description>
+      <pubDate>Sun, 27 Dec 2026 06:21:39 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/3dfb45e207aa0467/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Elektrikte serbest tüketici limiti 300 kilovatsaat olacak</title>
       <link>https://elitvizyon.net/haber/d762e9f44ad81541/</link>
@@ -255,15 +264,6 @@
       <media:content url="https://elitvizyon.net/haber/040e5bc36972adc9/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Sarıyer'de zincirleme kaza! Üç otomobil çarpıştı: 9 kişi yaralandı</title>
-      <link>https://elitvizyon.net/haber/caf0e6dc87e8d83d/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/caf0e6dc87e8d83d/</guid>
-      <description>İstanbul’un Sarıyer ilçesinde üç otomobilin karıştığı zincirleme trafik kazasında 9 kişi yaralandı. Çarpışmanın etkisiyle savrulan otomobil, park halindeki başka bir araca…</description>
-      <pubDate>Sun, 27 Dec 2026 02:04:44 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/caf0e6dc87e8d83d/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>2027 yılı SGK teşviklerinde işveren destekleri artırıldı</title>
       <link>https://elitvizyon.net/haber/133ca2a16d9efef2/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/133ca2a16d9efef2/</guid>
@@ -435,15 +435,6 @@
       <media:content url="https://elitvizyon.net/haber/3ca54203059cf277/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Başkan Erdoğan'dan Bulgaristan Türklerinin direnişinin sembolü 'Türkan bebek' paylaşımı: Hak ve özgürlük mücadelesinin simgesi oldu</title>
-      <link>https://elitvizyon.net/haber/f12e7ae60fa26d0a/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/f12e7ae60fa26d0a/</guid>
-      <description>Başkan Recep Tayyip Erdoğan, Bulgaristan Türklerinin hafızasında derin yaralar açan Türkan bebeğin katledilişinin 42'nci yıl dönümünde mesaj yayınladı. Erdoğan, henüz 18 aylıkken…</description>
-      <pubDate>Sat, 26 Dec 2026 21:26:21 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/f12e7ae60fa26d0a/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>MKE Genel Müdürü Keleş'ten üretim artışı ve savunma açıklaması</title>
       <link>https://elitvizyon.net/haber/ed3bc37b00344b9f/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/ed3bc37b00344b9f/</guid>
@@ -451,6 +442,15 @@
       <pubDate>Sat, 26 Dec 2026 20:56:24 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/ed3bc37b00344b9f/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Dijital platformların reklam gelirleri milli güvenlik sorunu olarak değerlendiriliyor</title>
+      <link>https://elitvizyon.net/haber/bfc37b85a230d974/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/bfc37b85a230d974/</guid>
+      <description>TBMM Başkanı Numan Kurtulmuş, küresel dijital platformların Türkiye'den sağladığı reklam gelirlerinin nereye gittiğinin bilinmediğini belirterek bunu milli güvenlik meselesi olarak nitelendirdi.</description>
+      <pubDate>Sat, 26 Dec 2026 20:29:17 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/bfc37b85a230d974/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>

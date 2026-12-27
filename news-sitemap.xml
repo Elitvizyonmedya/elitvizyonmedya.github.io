@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/3dfb45e207aa0467/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:21:39+03:00</news:publication_date>
+      <news:title>Ankara’da duran TIR&#x27;a çarpan baba ile oğlunun feci sonu</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/hastanedeki-soyunma-odasinda-hirsizlik-soku-temizlik-gorevlisi-gozal-bae4c0/</loc>
     <news:news>
       <news:publication>
@@ -10988,17 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T15:09:00+03:00</news:publication_date>
       <news:title>İzmir&#x27;deki Hastanenin Canlı Rehberi: 20 Yıldır 3 Bin Kişinin Numarasını Ezberinde Tutuyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/tahran-dan-canberra-ya-misilleme-avustralya-deniz-kuvvetleri-teror-l-44a6d7/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T15:09:00+03:00</news:publication_date>
-      <news:title>Tahran&#x27;dan Canberra&#x27;ya Misilleme: Avustralya Deniz Kuvvetleri Terör Listesinde</news:title>
     </news:news>
   </url>
 </urlset>
