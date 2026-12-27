@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 17:20:25 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:30:24 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Basketbol derbisinde tribün olayları: Kupa finaline ara verildi</title>
+      <link>https://elitvizyon.net/haber/782dc989fb6867d1/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/782dc989fb6867d1/</guid>
+      <description>Kadınlar Türkiye Kupası final maçında Galatasaray Çağdaş Faktoring ile Fenerbahçe Tarfin karşı karşıya gelirken, tribünlerdeki gerginlik ve sahaya atılan yabancı maddeler nedeniyle karşılaşmaya ara verildi.</description>
+      <pubDate>Sun, 27 Dec 2026 17:21:01 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/782dc989fb6867d1/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Türkşeker 14 ildeki fabrikaları için 259 sürekli işçi alacak</title>
       <link>https://elitvizyon.net/haber/af6cf20290f262b5/</link>
@@ -18,15 +27,6 @@
       <media:content url="https://elitvizyon.net/haber/af6cf20290f262b5/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>İzmir'de güvercinli uyuşturucu operasyonu</title>
-      <link>https://elitvizyon.net/haber/d941db5570214fd7/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/d941db5570214fd7/</guid>
-      <description>İzmir'in Konak ilçesinde güvercinleri uyuşturucu sevkiyatında kullandığı iddia edilen 30 yaşındaki şüpheli gözaltına alındı. Operasyonda sentetik uyuşturucu madde ele geçirildi.</description>
-      <pubDate>Sun, 27 Dec 2026 17:02:01 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/d941db5570214fd7/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>Yılbaşında hava durumu nasıl olacak?</title>
       <link>https://elitvizyon.net/haber/823a56e4cadcd429/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/823a56e4cadcd429/</guid>
@@ -34,6 +34,15 @@
       <pubDate>Sun, 27 Dec 2026 16:59:15 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/823a56e4cadcd429/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Kadınlar Basketbol Türkiye Kupası finalinde olaylı gece</title>
+      <link>https://elitvizyon.net/haber/08ad77b7aee64f59/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/08ad77b7aee64f59/</guid>
+      <description>Galatasaray Çağdaş Faktoring ile Fenerbahçe Tarfin arasında Kocaeli'de oynanan Türkiye Kupası final maçı, tribün olayları ve sahaya atılan yabancı maddeler nedeniyle seyircisiz devam etme kararıyla durdu.</description>
+      <pubDate>Sun, 27 Dec 2026 16:57:00 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/08ad77b7aee64f59/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Çad'da Boko Haram saldırısı: 56 asker hayatını kaybetti</title>
@@ -448,15 +457,6 @@
       <pubDate>Sun, 27 Dec 2026 14:39:42 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/db6f0a28ffcfc742/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Ukrayna'dan Rusya'daki füze bileşeni üreten tesise operasyon</title>
-      <link>https://elitvizyon.net/haber/498bbb1995ceaacb/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/498bbb1995ceaacb/</guid>
-      <description>Ukrayna güçleri, Rusya'nın Bryansk bölgesindeki İskender ve Kinjal füzeleri için kritik bileşenler üreten Elektrodetal sanayi tesisini hedef aldı.</description>
-      <pubDate>Sun, 27 Dec 2026 14:34:00 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/498bbb1995ceaacb/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
