@@ -848,9 +848,6 @@ html.splash-on{overflow:hidden}
 }
 @media(prefers-reduced-motion:reduce){.yz-track{scroll-behavior:auto}.yz-card,.yz-arr{transition:none}.yz-card:hover{transform:none}}
 
-/* Elitvizyon yeni yatay kurumsal logo; eski gorseller korunur. */
-.brand{min-width:0;gap:0}
-.brand img{display:none}
-.brand .wm{display:block;width:min(240px,100%);height:64px;background:#fff url('/img/DD1E71C9-A24D-49EF-A277-C8E10E8F696B.png') center/contain no-repeat;border-radius:4px;overflow:hidden}
-.brand .wm b,.brand .wm small{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-@media(max-width:519px){.brand .wm{width:min(185px,100%);height:44px}}
+
+/* Yeni yatay logo */
+.brand img{display:block;width:min(240px,100%);height:auto;max-height:64px;object-fit:contain;border-radius:4px;background:#fff}
