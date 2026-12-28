@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/3df66ca0f3afbcc5/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T18:24:12+03:00</news:publication_date>
+      <news:title>Cenaze eleştirisine sert tepki</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/trump-tan-kuba-ya-sert-uyari-misilleme-yaparlarsa-cok-agir-bedel-ode-de6cf1/</loc>
     <news:news>
       <news:publication>
@@ -21,17 +32,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T18:17:15+03:00</news:publication_date>
       <news:title>2026&#x27;dan kalanlar | Boğaz&#x27;da faciaya ramak kala</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/3df66ca0f3afbcc5/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T18:16:54+03:00</news:publication_date>
-      <news:title>Cenaze eleştirisine sert tepki</news:title>
     </news:news>
   </url>
   <url>
