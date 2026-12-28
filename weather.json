@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-28T12:10:52Z",
-  "observed": "2026-12-28T15:00",
+  "updated": "2026-12-28T12:21:29Z",
+  "observed": "2026-12-28T15:15",
   "source": "Open-Meteo",
   "sourceUrl": "https://open-meteo.com/",
   "items": [
     {
       "city": "İstanbul",
-      "temp": 6.8,
+      "temp": 6.9,
       "code": 3,
       "desc": "Kapalı",
       "icon": "☁️",
       "isDay": true,
-      "min": 5.6,
+      "min": 5.4,
       "max": 6.9,
-      "time": "2026-12-28T15:00"
+      "time": "2026-12-28T15:15"
     },
     {
       "city": "Ankara",
-      "temp": 7.6,
+      "temp": 7.5,
       "code": 61,
       "desc": "Hafif yağmur",
       "icon": "🌦️",
       "isDay": true,
-      "min": 4.9,
-      "max": 7.7,
-      "time": "2026-12-28T15:00"
+      "min": 4.8,
+      "max": 7.6,
+      "time": "2026-12-28T15:15"
     },
     {
       "city": "İzmir",
-      "temp": 12.1,
-      "code": 2,
-      "desc": "Parçalı bulutlu",
-      "icon": "⛅",
+      "temp": 12.2,
+      "code": 3,
+      "desc": "Kapalı",
+      "icon": "☁️",
       "isDay": true,
-      "min": 5.2,
-      "max": 12.1,
-      "time": "2026-12-28T15:00"
+      "min": 5.5,
+      "max": 12.2,
+      "time": "2026-12-28T15:15"
     },
     {
       "city": "Bursa",
@@ -44,20 +44,20 @@
       "desc": "Hafif yağmur",
       "icon": "🌦️",
       "isDay": true,
-      "min": 4.8,
-      "max": 6.8,
-      "time": "2026-12-28T15:00"
+      "min": 5.0,
+      "max": 6.9,
+      "time": "2026-12-28T15:15"
     },
     {
       "city": "Antalya",
       "temp": 18.2,
-      "code": 2,
-      "desc": "Parçalı bulutlu",
-      "icon": "⛅",
+      "code": 1,
+      "desc": "Az bulutlu",
+      "icon": "🌤️",
       "isDay": true,
-      "min": 10.1,
+      "min": 10.0,
       "max": 18.2,
-      "time": "2026-12-28T15:00"
+      "time": "2026-12-28T15:15"
     },
     {
       "city": "Adana",
@@ -66,42 +66,42 @@
       "desc": "Hafif yağmur",
       "icon": "🌦️",
       "isDay": true,
-      "min": 10.3,
+      "min": 10.2,
       "max": 12.8,
-      "time": "2026-12-28T15:00"
+      "time": "2026-12-28T15:15"
     },
     {
       "city": "Konya",
-      "temp": 6.9,
+      "temp": 6.6,
       "code": 3,
       "desc": "Kapalı",
       "icon": "☁️",
       "isDay": true,
       "min": 1.6,
-      "max": 6.9,
-      "time": "2026-12-28T15:00"
+      "max": 6.8,
+      "time": "2026-12-28T15:15"
     },
     {
       "city": "Gaziantep",
       "temp": 7.8,
-      "code": 80,
-      "desc": "Hafif sağanak",
+      "code": 61,
+      "desc": "Hafif yağmur",
       "icon": "🌦️",
       "isDay": true,
-      "min": 6.6,
+      "min": 6.7,
       "max": 7.9,
-      "time": "2026-12-28T15:00"
+      "time": "2026-12-28T15:15"
     },
     {
       "city": "Kayseri",
-      "temp": 9.4,
-      "code": 3,
-      "desc": "Kapalı",
-      "icon": "☁️",
+      "temp": 9.2,
+      "code": 61,
+      "desc": "Hafif yağmur",
+      "icon": "🌦️",
       "isDay": true,
       "min": 3.2,
-      "max": 10.0,
-      "time": "2026-12-28T15:00"
+      "max": 9.9,
+      "time": "2026-12-28T15:15"
     },
     {
       "city": "Mersin",
@@ -110,53 +110,53 @@
       "desc": "Kapalı",
       "icon": "☁️",
       "isDay": true,
-      "min": 9.2,
+      "min": 9.1,
       "max": 15.1,
-      "time": "2026-12-28T15:00"
+      "time": "2026-12-28T15:15"
     },
     {
       "city": "Diyarbakır",
-      "temp": 9.6,
+      "temp": 9.3,
       "code": 80,
       "desc": "Hafif sağanak",
       "icon": "🌦️",
       "isDay": true,
-      "min": 6.4,
+      "min": 6.6,
       "max": 11.2,
-      "time": "2026-12-28T15:00"
+      "time": "2026-12-28T15:15"
     },
     {
       "city": "Samsun",
-      "temp": 14.4,
+      "temp": 14.2,
       "code": 3,
       "desc": "Kapalı",
       "icon": "☁️",
       "isDay": true,
       "min": 8.2,
       "max": 14.5,
-      "time": "2026-12-28T15:00"
+      "time": "2026-12-28T15:15"
     },
     {
       "city": "Trabzon",
-      "temp": 13.7,
+      "temp": 13.8,
       "code": 3,
       "desc": "Kapalı",
       "icon": "☁️",
       "isDay": true,
       "min": 10.0,
       "max": 15.6,
-      "time": "2026-12-28T15:00"
+      "time": "2026-12-28T15:15"
     },
     {
       "city": "Eskişehir",
-      "temp": 6.1,
+      "temp": 6.0,
       "code": 3,
       "desc": "Kapalı",
       "icon": "☁️",
       "isDay": true,
-      "min": 2.5,
+      "min": 2.7,
       "max": 6.4,
-      "time": "2026-12-28T15:00"
+      "time": "2026-12-28T15:15"
     },
     {
       "city": "Erzurum",
@@ -166,30 +166,30 @@
       "icon": "☁️",
       "isDay": true,
       "min": -3.6,
-      "max": 0.7,
-      "time": "2026-12-28T15:00"
+      "max": 0.8,
+      "time": "2026-12-28T15:15"
     },
     {
       "city": "Van",
-      "temp": 2.6,
-      "code": 3,
-      "desc": "Kapalı",
-      "icon": "☁️",
-      "isDay": true,
-      "min": -1.6,
-      "max": 3.7,
-      "time": "2026-12-28T15:00"
-    },
-    {
-      "city": "Şanlıurfa",
-      "temp": 11.5,
+      "temp": 2.9,
       "code": 61,
       "desc": "Hafif yağmur",
       "icon": "🌦️",
       "isDay": true,
-      "min": 8.3,
-      "max": 11.5,
-      "time": "2026-12-28T15:00"
+      "min": -1.6,
+      "max": 3.7,
+      "time": "2026-12-28T15:15"
+    },
+    {
+      "city": "Şanlıurfa",
+      "temp": 11.0,
+      "code": 61,
+      "desc": "Hafif yağmur",
+      "icon": "🌦️",
+      "isDay": true,
+      "min": 8.4,
+      "max": 11.3,
+      "time": "2026-12-28T15:15"
     },
     {
       "city": "Denizli",
@@ -199,19 +199,19 @@
       "icon": "☁️",
       "isDay": true,
       "min": 4.8,
-      "max": 8.7,
-      "time": "2026-12-28T15:00"
+      "max": 8.8,
+      "time": "2026-12-28T15:15"
     },
     {
       "city": "Muğla",
-      "temp": 10.0,
-      "code": 2,
-      "desc": "Parçalı bulutlu",
-      "icon": "⛅",
+      "temp": 10.1,
+      "code": 3,
+      "desc": "Kapalı",
+      "icon": "☁️",
       "isDay": true,
-      "min": 5.5,
-      "max": 10.0,
-      "time": "2026-12-28T15:00"
+      "min": 5.7,
+      "max": 10.1,
+      "time": "2026-12-28T15:15"
     }
   ]
 }
