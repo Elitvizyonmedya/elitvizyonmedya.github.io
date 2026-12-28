@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 18:40:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 18:50:27 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>28 Aralık On Numara sonuçları ve oyun kuralları</title>
+      <link>https://elitvizyon.net/haber/f4fc607e46431091/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/f4fc607e46431091/</guid>
+      <description>Milyonların takip ettiği On Numara çekilişi haftanın iki günü gerçekleştirilirken, 28 Aralık tarihli sonuçlar için sorgulama ekranı araştırmaları hız kazandı.</description>
+      <pubDate>Mon, 28 Dec 2026 18:56:28 +0000</pubDate>
+      <category>EKONOMİ</category>
+      <media:content url="https://elitvizyon.net/haber/f4fc607e46431091/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Yeni iş sağlığı ve güvenliği politika belgesi yayımlandı</title>
       <link>https://elitvizyon.net/haber/0d0acbca78a88abf/</link>
@@ -43,6 +52,15 @@
       <pubDate>Mon, 28 Dec 2026 18:39:27 +0000</pubDate>
       <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/14e41a66a26664f7/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>2026'dan kalanlar | İstanbul'da 84 yılın sen büyük sel felaketi: 7 ölü</title>
+      <link>https://elitvizyon.net/haber/c798693ac4e1975f/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/c798693ac4e1975f/</guid>
+      <description>13 Ekim'de İstanbul'da etkili olan şiddetli sağanak, 7 kişinin hayatını kaybettiği büyük bir sel felaketine yol açtı.</description>
+      <pubDate>Mon, 28 Dec 2026 18:32:22 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/c798693ac4e1975f/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>ABD'den Küba'ya askeri operasyon ve yeni tehditler</title>
@@ -439,24 +457,6 @@
       <pubDate>Mon, 28 Dec 2026 16:28:00 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/b23db69e5c3a3549/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Kübalı bakandan ABD'ye tepki: Liderlerimiz burada kalacak</title>
-      <link>https://elitvizyon.net/haber/93ddc004d769de00/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/93ddc004d769de00/</guid>
-      <description>Küba Dışişleri Bakanı Bruno Rodriguez, ABD'nin hava saldırısına tepki göstererek eski lider Raul Castro ile Devlet Başkanı Miguel Diaz-Canel'in ülkede kalacağını belirtti.</description>
-      <pubDate>Mon, 28 Dec 2026 16:24:13 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/93ddc004d769de00/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Fenerbahçe'de Antalya kampı kadrosu belli oldu</title>
-      <link>https://elitvizyon.net/haber/df4914b4de8cc338/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/df4914b4de8cc338/</guid>
-      <description>Fenerbahçe'nin Antalya kampı kadrosu açıklanırken, tedavileri süren bazı oyuncular ile teknik heyet kararıyla kadroya alınmayan isimler netleşti.</description>
-      <pubDate>Mon, 28 Dec 2026 16:23:49 +0000</pubDate>
-      <category>SPOR</category>
-      <media:content url="https://elitvizyon.net/haber/df4914b4de8cc338/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
