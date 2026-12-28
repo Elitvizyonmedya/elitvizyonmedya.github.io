@@ -134,6 +134,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://elitvizyon.net/haber/beec9320d1f1e81c/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T00:00:00+03:00</news:publication_date>
+      <news:title>İSTANBUL DSİ 14. BÖLGE MÜDÜRLÜĞÜ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/29-aralik-2026-son-depremler-turkiye-de-hangi-bolgelerde-sarsinti-ya-10d05c/</loc>
     <news:news>
       <news:publication>
@@ -10988,17 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T14:42:21+03:00</news:publication_date>
       <news:title>Melisa Aslı Pamuk ve Yusuf Yazıcı çiftinden ikinci çocuk adımı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/kuvvetli-saganak-hayati-felc-etti-su-baskinlari-ve-mahsur-kalanlar-v-a4487b/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T14:30:21+03:00</news:publication_date>
-      <news:title>Kuvvetli sağanak hayatı felç etti: Su baskınları ve mahsur kalanlar var</news:title>
     </news:news>
   </url>
 </urlset>

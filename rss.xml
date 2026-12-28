@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 21:30:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:40:33 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>28 Aralık On Numara sonuçları ve oyun kuralları</title>
@@ -106,6 +106,15 @@
       <pubDate>Mon, 28 Dec 2026 21:00:12 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/8085b13e664313a9/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>İSTANBUL DSİ 14. BÖLGE MÜDÜRLÜĞÜ</title>
+      <link>https://elitvizyon.net/haber/beec9320d1f1e81c/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/beec9320d1f1e81c/</guid>
+      <description>İSTANBUL DSİ 14. BÖLGE MÜDÜRLÜĞÜ</description>
+      <pubDate>Mon, 28 Dec 2026 21:00:00 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/beec9320d1f1e81c/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Putin, Rus füzesinin Finlandiya hava sahasına girdiğini kabul etti</title>
@@ -448,15 +457,6 @@
       <pubDate>Mon, 28 Dec 2026 17:56:29 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/cd705db15d903a1b/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>2027 yılı Ocak ayı emekli ve memur zammı hesaplamaları</title>
-      <link>https://elitvizyon.net/haber/485d7fb9e1e47177/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/485d7fb9e1e47177/</guid>
-      <description>Beş aylık enflasyon verilerine göre SSK ve Bağ-Kur emeklileri için yüzde 9,49'luk zam oranı oluştu. Gözler aralık ayı enflasyon rakamlarına çevrildi.</description>
-      <pubDate>Mon, 28 Dec 2026 17:56:20 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/485d7fb9e1e47177/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
