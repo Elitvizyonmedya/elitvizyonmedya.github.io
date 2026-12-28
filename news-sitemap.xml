@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/d55ce44a15442fcc/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T04:37:00+03:00</news:publication_date>
+      <news:title>Daha 17 32. bölüm fragmanı yayınlandı mı?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/bef921b674d5f0d8/</loc>
     <news:news>
       <news:publication>
@@ -439,17 +450,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T01:41:03+03:00</news:publication_date>
       <news:title>Meteoroloji&#x27;den il il son dakika hava durumu ve sağanak uyarısı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/d55ce44a15442fcc/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T01:37:00+03:00</news:publication_date>
-      <news:title>Daha 17 32. bölüm fragmanı yayınlandı mı?</news:title>
     </news:news>
   </url>
   <url>
