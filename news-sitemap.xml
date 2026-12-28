@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/8bd6e439dbad66df/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:29:59+03:00</news:publication_date>
+      <news:title>Antalya&#x27;da kuvvetli yağış hayatı felç etti</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/93ddc004d769de00/</loc>
     <news:news>
       <news:publication>
@@ -1011,17 +1022,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T19:33:03+03:00</news:publication_date>
       <news:title>Hadise&#x27;den minik yeğeniyle aile saadeti paylaşımı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/8bd6e439dbad66df/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T19:29:59+03:00</news:publication_date>
-      <news:title>Antalya&#x27;da kuvvetli yağış hayatı felç etti</news:title>
     </news:news>
   </url>
   <url>
