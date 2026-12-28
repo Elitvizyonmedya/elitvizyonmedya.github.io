@@ -1567,7 +1567,9 @@ def _cat_items(news, slug, entries):
     """Kategori sayfası için haberler: news.json'daki kategori listesi + aynı etiketli diğer haberler; yeniden eskiye."""
     cats = (news or {}).get('categories') or {}
     ids, order = set(), []
-    src_keys = [slug] + ({'gundem': ['anasayfa'], 'ekonomi': ['ekonomiSlayt']}.get(slug, []))
+    # Slider üyeliği kategori üyeliği değildir; ekonomiSlayt etiketleri
+    # kaynağın varsayılan etiketiyle yazılabilir.
+    src_keys = [slug] + (['anasayfa'] if slug == 'gundem' else [])
     for k in src_keys:
         for it in cats.get(k) or []:
             if isinstance(it, dict) and isinstance(it.get('id'), str):
@@ -1575,6 +1577,9 @@ def _cat_items(news, slug, entries):
     tag = {s: t for s, _, t in CAT_HUBS}[slug]
     out = []
     for aid, it, cid in entries:
+        # Yalnızca slayttan gelen EKONOMİ etiketi gerçek kategori kanıtı değil.
+        if slug == 'ekonomi' and cid == 'ekonomiSlayt' and aid not in ids:
+            continue
         if aid in ids or clean(it.get('tag') or '') == tag or _hub_slug(it.get('tag'), cid) == slug and cid == slug:
             out.append((aid, it))
     keyf = lambda p: (_parse_date(p[1].get('date')) or datetime.min.replace(tzinfo=timezone.utc))
