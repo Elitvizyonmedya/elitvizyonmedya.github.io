@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://elitvizyon.net/haber/f4fc607e46431091/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T21:56:28+03:00</news:publication_date>
-      <news:title>28 Aralık On Numara sonuçları ve oyun kuralları</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/0d0acbca78a88abf/</loc>
     <news:news>
       <news:publication>
@@ -35,13 +24,24 @@
     </news:news>
   </url>
   <url>
+    <loc>https://elitvizyon.net/haber/9137683c7131501c/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:41:51+03:00</news:publication_date>
+      <news:title>2026&#x27;dan kalanlar | NATO Parlamenter Zirvesi İstanbul&#x27;da düzenlendi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/f570619b5e486159/</loc>
     <news:news>
       <news:publication>
         <news:name>Elitvizyon Medya</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-28T21:44:05+03:00</news:publication_date>
+      <news:publication_date>2026-12-28T21:41:32+03:00</news:publication_date>
       <news:title>Çılgın Sayısal Loto sonuçları ve oynama rehberi</news:title>
     </news:news>
   </url>
@@ -65,6 +65,17 @@
       </news:publication>
       <news:publication_date>2026-12-28T21:39:27+03:00</news:publication_date>
       <news:title>Kayseri Organize Sanayi Bölgesi&#x27;nde büyük fabrika yangını</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/f4fc607e46431091/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:35:48+03:00</news:publication_date>
+      <news:title>28 Aralık On Numara sonuçları ve oyun kuralları</news:title>
     </news:news>
   </url>
   <url>
@@ -10988,17 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T13:03:55+03:00</news:publication_date>
       <news:title>İlkay Gündoğan İçin Inter İddiası</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/ea489bb282f7a62d/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T13:03:03+03:00</news:publication_date>
-      <news:title>Kerem Alışık ve Sibel Turnagöl&#x27;ün oğlu Sadri Alışık nişanlandı</news:title>
     </news:news>
   </url>
 </urlset>
