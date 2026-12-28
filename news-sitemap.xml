@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/e0b0778f89401750/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T03:22:34+03:00</news:publication_date>
+      <news:title>Özel Güvenlik Görevlisi Sınav Soruları ve Sonuç Tarihleri</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/213dacfa0d71af23/</loc>
     <news:news>
       <news:publication>
@@ -461,17 +472,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T00:22:58+03:00</news:publication_date>
       <news:title>Ege Denizi&#x27;nde 4.8 Büyüklüğünde Deprem</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/e0b0778f89401750/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T00:22:34+03:00</news:publication_date>
-      <news:title>Özel Güvenlik Görevlisi Sınav Soruları ve Sonuç Tarihleri</news:title>
     </news:news>
   </url>
   <url>
