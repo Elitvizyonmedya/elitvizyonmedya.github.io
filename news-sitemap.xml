@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/555f90c3f172be61/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T14:15:47+03:00</news:publication_date>
+      <news:title>1 Ocak Yılbaşı Tatili Mesai Ücreti ve Çalışma Koşulları</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/d58d8d973f54b391/</loc>
     <news:news>
       <news:publication>
@@ -427,7 +438,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T13:36:56+03:00</news:publication_date>
-      <news:title>Ege Denizi&#x27;ndeki deprem hareketliliği! Prof. Dr. Hasan Sözbilir&#x27;den açıklama</news:title>
+      <news:title>Ege Denizi&#x27;ndeki Depremler Muğla&#x27;yı Etkilemeyecek</news:title>
     </news:news>
   </url>
   <url>
@@ -10988,17 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T07:00:00+03:00</news:publication_date>
       <news:title>‘Hepimizin hayatı bir noktada değişti’</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/216f170dab2be64e/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T07:00:00+03:00</news:publication_date>
-      <news:title>Türkiye&#x27;de akran zorbalığı oranı OECD ortalamasının üzerinde</news:title>
     </news:news>
   </url>
 </urlset>
