@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/bffa0736e601908c/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T08:32:01+03:00</news:publication_date>
+      <news:title>2026&#x27;nın acı kayıpları</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/e8edb70295cae290/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T08:29:00+03:00</news:publication_date>
+      <news:title>Vodafone&#x27;a siber saldırı: 25 bine kadar müşteri etkilendi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/vodafone-ingiltere-de-siber-saldiri-25-bin-kullanici-verisi-tehliked-4fd4ae/</loc>
     <news:news>
       <news:publication>
@@ -607,14 +629,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/2545a29f84bb0cca/</loc>
+    <loc>https://elitvizyon.net/haber/b43e4ae4833da8ca/</loc>
     <news:news>
       <news:publication>
         <news:name>Elitvizyon Medya</news:name>
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T07:00:00+03:00</news:publication_date>
-      <news:title>Antalya’da ‘sarı’ afet</news:title>
+      <news:title>Rap konseri faciaya dönüştü! İzdihamda 11 kişi öldü</news:title>
     </news:news>
   </url>
   <url>
@@ -706,6 +728,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://elitvizyon.net/haber/2545a29f84bb0cca/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T07:00:00+03:00</news:publication_date>
+      <news:title>Antalya’da ‘sarı’ afet</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/50f43587e9951313/</loc>
     <news:news>
       <news:publication>
@@ -714,17 +747,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T07:00:00+03:00</news:publication_date>
       <news:title>ABD&#x27;de siyasi atmosfer ve güvenlik kaygıları silahlanmayı artırdı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/b43e4ae4833da8ca/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T07:00:00+03:00</news:publication_date>
-      <news:title>Kamerun&#x27;daki rap konserinde facia: 11 ölü</news:title>
     </news:news>
   </url>
   <url>
@@ -10977,28 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T12:53:00+03:00</news:publication_date>
       <news:title>Uludağ&#x27;da arızalanan telesiyejde mahsur kalan 64 kişi kurtarıldı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/gazze-de-can-kaybi-artiyor-saldirilarda-hayatini-kaybedenlerin-sayis-1917ca/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T12:53:00+03:00</news:publication_date>
-      <news:title>Gazze&#x27;de Can Kaybı Artıyor: Saldırılarda Hayatını Kaybedenlerin Sayısı 74 Bin 982 Oldu</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/uludag-da-telesiyej-arizasi-yasandi-onlarca-kisi-havada-mahsur-kaldi-18e88c/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T12:53:00+03:00</news:publication_date>
-      <news:title>Uludağ&#x27;da telesiyej arızası yaşandı: Onlarca kişi havada mahsur kaldı</news:title>
     </news:news>
   </url>
 </urlset>
