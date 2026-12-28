@@ -3,7 +3,7 @@
 Kaynak listesi uygulamanın config.json dosyasından okunur (olmazsa config.snapshot.json).
 Kaynak sitelerin haber gövdesi çekilmez; yalnızca RSS'teki başlık, özet, content:encoded
 (varsa), görsel, tarih ve özgün bağlantı saklanır. id, bağlantının kalıcı özetidir."""
-import json, re, html, sys, os, hashlib, urllib.request, concurrent.futures as cf
+import json, re, html, sys, os, hashlib, urllib.request, urllib.parse, concurrent.futures as cf
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone, timedelta
@@ -1214,6 +1214,211 @@ def seo_collect(news):
             out.append((aid, it, cid))
     return out
 
+# ---------------------------------------------------------------------------
+# Haber videosu altyapısı (WEB-101)
+# Bir habere video bağlamak için kök dizindeki haber-videolari.json dosyasına kayıt eklenir
+# (haber botu bu dosyaya dokunmaz; news.json her çalışmada yeniden yazıldığı için video
+# bilgisi orada tutulmaz). Biçimler, haber kimliği (news.json "id") ya da "son-dakika/<slug>" anahtarıyla:
+#   "ff6ef8151aab419f": "https://www.youtube.com/watch?v=XXXXXXXXXXX"
+#   "ff6ef8151aab419f": {"youtube": "https://youtu.be/XXXXXXXXXXX"}
+#   "ff6ef8151aab419f": {"file": "/video/ornek.mp4", "poster": "/haber/ff6ef8151aab419f/kapak.webp"}
+#   "son-dakika/ornek-slug-abc123": {"file": "/video/ornek.webm"}
+# YouTube: youtube-nocookie gömme, lazy, 16:9, otomatik oynatma yok.
+# Yerel dosya: yalnızca sitede barındırılan .mp4/.webm (site içi yol); başka sitelerden video alınmaz.
+# Kaydı silmek videoyu kaldırır. Video bağlı haber kartlarında küçük kırmızı/beyaz "Video" rozeti çıkar.
+# ---------------------------------------------------------------------------
+VIDEO_MAP_FILE = 'haber-videolari.json'
+_VIDEO_MAP_CACHE = {}
+_YT_ID_RE = re.compile(r'^[A-Za-z0-9_-]{11}$')
+_YT_HOSTS = {'youtube.com', 'www.youtube.com', 'm.youtube.com', 'youtu.be', 'www.youtu.be',
+             'youtube-nocookie.com', 'www.youtube-nocookie.com'}
+_LOCAL_VIDEO_RE = re.compile(r'^/(?!/)[A-Za-z0-9._~/-]+\.(?:mp4|webm)$', re.I)
+_LOCAL_IMG_RE = re.compile(r'^/(?!/)[A-Za-z0-9._~/-]+\.(?:webp|jpe?g|png|avif)$', re.I)
+VIDEO_BADGE_HTML = '<span class="ev-vbadge">Video</span>'
+
+
+def _youtube_id(u):
+    if not isinstance(u, str):
+        return None
+    u = u.strip()
+    if _YT_ID_RE.match(u):
+        return u
+    try:
+        p = urllib.parse.urlparse(u)
+    except Exception:
+        return None
+    if p.scheme not in ('http', 'https') or (p.hostname or '').lower() not in _YT_HOSTS:
+        return None
+    host = (p.hostname or '').lower()
+    vid = None
+    if host.endswith('youtu.be'):
+        vid = p.path.strip('/').split('/')[0]
+    else:
+        qs = urllib.parse.parse_qs(p.query)
+        if qs.get('v'):
+            vid = qs['v'][0]
+        else:
+            m = re.match(r'^/(?:embed|shorts|live|v)/([A-Za-z0-9_-]{11})', p.path)
+            if m:
+                vid = m.group(1)
+    return vid if vid and _YT_ID_RE.match(vid) else None
+
+
+def _local_video_path(u, root=None):
+    if not isinstance(u, str):
+        return None
+    u = u.strip()
+    if u.startswith(SITE + '/'):
+        u = u[len(SITE):]
+    if not u.startswith('/'):
+        u = '/' + u
+    if '..' in u or not _LOCAL_VIDEO_RE.match(u):
+        return None
+    root = root or ROOT
+    return u if os.path.isfile(os.path.join(root, u.lstrip('/'))) else None
+
+
+def _local_poster_path(u, root=None):
+    if not isinstance(u, str) or not u.strip():
+        return None
+    u = u.strip()
+    if u.startswith(SITE + '/'):
+        u = u[len(SITE):]
+    if not u.startswith('/'):
+        u = '/' + u
+    if '..' in u or not _LOCAL_IMG_RE.match(u):
+        return None
+    root = root or ROOT
+    return u if os.path.isfile(os.path.join(root, u.lstrip('/'))) else None
+
+
+def normalize_video(spec, root=None):
+    """Kaydı {'kind': 'youtube', 'id': ...} ya da {'kind': 'file', 'src': ..., 'poster': ...} yapar; geçersizse None."""
+    if isinstance(spec, str):
+        yid = _youtube_id(spec)
+        if yid:
+            return {'kind': 'youtube', 'id': yid}
+        lp = _local_video_path(spec, root)
+        return {'kind': 'file', 'src': lp} if lp else None
+    if not isinstance(spec, dict):
+        return None
+    for k in ('youtube', 'youtube_url'):
+        if spec.get(k):
+            yid = _youtube_id(spec.get(k))
+            return {'kind': 'youtube', 'id': yid} if yid else None
+    for k in ('file', 'src', 'mp4', 'webm'):
+        if spec.get(k):
+            v = spec.get(k)
+            yid = _youtube_id(v) if isinstance(v, str) and 'youtu' in v else None
+            if yid:
+                return {'kind': 'youtube', 'id': yid}
+            lp = _local_video_path(v, root)
+            if not lp:
+                return None
+            out = {'kind': 'file', 'src': lp}
+            poster = _local_poster_path(spec.get('poster'), root)
+            if poster:
+                out['poster'] = poster
+            return out
+    if spec.get('url'):
+        return normalize_video(spec.get('url'), root)
+    return None
+
+
+def load_video_map(root=None):
+    root = root or ROOT
+    path = os.path.join(root, VIDEO_MAP_FILE)
+    try:
+        mt = os.path.getmtime(path)
+    except OSError:
+        return {}
+    c = _VIDEO_MAP_CACHE.get(path)
+    if c and c[0] == mt:
+        return c[1]
+    out = {}
+    try:
+        with open(path, encoding='utf-8') as f:
+            data = json.load(f)
+        if isinstance(data, dict):
+            for k, v in data.items():
+                if not isinstance(k, str):
+                    continue
+                key = k.strip().strip('/')
+                if key.startswith('haber/'):
+                    key = key[len('haber/'):]
+                nv = normalize_video(v, root)
+                if nv:
+                    out[key] = nv
+                else:
+                    print(f'UYARI: {VIDEO_MAP_FILE} kaydı geçersiz ya da dosyası yok, atlandı: {k}')
+    except Exception as e:
+        print(f'UYARI: {VIDEO_MAP_FILE} okunamadı:', type(e).__name__)
+    _VIDEO_MAP_CACHE[path] = (mt, out)
+    return out
+
+
+def video_for_haber(aid, it=None, root=None):
+    m = load_video_map(root)
+    if isinstance(aid, str) and aid in m:
+        return m[aid]
+    if isinstance(it, dict) and it.get('video'):
+        return normalize_video(it.get('video'), root)
+    return None
+
+
+def video_for_sd(slug, row=None, root=None):
+    m = load_video_map(root)
+    if isinstance(slug, str):
+        if 'son-dakika/' + slug in m:
+            return m['son-dakika/' + slug]
+    if isinstance(row, dict) and row.get('video'):
+        return normalize_video(row.get('video'), root)
+    return None
+
+
+def video_player_html(spec, title=''):
+    if not spec:
+        return ''
+    t = _e(clean(title or '') or 'Video')
+    if spec['kind'] == 'youtube':
+        return ('<div class="ev-video" data-ev-video="youtube"><iframe src="https://www.youtube-nocookie.com/embed/' + _e(spec['id'])
+                + '" title="' + t + '" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"'
+                ' allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>')
+    mime = 'video/webm' if spec['src'].lower().endswith('.webm') else 'video/mp4'
+    poster = f' poster="{_e(spec["poster"])}"' if spec.get('poster') else ''
+    return ('<div class="ev-video" data-ev-video="file"><video controls playsinline preload="metadata"' + poster + '>'
+            '<source src="' + _e(spec['src']) + '" type="' + mime + '"></video></div>')
+
+
+def _video_for_path(path, root=None):
+    """'/haber/<id>/' ya da '/son-dakika/<slug>/' yolu için bağlı videoyu döndürür; yoksa None."""
+    if not isinstance(path, str) or not path.strip():
+        return None
+    p = path.strip()
+    if p.startswith(SITE):
+        p = p[len(SITE):]
+    p = p.split('#')[0].split('?')[0]
+    m = re.search(r'(?:^|/)haber/([^/]+)/?$', p)
+    if m:
+        return video_for_haber(m.group(1), None, root)
+    m = re.search(r'(?:^|/)son-dakika/([^/]+)/?$', p)
+    if m:
+        return video_for_sd(m.group(1), None, root)
+    return None
+
+
+def _sd_video_slugs(root=None):
+    """Videosu bağlı son dakika slug listesi (Son Dakika listesi JS yeniden çiziminde rozet için)."""
+    return sorted(k[len('son-dakika/'):] for k in load_video_map(root) if k.startswith('son-dakika/'))
+
+
+def _badge_wrap(img_html, has_video):
+    """Görseli rozet için sarmalar; video yoksa görsel işaretlemesi aynen kalır."""
+    if not has_video:
+        return img_html
+    return '<span class="ev-vb-wrap">' + img_html + VIDEO_BADGE_HTML + '</span>'
+
+
 def render_article_page(aid, it, cat_id, entries):
     title = clean(it.get('title') or '')
     desc = _desc(it)
@@ -1253,7 +1458,8 @@ def render_article_page(aid, it, cat_id, entries):
     more = []
     for a, x in pool[:SEO_MORE]:
         im = _img(x)
-        more.append(f'<li><a href="/haber/{_e(a)}/"><img src="{_e(im)}" alt="" loading="lazy" decoding="async" width="112" height="70">'
+        more.append(f'<li><a href="/haber/{_e(a)}/">' + _badge_wrap(f'<img src="{_e(im)}" alt="" loading="lazy" decoding="async" width="112" height="70">', video_for_haber(a, x))
+                    + 
                     f'<span><h3>{_e(clean(x.get("title") or ""))}</h3>' + (f'<span class="tag">#{_e(clean(x.get("tag") or ""))}</span>' if x.get('tag') else '') + '</span></a></li>')
 
     crumbs = [{'@type': 'ListItem', 'position': 1, 'name': 'Ana Sayfa', 'item': SITE + '/'}]
@@ -1275,7 +1481,8 @@ def render_article_page(aid, it, cat_id, entries):
     for a, x in related_same:
         im = _img(x)
         dd = _parse_date(x.get('date'))
-        related.append(f'<li><a href="/haber/{_e(a)}/"><img src="{_e(im)}" alt="" loading="lazy" decoding="async" width="112" height="70">'
+        related.append(f'<li><a href="/haber/{_e(a)}/">' + _badge_wrap(f'<img src="{_e(im)}" alt="" loading="lazy" decoding="async" width="112" height="70">', video_for_haber(a, x))
+                       + 
                        f'<span><h3>{_e(clean(x.get("title") or ""))}</h3>' + (f'<span class="tag">{_e(_tr_date(dd))}</span>' if dd else '') + '</span></a></li>')
     related_html = (f'<section class="wrap sh-more sh-related" aria-label="İlgili {_e(cat_name)} Haberleri"><div class="sh"><h2>İLGİLİ {_e(cat_name.replace('i', 'İ').replace('ı', 'I').upper())} HABERLERİ</h2></div><ul>'
                     + ''.join(related) + '</ul>' + (f'<p><a class="sh-all" href="/{cat_slug}/">Tüm {_e(cat_name)} Haberleri →</a></p>' if cat_slug else '') + '</section>') if related else ''
@@ -1285,6 +1492,7 @@ def render_article_page(aid, it, cat_id, entries):
             if img_rel != SEO_DEFAULT_IMG else '')
     date_html = f'<p class="art-date"><time datetime="{_e(_iso(d))}">{_e(_tr_date(d))}</time></p>' if d else ''
     beacon = BEACON_JS.replace('__ID__', json.dumps(aid))
+    video_html = video_player_html(video_for_haber(aid, it), title)
     return f"""<!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -1321,7 +1529,7 @@ def render_article_page(aid, it, cat_id, entries):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=32">
+<link rel="stylesheet" href="/style.css?v=40">
 <style>{SEO_CSS}{SHARE_CSS}{CAT_CSS}</style>
 <script type="application/ld+json">{_jsonld(ld)}</script>
 <script type="application/ld+json">{_jsonld(bc)}</script>
@@ -1342,7 +1550,7 @@ def render_article_page(aid, it, cat_id, entries):
     {date_html}
     {_share_bar(aid, title)}
     {hero}
-    <div class="art-body">
+    {(video_html + chr(10) + '    ') if video_html else ''}<div class="art-body">
 {_paragraphs(it)}
     </div>
     <section class="yorumlar" id="yorumlar" data-article-id="{_e(aid)}" aria-label="Yorumlar"></section>
@@ -1621,7 +1829,8 @@ def render_category_page(slug, news, entries):
         d = _parse_date(it.get('date'))
         ex = _desc(it)
         if ex == t: ex = ''
-        cards.append(f'<a class="cat-card" href="/haber/{_e(aid)}/"><img src="{_e(im)}" alt="{_e(t)}" loading="lazy" decoding="async" width="640" height="360">'
+        cards.append(f'<a class="cat-card" href="/haber/{_e(aid)}/">' + _badge_wrap(f'<img src="{_e(im)}" alt="{_e(t)}" loading="lazy" decoding="async" width="640" height="360">', video_for_haber(aid, it))
+                     + 
                      f'<div class="cc-b"><h2>{_e(t)}</h2>' + (f'<p>{_e(ex)}</p>' if ex else '')
                      + (f'<time datetime="{_e(_iso(d))}">{_e(_tr_date(d))}</time>' if d else '') + '</div></a>')
     grid = ('<div class="cat-grid">' + ''.join(cards) + '</div>') if cards else '<p class="cat-empty">Bu kategoride şu anda haber bulunmuyor.</p>'
@@ -1838,10 +2047,11 @@ def breaking_image(row):
     return breaking_topic_image((row or {}).get('title'), (row or {}).get('summary'), (row or {}).get('category'))
 
 
-def _breaking_thumb_html(row, href, cls='sd-thumb'):
+def _breaking_thumb_html(row, href, cls='sd-thumb', video=False):
     img = breaking_image(row)
-    return (f'<a class="{cls}" href="{_e(href)}" tabindex="-1" aria-hidden="true">'
-            f'<img src="{_e(img)}" alt="" width="640" height="360" loading="lazy" decoding="async" {BREAKING_IMG_ONERROR}></a>')
+    return (f'<a class="{cls}{" ev-has-video" if video else ""}" href="{_e(href)}" tabindex="-1" aria-hidden="true">'
+            f'<img src="{_e(img)}" alt="" width="640" height="360" loading="lazy" decoding="async" {BREAKING_IMG_ONERROR}>'
+            + (VIDEO_BADGE_HTML if video else '') + '</a>')
 
 BREAKING_CSS = """
 .sd-hero{background:#111;color:#fff;border-bottom:4px solid var(--red);padding:22px 0 20px}
@@ -2006,7 +2216,7 @@ def render_breaking_article_page(row, all_rows):
         other_cards.append(
             f'<article class="sd-card">'
             f'<div class="sd-time"><span class="sd-clock">{_e(oc)}</span><span class="sd-date">TSİ</span></div>'
-            + _breaking_thumb_html(o, f'/son-dakika/{o["slug"]}/') +
+            + _breaking_thumb_html(o, f'/son-dakika/{o["slug"]}/', video=bool(video_for_sd(o["slug"], o))) +
             f'<div class="sd-card-main"><div class="sd-meta"><span class="sd-cat">{_e(o["category"])}</span></div>'
             f'<h3 class="sd-title"><a href="/son-dakika/{_e(o["slug"])}/">{_e(o["title"])}</a></h3>'
             f'<p class="sd-sum">{_e(o["summary"])}</p></div></article>'
@@ -2016,6 +2226,7 @@ def render_breaking_article_page(row, all_rows):
     wa_href = 'https://wa.me/?text=' + urllib.parse.quote(f'{title} {url}')
     x_href = 'https://x.com/intent/tweet?text=' + urllib.parse.quote(title) + '&url=' + urllib.parse.quote(url)
     beacon = _cat_beacon(f'/son-dakika/{slug}/', 'son-dakika-' + slug[:32])
+    sd_video_html = video_player_html(video_for_sd(slug, row), title)
 
     return f"""<!DOCTYPE html>
 <html lang="tr">
@@ -2050,7 +2261,7 @@ def render_breaking_article_page(row, all_rows):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=33">
+<link rel="stylesheet" href="/style.css?v=40">
 <style>{SEO_CSS}{CAT_CSS}{BREAKING_CSS}</style>
 <script type="application/ld+json">{_jsonld(ld)}</script>
 <script type="application/ld+json">{_jsonld(bc)}</script>
@@ -2075,7 +2286,7 @@ def render_breaking_article_page(row, all_rows):
       </div>
       <h1>{_e(title)}</h1>
       <figure class="sd-cover"><img src="{_e(img)}" alt="{_e(title)}" width="1200" height="675" fetchpriority="high" decoding="async" {BREAKING_IMG_ONERROR}></figure>
-      <p class="sd-lead">{_e(summary)}</p>
+      {(sd_video_html + chr(10) + '      ') if sd_video_html else ''}<p class="sd-lead">{_e(summary)}</p>
       <div class="sd-art-body">{_breaking_paragraphs_html(body)}</div>
       <div class="sd-share">
         <a href="{_e(wa_href)}" target="_blank" rel="noopener">WhatsApp</a>
@@ -2141,7 +2352,7 @@ def render_breaking_hub_page(rows):
         ssr_cards.append(
             f'<article class="sd-card" data-cat="{_e(r["category"])}" data-slug="{_e(r["slug"])}">'
             f'<div class="sd-time"><span class="sd-clock">{_e(clock)}</span><span class="sd-date">{_e(tr_d)}</span></div>'
-            + _breaking_thumb_html(r, art_url) +
+            + _breaking_thumb_html(r, art_url, video=bool(video_for_sd(r["slug"], r))) +
             f'<div class="sd-card-main"><div class="sd-meta"><span class="sd-cat">{_e(r["category"])}</span></div>'
             f'<h2 class="sd-title"><a href="{_e(art_url)}">{_e(r["title"])}</a></h2>'
             f'<p class="sd-sum">{_e(r["summary"])}</p>'
@@ -2205,8 +2416,10 @@ def render_breaking_hub_page(rows):
     if(/^https:\\/\\//.test(u) && (u.indexOf(SB_STORE) === 0 || u.indexOf('https://elitvizyon.net/img/sd/') === 0) && !/hurriyet|hurimg|ntv|milliyet|milimaj|trt|haberturk|sozcu|cnn|dha|iha|anadolu/i.test(u)) return u;
     return topicImg(r || {});
   }
+  var SD_VIDEOS = """ + json.dumps({s_: 1 for s_ in _sd_video_slugs()}) + """;
   function thumbHtml(r, href){
-    return '<a class="sd-thumb" href="' + href + '" tabindex="-1" aria-hidden="true"><img src="' + esc(imgOf(r)) + '" alt="" width="640" height="360" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=\\'/img/sd/gundem.webp\\'"></a>';
+    var vid = !!(r && r.slug && SD_VIDEOS[r.slug]);
+    return '<a class="sd-thumb' + (vid ? ' ev-has-video' : '') + '" href="' + href + '" tabindex="-1" aria-hidden="true"><img src="' + esc(imgOf(r)) + '" alt="" width="640" height="360" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=\\'/img/sd/gundem.webp\\'">' + (vid ? '<span class="ev-vbadge">Video</span>' : '') + '</a>';
   }
   function bodyHtml(text){
     return String(text||'').split(/\\n{2,}/).filter(function(p){return p.trim();}).map(function(p){return '<p>'+esc(p.trim())+'</p>';}).join('');
@@ -2364,7 +2577,7 @@ def render_breaking_hub_page(rows):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=33">
+<link rel="stylesheet" href="/style.css?v=40">
 <style>{SEO_CSS}{CAT_CSS}{BREAKING_CSS}</style>
 <script type="application/ld+json">{_jsonld(coll)}</script>
 <script type="application/ld+json">{_jsonld(bc)}</script>
@@ -2620,9 +2833,10 @@ def _home_breaking_items(root):
 
 def _home_card(x, big):
     img = x.get('image') or 'img/logo-256.webp'
+    badge = VIDEO_BADGE_HTML if _video_for_path(x.get('href')) else ''
     s = ('<a class="card-n" href="' + _e(x['href']) + '">'
          '<span class="im"><img src="' + _e(img) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="640" height="400"'
-         + ('' if x.get('image') else ' class="ph-fallback"') + '></span>'
+         + ('' if x.get('image') else ' class="ph-fallback"') + '>' + badge + '</span>'
          '<span class="tx"><h3>' + _e(x['title']) + '</h3>'
          '<span class="tag">#' + _e(x.get('tag') or '') + '</span>')
     if big and x.get('summary'):
@@ -2634,8 +2848,9 @@ def _home_card(x, big):
 def _home_hot(x):
     w = x['title'].split(' ')
     cut = min(len(w), 3)
+    badge = VIDEO_BADGE_HTML if _video_for_path(x.get('href')) else ''
     return ('<a class="hc" href="' + _e(x['href']) + '"><img src="' + _e(x.get('image') or 'img/logo-256.webp')
-            + '" alt="" loading="lazy" referrerpolicy="no-referrer"><h3><em>' + _e(' '.join(w[:cut])) + '</em> '
+            + '" alt="" loading="lazy" referrerpolicy="no-referrer">' + badge + '<h3><em>' + _e(' '.join(w[:cut])) + '</em> '
             + _e(' '.join(w[cut:])) + '</h3></a>')
 
 
@@ -3241,7 +3456,8 @@ def _related_list_html(items):
     lis = []
     for it in items:
         lis.append(
-            f'<li><a href="{_e(it["path"])}"><img src="{_e(it["image"])}" alt="" loading="lazy" decoding="async" width="112" height="70">'
+            f'<li><a href="{_e(it["path"])}">' + _badge_wrap(f'<img src="{_e(it["image"])}" alt="" loading="lazy" decoding="async" width="112" height="70">', _video_for_path(it.get("path")))
+            + 
             f'<span><h3>{_e(it["title"])}</h3></span></a></li>'
         )
     return ''.join(lis)

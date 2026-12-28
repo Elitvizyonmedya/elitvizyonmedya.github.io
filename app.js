@@ -115,9 +115,32 @@
     return out;
   }
 
+  /* ---------- haber videosu rozeti (haber-videolari.json) ---------- */
+  var VIDEOS = {};
+  function setVideos(m) {
+    VIDEOS = {};
+    if (!m || typeof m !== 'object') return;
+    Object.keys(m).forEach(function (k) {
+      if (!m[k]) return;
+      k = String(k).trim().replace(/^\/+|\/+$/g, '');
+      if (k.indexOf('haber/') === 0) k = k.slice(6);
+      VIDEOS[k] = 1;
+    });
+  }
+  function hasVideo(i) {
+    if (!i) return false;
+    if (i.id && VIDEOS[i.id]) return true;
+    var h = String(i.href || '');
+    var m = h.match(/\/(haber|son-dakika)\/([^/?#]+)/);
+    if (m) return !!(m[1] === 'haber' ? VIDEOS[m[2]] : VIDEOS['son-dakika/' + m[2]]);
+    return false;
+  }
+  var VBADGE = '<span class="ev-vbadge">Video</span>';
+  function vBadge(i) { return hasVideo(i) ? VBADGE : ''; }
+
   function card(i, big) {
     return '<a class="card-n" href="' + hrefArt(i) + '">' +
-      '<span class="im"><img src="' + esc(i.image || 'img/logo-256.webp') + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="640" height="400"' + (i.image ? '' : ' class="ph-fallback"') + '></span>' +
+      '<span class="im"><img src="' + esc(i.image || 'img/logo-256.webp') + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="640" height="400"' + (i.image ? '' : ' class="ph-fallback"') + '>' + vBadge(i) + '</span>' +
       '<span class="tx"><h3>' + esc(i.title) + '</h3>' +
       '<span class="tag">#' + esc(i.tag) + '</span>' +
       (big && i.summary ? '<p class="sum">' + esc(i.summary) + '</p>' : '') +
@@ -155,7 +178,7 @@
       });
     });
     box.innerHTML = res.slice(0, 15).map(function (i) {
-      return '<a class="qr" href="' + hrefArt(i) + '"><img src="' + esc(i.image || 'img/logo-256.webp') + '" alt="" loading="lazy" referrerpolicy="no-referrer"><span><b>' + esc(i.title) + '</b><small>' + esc(ago(i.date)) + '</small></span></a>';
+      return '<a class="qr" href="' + hrefArt(i) + '">' + (hasVideo(i) ? '<span class="ev-vb-wrap">' : '') + '<img src="' + esc(i.image || 'img/logo-256.webp') + '" alt="" loading="lazy" referrerpolicy="no-referrer">' + (hasVideo(i) ? VBADGE + '</span>' : '') + '<span><b>' + esc(i.title) + '</b><small>' + esc(ago(i.date)) + '</small></span></a>';
     }).join('') || '<p class="empty">Sonuç bulunamadı.</p>';
   });
 
@@ -649,7 +672,7 @@
         return '<a class="slide ev" href="' + esc(https(p.link) || YT) + '" target="_blank" rel="noopener"><img class="bg" src="' + esc(img) + '" alt="" aria-hidden="true"><img class="posterfit" src="' + esc(img) + '" alt="' + esc(p.baslik) + ' – program afişi"><span class="badge">#ELİTVİZYON PROGRAM</span><h2>' + esc(p.baslik) + '</h2><div class="strip"><span>' + esc(p.altBaslik || 'Sektörel ve iş dünyası programı – Feyman TV') + '</span><em>Elitvizyon</em></div></a>';
       }
       var i = s.n;
-      return '<a class="slide" href="' + (i.href || hrefArt(i)) + '"><img class="bg" src="' + esc(i.image) + '" alt="" referrerpolicy="no-referrer"' + (out.indexOf(s) < 1 ? ' fetchpriority="high"' : ' loading="lazy"') + '><span class="badge">#' + esc(i.tag) + '</span><h2>' + esc(i.title) + '</h2><div class="strip"><span>' + esc(i.summary || i.title) + '</span></div></a>';
+      return '<a class="slide" href="' + (i.href || hrefArt(i)) + '"><img class="bg" src="' + esc(i.image) + '" alt="" referrerpolicy="no-referrer"' + (out.indexOf(s) < 1 ? ' fetchpriority="high"' : ' loading="lazy"') + '>' + (hasVideo({ id: i.id, href: i.href || hrefArt(i) }) ? VBADGE : '') + '<span class="badge">#' + esc(i.tag) + '</span><h2>' + esc(i.title) + '</h2><div class="strip"><span>' + esc(i.summary || i.title) + '</span></div></a>';
     }).join('');
     nSlides = out.length;
     pager.innerHTML = out.map(function (_, k) { return '<button type="button" role="tab" aria-label="Manşet ' + (k + 1) + '" data-i="' + k + '"' + (k === 0 ? ' class="on"' : '') + '>' + (k + 1) + '</button>'; }).join('');
@@ -691,7 +714,7 @@
       var hot = pick(cat('gundem'), 3, true);
       $('hotRow').innerHTML = hot.map(function (i) {
         var w = i.title.split(' '), cut = Math.min(w.length, 3);
-        return '<a class="hc" href="' + hrefArt(i) + '"><img src="' + esc(i.image) + '" alt="" loading="lazy" referrerpolicy="no-referrer"><h3><em>' + esc(w.slice(0, cut).join(' ')) + '</em> ' + esc(w.slice(cut).join(' ')) + '</h3></a>';
+        return '<a class="hc" href="' + hrefArt(i) + '"><img src="' + esc(i.image) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' + vBadge(i) + '<h3><em>' + esc(w.slice(0, cut).join(' ')) + '</em> ' + esc(w.slice(cut).join(' ')) + '</h3></a>';
       }).join('');
       $('hot').hidden = !hot.length;
       // Sağ sütun
@@ -963,8 +986,10 @@
     fetchJson(CONFIG_URL, 6000, { cache: 'no-cache' }).catch(function () { return null; }),
     fetchJson('astro.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; }),
     fetchJson('weather.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; }),
-    fetchJson('yazilar.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; })
+    fetchJson('yazilar.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; }),
+    fetchJson('haber-videolari.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; })
   ]).then(function (r) {
+    setVideos(r[6]);
     setYazilar(r[5]);
     NEWS = r[0]; MARKET = r[1];
     posters = r[2] ? applyConfig(r[2]) : null;

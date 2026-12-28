@@ -851,3 +851,17 @@ html.splash-on{overflow:hidden}
 
 /* Yeni yatay logo */
 .brand img{display:block;width:min(240px,100%);height:auto;max-height:64px;object-fit:contain;border-radius:4px;background:#fff}
+
+/* ---------- Haber videosu: 16:9 oynatıcı ve "Video" rozeti ---------- */
+.ev-video{position:relative;width:100%;max-width:100%;aspect-ratio:16/9;margin:14px 0 18px;background:#000;border-radius:8px;overflow:hidden}
+.ev-video iframe,.ev-video video{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:#000}
+.ev-video video{object-fit:contain}
+.ev-vbadge{position:absolute;z-index:4;top:6px;right:6px;display:inline-block;background:var(--red,#e30613);color:#fff;border:1px solid #fff;border-radius:3px;font-family:var(--cond,'Barlow Condensed',sans-serif);font-weight:800;font-size:.7rem;line-height:1;letter-spacing:.05em;padding:3px 6px 2px;text-transform:uppercase;pointer-events:none;box-shadow:0 1px 3px rgba(0,0,0,.35)}
+.ev-vbadge::before{content:"\25B6";font-size:.6rem;margin-right:3px;vertical-align:1px}
+.sd-thumb{position:relative}
+.qr{position:relative}
+.ev-vb-wrap{position:relative;display:block;flex:none;line-height:0}
+.cat-card>.ev-vb-wrap{width:100%}
+.sh-more .ev-vb-wrap img{display:block}
+.slide>.ev-vbadge{top:14px;right:12px;font-size:.85rem;padding:4px 8px 3px}
+.hc>.ev-vbadge{top:8px;right:8px}
