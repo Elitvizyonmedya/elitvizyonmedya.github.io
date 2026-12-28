@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 16:40:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:50:26 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Kayserispor'da Ömer Erdoğan dönemi resmen başladı</title>
@@ -16,6 +16,15 @@
       <pubDate>Mon, 28 Dec 2026 16:50:06 +0000</pubDate>
       <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/f779dcebd306f17c/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>TRANSFER | Serkan Emrecan Terzi, Sarıyer’de</title>
+      <link>https://elitvizyon.net/haber/f0152e8f67523653/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/f0152e8f67523653/</guid>
+      <description>SMS Grup Sarıyer, Serkan Emrecan Terzi’yi kiralık olarak renklerine bağladı.</description>
+      <pubDate>Mon, 28 Dec 2026 16:46:50 +0000</pubDate>
+      <category>SPOR</category>
+      <media:content url="https://elitvizyon.net/haber/f0152e8f67523653/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Ekonomi Koordinasyon Kurulu'ndan 2027 stratejisi ve destek mesajı</title>
@@ -49,7 +58,7 @@
       <link>https://elitvizyon.net/haber/17f7042a8f6b9331/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/17f7042a8f6b9331/</guid>
       <description>Tekirdağ-Antalya seferini yapan yolcu otobüsünün Döşemealtı ilçesinde devrilmesi sonucu 10 kişi hayatını kaybetti, 24 kişi yaralandı.</description>
-      <pubDate>Mon, 28 Dec 2026 16:37:20 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 16:34:08 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/17f7042a8f6b9331/kapak.webp" medium="image" type="image/webp" />
     </item>
@@ -115,6 +124,15 @@
       <pubDate>Mon, 28 Dec 2026 16:13:14 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/3296fece372144bd/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Arda Güler'e prestijli ödül: LaLiga'da yılın golü seçildi!</title>
+      <link>https://elitvizyon.net/haber/9505e673024852b4/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/9505e673024852b4/</guid>
+      <description>Real Madrid forması giyen milli futbolcu Arda Güler, Globe Soccer Awards 2026'da LaLiga'da yılın golü ödülünün sahibi oldu.</description>
+      <pubDate>Mon, 28 Dec 2026 16:12:00 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/9505e673024852b4/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>O Ses Türkiye Yılbaşı Özel 2027 yarışmacıları ve jüri iddiaları</title>
@@ -439,24 +457,6 @@
       <pubDate>Mon, 28 Dec 2026 14:31:00 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/440cfdfeabff8296/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Altın fiyatlarında düşüş: Kilogramı 6 milyon 20 bin liraya geriledi</title>
-      <link>https://elitvizyon.net/haber/e82bf0640fa91902/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/e82bf0640fa91902/</guid>
-      <description>Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda standart altının kilogram fiyatı, gün sonunda yüzde 0,5 azalarak 6 milyon 20 bin lira oldu.</description>
-      <pubDate>Mon, 28 Dec 2026 14:30:00 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/e82bf0640fa91902/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Oy çuvalları ve imza tartışmasında süre daralıyor</title>
-      <link>https://elitvizyon.net/haber/c5dc573ad424a958/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/c5dc573ad424a958/</guid>
-      <description>CHP yönetiminin Yeni Parti'ye depodaki oy çuvallarını teslim alması için tanıdığı süre 30 Aralık'ta doluyor. Rakamlar üzerindeki anlaşmazlık sürerken gözler bu tarihe çevrildi.</description>
-      <pubDate>Mon, 28 Dec 2026 14:26:28 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/c5dc573ad424a958/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
