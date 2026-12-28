@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T21:11:07Z",
-  "observed": "2026-12-29T00:00",
+  "updated": "2026-12-28T21:21:09Z",
+  "observed": "2026-12-29T00:15",
   "source": "Open-Meteo",
   "sourceUrl": "https://open-meteo.com/",
   "items": [
@@ -13,18 +13,18 @@
       "isDay": false,
       "min": 5.2,
       "max": 10.2,
-      "time": "2026-12-29T00:00"
+      "time": "2026-12-29T00:15"
     },
     {
       "city": "Ankara",
       "temp": 4.7,
-      "code": 45,
-      "desc": "Sisli",
-      "icon": "🌫️",
+      "code": 3,
+      "desc": "Kapalı",
+      "icon": "☁️",
       "isDay": false,
       "min": 0.6,
       "max": 5.2,
-      "time": "2026-12-29T00:00"
+      "time": "2026-12-29T00:15"
     },
     {
       "city": "İzmir",
@@ -35,40 +35,40 @@
       "isDay": false,
       "min": 3.9,
       "max": 13.3,
-      "time": "2026-12-29T00:00"
+      "time": "2026-12-29T00:15"
     },
     {
       "city": "Bursa",
-      "temp": 4.6,
-      "code": 3,
-      "desc": "Kapalı",
-      "icon": "☁️",
+      "temp": 4.5,
+      "code": 45,
+      "desc": "Sisli",
+      "icon": "🌫️",
       "isDay": false,
       "min": 3.7,
       "max": 8.6,
-      "time": "2026-12-29T00:00"
+      "time": "2026-12-29T00:15"
     },
     {
       "city": "Antalya",
-      "temp": 10.2,
-      "code": 2,
-      "desc": "Parçalı bulutlu",
+      "temp": 10.1,
+      "code": 3,
+      "desc": "Kapalı",
       "icon": "☁️",
       "isDay": false,
       "min": 8.7,
       "max": 16.8,
-      "time": "2026-12-29T00:00"
+      "time": "2026-12-29T00:15"
     },
     {
       "city": "Adana",
-      "temp": 9.3,
-      "code": 3,
-      "desc": "Kapalı",
-      "icon": "☁️",
+      "temp": 9.2,
+      "code": 45,
+      "desc": "Sisli",
+      "icon": "🌫️",
       "isDay": false,
       "min": 7.9,
       "max": 12.9,
-      "time": "2026-12-29T00:00"
+      "time": "2026-12-29T00:15"
     },
     {
       "city": "Konya",
@@ -79,84 +79,84 @@
       "isDay": false,
       "min": 0.9,
       "max": 6.3,
-      "time": "2026-12-29T00:00"
+      "time": "2026-12-29T00:15"
     },
     {
       "city": "Gaziantep",
-      "temp": 6.5,
+      "temp": 6.4,
       "code": 45,
       "desc": "Sisli",
       "icon": "🌫️",
       "isDay": false,
       "min": 5.9,
       "max": 8.0,
-      "time": "2026-12-29T00:00"
+      "time": "2026-12-29T00:15"
     },
     {
       "city": "Kayseri",
-      "temp": 4.8,
+      "temp": 4.7,
       "code": 61,
       "desc": "Hafif yağmur",
       "icon": "🌦️",
       "isDay": false,
       "min": 2.2,
       "max": 5.9,
-      "time": "2026-12-29T00:00"
+      "time": "2026-12-29T00:15"
     },
     {
       "city": "Mersin",
-      "temp": 9.2,
+      "temp": 9.3,
       "code": 2,
       "desc": "Parçalı bulutlu",
       "icon": "☁️",
       "isDay": false,
       "min": 8.2,
       "max": 14.7,
-      "time": "2026-12-29T00:00"
+      "time": "2026-12-29T00:15"
     },
     {
       "city": "Diyarbakır",
-      "temp": 6.4,
+      "temp": 6.3,
       "code": 61,
       "desc": "Hafif yağmur",
       "icon": "🌦️",
       "isDay": false,
       "min": 6.2,
       "max": 8.6,
-      "time": "2026-12-29T00:00"
+      "time": "2026-12-29T00:15"
     },
     {
       "city": "Samsun",
       "temp": 9.8,
-      "code": 45,
-      "desc": "Sisli",
-      "icon": "🌫️",
+      "code": 61,
+      "desc": "Hafif yağmur",
+      "icon": "🌦️",
       "isDay": false,
       "min": 6.8,
       "max": 10.0,
-      "time": "2026-12-29T00:00"
+      "time": "2026-12-29T00:15"
     },
     {
       "city": "Trabzon",
-      "temp": 10.8,
+      "temp": 10.7,
       "code": 2,
       "desc": "Parçalı bulutlu",
       "icon": "☁️",
       "isDay": false,
       "min": 9.2,
       "max": 11.0,
-      "time": "2026-12-29T00:00"
+      "time": "2026-12-29T00:15"
     },
     {
       "city": "Eskişehir",
-      "temp": 2.8,
+      "temp": 2.9,
       "code": 3,
       "desc": "Kapalı",
       "icon": "☁️",
       "isDay": false,
       "min": 0.5,
       "max": 5.0,
-      "time": "2026-12-29T00:00"
+      "time": "2026-12-29T00:15"
     },
     {
       "city": "Erzurum",
@@ -167,7 +167,7 @@
       "isDay": false,
       "min": -4.1,
       "max": -0.9,
-      "time": "2026-12-29T00:00"
+      "time": "2026-12-29T00:15"
     },
     {
       "city": "Van",
@@ -178,18 +178,18 @@
       "isDay": false,
       "min": -2.5,
       "max": 2.0,
-      "time": "2026-12-29T00:00"
+      "time": "2026-12-29T00:15"
     },
     {
       "city": "Şanlıurfa",
-      "temp": 8.4,
-      "code": 3,
-      "desc": "Kapalı",
-      "icon": "☁️",
+      "temp": 8.3,
+      "code": 45,
+      "desc": "Sisli",
+      "icon": "🌫️",
       "isDay": false,
       "min": 7.8,
       "max": 10.4,
-      "time": "2026-12-29T00:00"
+      "time": "2026-12-29T00:15"
     },
     {
       "city": "Denizli",
@@ -200,18 +200,18 @@
       "isDay": false,
       "min": 4.8,
       "max": 10.4,
-      "time": "2026-12-29T00:00"
+      "time": "2026-12-29T00:15"
     },
     {
       "city": "Muğla",
       "temp": 5.1,
-      "code": 3,
-      "desc": "Kapalı",
+      "code": 2,
+      "desc": "Parçalı bulutlu",
       "icon": "☁️",
       "isDay": false,
       "min": 3.5,
       "max": 10.2,
-      "time": "2026-12-29T00:00"
+      "time": "2026-12-29T00:15"
     }
   ]
 }
