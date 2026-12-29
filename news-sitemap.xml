@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/51ab4440dcc3ce3c/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T02:57:15+03:00</news:publication_date>
+      <news:title>Teknoloji devinin tepesinden 15 maddelik 2027 kehaneti: Korkutan yapay zeka uyarısı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/erdogan-yapay-zek-nin-sinirlari-ele-alinmali-f46d8b/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T02:37:49+03:00</news:publication_date>
+      <news:title>Erdoğan: Yapay zekânın sınırları ele alınmalı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/225655dd7b1ac85f/</loc>
     <news:news>
       <news:publication>
@@ -593,17 +615,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T00:00:00+03:00</news:publication_date>
       <news:title>Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 30 Aralık 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/51ab4440dcc3ce3c/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T23:57:15+03:00</news:publication_date>
-      <news:title>Teknoloji devinin tepesinden 15 maddelik 2027 kehaneti: Korkutan yapay zeka uyarısı</news:title>
     </news:news>
   </url>
   <url>
@@ -10977,17 +10988,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T19:16:00+03:00</news:publication_date>
       <news:title>Sakarya Kıyısında Bulunan İnsansız Hava Aracı İnceleme İçin Ankara&#x27;ya Gönderildi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/tahran-dan-kuba-ya-direnis-cagrisi-abd-iddia-ettiginden-daha-zayif-867da5/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T19:14:53+03:00</news:publication_date>
-      <news:title>Tahran&#x27;dan Küba&#x27;ya direniş çağrısı: ABD iddia ettiğinden daha zayıf</news:title>
     </news:news>
   </url>
 </urlset>
