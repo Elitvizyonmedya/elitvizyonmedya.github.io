@@ -896,6 +896,7 @@ def main():
             if len([x for x in re.split(r'\n\s*\n', b) if x.strip()]) < 3 and len(b.split()) > 80:
                 nb = _norm_paras(b)
                 if nb.split() == b.split(): it['body'] = nb
+    drop_empty_news(ROOT, out)
     with open(path, 'w', encoding='utf-8') as f:
         json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
     lens = [len(i.get('body') or '') for c in out['categories'].values() for i in c]
@@ -1197,6 +1198,101 @@ def _share_bar(aid, title):
             f'<a class="share-b share-fb" href="{_e(fb)}" target="_blank" rel="noopener noreferrer" aria-label="Facebook\'ta paylaş">{ICON_FB}<span>Facebook</span></a>'
             f'<button type="button" class="share-b share-cp" aria-label="Linki kopyala">{ICON_CP}<span>Link Kopyala</span></button>'
             f'</div>')
+
+NEWS_PLACEHOLDER = 'Bu haberin ayrıntılı metni henüz eklenmedi.'
+
+def _has_news_text(value):
+    return bool(value and str(value).strip() and str(value).strip() != NEWS_PLACEHOLDER)
+
+def drop_empty_news(root, news):
+    # Metni olmayan haberleri yayımlama; varsa kalıcı düzeltmeyi veya önceki gerçek metni koru.
+    cats = (news or {}).get('categories') or {}
+    candidates = []
+    for items in cats.values():
+        if not isinstance(items, list): continue
+        for it in items:
+            if isinstance(it, dict):
+                body_ok = _has_news_text(it.get('body'))
+                summary_ok = _has_news_text(it.get('summary'))
+                if not body_ok and summary_ok and it.get('body'):
+                    it['body'] = ''  # boşluk/placeholder yerine mevcut özet kullanılır
+                if not body_ok and not summary_ok:
+                    candidates.append(it)
+    if not candidates:
+        return 0
+    try:
+        with open(os.path.join(root, 'text_overrides.json'), encoding='utf-8') as f:
+            overrides = json.load(f)
+        if not isinstance(overrides, dict): overrides = {}
+    except Exception:
+        overrides = {}
+    available = {}
+    for items in cats.values():
+        if not isinstance(items, list): continue
+        for it in items:
+            if isinstance(it, dict) and isinstance(it.get('id'), str):
+                for key in ('body', 'summary'):
+                    if _has_news_text(it.get(key)):
+                        available.setdefault(it['id'], str(it[key]).strip())
+                        break
+    removed_items = set()
+    for it in candidates:
+        aid = it.get('id')
+        recovered = ''
+        if isinstance(aid, str) and SEO_ID_RE.match(aid):
+            ov = overrides.get(f'/haber/{aid}/')
+            if isinstance(ov, dict) and _has_news_text(ov.get('body')):
+                recovered = str(ov['body']).strip()
+            if not recovered:
+                recovered = available.get(aid, '')
+            if not recovered:
+                try:
+                    with open(os.path.join(root, 'haber', aid, 'index.html'), encoding='utf-8', errors='replace') as f:
+                        page = f.read()
+                    m = re.search(r'<div class="art-body"[^>]*>(.*?)</div>', page, re.S)
+                    if m and 'http-equiv="refresh"' not in page:
+                        paras = re.findall(r'<p(?:\s[^>]*)?>(.*?)</p>', m.group(1), re.S)
+                        text = (chr(10) * 2).join(html.unescape(re.sub(r'<[^>]+>', '', re.sub(r'<br\s*/?>', chr(10), x))).strip() for x in paras).strip()
+                        if _has_news_text(text):
+                            recovered = text
+                except OSError:
+                    pass
+        if recovered:
+            it['body'] = recovered
+        else:
+            removed_items.add(id(it))
+    for items in cats.values():
+        if isinstance(items, list):
+            items[:] = [it for it in items if id(it) not in removed_items]
+    if removed_items:
+        print(f'Metni olmayan {len(removed_items)} haber atlandı.')
+    return len(candidates)
+
+
+def remove_placeholder_news_pages(root):
+    # Eski çalışmalardan kalan, yalnızca yer tutucu metin içeren haber sayfalarını kaldır.
+    import shutil
+    base = os.path.join(root, 'haber')
+    removed = 0
+    if not os.path.isdir(base):
+        return 0
+    for name in os.listdir(base):
+        if not SEO_ID_RE.match(name): continue
+        folder = os.path.join(base, name)
+        try:
+            with open(os.path.join(folder, 'index.html'), encoding='utf-8', errors='replace') as f:
+                page = f.read()
+        except OSError:
+            continue
+        if NEWS_PLACEHOLDER not in page: continue
+        m = re.search(r'<div class="art-body"[^>]*>\s*<p>' + re.escape(NEWS_PLACEHOLDER) + r'</p>\s*</div>', page)
+        if m:
+            shutil.rmtree(folder, ignore_errors=True)
+            removed += 1
+    if removed:
+        print(f'Yer tutucu metin içeren {removed} eski haber sayfası silindi.')
+    return removed
+
 
 def seo_collect(news):
     """news.json içindeki benzersiz, güvenli id'li haberleri döndürür (kategori sırası korunur)."""
@@ -3585,6 +3681,7 @@ def generate_seo(root=None):
     root = root or ROOT
     with open(os.path.join(root, 'news.json'), encoding='utf-8') as f:
         news = json.load(f)
+    empty_changed = drop_empty_news(root, news)
     entries = seo_collect(news)
     if len(entries) < 5:
         print('SEO: çok az haber var, statik sayfalar değiştirilmedi.')
@@ -3594,7 +3691,8 @@ def generate_seo(root=None):
         snapshot_existing_pages(root)
     except Exception as e:
         print('UYARI: yönlendirme listesi yüklenemedi:', type(e).__name__, e)
-    if drop_redirect_sources_from_news(news):
+    redirect_changed = drop_redirect_sources_from_news(news)
+    if empty_changed or redirect_changed:
         with open(os.path.join(root, 'news.json'), 'w', encoding='utf-8') as f:
             json.dump(news, f, ensure_ascii=False, separators=(',', ':'))
     entries = seo_collect(news)
@@ -3603,6 +3701,7 @@ def generate_seo(root=None):
     LOCAL_IMG.clear()
     seo_fetch_images(root, entries)
     changed = 0
+    remove_placeholder_news_pages(root)
     ids = set()
     for aid, it, cid in entries:
         ids.add(aid)
