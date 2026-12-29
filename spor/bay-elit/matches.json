@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "updated": "2026-12-30T02:38:00+03:00",
+  "date": "2026-12-30",
+  "statsDate": "2026-12-28",
+  "sources": [
+    {
+      "name": "The Guardian · Fikstür",
+      "url": "https://www.theguardian.com/football/premierleague/fixtures/2026/Dec/29"
+    },
+    {
+      "name": "RS Deportes · 17. hafta istatistikleri",
+      "url": "https://www.razonysaber.com/en/2026/premier-league/standings-premier-2026-27-17/"
+    }
+  ],
+  "matches": [
+    {
+      "id": "72221538",
+      "league": "Premier Lig",
+      "kickoff": "2026-12-30T22:30:00+03:00",
+      "home": "Coventry City",
+      "away": "Brentford",
+      "homeStats": {
+        "played": 17,
+        "gf": 18,
+        "ga": 37,
+        "points": 16
+      },
+      "awayStats": {
+        "played": 17,
+        "gf": 29,
+        "ga": 17,
+        "points": 26
+      },
+      "note": "Brentford'un daha iyi gol dengesi ve puan ortalaması deplasman dezavantajını kısmen dengeliyor.",
+      "status": "scheduled"
+    },
+    {
+      "id": "72221540",
+      "league": "Premier Lig",
+      "kickoff": "2026-12-30T22:30:00+03:00",
+      "home": "Crystal Palace",
+      "away": "Bournemouth",
+      "homeStats": {
+        "played": 17,
+        "gf": 23,
+        "ga": 39,
+        "points": 13
+      },
+      "awayStats": {
+        "played": 17,
+        "gf": 22,
+        "ga": 23,
+        "points": 23
+      },
+      "note": "Palace'ın maç başına yediği gol yüksek; Bournemouth daha dengeli bir sezon geçiriyor.",
+      "status": "scheduled"
+    },
+    {
+      "id": "72221544",
+      "league": "Premier Lig",
+      "kickoff": "2026-12-30T22:30:00+03:00",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "homeStats": {
+        "played": 17,
+        "gf": 15,
+        "ga": 27,
+        "points": 13
+      },
+      "awayStats": {
+        "played": 17,
+        "gf": 29,
+        "ga": 15,
+        "points": 38
+      },
+      "note": "Arsenal lig lideri ve hem hücum hem savunma verilerinde önde. Fulham'ın saha avantajı belirsizlik yaratıyor.",
+      "status": "scheduled"
+    },
+    {
+      "id": "72221550",
+      "league": "Premier Lig",
+      "kickoff": "2026-12-30T22:30:00+03:00",
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "homeStats": {
+        "played": 17,
+        "gf": 23,
+        "ga": 35,
+        "points": 14
+      },
+      "awayStats": {
+        "played": 17,
+        "gf": 16,
+        "ga": 25,
+        "points": 17
+      },
+      "note": "United daha fazla gol atıyor ancak savunma zaafları var. Sunderland'ın daha iyi puan ortalaması nedeniyle dengeli bir karşılaşma.",
+      "status": "scheduled"
+    },
+    {
+      "id": "72221552",
+      "league": "Premier Lig",
+      "kickoff": "2026-12-30T22:30:00+03:00",
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "homeStats": {
+        "played": 17,
+        "gf": 26,
+        "ga": 23,
+        "points": 25
+      },
+      "awayStats": {
+        "played": 17,
+        "gf": 17,
+        "ga": 23,
+        "points": 18
+      },
+      "note": "Newcastle'ın gol üretimi ve ev sahibi avantajı, Forest karşısında öne çıkan etkenler.",
+      "status": "scheduled"
+    },
+    {
+      "id": "72221536",
+      "league": "Premier Lig",
+      "kickoff": "2026-12-30T23:15:00+03:00",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "homeStats": {
+        "played": 17,
+        "gf": 31,
+        "ga": 23,
+        "points": 28
+      },
+      "awayStats": {
+        "played": 17,
+        "gf": 24,
+        "ga": 17,
+        "points": 30
+      },
+      "note": "Liverpool daha az gol yiyor, Villa ise daha çok gol atıyor. Ev sahibi avantajı güç farkını azaltıyor.",
+      "status": "scheduled"
+    },
+    {
+      "id": "72221548",
+      "league": "Premier Lig",
+      "kickoff": "2026-12-30T23:15:00+03:00",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "homeStats": {
+        "played": 17,
+        "gf": 18,
+        "ga": 35,
+        "points": 13
+      },
+      "awayStats": {
+        "played": 17,
+        "gf": 33,
+        "ga": 30,
+        "points": 26
+      },
+      "note": "Chelsea daha üretken hücumuyla öne çıkıyor; iki takımın savunma rakamları skor belirsizliğini artırıyor.",
+      "status": "scheduled"
+    }
+  ],
+  "archive": []
+}

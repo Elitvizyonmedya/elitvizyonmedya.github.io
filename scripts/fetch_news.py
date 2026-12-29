@@ -922,7 +922,7 @@ SEO_LOGO = SITE + '/img/icon-512.png'
 SEO_DEFAULT_IMG = SITE + '/img/og-image.jpg'
 SEO_MORE = 6
 SEO_HESAPLAMA_PAGES = ('hesaplama/netten-brute-maas-2027', 'ekonomi/2027-asgari-ucret-isveren-maliyeti')
-SEO_STATIC_PAGES = ('hakkimizda', 'iletisim', 'gizlilik-politikasi', 'cerez-politikasi', 'kullanim-kosullari')
+SEO_STATIC_PAGES = ('hakkimizda', 'iletisim', 'gizlilik-politikasi', 'cerez-politikasi', 'kullanim-kosullari', 'spor/bay-elit')
 TR_MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık']
 IST = timezone(timedelta(hours=3))
 
@@ -1930,6 +1930,7 @@ def render_category_page(slug, news, entries):
                      f'<div class="cc-b"><h2>{_e(t)}</h2>' + (f'<p>{_e(ex)}</p>' if ex else '')
                      + (f'<time datetime="{_e(_iso(d))}">{_e(_tr_date(d))}</time>' if d else '') + '</div></a>')
     grid = ('<div class="cat-grid">' + ''.join(cards) + '</div>') if cards else '<p class="cat-empty">Bu kategoride şu anda haber bulunmuyor.</p>'
+    bay_elit = "<a href=\"/spor/bay-elit/\" style=\"display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:0 0 20px;padding:18px 20px;background:linear-gradient(115deg,#151619,#700b16);border-left:5px solid #e30613;border-radius:7px;color:#fff;text-decoration:none\"><span><strong style=\"display:block;font-size:1.65rem;font-weight:900;letter-spacing:-.03em\">BAY ELİT</strong><span style=\"display:block;color:#f1dfe1;font-size:.92rem\">Yapay zekâ destekli futbol analizleri ve maç favorileri</span></span><span style=\"background:#e30613;padding:9px 14px;border-radius:5px;font-weight:800;font-size:.9rem\">Maçları incele</span></a>" if slug == 'spor' else ''
     beacon = _cat_beacon(f'/{slug}/', 'kategori-' + slug)
     return f"""<!DOCTYPE html>
 <html lang="tr">
@@ -1984,6 +1985,7 @@ def render_category_page(slug, news, entries):
       <h1>{_e(h1)}</h1>
       <p>{_e(desc)}</p>
     </div>
+    {bay_elit}
     {grid}
   </div>
   {_ozel_strip()}
