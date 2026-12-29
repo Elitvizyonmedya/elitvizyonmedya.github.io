@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 08:25:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:30:27 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>İngiltere'de 2038 sorunu milyonlarca televizyonu tehdit ediyor</title>
+      <link>https://elitvizyon.net/haber/0c0aff99e70fd727/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/0c0aff99e70fd727/</guid>
+      <description>İngiltere'de karasal yayın izleyen milyonlarca televizyonun, 2038 yılında ortaya çıkabilecek yazılım hataları nedeniyle bazı işlevlerini kaybedebileceği belirtildi.</description>
+      <pubDate>Tue, 29 Dec 2026 08:25:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/0c0aff99e70fd727/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Archie Brown için İngiliz devleri devrede</title>
       <link>https://elitvizyon.net/haber/f9c463c0c88f2ceb/</link>
@@ -25,6 +34,15 @@
       <pubDate>Tue, 29 Dec 2026 08:20:59 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/edfb73b2ccef6f73/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Süreyya Yalçın 44. yaşını kutladı</title>
+      <link>https://elitvizyon.net/haber/6f5f1d264c8ffdb4/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/6f5f1d264c8ffdb4/</guid>
+      <description>Cemiyet hayatının tanınan isimlerinden Süreyya Yalçın, 44'üncü yaşını yeni imajı ve zayıf görüntüsüyle dikkat çeken özel bir partiyle kutladı.</description>
+      <pubDate>Tue, 29 Dec 2026 08:16:23 +0000</pubDate>
+      <category>MAGAZİN</category>
+      <media:content url="https://elitvizyon.net/haber/6f5f1d264c8ffdb4/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Gıda sektöründe yeni etiket ve üretim kuralları geliyor</title>
@@ -413,15 +431,6 @@
       <media:content url="https://elitvizyon.net/haber/1451a6574089b958/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Süreyya Yalçın 44. yaşını kutladı</title>
-      <link>https://elitvizyon.net/haber/6f5f1d264c8ffdb4/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/6f5f1d264c8ffdb4/</guid>
-      <description>Cemiyet hayatının tanınan isimlerinden Süreyya Yalçın, 44'üncü yaşını yeni imajı ve zayıf görüntüsüyle dikkat çeken özel bir partiyle kutladı.</description>
-      <pubDate>Tue, 29 Dec 2026 06:50:45 +0000</pubDate>
-      <category>MAGAZİN</category>
-      <media:content url="https://elitvizyon.net/haber/6f5f1d264c8ffdb4/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>Doğalgazda kademeli tarife ve fatura artışları tartışılıyor</title>
       <link>https://elitvizyon.net/haber/539b0f81675829f9/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/539b0f81675829f9/</guid>
@@ -447,15 +456,6 @@
       <pubDate>Tue, 29 Dec 2026 06:47:24 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/6771e9402d5d1ba3/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Bahçeli'den uluslararası sistem ve bölgesel barış değerlendirmesi</title>
-      <link>https://elitvizyon.net/haber/b6cf69b51f251445/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/b6cf69b51f251445/</guid>
-      <description>MHP Genel Başkanı Devlet Bahçeli, kaleme aldığı vizyon belgesinde küresel sistemin öngörülemez bir evreye girdiğini belirtti.</description>
-      <pubDate>Tue, 29 Dec 2026 06:46:00 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/b6cf69b51f251445/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
