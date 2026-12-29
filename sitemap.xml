@@ -2,15 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://elitvizyon.net/</loc>
-    <lastmod>2026-12-29T03:20:27+00:00</lastmod>
+    <lastmod>2026-12-29T03:30:27+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/son-dakika/</loc>
-    <lastmod>2026-12-29T03:20:27+00:00</lastmod>
+    <lastmod>2026-12-29T03:30:27+00:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/latin-amerika-nin-bazi-ulkelerinden-abd-nin-kuba-ya-saldirisina-prot-a162f7/</loc>
+    <lastmod>2026-12-29T03:24:03+00:00</lastmod>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/son-dakika/son-dakika-mugla-da-deprem-mi-oldu-az-once-deprem-mugla-da-nerede-ol-c74cd9/</loc>
@@ -308,43 +313,38 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://elitvizyon.net/son-dakika/kuba-devlet-baskani-diaz-canel-den-abd-saldirisina-karsi-meydanlara-95f0e7/</loc>
-    <lastmod>2026-12-28T16:01:56+00:00</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/gundem/</loc>
-    <lastmod>2026-12-29T03:20:27+00:00</lastmod>
+    <lastmod>2026-12-29T03:30:27+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/dunya/</loc>
-    <lastmod>2026-12-29T03:20:27+00:00</lastmod>
+    <lastmod>2026-12-29T03:30:27+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/ekonomi/</loc>
-    <lastmod>2026-12-29T03:20:27+00:00</lastmod>
+    <lastmod>2026-12-29T03:30:27+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/spor/</loc>
-    <lastmod>2026-12-29T03:20:27+00:00</lastmod>
+    <lastmod>2026-12-29T03:30:27+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/teknoloji/</loc>
-    <lastmod>2026-12-29T03:20:27+00:00</lastmod>
+    <lastmod>2026-12-29T03:30:27+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/magazin/</loc>
-    <lastmod>2026-12-29T03:20:27+00:00</lastmod>
+    <lastmod>2026-12-29T03:30:27+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -1390,85 +1390,85 @@
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/</loc>
-    <lastmod>2026-12-29T03:11:17+00:00</lastmod>
+    <lastmod>2026-12-29T03:21:06+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/koc/</loc>
-    <lastmod>2026-12-29T03:11:17+00:00</lastmod>
+    <lastmod>2026-12-29T03:21:06+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/boga/</loc>
-    <lastmod>2026-12-29T03:11:17+00:00</lastmod>
+    <lastmod>2026-12-29T03:21:06+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/ikizler/</loc>
-    <lastmod>2026-12-29T03:11:17+00:00</lastmod>
+    <lastmod>2026-12-29T03:21:06+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/yengec/</loc>
-    <lastmod>2026-12-29T03:11:17+00:00</lastmod>
+    <lastmod>2026-12-29T03:21:06+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/aslan/</loc>
-    <lastmod>2026-12-29T03:11:17+00:00</lastmod>
+    <lastmod>2026-12-29T03:21:06+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/basak/</loc>
-    <lastmod>2026-12-29T03:11:17+00:00</lastmod>
+    <lastmod>2026-12-29T03:21:06+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/terazi/</loc>
-    <lastmod>2026-12-29T03:11:17+00:00</lastmod>
+    <lastmod>2026-12-29T03:21:06+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/akrep/</loc>
-    <lastmod>2026-12-29T03:11:17+00:00</lastmod>
+    <lastmod>2026-12-29T03:21:06+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/yay/</loc>
-    <lastmod>2026-12-29T03:11:17+00:00</lastmod>
+    <lastmod>2026-12-29T03:21:06+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/oglak/</loc>
-    <lastmod>2026-12-29T03:11:17+00:00</lastmod>
+    <lastmod>2026-12-29T03:21:06+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/kova/</loc>
-    <lastmod>2026-12-29T03:11:17+00:00</lastmod>
+    <lastmod>2026-12-29T03:21:06+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/balik/</loc>
-    <lastmod>2026-12-29T03:11:17+00:00</lastmod>
+    <lastmod>2026-12-29T03:21:06+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/son-depremler/</loc>
-    <lastmod>2026-12-29T03:20:55+00:00</lastmod>
+    <lastmod>2026-12-29T03:30:55+00:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1933,6 +1933,11 @@
   <url>
     <loc>https://elitvizyon.net/haber/83aad870cec2f799/</loc>
     <lastmod>2026-12-28T16:02:20+00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/kuba-devlet-baskani-diaz-canel-den-abd-saldirisina-karsi-meydanlara-95f0e7/</loc>
+    <lastmod>2026-12-28T16:01:56+00:00</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
