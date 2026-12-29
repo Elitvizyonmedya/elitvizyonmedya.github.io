@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/e4136b095562b197/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T04:52:41+03:00</news:publication_date>
+      <news:title>2026’dan kalanlar | Türkiye’den Gök Vatan’da dev adım</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/565e7fd962a1947a/</loc>
     <news:news>
       <news:publication>
@@ -197,17 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T01:53:04+03:00</news:publication_date>
       <news:title>Metehan Mimaroğlu, Trabzonspor’a veda etti</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/e4136b095562b197/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T01:52:41+03:00</news:publication_date>
-      <news:title>2026’dan kalanlar | Türkiye’den Gök Vatan’da dev adım</news:title>
     </news:news>
   </url>
   <url>
