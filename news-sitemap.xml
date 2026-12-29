@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/7f5e6e71b2c75363/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:17:22+03:00</news:publication_date>
+      <news:title>Aileye girdi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/f19f6941261abc76/</loc>
     <news:news>
       <news:publication>
@@ -41,7 +52,7 @@
         <news:name>Elitvizyon Medya</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-29T07:08:28+03:00</news:publication_date>
+      <news:publication_date>2026-12-29T07:10:13+03:00</news:publication_date>
       <news:title>Deniz Baysal&#x27;ın annesine veda mesajı ve Çağlar Ertuğrul&#x27;un tepkisi</news:title>
     </news:news>
   </url>
@@ -10966,17 +10977,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T17:56:28+03:00</news:publication_date>
       <news:title>Halkbank Kadınlar Türkiye Kupası finalinde Galatasaray ile Fenerbahçe karşı karşıya geliyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/5fd109312a96948e/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T17:49:28+03:00</news:publication_date>
-      <news:title>Şarkıcı Göksel&#x27;den vize açıklaması: Vize işini çözememek ağırıma gitti</news:title>
     </news:news>
   </url>
 </urlset>
