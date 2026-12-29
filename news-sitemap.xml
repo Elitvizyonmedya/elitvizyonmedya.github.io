@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/22917af3b6809927/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T05:06:16+03:00</news:publication_date>
+      <news:title>2026’dan kalanlar | İklim diplomasinin kalbi Türkiye’de attı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/e4136b095562b197/</loc>
     <news:news>
       <news:publication>
@@ -175,17 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T02:10:06+03:00</news:publication_date>
       <news:title>29 ARALIK HAVA DURUMU TAHMİNLERİ: Yarın İstanbul&#x27;da yağış var mı? Meteoroloji&#x27;den kar ve yağmur uyarısı!</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/22917af3b6809927/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T02:06:16+03:00</news:publication_date>
-      <news:title>2026’dan kalanlar | İklim diplomasinin kalbi Türkiye’de attı</news:title>
     </news:news>
   </url>
   <url>
