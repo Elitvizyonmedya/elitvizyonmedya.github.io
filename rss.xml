@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 07:20:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:22:14 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>GUANTANAMO KOZU | Küba'nın kalbindeki Amerikan üssü! 123 yıllık sır ne?</title>
@@ -61,6 +61,15 @@
       <pubDate>Tue, 29 Dec 2026 07:07:53 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/d44948a4127d2664/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Küba saldırısı cebimize nasıl yansır? Piyasaları ne bekliyor?</title>
+      <link>https://elitvizyon.net/haber/d73a742f5109833c/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/d73a742f5109833c/</guid>
+      <description>ABD'nin Küba'ya yönelik saldırısının ardından ülkenin kobalt, nikel ve petrol rezervleri yeniden gündeme geldi. Prof. Dr. Abdulkadir Develi, Washington'un hedefinin yalnızca yer…</description>
+      <pubDate>Tue, 29 Dec 2026 07:02:40 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/d73a742f5109833c/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>SON DAKİKA | BIST 100 yeniden yükselişte! Borsada gözler 11.100 puanda</title>
@@ -212,7 +221,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/ac99f9be5e3153c4/</guid>
       <description>Amerika Birleşik Devletleri’nin Havana Limanı’ndaki askeri tesise ve tersaneye düzenlediği saldırı, Washington ile Havana arasında son on yılların en sert gerilimini başlattı.…</description>
       <pubDate>Tue, 29 Dec 2026 06:40:36 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/ac99f9be5e3153c4/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -447,15 +456,6 @@
       <pubDate>Tue, 29 Dec 2026 05:55:27 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/7f5e6e71b2c75363/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Trabzonspor'da ayrılık! Metehan Mimaroğlu veda etti</title>
-      <link>https://elitvizyon.net/haber/281cf87ab8b01af1/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/281cf87ab8b01af1/</guid>
-      <description>Bordo-mavili takımda Metehan Mimaroğlu dönemi sona erdi. Futbolcu, Trabzonspor camiasına teşekkür ederek takıma veda etti. Devamı için tıklayınız</description>
-      <pubDate>Tue, 29 Dec 2026 05:52:33 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/281cf87ab8b01af1/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
