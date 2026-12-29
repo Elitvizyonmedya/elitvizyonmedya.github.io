@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 18:32:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:40:28 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>29 Aralık Süper Loto çekilişi yapıldı</title>
+      <link>https://elitvizyon.net/haber/1af375d7c16e2630/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/1af375d7c16e2630/</guid>
+      <description>Süper Loto'nun 29 Aralık Salı günkü çekiliş sonuçları ve şanslı numaraları araştırılıyor. Şans oyunu severler oyunun kurallarını ve oynama yöntemlerini merak ediyor.</description>
+      <pubDate>Tue, 29 Dec 2026 18:43:56 +0000</pubDate>
+      <category>EKONOMİ</category>
+      <media:content url="https://elitvizyon.net/haber/1af375d7c16e2630/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>İstanbul'da akşam saatlerinde trafik yoğunluğu arttı</title>
       <link>https://elitvizyon.net/haber/183b34860139a0bb/</link>
@@ -25,6 +34,15 @@
       <pubDate>Tue, 29 Dec 2026 18:37:34 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/ad057943460be7d2/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Sinir, endişe, huzursuzluk, tahammülsüzlük... Anksiyete ile başa çıkmanın 5 etkili yolu!</title>
+      <link>https://elitvizyon.net/haber/cd45f3d5c00a16d5/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/cd45f3d5c00a16d5/</guid>
+      <description>Sürekli tetikte hissetme, tahammülsüzlük ve kontrol edilmesi güç düşüncelerle kendini gösteren anksiyete; kişinin yaşam kalitesini düşürür. Ancak bazı davranış değişiklikleri ve…</description>
+      <pubDate>Tue, 29 Dec 2026 18:32:21 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/cd45f3d5c00a16d5/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Dünyadan ABD’ye Küba tepkileri</title>
@@ -356,7 +374,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/3957cc4ffcc6fdcd/</guid>
       <description>‘Fallout' ve 'Justified' gibi yapımlarla geniş kitleler tarafından tanınan Walton Goggins sosyal medya hesabında dikkat çeken bir paylaşımda bulundu. Ünlü oyuncunun Fas tatilinden…</description>
       <pubDate>Tue, 29 Dec 2026 17:17:26 +0000</pubDate>
-      <category>GÜNDEM</category>
+      <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/3957cc4ffcc6fdcd/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -439,24 +457,6 @@
       <pubDate>Tue, 29 Dec 2026 16:56:58 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/913ae11ed8e596f7/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Bakan Çiftçi: 114 bin tonu aşkın insani yardım malzemesini Gazze'ye ulaştırdık</title>
-      <link>https://elitvizyon.net/haber/b398a5a82c433041/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/b398a5a82c433041/</guid>
-      <description>İçişleri Bakanı Mustafa Çiftçi, Van'ın Muradiye ilçesindeki depremlerin ardından kalıcı konutların yapımına ilkbaharda başlayacaklarını ve 2027 eylül ayından itibaren anahtarları teslim etmeyi hedeflediklerini açıkladı.</description>
-      <pubDate>Tue, 29 Dec 2026 16:53:00 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/b398a5a82c433041/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Sakarya'da kira borcu tartışması ölümle bitti</title>
-      <link>https://elitvizyon.net/haber/20ce70369839a709/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/20ce70369839a709/</guid>
-      <description>Sakarya'nın Serdivan ilçesinde ev sahibi ile kiracısı arasında kira borcu nedeniyle çıkan tartışmada silahla vurulan kiracı hayatını kaybetti.</description>
-      <pubDate>Tue, 29 Dec 2026 16:51:17 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/20ce70369839a709/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
