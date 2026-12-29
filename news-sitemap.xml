@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/80fbe7352511bff7/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T01:01:17+03:00</news:publication_date>
+      <news:title>Hasta ve çalışan hakları için yeni düzenleme</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/293f58224accc2c0/</loc>
     <news:news>
       <news:publication>
@@ -163,7 +174,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-30T00:32:37+03:00</news:publication_date>
-      <news:title>Sağlıkta yeni dönem! Hasta Hakları Yönetmeliği değişti</news:title>
+      <news:title>Sağlıkta yeni dönem! Hasta Hakları Yönetmeliği değişti: İşte yeni sistem</news:title>
     </news:news>
   </url>
   <url>
@@ -10977,17 +10988,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T18:44:53+03:00</news:publication_date>
       <news:title>ABD&#x27;den Küba&#x27;da bulunan vatandaşlarına acil güvenlik uyarısı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/b452f84e5d9b44e0/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T18:42:52+03:00</news:publication_date>
-      <news:title>Bodrum açıklarında göçmen botu faciası: 19 can kaybı</news:title>
     </news:news>
   </url>
 </urlset>
