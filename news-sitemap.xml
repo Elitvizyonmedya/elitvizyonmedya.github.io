@@ -90,17 +90,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/12247d9453198333/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:08:00+03:00</news:publication_date>
-      <news:title>Dünyaca ünlü sanatçılar ve gösteriler 2027 yılında Türkiye&#x27;ye geliyor</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/8820e6304486894b/</loc>
     <news:news>
       <news:publication>
@@ -109,6 +98,17 @@
       </news:publication>
       <news:publication_date>2026-12-29T12:04:30+03:00</news:publication_date>
       <news:title>Kuzey Kore bağlantılı hackerlar tarayıcı şifrelerini hedef alıyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/12247d9453198333/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:03:46+03:00</news:publication_date>
+      <news:title>Dünyaca ünlü sanatçılar ve gösteriler 2027 yılında Türkiye&#x27;ye geliyor</news:title>
     </news:news>
   </url>
   <url>
@@ -2903,6 +2903,17 @@
       </news:publication>
       <news:publication_date>2026-12-29T08:21:00+03:00</news:publication_date>
       <news:title>İstanbul&#x27;da yılbaşı için 52 bin personel görev yapacak</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/19357e939acbf580/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:21:00+03:00</news:publication_date>
+      <news:title>Cem Yiğit Üzümoğlu Avrupa seyahatinde sokakta kaldığını açıkladı</news:title>
     </news:news>
   </url>
   <url>
@@ -10988,17 +10999,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T09:08:19+03:00</news:publication_date>
       <news:title>İstanbul&#x27;un yeni metro hattı için tarih belli oldu: Ulaşım 28 dakikaya düşecek</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/a75b5498972c109b/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:06:59+03:00</news:publication_date>
-      <news:title>Kademeli emeklilik Meclis&#x27;e sunuldu mu? 1999-2008 arası sigortalılar için son durum</news:title>
     </news:news>
   </url>
 </urlset>
