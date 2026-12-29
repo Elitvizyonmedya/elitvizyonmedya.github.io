@@ -20,7 +20,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T05:16:47+03:00</news:publication_date>
-      <news:title>2026’dan kalanlar | 5 partiden 9 milletvekili AK Parti’ye katıldı</news:title>
+      <news:title>2026 yılında beş farklı partiden dokuz milletvekili AK Parti&#x27;ye katıldı</news:title>
     </news:news>
   </url>
   <url>
@@ -42,7 +42,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T05:06:16+03:00</news:publication_date>
-      <news:title>2026’dan kalanlar | İklim diplomasinin kalbi Türkiye’de attı</news:title>
+      <news:title>Birleşmiş Milletler İklim Zirvesi COP31 Antalya&#x27;da gerçekleştirildi</news:title>
     </news:news>
   </url>
   <url>
@@ -53,7 +53,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T04:52:41+03:00</news:publication_date>
-      <news:title>2026’dan kalanlar | Türkiye’den Gök Vatan’da dev adım</news:title>
+      <news:title>Türk savunma sanayiinde 2026 yılında kritik projeler testleri başarıyla geçti</news:title>
     </news:news>
   </url>
   <url>
@@ -1311,17 +1311,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/00b6387c600db3f2/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T21:13:00+03:00</news:publication_date>
-      <news:title>Müşterek sergisi 31 Aralık&#x27;a kadar ziyaretçileri ağırlayacak</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/son-dakika/musterek-fotograf-sergisi-icin-geri-sayim-ziyaretcilerini-bekliyor-a0cfd6/</loc>
     <news:news>
       <news:publication>
@@ -1330,6 +1319,17 @@
       </news:publication>
       <news:publication_date>2026-12-28T21:13:00+03:00</news:publication_date>
       <news:title>Müşterek Fotoğraf Sergisi İçin Geri Sayım: Ziyaretçilerini Bekliyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/00b6387c600db3f2/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T21:13:00+03:00</news:publication_date>
+      <news:title>Müşterek sergisi 31 Aralık&#x27;a kadar ziyaretçileri ağırlayacak</news:title>
     </news:news>
   </url>
   <url>
@@ -1582,7 +1582,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T20:44:44+03:00</news:publication_date>
-      <news:title>Aydın&#x27;da altı bağımsız meclis üyesi AK Parti&#x27;ye katıldı</news:title>
+      <news:title>Aydın&#x27;da AK Parti&#x27;ye 6 yeni katılım! Belediye meclis üyeleri rozet taktı</news:title>
     </news:news>
   </url>
   <url>
@@ -2759,7 +2759,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T16:56:09+03:00</news:publication_date>
-      <news:title>Tasarımcılar için laptop ekranı seçerken dikkat edilmesi gerekenler</news:title>
+      <news:title>Tasarım için laptop ekranında hangi özelliklere bakılmalı?</news:title>
     </news:news>
   </url>
   <url>
@@ -2902,7 +2902,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T16:36:12+03:00</news:publication_date>
-      <news:title>Ataköy&#x27;deki kafede iki kişinin öldüğü silahlı saldırının şüphelileri adliyeye sevk edildi</news:title>
+      <news:title>Ataköy&#x27;deki çifte cinayete yeni gelişme! Tetikçi itiraf etti: Cinayet Telegram&#x27;dan planlanmış</news:title>
     </news:news>
   </url>
   <url>
@@ -3045,7 +3045,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T16:14:12+03:00</news:publication_date>
-      <news:title>Türk Hava Yolları&#x27;ndan KKTC seferleri için indirimli bilet kampanyası</news:title>
+      <news:title>THY&#x27;den KKTC seferlerinde avantajlı bilet kampanyası</news:title>
     </news:news>
   </url>
   <url>
@@ -3144,7 +3144,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T16:08:22+03:00</news:publication_date>
-      <news:title>Evlilik kredisinde yeni tutarlar ve başvuru sayıları açıklandı</news:title>
+      <news:title>Evlenecek gençlere 300 bin TL faizsiz kredi! Yeni tutarlar ocakta devreye giriyor</news:title>
     </news:news>
   </url>
   <url>
@@ -4464,7 +4464,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T13:39:10+03:00</news:publication_date>
-      <news:title>Pendik Anadolu Lisesi müdürünün şantaj sonucu hayatını kaybetmesine ilişkin soruşturma</news:title>
+      <news:title>Yapay zekâ şantajı faciayla bitti! Lise müdürünün ölümünde kahreden gerçek: &quot;Onur candan önce gelir&quot;</news:title>
     </news:news>
   </url>
   <url>
@@ -4761,7 +4761,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T13:13:24+03:00</news:publication_date>
-      <news:title>Ankara&#x27;da 600 yeni sağlık aracı hizmete alınıyor</news:title>
+      <news:title>Sağlık filosuna 600 yeni araç takviyesi: Başkan Erdoğan altını bizzat çizdi: Kat ettiğimiz mesafe tam bir devrimdir</news:title>
     </news:news>
   </url>
   <url>
@@ -4948,7 +4948,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T12:51:45+03:00</news:publication_date>
-      <news:title>Akkuyu&#x27;da elektrik üretimi için tarih verildi</news:title>
+      <news:title>Akkuyu&#x27;da üretilen ilk elektriğin şebekeye verileceği tarih belli oldu</news:title>
     </news:news>
   </url>
   <url>
@@ -5564,7 +5564,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T11:53:58+03:00</news:publication_date>
-      <news:title>Rekabet Kurumu&#x27;ndan yapay zekâ piyasalarına yakın takip</news:title>
+      <news:title>Rekabet Kurumu&#x27;ndan yapay zekâ pazarına sıkı takip! Google hakkında 6 ayrı soruşturma</news:title>
     </news:news>
   </url>
   <url>
@@ -6257,7 +6257,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T10:59:06+03:00</news:publication_date>
-      <news:title>Sermaye Piyasası Kurulu tasfiye sürecindeki fon ödemelerini açıkladı</news:title>
+      <news:title>SPK: Yatırımcılara toplam 199,5 milyar TL ödeme yapıldı</news:title>
     </news:news>
   </url>
   <url>
@@ -6323,7 +6323,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T10:50:25+03:00</news:publication_date>
-      <news:title>Fahriye Evcen Hamal dizisiyle ekranlara dönüyor</news:title>
+      <news:title>Fahriye Evcen &quot;Hamal&quot; ile dönüyor: &quot;İzleyicilerimize sürprizlerimiz var&quot;</news:title>
     </news:news>
   </url>
   <url>
@@ -6543,7 +6543,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T10:20:07+03:00</news:publication_date>
-      <news:title>ASELSAN ve TUSAŞ arasında milyonlarca dolarlık seri üretim sözleşmesi</news:title>
+      <news:title>ASELSAN ve TUSAŞ&#x27;tan 549,2 milyon dolarlık dev seri üretim imzası!</news:title>
     </news:news>
   </url>
   <url>
@@ -10074,7 +10074,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-27T20:02:09+03:00</news:publication_date>
-      <news:title>Türkşeker 14 ilde 259 sürekli işçi alımı yapacak</news:title>
+      <news:title>Türkşeker 259 sürekli işçi alacak! Başvuru tarihleri ve kontenjanlar belli oldu</news:title>
     </news:news>
   </url>
   <url>
@@ -10988,6 +10988,17 @@
       </news:publication>
       <news:publication_date>2026-12-27T16:26:54+03:00</news:publication_date>
       <news:title>Kars&#x27;ta havaların ısınmasıyla kaldırımlarda zıt manzaralar oluştu</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/23379dd06d25df47/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:26:54+03:00</news:publication_date>
+      <news:title>Bodrum&#x27;da sağanak yağış cadde ve sokakları göle çevirdi</news:title>
     </news:news>
   </url>
 </urlset>
