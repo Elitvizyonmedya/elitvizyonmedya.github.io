@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 02:50:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:00:36 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Konya’da feci kaza! İşçi minibüsü takla attı: 1 ölü, 10 yaralı</title>
+      <link>https://elitvizyon.net/haber/ec3c767464ac9d34/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/ec3c767464ac9d34/</guid>
+      <description>Konya’nın Ereğli ilçesinde saat 21.00 sıralarında alkollü olduğu öne sürülen sürücünün kullandığı otomobil, işçileri taşıyan minibüse arkadan çarptı. Çarpmanın şiddetiyle…</description>
+      <pubDate>Tue, 29 Dec 2026 02:29:34 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/ec3c767464ac9d34/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>2026’dan kalanlar | Özgür Özel Yeni Parti’yi kurdu</title>
       <link>https://elitvizyon.net/haber/29dedfd925341042/</link>
@@ -207,15 +216,6 @@
       <media:content url="https://elitvizyon.net/haber/f4fc607e46431091/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Sağlıkta yeni denetim dönemi! Resmi Gazete’de yayımlanan kararla hastaneler mercek altında</title>
-      <link>https://elitvizyon.net/haber/ed38b134c1600ff8/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/ed38b134c1600ff8/</guid>
-      <description>Sağlık Bakanlığı tarafından hazırlanan sağlık hizmetlerinin denetimine ilişkin yeni yönetmelik, Resmî Gazete’de yayımlanarak yürürlüğe girdi. Devlet ve özel hastanelerden…</description>
-      <pubDate>Mon, 28 Dec 2026 21:20:32 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/ed38b134c1600ff8/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>Bakan Çiftçi ve Bakan Ersoy'dan vize zirvesi</title>
       <link>https://elitvizyon.net/haber/16cfe6b271ef41a1/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/16cfe6b271ef41a1/</guid>
@@ -342,15 +342,6 @@
       <media:content url="https://elitvizyon.net/haber/d74855ae99241d14/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>Eğitime kar engeli! 29 Aralık Salı günü hangi bölgelerde okullar tatil?</title>
-      <link>https://elitvizyon.net/haber/2e136e030af49864/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/2e136e030af49864/</guid>
-      <description>Yurt genelinde etkili olan kar yağışı ve olumsuz hava koşulları nedeniyle eğitimde aksama yaşanıyor. Van'ın Başkale, Hakkari'nin Şemdinli ilçelerinde taşımalı eğitime ara…</description>
-      <pubDate>Mon, 28 Dec 2026 20:19:58 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/2e136e030af49864/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>Bangladeş'te eski Başbakan Hasina'nın dönüş girişimi nedeniyle çıkan olaylarda 11 kişi öldü</title>
       <link>https://elitvizyon.net/haber/d6a756391420e281/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/d6a756391420e281/</guid>
@@ -457,6 +448,15 @@
       <pubDate>Mon, 28 Dec 2026 18:53:47 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/fd7bc489e40838a6/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Yeni iş sağlığı ve güvenliği politika belgesi yayımlandı</title>
+      <link>https://elitvizyon.net/haber/0d0acbca78a88abf/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/0d0acbca78a88abf/</guid>
+      <description>İş kazalarının önlenmesi ve çalışan sağlığının korunması amacıyla hazırlanan 2027-2031 dönemini kapsayan Ulusal İş Sağlığı ve Güvenliği Politika Belgesi yürürlüğe girdi.</description>
+      <pubDate>Mon, 28 Dec 2026 18:49:10 +0000</pubDate>
+      <category>EKONOMİ</category>
+      <media:content url="https://elitvizyon.net/haber/0d0acbca78a88abf/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
