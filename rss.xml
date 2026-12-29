@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 15:41:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:50:31 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Abd'nin küba'daki askeri tesislere yönelik operasyonu ve iddiaların analizi</title>
@@ -16,6 +16,33 @@
       <pubDate>Tue, 29 Dec 2026 15:49:16 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/351deafd0f6ded17/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>İstanbul'da trafik yoğunluğu yüzde 87'ye ulaştı</title>
+      <link>https://elitvizyon.net/haber/183b34860139a0bb/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/183b34860139a0bb/</guid>
+      <description>İstanbul'da akşam saatinde trafik yoğunluğu yüzde 87'ye ulaştı. Anadolu Yakası D-100 Karayolu Göztepe istikametinde her iki yönde oluşan uzun araç kuyrukları havadan görüntülendi.</description>
+      <pubDate>Tue, 29 Dec 2026 15:40:34 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/183b34860139a0bb/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>"Benim oğlum yanlış yapmaz!"</title>
+      <link>https://elitvizyon.net/haber/a6ddc25b8a022913/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/a6ddc25b8a022913/</guid>
+      <description>SHOW TV'nin ilgiyle takip edilen günlük dizisi 'Menekşe'nin 18'inci bölüm tanıtımı izleyiciyle buluştu</description>
+      <pubDate>Tue, 29 Dec 2026 15:39:22 +0000</pubDate>
+      <category>MAGAZİN</category>
+      <media:content url="https://elitvizyon.net/haber/a6ddc25b8a022913/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>İstanbul'da trafik yoğunluğu yüzde 87'ye ulaştı! D-100'de uzun araç kuyrukları</title>
+      <link>https://elitvizyon.net/haber/62f08c231436622d/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/62f08c231436622d/</guid>
+      <description>İstanbul'da akşam saatlerinde iş çıkışıyla birlikte trafik yoğunluğu arttı. Anadolu Yakası'nda yoğunluk yüzde 87'ye ulaşırken D-100 kara yolunun Bostancı-Göztepe kesiminde her iki…</description>
+      <pubDate>Tue, 29 Dec 2026 15:35:35 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/62f08c231436622d/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Trump, Rusya ile Ukrayna arasında 1400 esirin takas edileceğini duyurdu</title>
@@ -36,6 +63,15 @@
       <media:content url="https://elitvizyon.net/haber/854e1ad1deea3198/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
+      <title>SON DAKİKA | Borsa salı gününü yükselişle tamamladı</title>
+      <link>https://elitvizyon.net/haber/484c503457f4ba61/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/484c503457f4ba61/</guid>
+      <description>Borsa İstanbul'da BIST 100 endeksi, 12 Kasım'dan bu yana en yüksek işlem hacmine ulaşarak salı gününü yüzde 3,92 artışla 11.475,92 puandan kapattı. Sektör endeksleri arasında en…</description>
+      <pubDate>Tue, 29 Dec 2026 15:28:41 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/484c503457f4ba61/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
       <title>Google modellerine siber saldırı: Kod kopyaları ele geçirildi</title>
       <link>https://elitvizyon.net/haber/66fef6bb12b69f23/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/66fef6bb12b69f23/</guid>
@@ -50,7 +86,7 @@
       <guid isPermaLink="true">https://elitvizyon.net/haber/ad057943460be7d2/</guid>
       <description>Teknoloji devi Google, Gemini yapay zeka modellerinin bulunduğu bağımsız bir bulut test ortamına 24 ve 25 Aralık'ta siber saldırı düzenlendiğini duyurdu. Bir çalışanın kimlik…</description>
       <pubDate>Tue, 29 Dec 2026 15:25:11 +0000</pubDate>
-      <category>DÜNYA</category>
+      <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/ad057943460be7d2/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
@@ -261,15 +297,6 @@
       <media:content url="https://elitvizyon.net/haber/a41bec8ba78e2086/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>2027 YILBAŞI TATİLİ KAÇ GÜN? Yılbaşı tatili hangi günlere denk geliyor? 1 gün izinle 4 günlük tatil nasıl yapılır? 31 Aralık Perşembe idari izin sayılacak mı?</title>
-      <link>https://elitvizyon.net/haber/c9ef52268ebecc49/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/c9ef52268ebecc49/</guid>
-      <description>2027 yılbaşı tatili kaç gün, 1 Ocak hangi güne denk geliyor ve yılbaşı tatili hafta sonuyla birleşiyor mu soruları vatandaşların gündeminde yer alıyor. Yeni yıl yaklaşırken…</description>
-      <pubDate>Tue, 29 Dec 2026 14:51:45 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/c9ef52268ebecc49/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>VAR MISIN YOK MUSUN YILBAŞI ÖZEL NE ZAMAN, SAAT KAÇTA? Esra Erol'un sunduğu yılbaşı özel bölümünde hangi ünlüler yarışacak? ATV yılbaşı özel programının konukları kimler?</title>
       <link>https://elitvizyon.net/haber/0c9cd219de7c0d09/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/0c9cd219de7c0d09/</guid>
@@ -430,33 +457,6 @@
       <pubDate>Tue, 29 Dec 2026 14:25:00 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/2808381a5740fe0c/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Çağla Şıkel ve Emre Altuğ yıllar sonra yine bir arada! Ailece yeni yıl pozu</title>
-      <link>https://elitvizyon.net/haber/46bd948c70a927ed/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/46bd948c70a927ed/</guid>
-      <description>2015 yılında boşanan Çağla Şıkel ve Emre Altuğ, oğulları Kuzey ve Uzay ile yeni yıl öncesinde bir araya geldi. Ünlü eski eşlerin ailece verdiği mutluluk pozu sosyal medyada ilgi…</description>
-      <pubDate>Tue, 29 Dec 2026 14:24:37 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/46bd948c70a927ed/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Cumhurbaşkanı Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti</title>
-      <link>https://elitvizyon.net/haber/606046c0feb017b6/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/606046c0feb017b6/</guid>
-      <description>Cumhurbaşkanı Recep Tayyip Erdoğan, Demokratik Sol Parti (DSP) Genel Başkanı Önder Aksakal'ı Cumhurbaşkanlığı Külliyesi'nde kabul etti. 29/12/2026 17:22</description>
-      <pubDate>Tue, 29 Dec 2026 14:22:00 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/606046c0feb017b6/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Eski BDDK Başkanı Şahap Kavcıoğlu hakkında soruşturma izni kesinleşti</title>
-      <link>https://elitvizyon.net/haber/d7501a11eaf10e71/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/d7501a11eaf10e71/</guid>
-      <description>Danıştay 1. Dairesi, eski BDDK Başkanı Şahap Kavcıoğlu ve 4 BDDK yöneticisinin haklarında verilen soruşturma iznine yönelik itirazlarını oy birliğiyle reddetti. Böylece sermaye…</description>
-      <pubDate>Tue, 29 Dec 2026 14:17:08 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/d7501a11eaf10e71/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
