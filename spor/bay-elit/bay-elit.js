@@ -74,6 +74,10 @@ function featuredReason(m,p,insight){
  const home=p.top===0,t=home?h:a,o=home?a:h,tn=home?m.home:m.away,on=home?m.away:m.home;
  return 'Maç başına puan: '+tn+' '+n(t.points/t.played)+', '+on+' '+n(o.points/o.played)+'.';
 }
+function featuredStats(p){
+ const outcomes=['Ev Sahibi','Beraberlik','Deplasman'].map((label,i)=>'<div class="prob pick-prob'+(i===p.top?' pick-prob-high':'')+'"><strong>%'+p.pct[i]+'</strong><span>'+label+'</span>'+(i===p.top?'<span class="sr"> (en yüksek olasılık)</span>':'')+'</div>').join('');
+ return '<div class="pick-stats"><div class="pick-stats-title">Maç Sonucu</div><div class="probs">'+outcomes+'</div><div class="bar pick-bar" aria-hidden="true">'+p.pct.map(n=>'<i style="width:'+n+'%"></i>').join('')+'</div><div class="pick-goals"><div class="pick-goal"><span>Karşılıklı Gol Var</span><b>%'+p.btts+'</b></div>'+(p.btts<50?'<div class="pick-goal"><span>Karşılıklı Gol Yok</span><b>%'+(100-p.btts)+'</b></div>':'')+'<div class="pick-goal"><span>3+ Gol Olasılığı</span><b>%'+p.over+'</b></div></div></div>';
+}
 function renderFavorites(){
  const picks=data?.date===localDay()?favoriteMatches(records):[];
  const msg=data?.date!==localDay()?'Bugünün bülteni henüz güncellenmedi.':'Şu anda analiz edilebilecek yaklaşan maç bulunmuyor.';
@@ -82,7 +86,7 @@ function renderFavorites(){
   const dayOpts={year:'numeric',month:'2-digit',day:'2-digit'};
   const sameDay=dateFmt(m.kickoff,dayOpts)===dateFmt(Date.now(),dayOpts);
   const time=dateFmt(m.kickoff,sameDay?{hour:'2-digit',minute:'2-digit',hourCycle:'h23'}:{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
-  return '<article class="fav-pick"><div class="pick-top"><span class="pick-number" aria-label="'+(i+1)+'. seçim">'+(i+1)+'</span><span class="match-label"><b>'+esc(m.league)+'</b><time datetime="'+esc(m.kickoff)+'">'+time+' TSİ</time></span></div><h3 class="pick-teams"><span>'+esc(m.home)+'</span><small>VS</small><span>'+esc(m.away)+'</span></h3><div class="pick-insight"><small>Öne Çıkan Analiz</small><strong>'+esc(insight.label)+' · %'+insight.value+'</strong></div><div class="fav-meter" aria-hidden="true"><i style="width:'+insight.value+'%"></i></div><div class="pick-details">'+(score?'<span>Olası skor <b>'+esc(score)+'</b></span>':'')+'<span>Model güveni <b>%'+Math.round(strength)+'</b></span></div><p class="pick-reason" title="'+esc(reason)+'">'+esc(reason)+'</p></article>';
+  return '<article class="fav-pick"><div class="pick-top"><span class="pick-number" aria-label="'+(i+1)+'. seçim">'+(i+1)+'</span><span class="match-label"><b>'+esc(m.league)+'</b><time datetime="'+esc(m.kickoff)+'">'+time+' TSİ</time></span></div><h3 class="pick-teams"><span>'+esc(m.home)+'</span><small>VS</small><span>'+esc(m.away)+'</span></h3>'+featuredStats(p)+'<div class="pick-insight"><small>Öne Çıkan Analiz</small><strong>'+esc(insight.label)+' · %'+insight.value+'</strong></div><div class="pick-details">'+(score?'<span>Olası Skor <b>'+esc(score)+'</b></span>':'')+'<span>Model güveni <b>%'+Math.round(strength)+'</b></span></div><p class="pick-reason" title="'+esc(reason)+'">'+esc(reason)+'</p></article>';
  }).join(''):'<div class="fav-empty">'+esc(msg)+'</div>';
  const summary=$('favoriteSummary');
  if(summary){

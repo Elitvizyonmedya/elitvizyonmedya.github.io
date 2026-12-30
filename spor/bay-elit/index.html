@@ -40,6 +40,24 @@ main.wrap{padding:25px 0 40px}.notice{display:flex;gap:12px;align-items:flex-sta
 @media(max-width:760px){.fav-board.picks{padding:16px}.pick-header-side{align-items:flex-start;width:100%}.pick-summary{text-align:left;width:100%}}
 @media(max-width:380px){.pick-reason{font-size:11px;white-space:normal}}
 @media(max-width:760px){.picks .fav-pick .pick-teams{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;font-size:18px;margin-bottom:13px}}
+.picks .fav-pick .pick-teams{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:6px;font-size:17px;margin-bottom:13px}
+.pick-stats{margin:0 0 13px}
+.pick-stats-title{font-size:12px;font-weight:850;color:var(--ink);margin:0 0 7px;text-transform:uppercase;letter-spacing:.04em}
+.picks .pick-prob{padding:8px 2px;min-width:0;border:1px solid transparent}
+.picks .pick-prob strong{font-size:21px;font-weight:900}
+.picks .pick-prob>span{display:block;font-size:12px;line-height:1.25;margin-top:2px;font-weight:650}
+.picks .pick-prob.pick-prob-high{background:#b90613;border-color:#b90613;color:#fff}
+.picks .pick-prob.pick-prob-high>span{color:#fff;font-weight:800}
+.picks .pick-bar{height:5px;margin:6px 0 11px}
+.pick-goals{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}
+.pick-goal{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 10px;font-size:13px;line-height:1.3;color:#3f424b}
+.pick-goal+.pick-goal{border-top:1px solid var(--line)}
+.pick-goal b{font-size:15px;font-weight:900;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.picks .pick-insight{border-radius:8px;padding:7px 10px;gap:1px}
+.picks .pick-insight strong{font-size:16px}
+.picks .pick-details{align-items:center;margin-top:10px;padding-bottom:9px}
+.picks .pick-reason{margin-top:9px;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}
+@media(max-width:380px){.picks .fav-pick .pick-teams{font-size:16px;gap:4px}.picks .pick-prob>span{font-size:11px}.picks .pick-reason{font-size:12px}}
 </style></head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" href="/"><img src="/img/logo-256.webp" alt="" width="40" height="40"><span>ELİTVİZYON<small>MEDYA</small></span></a><a class="back" href="/spor/">Spor Haberleri</a></div></header>
@@ -55,5 +73,5 @@ main.wrap{padding:25px 0 40px}.notice{display:flex;gap:12px;align-items:flex-sta
 <div class="method"><section><h2>Bay Elit nasıl tahmin yapıyor?</h2><p>İstatistiksel Poisson modeli, takımların maç başına attığı ve yediği gollerden beklenen gol değerleri üretir. Puan ortalaması farkını ve ev sahibi avantajını yaklaşık olarak hesaba katar. Ev Sahibi Galibiyeti, Beraberlik ve Deplasman Galibiyeti olasılıklarını; en olası skoru, 3+ Gol Olasılığını ve İki Takım da Gol Atar olasılığını hesaplar. Maç yorumları doğrulanmış istatistikleri açıklar.</p><p>Kadro, sakatlık, fikstür yoğunluğu ve canlı durum modele otomatik dahil değildir. Yüzdeler geçmiş takım verilerine dayalı istatistiksel olasılıklardır; gerçek maç sonucunu garanti edemez.</p></section><section><h2>Veri kaynakları</h2><p id="statsDate">Takım istatistiklerinin tarihi veriyle birlikte gösterilir.</p><ul id="sources"></ul><p id="accuracy">Geçmiş tahmin sonuçları yayınlandıkça arşivde görünür.</p></section></div>
 </main><footer class="foot">© Elitvizyon Medya · <a href="/spor/">Spor Haberleri</a> · <a href="/gizlilik-politikasi/">Gizlilik Politikası</a> · <a href="/iletisim/">İletişim</a></footer>
 <noscript>Maç analizlerini görüntülemek için JavaScript etkin olmalıdır.</noscript>
-<script src="./bay-elit.js?v=5" defer></script>
+<script src="./bay-elit.js?v=6" defer></script>
 </body></html>
