@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/192395d83034105f/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T19:44:07+03:00</news:publication_date>
+      <news:title>Kayserispor&#x27;da Ömer Erdoğan&#x27;ın teknik ekibi belli oldu</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/c3c79c98b656c547/</loc>
     <news:news>
       <news:publication>
@@ -31,7 +42,18 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-30T19:23:00+03:00</news:publication_date>
-      <news:title>Ediz Gürel, Dünya Satranç Şampiyonası&#x27;nda finalde</news:title>
+      <news:title>Ediz Gürel Dünya Satranç Şampiyonası&#x27;nda finalde</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/ediz-gurel-dunya-satranc-sampiyonasi-nda-finalin-kapisini-araladi-f2ddec/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T19:23:00+03:00</news:publication_date>
+      <news:title>Ediz Gürel Dünya Satranç Şampiyonası&#x27;nda Finalin Kapısını Araladı</news:title>
     </news:news>
   </url>
   <url>
@@ -42,7 +64,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-30T19:21:49+03:00</news:publication_date>
-      <news:title>Kremlin&#x27;den S-400 açıklaması: Mülkiyet vurgusu</news:title>
+      <news:title>Kremlin&#x27;den S-400 açıklaması</news:title>
     </news:news>
   </url>
   <url>
@@ -64,7 +86,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-30T19:13:52+03:00</news:publication_date>
-      <news:title>İletişim Başkanlığı açıkladı: CİMER&#x27;e 2026&#x27;da 7 milyon 525 bin başvuru yapıldı!</news:title>
+      <news:title>CİMER&#x27;e 2026 yılında 7 milyon 525 bin başvuru yapıldı</news:title>
     </news:news>
   </url>
   <url>
@@ -1352,17 +1374,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T16:44:48+03:00</news:publication_date>
       <news:title>Üç aylar ve ramazan dönemi için 81 ile genelge gönderildi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/192395d83034105f/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T16:44:07+03:00</news:publication_date>
-      <news:title>Kayserispor&#x27;da Ömer Erdoğan&#x27;ın teknik ekibi belli oldu</news:title>
     </news:news>
   </url>
   <url>
@@ -10977,17 +10988,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T16:02:00+03:00</news:publication_date>
       <news:title>Yeni yıla girerken hava durumu nasıl olacak? Meteorolojiden tahminler geldi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/kimlik-ve-ehliyet-yenileme-uyarisi-665-bin-kisi-icin-kritik-sure-dar-63607f/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:01:23+03:00</news:publication_date>
-      <news:title>Kimlik ve ehliyet yenileme uyarısı: 665 bin kişi için kritik süre daralıyor</news:title>
     </news:news>
   </url>
 </urlset>
