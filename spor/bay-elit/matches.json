@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-31T01:01:13+03:00",
+  "updated": "2026-12-31T02:01:17+03:00",
   "date": "2026-12-31",
   "statsDate": "2026-12-31",
   "autoUpdated": true,
@@ -8,52 +8,52 @@
     {
       "id": "tur.1",
       "name": "Trendyol Süper Lig",
-      "updated": "2026-12-31T01:01:13+03:00"
+      "updated": "2026-12-31T02:01:17+03:00"
     },
     {
       "id": "uefa.champions",
       "name": "UEFA Şampiyonlar Ligi",
-      "updated": "2026-12-31T01:01:13+03:00"
+      "updated": "2026-12-31T02:01:17+03:00"
     },
     {
       "id": "uefa.europa",
       "name": "UEFA Avrupa Ligi",
-      "updated": "2026-12-31T01:01:13+03:00"
+      "updated": "2026-12-31T02:01:17+03:00"
     },
     {
       "id": "eng.1",
       "name": "Premier Lig",
-      "updated": "2026-12-31T01:01:13+03:00"
+      "updated": "2026-12-31T02:01:17+03:00"
     },
     {
       "id": "esp.1",
       "name": "La Liga",
-      "updated": "2026-12-31T01:01:13+03:00"
+      "updated": "2026-12-31T02:01:17+03:00"
     },
     {
       "id": "ita.1",
       "name": "Serie A",
-      "updated": "2026-12-31T01:01:13+03:00"
+      "updated": "2026-12-31T02:01:17+03:00"
     },
     {
       "id": "ger.1",
       "name": "Bundesliga",
-      "updated": "2026-12-31T01:01:13+03:00"
+      "updated": "2026-12-31T02:01:17+03:00"
     },
     {
       "id": "fra.1",
       "name": "Ligue 1",
-      "updated": "2026-12-31T01:01:13+03:00"
+      "updated": "2026-12-31T02:01:17+03:00"
     },
     {
       "id": "ned.1",
       "name": "Eredivisie",
-      "updated": "2026-12-31T01:01:13+03:00"
+      "updated": "2026-12-31T02:01:17+03:00"
     },
     {
       "id": "por.1",
       "name": "Primeira Liga",
-      "updated": "2026-12-31T01:01:13+03:00"
+      "updated": "2026-12-31T02:01:17+03:00"
     }
   ],
   "sources": [
@@ -239,9 +239,9 @@
         "points": 41
       },
       "awayStats": {
-        "played": 17,
+        "played": 18,
         "gf": 18,
-        "ga": 35,
+        "ga": 39,
         "points": 13
       },
       "status": "scheduled"
@@ -275,10 +275,10 @@
       "home": "Liverpool",
       "away": "Coventry City",
       "homeStats": {
-        "played": 17,
-        "gf": 24,
-        "ga": 17,
-        "points": 30
+        "played": 18,
+        "gf": 29,
+        "ga": 19,
+        "points": 33
       },
       "awayStats": {
         "played": 18,
@@ -407,9 +407,9 @@
         "points": 26
       },
       "awayStats": {
-        "played": 17,
-        "gf": 31,
-        "ga": 23,
+        "played": 18,
+        "gf": 33,
+        "ga": 28,
         "points": 28
       },
       "status": "scheduled"
@@ -632,10 +632,10 @@
       "home": "Chelsea",
       "away": "Newcastle United",
       "homeStats": {
-        "played": 17,
-        "gf": 33,
+        "played": 18,
+        "gf": 37,
         "ga": 30,
-        "points": 26
+        "points": 29
       },
       "awayStats": {
         "played": 18,
@@ -989,10 +989,10 @@
       "home": "Estoril",
       "away": "Maritimo",
       "homeStats": {
-        "played": 14,
-        "gf": 9,
-        "ga": 26,
-        "points": 6
+        "played": 15,
+        "gf": 10,
+        "ga": 27,
+        "points": 7
       },
       "awayStats": {
         "played": 15,
@@ -1100,9 +1100,9 @@
         "points": 19
       },
       "awayStats": {
-        "played": 17,
-        "gf": 31,
-        "ga": 23,
+        "played": 18,
+        "gf": 33,
+        "ga": 28,
         "points": 28
       },
       "status": "scheduled"
@@ -1163,10 +1163,10 @@
         "points": 17
       },
       "awayStats": {
-        "played": 17,
-        "gf": 24,
-        "ga": 17,
-        "points": 30
+        "played": 18,
+        "gf": 29,
+        "ga": 19,
+        "points": 33
       },
       "status": "scheduled"
     },
@@ -1268,10 +1268,10 @@
         "points": 13
       },
       "awayStats": {
-        "played": 17,
-        "gf": 33,
+        "played": 18,
+        "gf": 37,
         "ga": 30,
-        "points": 26
+        "points": 29
       },
       "status": "scheduled"
     },
@@ -1304,9 +1304,9 @@
       "home": "Ipswich Town",
       "away": "Coventry City",
       "homeStats": {
-        "played": 17,
+        "played": 18,
         "gf": 18,
-        "ga": 35,
+        "ga": 39,
         "points": 13
       },
       "awayStats": {
@@ -2039,10 +2039,10 @@
       "home": "Alverca",
       "away": "Maritimo",
       "homeStats": {
-        "played": 15,
-        "gf": 21,
-        "ga": 21,
-        "points": 18
+        "played": 16,
+        "gf": 22,
+        "ga": 22,
+        "points": 19
       },
       "awayStats": {
         "played": 15,
@@ -2381,10 +2381,10 @@
         "points": 15
       },
       "awayStats": {
-        "played": 14,
-        "gf": 9,
-        "ga": 26,
-        "points": 6
+        "played": 15,
+        "gf": 10,
+        "ga": 27,
+        "points": 7
       },
       "status": "scheduled"
     },
@@ -2711,10 +2711,10 @@
       "home": "Alverca",
       "away": "FC Porto",
       "homeStats": {
-        "played": 15,
-        "gf": 21,
-        "ga": 21,
-        "points": 18
+        "played": 16,
+        "gf": 22,
+        "ga": 22,
+        "points": 19
       },
       "awayStats": {
         "played": 16,
@@ -2921,10 +2921,10 @@
       "home": "Chelsea",
       "away": "Sunderland",
       "homeStats": {
-        "played": 17,
-        "gf": 33,
+        "played": 18,
+        "gf": 37,
         "ga": 30,
-        "points": 26
+        "points": 29
       },
       "awayStats": {
         "played": 18,
@@ -2963,10 +2963,10 @@
       "home": "Liverpool",
       "away": "Crystal Palace",
       "homeStats": {
-        "played": 17,
-        "gf": 24,
-        "ga": 17,
-        "points": 30
+        "played": 18,
+        "gf": 29,
+        "ga": 19,
+        "points": 33
       },
       "awayStats": {
         "played": 18,
@@ -3152,9 +3152,9 @@
       "home": "Aston Villa",
       "away": "Manchester United",
       "homeStats": {
-        "played": 17,
-        "gf": 31,
-        "ga": 23,
+        "played": 18,
+        "gf": 33,
+        "ga": 28,
         "points": 28
       },
       "awayStats": {
@@ -3641,9 +3641,9 @@
         "points": 26
       },
       "awayStats": {
-        "played": 17,
+        "played": 18,
         "gf": 18,
-        "ga": 35,
+        "ga": 39,
         "points": 13
       },
       "status": "scheduled"
@@ -4061,10 +4061,10 @@
         "points": 18
       },
       "awayStats": {
-        "played": 14,
-        "gf": 9,
-        "ga": 26,
-        "points": 6
+        "played": 15,
+        "gf": 10,
+        "ga": 27,
+        "points": 7
       },
       "status": "scheduled"
     },
@@ -4929,7 +4929,11 @@
         "ga": 17,
         "points": 30
       },
-      "status": "live"
+      "status": "finished",
+      "finalScore": [
+        2,
+        5
+      ]
     },
     {
       "id": "72221548",
@@ -4950,7 +4954,11 @@
         "ga": 30,
         "points": 26
       },
-      "status": "live"
+      "status": "finished",
+      "finalScore": [
+        0,
+        4
+      ]
     },
     {
       "id": "espn-401885356",
@@ -4971,7 +4979,11 @@
         "ga": 21,
         "points": 18
       },
-      "status": "live"
+      "status": "finished",
+      "finalScore": [
+        1,
+        1
+      ]
     },
     {
       "id": "72221538",
