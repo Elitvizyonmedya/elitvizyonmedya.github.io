@@ -1451,89 +1451,44 @@ def _save_cover(im, dst, Image):
 
 
 def seo_fetch_images(root, entries):
-    """Haber görsellerini /haber/<id>/kapak.webp olarak yerelde saklar (kaynak alan adı görünmesin diye).
-    RSS küçük boy görsel veriyorsa (ör. 720 px, 240 px) aynı görselin sunucudaki daha büyük sürümü alınır;
-    mevcut küçük kapaklar da bir kez büyük sürümle yenilenir (Google Discover >=1200 px genişlik önerir)."""
+    """Haber kapakları: kaynak kuruluşların fotoğrafları indirilmez; her otomatik haber
+    sitemize ait konuya uygun özgün görsel kütüphanesinden (img/sd/) kapak alır ve
+    /haber/<id>/kapak.webp olarak saklanır. Kapak zaten kütüphane görseliyse yeniden yazılmaz.
+    Videolu haberler ile korunan (elle eklenen) haberlerin mevcut kapağı korunur."""
     try:
-        from PIL import Image
+        vmap = load_video_map(root)
     except Exception:
-        print('SEO: Pillow yok, görseller site görseliyle değiştirilecek.')
-        Image = None
-    import io
-    todo = []
-    upgrade = []
+        vmap = {}
+    protected = set(globals().get('HABER_KEEP_IDS') or ()) | {k for k in vmap if not str(k).startswith('son-dakika/')}
+    changed = kept = 0
     for aid, it, cid in entries:
         dst = os.path.join(root, 'haber', aid, SEO_IMG_NAME)
-        u = it.get('image')
-        if os.path.exists(dst) and os.path.getsize(dst) > 0:
+        if aid in protected and os.path.exists(dst) and os.path.getsize(dst) > 0:
+            LOCAL_IMG[aid] = f'/haber/{aid}/{SEO_IMG_NAME}'; kept += 1
+            continue
+        rel = owned_image_path(root, aid, it.get('title'), it.get('summary'), it.get('tag') or cid)
+        src = os.path.join(root, rel.lstrip('/'))
+        try:
+            with open(src, 'rb') as f:
+                data = f.read()
+            same = False
+            if os.path.exists(dst):
+                with open(dst, 'rb') as f:
+                    same = f.read() == data
+            if not same:
+                os.makedirs(os.path.dirname(dst), exist_ok=True)
+                tmp = dst + '.tmp'
+                with open(tmp, 'wb') as f:
+                    f.write(data)
+                os.replace(tmp, dst)
+                changed += 1
             LOCAL_IMG[aid] = f'/haber/{aid}/{SEO_IMG_NAME}'
-            if Image and isinstance(u, str) and u.startswith('https://') and _hires_candidates(u):
-                try:
-                    with Image.open(dst) as cur:
-                        cw = cur.width
-                except Exception:
-                    cw = 0
-                if 0 < cw < 1200:
-                    upgrade.append((aid, u.strip(), dst, cw))
-        else:
-            if Image and isinstance(u, str) and u.startswith('https://'):
-                todo.append((aid, u.strip(), dst))
-    def work(job):
-        aid, u, dst = job
-        try:
-            im = None
-            for hu in _hires_candidates(u):
-                try:
-                    cand = _download_image(hu, Image, io)
-                    if cand.width >= 1200 or im is None or cand.width > im.width:
-                        im = cand
-                    if cand.width >= 1200: break
-                except Exception:
-                    pass
-            base = None
-            if im is None or im.width < 1200:
-                try:
-                    base = _download_image(u, Image, io)
-                except Exception:
-                    base = None
-            if base is not None and (im is None or base.width > im.width):
-                im = base
-            if im is None:
-                return aid, False
-            _save_cover(im, dst, Image)
-            return aid, True
-        except Exception:
-            return aid, False
-    def work_upgrade(job):
-        aid, u, dst, cw = job
-        best = None
-        for hu in _hires_candidates(u):
-            try:
-                cand = _download_image(hu, Image, io)
-            except Exception:
-                continue
-            if cand.width > cw * 1.1 and (best is None or cand.width > best.width):
-                best = cand
-            if cand.width >= 1200: break
-        if best is None:
-            return aid, False
-        try:
-            _save_cover(best, dst, Image)
-            return aid, True
-        except Exception:
-            return aid, False
-    ok = 0
-    if todo:
-        with cf.ThreadPoolExecutor(8) as ex:
-            for aid, good in ex.map(work, todo):
-                if good:
-                    LOCAL_IMG[aid] = f'/haber/{aid}/{SEO_IMG_NAME}'; ok += 1
-    up = 0
-    if upgrade:
-        with cf.ThreadPoolExecutor(8) as ex:
-            for aid, good in ex.map(work_upgrade, upgrade):
-                if good: up += 1
-    print(f'SEO: görseller {len(LOCAL_IMG)}/{len(entries)} yerelde ({ok} yeni indirildi, {up} küçük kapak büyük sürümle yenilendi).')
+        except Exception as e:
+            print('UYARI: özgün kapak yazılamadı', aid, type(e).__name__, e)
+            if os.path.exists(dst):
+                LOCAL_IMG[aid] = f'/haber/{aid}/{SEO_IMG_NAME}'
+    print(f'SEO: kapaklar özgün görsel kütüphanesinden ({len(LOCAL_IMG)}/{len(entries)} yerelde, {changed} güncellendi, {kept} korunan/videolu).')
+
 
 IMG_DIMS = {}
 def _img_dims(img_rel):
@@ -2513,6 +2468,216 @@ _BREAKING_TOPIC_RULES = [
 _BREAKING_AGENCY_RE = re.compile(r'hurriyet|hurimg|ntv|milliyet|milimaj|trt|haberturk|sozcu|cnnturk|cnn|dha|iha|anadolu|aa\.com', re.I)
 
 
+
+# ---------------------------------------------------------------------------
+# Özgün görsel kütüphanesi (WEB-123): otomatik derlenen haberlerde başka yayın
+# kuruluşlarının fotoğrafları kullanılmaz. Her haber, BAŞLIĞINA ve kategorisine göre
+# sitemize ait konuya uygun görsellerden birini alır (img/sd/). Aynı haber hep aynı
+# görseli alır (kimlikten kararlı seçim). Köşe yazıları, röportajlar, korunan ve
+# videolu haberlere dokunulmaz.
+# ---------------------------------------------------------------------------
+OWNED_IMG_PREFIX = '/img/sd/'
+OWNED_TOPIC_VARIANTS = {
+    'deprem': ['deprem'],
+    'enkaz': ['enkaz'],
+    'yangin': ['yangin'],
+    'basketbol': ['basketbol', 'spor-3'],
+    'spor': ['spor', 'spor-2', 'spor-3'],
+    'kaza': ['kaza'],
+    'trafik': ['trafik', 'trafik-2'],
+    'kar': ['kar', 'kar-2'],
+    'firtina': ['firtina'],
+    'hava': ['hava'],
+    'saglik': ['saglik', 'saglik-2'],
+    'egitim': ['egitim', 'egitim-2'],
+    'borsa': ['borsa'],
+    'altin': ['altin', 'ekonomi-2'],
+    'ekonomi': ['ekonomi', 'ekonomi-2', 'ekonomi-3'],
+    'konut': ['konut'],
+    'enerji': ['enerji'],
+    'teknoloji': ['teknoloji', 'teknoloji-2', 'teknoloji-3'],
+    'yargi': ['yargi', 'yargi-2'],
+    'polis': ['polis'],
+    'siyaset': ['siyaset', 'siyaset-2', 'meclis', 'gundem-3'],
+    'meclis': ['meclis', 'siyaset-2', 'gundem-3'],
+    'belediye': ['belediye', 'belediye-ofis', 'gundem-2'],
+    'savas': ['savas', 'dunya'],
+    'dunya': ['dunya', 'dunya-2'],
+    'ucak': ['dunya-3', 'dunya'],
+    'deniz': ['deniz'],
+    'tarim': ['tarim'],
+    'dizi': ['dizi', 'magazin-3', 'magazin'],
+    'magazin': ['magazin', 'magazin-2', 'magazin-3', 'dizi'],
+    'gundem': ['gundem', 'gundem-2', 'gundem-3', 'gundem-4'],
+}
+# (konu, [anahtar sözcükler]) — sıra önemli. Eşleşme sözcük başında olur, Türkçe ekler kabul edilir.
+OWNED_TOPIC_RULES = [
+    ('deprem', ['deprem', 'sarsıntı', 'artçı', 'fay hatt']),
+    ('enkaz', ['enkaz', 'bina çök', 'çöken bina', 'göçük']),
+    ('yangin', ['yangın', 'itfaiye']),
+    ('kaza', ['kaza', 'trafik kazası', 'zincirleme kaza']),
+    ('basketbol', ['basketbol', 'voleybol', 'potada', 'euroleague', 'nba']),
+    ('kar', ['kar yağ', 'kar yağış', 'yoğun kar', 'tipi', 'buzlanma', 'kış şart']),
+    ('firtina', ['fırtına', 'hortum', 'lodos']),
+    ('hava', ['sağanak', 'sel', 'su baskın', 'hava durumu', 'meteoroloji', 'kuvvetli yağış', 'aşırı yağış']),
+    ('belediye', ['belediye']),
+    ('trafik', ['trafik', 'otoyol', 'ulaşım', 'toplu taşıma', 'metro', 'tramvay', 'otobüs', 'raylı sistem']),
+    ('saglik', ['sağlık', 'hastane', 'doktor', 'ameliyat', 'virüs', 'salgın', 'hastalık']),
+    ('egitim', ['eğitim', 'okul', 'öğrenci', 'sınav', 'üniversite', 'öğretmen', 'lgs', 'yks', 'meb']),
+    ('altin', ['altın', 'gram altın', 'çeyrek altın']),
+    ('borsa', ['borsa', 'bist', 'hisse sened']),
+    ('konut', ['konut', 'kira', 'emlak', 'toki']),
+    ('enerji', ['akaryakıt', 'benzin', 'motorin', 'mazot', 'doğalgaz', 'doğal gaz', 'elektrik', 'petrol', 'rafineri', 'nükleer santral', 'ngs']),
+    ('tarim', ['tarım', 'buğday', 'hasat', 'fındık', 'rekolte']),
+    ('dizi', ['dizi', 'fragman', 'sinema', 'film', 'şarkıcı', 'konser', 'oyuncu', 'tiyatro', 'yeşilçam', 'müzikal', 'reyting', 'ekran']),
+    ('spor', ['futbol', 'spor', 'galatasaray', 'fenerbahçe', 'beşiktaş', 'trabzonspor', 'süper lig', 'milli takım', 'teknik direktör', 'derbi', 'maç', 'transfer', 'kupa', 'stadyum', 'fk', 'sporcu']),
+    ('ucak', ['uçak', 'havaliman', 'uçuş', 'havayolu']),
+    ('deniz', ['gemi', 'tanker', 'boğaz', 'liman']),
+    ('savas', ['savaş', 'asker', 'füze', 'çatışma', 'ateşkes', 'esir takası', 'gazze', 's-400']),
+    ('yargi', ['mahkeme', 'dava', 'yargı', 'savcı', 'savcılık', 'adliye', 'beraat', 'tahliye']),
+    ('polis', ['polis', 'jandarma', 'uyuşturucu', 'kaçakçı', 'çete', 'cinayet', 'gözaltı', 'suç örgüt']),
+    ('meclis', ['meclis', 'tbmm']),
+    ('siyaset', ['milletvekil', 'cumhurbaşkan', 'seçim', 'muhalefet', 'kabine', 'bakan', 'diplomasi', 'erdoğan']),
+    ('teknoloji', ['teknoloji', 'yapay zeka', 'yapay zekâ', 'siber', 'yazılım', 'telefon', 'iphone', 'bilgisayar', 'laptop', 'robot', 'uygulama', 'samsung', 'google', 'microsoft', 'openai', 'çip', 'uzay']),
+    ('ekonomi', ['ekonomi', 'dolar', 'euro', 'avro', 'enflasyon', 'faiz', 'merkez bankası', 'asgari ücret', 'emekli', 'maaş', 'zam', 'vergi', 'bütçe', 'ihracat', 'piyasa', 'kredi', 'piyango', 'istihdam', 'işsizlik', 'fiyat']),
+    ('dunya', ['birleşmiş milletler', 'zirve', 'nato', 'avrupa birliği']),
+]
+_OWNED_RISKY = {'deprem', 'enkaz', 'yangin', 'kaza', 'polis'}
+OWNED_CAT_ALLOWED = {
+    'spor': {'spor', 'basketbol'},
+    'teknoloji': {'teknoloji'},
+    'magazin': {'magazin', 'dizi'},
+    'ekonomi': {'ekonomi', 'altin', 'borsa', 'konut', 'enerji', 'tarim'},
+    'dünya': {'dunya', 'savas', 'ucak', 'deniz', 'siyaset', 'teknoloji', 'saglik', 'kar', 'hava', 'firtina', 'yargi'} | _OWNED_RISKY,
+    'gündem': None,
+}
+OWNED_CAT_NEUTRAL = {'spor': 'spor', 'teknoloji': 'teknoloji', 'magazin': 'magazin', 'ekonomi': 'ekonomi', 'dünya': 'dunya', 'gündem': 'gundem'}
+OWNED_PINNED = {'69838547b74c9b02': 'belediye-ofis'}
+
+_OWNED_SUFFIXES = set('''
+a e ı i u ü ya ye
+ı i u ü yı yi yu yü sı si su sü
+ın in un ün nın nin nun nün
+ım im um üm
+da de ta te nda nde
+dan den tan ten ndan nden
+la le yla yle
+lar ler ları leri lara lere larda lerde lardan lerden ların lerin
+daki deki taki teki ndaki ndeki
+sinde sında sindeki sındaki
+larla lerle
+lı li lu lü
+lık lik luk lük lığı liği luğu lüğü
+ca ce ça çe
+cı ci cu cü çı çi çu çü
+dır dir dur dür tır tir tur tür
+ken
+sa se
+m n
+ında inde unda ünde nda nde
+mız miz muz müz nız niz nuz nüz
+dı di du dü tı ti tu tü
+'''.split())
+_OWNED_SOFT = {'k': 'ğ', 'p': 'b', 't': 'd', 'ç': 'c'}
+# Önek olarak eşleşmesine izin verilen anahtarlar (bileşik sözcük başlangıcı)
+_OWNED_PREFIX_OK = {'kar yağ', 'kar yağış', 'hisse sened', 'suç örgüt', 'fay hatt', 'bina çök', 'çöken bina', 'yoğun kar', 'kış şart', 'gram altın', 'çeyrek altın', 'doğal gaz', 'nükleer santral', 'süper lig', 'milli takım', 'teknik direktör', 'esir takası', 'merkez bankası', 'asgari ücret', 'yapay zeka', 'yapay zekâ', 'hava durumu', 'kuvvetli yağış', 'aşırı yağış', 'su baskın', 'toplu taşıma', 'raylı sistem', 'birleşmiş milletler', 'avrupa birliği', 'zincirleme kaza', 'trafik kazası'}
+
+
+def _owned_lower(s):
+    return str(s or '').replace('İ', 'i').replace('I', 'ı').lower().replace('\u0307', '')
+
+
+def _owned_tokens(text):
+    t = _owned_lower(text).replace('’', "'").replace('`', "'")
+    t = t.replace("'", '')
+    return re.findall(r'[0-9a-zçğıöşü\-]+', t)
+
+
+def _owned_word_ok(word, key, prefix_ok=False):
+    if word == key:
+        return True
+    if word.startswith(key):
+        rest = word[len(key):]
+        if rest in _OWNED_SUFFIXES:
+            return True
+        if prefix_ok:
+            return True
+    if key and key[-1] in _OWNED_SOFT:
+        soft = key[:-1] + _OWNED_SOFT[key[-1]]
+        if word.startswith(soft):
+            rest = word[len(soft):]
+            if rest and rest in _OWNED_SUFFIXES:
+                return True
+    return False
+
+
+def _owned_phrase_in(tokens, key):
+    parts = _owned_tokens(key)
+    if not parts:
+        return False
+    n = len(parts)
+    last_prefix = key in _OWNED_PREFIX_OK or (n == 1 and key in _OWNED_PREFIX_OK)
+    # tek sözcüklü anahtarlarda önek kabulü: yalnızca uzun ve ayırt edici olanlar
+    if n == 1 and len(parts[0]) >= 6 and parts[0] in {'havaliman', 'milletvekil', 'cumhurbaşkan', 'belediye'}:
+        last_prefix = True
+    for i in range(0, len(tokens) - n + 1):
+        if not all(tokens[i + j] == parts[j] for j in range(n - 1)):
+            continue
+        w = tokens[i + n - 1]
+        if _owned_word_ok(w, parts[-1], last_prefix):
+            return True
+        if n > 1 and len(parts[-1]) >= 3 and w.startswith(parts[-1]):
+            return True
+    return False
+
+
+def _owned_cat_key(category):
+    c = _owned_lower(category).strip()
+    c = {'gundem': 'gündem', 'dunya': 'dünya'}.get(c, c)
+    if c in OWNED_CAT_NEUTRAL:
+        return c
+    return 'gündem'
+
+
+def owned_topic(title, summary='', category=''):
+    cat = _owned_cat_key(category)
+    allowed = OWNED_CAT_ALLOWED.get(cat)
+    tokens = _owned_tokens(title)
+    low = _owned_lower(title)
+    for topic, keys in OWNED_TOPIC_RULES:
+        if allowed is not None and topic not in allowed:
+            continue
+        for k in keys:
+            if _owned_phrase_in(tokens, k):
+                if topic == 'trafik' and ('politika trafi' in low or 'diplomasi trafi' in low):
+                    continue
+                return topic
+    return OWNED_CAT_NEUTRAL.get(cat, 'gundem')
+
+
+def _fnv1a(s):
+    h = 2166136261
+    for b in str(s or '').encode('utf-8'):
+        h ^= b
+        h = (h * 16777619) & 0xFFFFFFFF
+    return h
+
+
+def owned_image_name(key, title, summary='', category=''):
+    if key in OWNED_PINNED:
+        return OWNED_PINNED[key]
+    variants = OWNED_TOPIC_VARIANTS.get(owned_topic(title, summary, category)) or OWNED_TOPIC_VARIANTS['gundem']
+    return variants[_fnv1a(key or title) % len(variants)]
+
+
+def owned_image_path(root, key, title, summary='', category=''):
+    """Site içi yol: /img/sd/<ad>.webp (dosya yoksa gundem.webp)."""
+    name = owned_image_name(key, title, summary, category)
+    if not os.path.exists(os.path.join(root, 'img', 'sd', name + '.webp')):
+        name = 'gundem'
+    return OWNED_IMG_PREFIX + name + '.webp'
+
+
 def breaking_topic_image(title, summary='', category=''):
     """Konuya uygun yerel yedek görsel (https://elitvizyon.net/img/sd/<konu>.webp)."""
     t = f'{title or ""} {summary or ""}'.lower()
@@ -2529,12 +2694,19 @@ def breaking_topic_image(title, summary='', category=''):
 
 
 def breaking_image(row):
-    """Satırın görseli: yalnızca kendi depomuzdaki/sitemizdeki adresler kabul edilir; yoksa konu yedek görseli."""
-    u = str((row or {}).get('image_url') or '').strip()
-    if u.startswith('https://') and (u.startswith(BREAKING_STORAGE_PREFIX) or u.startswith(BREAKING_TOPIC_PREFIX)) \
-            and not _BREAKING_AGENCY_RE.search(u):
+    """Son Dakika görseli: yalnızca sitemize ait özgün konu kütüphanesi (img/sd/) kullanılır.
+    Kaynak kuruluş fotoğraflarının kopyalandığı sd-gorsel deposu artık gösterilmez.
+    Korunan (elle eklenen) Son Dakika sayfasının kendi görseli korunur."""
+    row = row or {}
+    slug = str(row.get('slug') or '')
+    u = str(row.get('image_url') or '').strip()
+    if slug and slug in BREAKING_KEEP_SLUGS and u.startswith(SITE + '/img/'):
         return u
-    return breaking_topic_image((row or {}).get('title'), (row or {}).get('summary'), (row or {}).get('category'))
+    # Videosu bağlı Son Dakika haberinin mevcut görseli (video kapağı) korunur
+    if slug and ('son-dakika/' + slug) in load_video_map() and u.startswith('https://') and (u.startswith(SITE + '/') or u.startswith(BREAKING_STORAGE_PREFIX)):
+        return u
+    key = slug or str(row.get('id') or '') or str(row.get('title') or '')
+    return SITE + owned_image_path(ROOT, key, row.get('title'), row.get('summary'), row.get('category'))
 
 
 def _breaking_thumb_html(row, href, cls='sd-thumb', video=False):
@@ -2901,10 +3073,89 @@ def render_breaking_hub_page(rows):
     if(m[c]) return '/img/sd/' + m[c] + '.webp';
     return '/img/sd/gundem.webp';
   }
+  var OWNED_VARIANTS = """ + json.dumps(OWNED_TOPIC_VARIANTS, ensure_ascii=False) + """;
+  var OWNED_RULES = """ + json.dumps(OWNED_TOPIC_RULES, ensure_ascii=False) + """;
+  var OWNED_ALLOWED = """ + json.dumps({k: (sorted(v) if v is not None else None) for k, v in OWNED_CAT_ALLOWED.items()}, ensure_ascii=False) + """;
+  var OWNED_NEUTRAL = """ + json.dumps(OWNED_CAT_NEUTRAL, ensure_ascii=False) + """;
+  var OWNED_SUFFIX = """ + json.dumps(sorted(_OWNED_SUFFIXES), ensure_ascii=False) + """;
+  var OWNED_PREFIX_OK = """ + json.dumps(sorted(_OWNED_PREFIX_OK), ensure_ascii=False) + """;
+  var OWNED_KEEP = """ + json.dumps(sorted(BREAKING_KEEP_SLUGS), ensure_ascii=False) + """;
+  var OWNED_VIDEO_SD = """ + json.dumps({s_: 1 for s_ in _sd_video_slugs()}) + """;
+  function fnv1a(s){
+    var h = 0x811c9dc5, b = new TextEncoder().encode(String(s || ''));
+    for(var i=0;i<b.length;i++){ h ^= b[i]; h = Math.imul(h, 0x01000193) >>> 0; }
+    return h >>> 0;
+  }
+  function ownedLower(s){ return String(s || '').replace(/İ/g, 'i').replace(/I/g, 'ı').toLowerCase().replace(/\u0307/g, ''); }
+  function ownedTokens(text){
+    var t = ownedLower(text).replace(/[’`]/g, "'").replace(/'/g, '');
+    return t.match(/[0-9a-zçğıöşü-]+/g) || [];
+  }
+  function ownedWordOk(word, key, prefixOk){
+    if(word === key) return true;
+    if(word.indexOf(key) === 0){
+      var rest = word.slice(key.length);
+      if(OWNED_SUFFIX.indexOf(rest) !== -1) return true;
+      if(prefixOk) return true;
+    }
+    var soft = {k:'ğ', p:'b', t:'d', 'ç':'c'};
+    var last = key.charAt(key.length - 1);
+    if(key && soft[last]){
+      var sk = key.slice(0, -1) + soft[last];
+      if(word.indexOf(sk) === 0){
+        var r2 = word.slice(sk.length);
+        if(r2 && OWNED_SUFFIX.indexOf(r2) !== -1) return true;
+      }
+    }
+    return false;
+  }
+  function ownedPhraseIn(tokens, key){
+    var parts = ownedTokens(key);
+    if(!parts.length) return false;
+    var n = parts.length;
+    var lastPrefix = OWNED_PREFIX_OK.indexOf(key) !== -1;
+    if(n === 1 && parts[0].length >= 6 && ['havaliman','milletvekil','cumhurbaşkan','belediye'].indexOf(parts[0]) !== -1) lastPrefix = true;
+    for(var i = 0; i <= tokens.length - n; i++){
+      var ok = true;
+      for(var j = 0; j < n - 1; j++){ if(tokens[i+j] !== parts[j]){ ok = false; break; } }
+      if(!ok) continue;
+      var w = tokens[i + n - 1];
+      if(ownedWordOk(w, parts[n-1], lastPrefix)) return true;
+      if(n > 1 && parts[n-1].length >= 3 && w.indexOf(parts[n-1]) === 0) return true;
+    }
+    return false;
+  }
+  function ownedCatKey(c){
+    c = ownedLower(c).trim();
+    if(c === 'gundem') c = 'gündem';
+    if(c === 'dunya') c = 'dünya';
+    return OWNED_NEUTRAL.hasOwnProperty(c) ? c : 'gündem';
+  }
+  function ownedTopic(r){
+    var cat = ownedCatKey(r.category);
+    var allowed = OWNED_ALLOWED[cat];
+    var tokens = ownedTokens(r.title);
+    var low = ownedLower(r.title);
+    for(var i = 0; i < OWNED_RULES.length; i++){
+      var topic = OWNED_RULES[i][0], keys = OWNED_RULES[i][1];
+      if(allowed && allowed.indexOf(topic) === -1) continue;
+      for(var k = 0; k < keys.length; k++){
+        if(ownedPhraseIn(tokens, keys[k])){
+          if(topic === 'trafik' && (low.indexOf('politika trafi') !== -1 || low.indexOf('diplomasi trafi') !== -1)) continue;
+          return topic;
+        }
+      }
+    }
+    return OWNED_NEUTRAL[cat] || 'gundem';
+  }
   function imgOf(r){
-    var u = String((r && r.image_url) || '').trim();
-    if(/^https:\\/\\//.test(u) && (u.indexOf(SB_STORE) === 0 || u.indexOf('https://elitvizyon.net/img/sd/') === 0) && !/hurriyet|hurimg|ntv|milliyet|milimaj|trt|haberturk|sozcu|cnn|dha|iha|anadolu/i.test(u)) return u;
-    return topicImg(r || {});
+    r = r || {};
+    var u = String(r.image_url || '').trim();
+    if(r.slug && OWNED_KEEP.indexOf(r.slug) !== -1 && u.indexOf('https://elitvizyon.net/img/') === 0) return u;
+    if(r.slug && OWNED_VIDEO_SD[r.slug] && /^https:[/][/]/.test(u) && (u.indexOf('https://elitvizyon.net/') === 0 || u.indexOf(SB_STORE) === 0)) return u;
+    var v = OWNED_VARIANTS[ownedTopic(r)] || OWNED_VARIANTS['gundem'];
+    var key = r.slug || r.id || r.title || '';
+    return '/img/sd/' + v[fnv1a(key) % v.length] + '.webp';
   }
   var SD_VIDEOS = """ + json.dumps({s_: 1 for s_ in _sd_video_slugs()}) + """;
   function thumbHtml(r, href){
