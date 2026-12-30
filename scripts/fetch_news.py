@@ -1834,6 +1834,9 @@ def kose_urls(root):
         dirnames[:] = sorted(d for d in dirnames if re.match(r'^[a-z0-9-]+$', d))
         if dirpath == base or 'index.html' not in filenames:
             continue
+        with open(os.path.join(dirpath, 'index.html'), encoding='utf-8', errors='replace') as fh:
+            if '<meta http-equiv="refresh"' in fh.read(4096):
+                continue
         rel = os.path.relpath(dirpath, base).replace(os.sep, '/')
         urls.append(f'{SITE}/kose-yazilari/{rel}/')
     return urls
