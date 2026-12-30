@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/b6ba09b632aca9ab/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T21:09:46+03:00</news:publication_date>
+      <news:title>Moğolistan&#x27;da 11 yaşındaki çocuk ülkenin en yüksek rütbeli Budist lideri ilan edildi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/cb0e2982ec5c046c/</loc>
     <news:news>
       <news:publication>
@@ -1154,17 +1165,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T18:16:00+03:00</news:publication_date>
       <news:title>İstanbul&#x27;da mesai bitimiyle trafik yoğunluğu zirve yaptı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/b6ba09b632aca9ab/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:09:46+03:00</news:publication_date>
-      <news:title>Moğolistan&#x27;da 11 yaşındaki çocuk ülkenin en yüksek rütbeli Budist lideri ilan edildi</news:title>
     </news:news>
   </url>
   <url>
