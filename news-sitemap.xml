@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/d7e303defd98fe5b/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T16:46:22+03:00</news:publication_date>
+      <news:title>O Ses Türkiye Yılbaşı Özel Programı İçin Geri Sayım Başladı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/32d1258a26f7fa82/</loc>
     <news:news>
       <news:publication>
@@ -30,7 +41,7 @@
         <news:name>Elitvizyon Medya</news:name>
         <news:language>tr</news:language>
       </news:publication>
-      <news:publication_date>2026-12-30T16:29:00+03:00</news:publication_date>
+      <news:publication_date>2026-12-30T16:31:56+03:00</news:publication_date>
       <news:title>Kadir Ezildi program çekiminde sandalyeden düşerek yaralandı</news:title>
     </news:news>
   </url>
@@ -131,6 +142,17 @@
       </news:publication>
       <news:publication_date>2026-12-30T16:19:14+03:00</news:publication_date>
       <news:title>Türkiye genelindeki organize sanayi bölgesi sayısı 376&#x27;ya yükseldi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/7d163b066dc0170c/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T16:15:23+03:00</news:publication_date>
+      <news:title>Fenerbahçe&#x27;den İspanya&#x27;da golcü takviyesi hamlesi</news:title>
     </news:news>
   </url>
   <url>
@@ -241,6 +263,17 @@
       </news:publication>
       <news:publication_date>2026-12-30T16:06:00+03:00</news:publication_date>
       <news:title>Trabzonspor ile Turkcell arasında kapsamlı sponsorluk anlaşması imzalandı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/3698d5021cc2023f/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T16:05:55+03:00</news:publication_date>
+      <news:title>Edirne&#x27;de 20 yıllık faili meçhul cinayet dosyasında baba tutuklandı</news:title>
     </news:news>
   </url>
   <url>
@@ -1659,7 +1692,7 @@
         <news:language>tr</news:language>
       </news:publication>
       <news:publication_date>2026-12-30T13:53:14+03:00</news:publication_date>
-      <news:title>AK Partili Yayman&#x27;dan Terörsüz Türkiye açıklaması</news:title>
+      <news:title>AK Parti&#x27;li Yayman&#x27;dan &quot;sessiz devrim&quot; vurgusu</news:title>
     </news:news>
   </url>
   <url>
@@ -1770,17 +1803,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T13:47:00+03:00</news:publication_date>
       <news:title>Ankara&#x27;da sırt ağrısı tedavisi sırasında akciğeri delinen hasta hukuk mücadelesi başlattı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/d7e303defd98fe5b/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T13:46:22+03:00</news:publication_date>
-      <news:title>O Ses Türkiye Yılbaşı Özel Programı İçin Geri Sayım Başladı</news:title>
     </news:news>
   </url>
   <url>
@@ -10966,28 +10988,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T14:01:14+03:00</news:publication_date>
       <news:title>Piyasalarda S&amp;P 500 Teknik Göstergeleri</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/4c162a7b67689333/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:59:50+03:00</news:publication_date>
-      <news:title>Dolar ve avro güne yükselişle başladı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/ac1c024e7895bc7a/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:58:00+03:00</news:publication_date>
-      <news:title>Microsoft Üst Yöneticisi Nadella&#x27;dan yapay zeka açıklaması</news:title>
     </news:news>
   </url>
 </urlset>
