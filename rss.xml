@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 01:10:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:13:11 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>ABD'de korkutan kaza: İki F-16 pistte çarpışıp alev aldı!</title>
@@ -16,6 +16,15 @@
       <pubDate>Wed, 30 Dec 2026 01:06:03 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/cd2fb6aaa8dcb0a1/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>ABD'de yolcu uçağında bomba ihbarı</title>
+      <link>https://elitvizyon.net/haber/bdea1e7b4a9eba90/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/bdea1e7b4a9eba90/</guid>
+      <description>ABD'de Frontier Airlines'a ait yolcu uçağı, bomba ihbarı üzerine New York'taki havalimanına güvenli şekilde iniş yaptı. Güvenlik güçlerinin uçakta yaptığı aramada şüpheli bir…</description>
+      <pubDate>Wed, 30 Dec 2026 01:02:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/bdea1e7b4a9eba90/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Hasta ve çalışan hakları için yeni düzenleme</title>
@@ -448,15 +457,6 @@
       <pubDate>Tue, 29 Dec 2026 19:16:02 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/2104516bfa6081f6/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Survivor Sahra Işık'tan şoke eden nafaka suçlaması! 'Aman İdris Aybirdi duymasın'</title>
-      <link>https://elitvizyon.net/haber/ba93fc94fd4ec14a/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/ba93fc94fd4ec14a/</guid>
-      <description>'Survivor' denince akla ilk gelen isimlerden biri olan Sahra Işık, İdris Aybirdi ile ilgili şaşırtan bir iddiada bulundu. Ayrıldığı eski eşinin 4 aydır nafaka ödemediğini belirten…</description>
-      <pubDate>Tue, 29 Dec 2026 19:14:42 +0000</pubDate>
-      <category>MAGAZİN</category>
-      <media:content url="https://elitvizyon.net/haber/ba93fc94fd4ec14a/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
