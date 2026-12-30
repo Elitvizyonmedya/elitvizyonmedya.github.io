@@ -36,13 +36,62 @@ function card(m){
  else body='<div class="favorite">Yeterli takım verisi yok; olasılık üretilmedi.</div>';
  return '<article class="card '+(p&&p.strength>=55?'focus':'')+'"><div class="meta"><span class="league">'+esc(m.league)+'</span><time datetime="'+esc(m.kickoff)+'">'+dateFmt(m.kickoff,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'})+' TSİ</time><button class="bookmark" type="button" data-save="'+esc(String(m.id))+'" aria-label="'+esc(m.home+' - '+m.away+' takip listesi')+'" aria-pressed="'+saved.has(String(m.id))+'">'+(saved.has(String(m.id))?'★ Takipte':'☆ Takip et')+'</button></div><div class="teams"><div class="team"><span class="avatar">'+esc(initial(m.home))+'</span>'+esc(m.home)+'</div><span class="vs">VS</span><div class="team"><span class="avatar">'+esc(initial(m.away))+'</span>'+esc(m.away)+'</div></div>'+body+(m.note?'<p class="note"><strong>Bay Elit yorumu:</strong> '+esc(m.note)+'</p>':'')+'<div class="matchfoot"><span>'+status+'</span>'+(p?'<span>Puan ortalaması: '+(m.homeStats.points/m.homeStats.played).toFixed(2)+' / '+(m.awayStats.points/m.awayStats.played).toFixed(2)+'</span>':'')+'</div></article>';
 }
+function featuredInsight(p){
+ const labels=['Ev Sahibi Galibiyeti','Beraberlik','Deplasman Galibiyeti'];
+ const choices=[{type:'result',label:labels[p.top],value:p.pct[p.top]},{type:'goals',label:'3+ Gol Olasılığı',value:p.over},{type:'both',label:'İki Takım da Gol Atar',value:p.btts}];
+ // Belirgin bir maç sonucu olasılığı varsa doğrudan sonucu öne çıkar; aksi halde en yüksek gol göstergesini seç.
+ if(choices[0].value>=55)return choices[0];
+ return choices.reduce((best,c)=>c.value>best.value?c:best,choices[0]);
+}
 function favoriteMatches(list,now=Date.now()){
- return list.map(m=>({m,p:probabilities(m)})).filter(({m,p})=>m.status==='scheduled'&&Date.parse(m.kickoff)>now&&p&&p.top!==1&&p.pct[p.top]>=55).sort((a,b)=>b.p.strength-a.p.strength).slice(0,3);
+ const seen=new Set(),candidates=[];
+ for(const m of list){
+  if(!validMatch(m)||m.status!=='scheduled'||Date.parse(m.kickoff)<=now||seen.has(String(m.id)))continue;
+  const p=probabilities(m);if(!p)continue;
+  seen.add(String(m.id));
+  const supplied=typeof m.confidence==='number'?m.confidence:typeof m.modelConfidence==='number'?m.modelConfidence:null;
+  const explicit=supplied!==null&&Number.isFinite(supplied)&&supplied>=0&&supplied<=100;
+  const strength=explicit?supplied:p.strength;
+  const strong=(explicit?supplied:p.pct[p.top])>=55;
+  candidates.push({m,p,strength,strong,insight:featuredInsight(p)});
+ }
+ candidates.sort((a,b)=>Number(b.strong)-Number(a.strong)||b.strength-a.strength||Date.parse(a.m.kickoff)-Date.parse(b.m.kickoff));
+ return candidates.slice(0,3);
+}
+function featuredScore(m,p){
+ for(const key of ['predictedScore','mostLikelyScore','likelyScore']){
+  const s=m[key];
+  if(Array.isArray(s)&&s.length===2&&s.every(x=>Number.isInteger(x)&&x>=0))return s.join('–');
+  if(typeof s==='string'&&/^\d+\s*[-–:]\s*\d+$/.test(s.trim()))return s.trim();
+ }
+ return p.score;
+}
+function featuredReason(m,p,insight){
+ const h=m.homeStats,a=m.awayStats,n=x=>x.toLocaleString('tr-TR',{minimumFractionDigits:2,maximumFractionDigits:2});
+ if(insight.type==='goals')return 'Maç başına toplam gol ortalaması: '+n((h.gf+h.ga)/h.played)+' / '+n((a.gf+a.ga)/a.played)+'.';
+ if(insight.type==='both')return 'Maç başına atılan gol: '+m.home+' '+n(h.gf/h.played)+', '+m.away+' '+n(a.gf/a.played)+'.';
+ if(p.top===1)return 'Maç başına puan: '+m.home+' '+n(h.points/h.played)+', '+m.away+' '+n(a.points/a.played)+'.';
+ const home=p.top===0,t=home?h:a,o=home?a:h,tn=home?m.home:m.away,on=home?m.away:m.home;
+ return 'Maç başına puan: '+tn+' '+n(t.points/t.played)+', '+on+' '+n(o.points/o.played)+'.';
 }
 function renderFavorites(){
  const picks=data?.date===localDay()?favoriteMatches(records):[];
- const msg=data?.date!==localDay()?'Bugünün bülteni henüz güncellenmedi.':'Şu anda %55 ve üzeri galibiyet olasılığı olan yaklaşan maç bulunmuyor.';
- $('favoriteBoard').innerHTML=picks.length?picks.map(({m,p})=>'<article class="fav-pick"><span class="match-label">'+esc(m.league)+' · <time datetime="'+esc(m.kickoff)+'">'+dateFmt(m.kickoff,{hour:'2-digit',minute:'2-digit',hourCycle:'h23'})+' TSİ</time></span><h3>'+esc(m.home)+' – '+esc(m.away)+'</h3><div class="fav-pct"><span>Modelin favorisi<b>'+esc(p.top===0?m.home:m.away)+'</b></span><strong>%'+p.pct[p.top]+'</strong></div><div class="fav-meter" aria-hidden="true"><i style="width:'+p.pct[p.top]+'%"></i></div></article>').join(''):'<div class="fav-empty">'+esc(msg)+'</div>';
+ const msg=data?.date!==localDay()?'Bugünün bülteni henüz güncellenmedi.':'Şu anda analiz edilebilecek yaklaşan maç bulunmuyor.';
+ const markup=picks.length?picks.map(({m,p,strength,insight},i)=>{
+  const score=featuredScore(m,p),reason=featuredReason(m,p,insight);
+  const dayOpts={year:'numeric',month:'2-digit',day:'2-digit'};
+  const sameDay=dateFmt(m.kickoff,dayOpts)===dateFmt(Date.now(),dayOpts);
+  const time=dateFmt(m.kickoff,sameDay?{hour:'2-digit',minute:'2-digit',hourCycle:'h23'}:{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+  return '<article class="fav-pick"><div class="pick-top"><span class="pick-number" aria-label="'+(i+1)+'. seçim">'+(i+1)+'</span><span class="match-label"><b>'+esc(m.league)+'</b><time datetime="'+esc(m.kickoff)+'">'+time+' TSİ</time></span></div><h3 class="pick-teams"><span>'+esc(m.home)+'</span><small>VS</small><span>'+esc(m.away)+'</span></h3><div class="pick-insight"><small>Öne Çıkan Analiz</small><strong>'+esc(insight.label)+' · %'+insight.value+'</strong></div><div class="fav-meter" aria-hidden="true"><i style="width:'+insight.value+'%"></i></div><div class="pick-details">'+(score?'<span>Olası skor <b>'+esc(score)+'</b></span>':'')+'<span>Model güveni <b>%'+Math.round(strength)+'</b></span></div><p class="pick-reason" title="'+esc(reason)+'">'+esc(reason)+'</p></article>';
+ }).join(''):'<div class="fav-empty">'+esc(msg)+'</div>';
+ const summary=$('favoriteSummary');
+ if(summary){
+  summary.hidden=!picks.length;
+  const avg=picks.length?Math.round(picks.reduce((s,x)=>s+x.strength,0)/picks.length):0;
+  const text=picks.length?'<small>'+(picks.length===3?'Günün 3’lü Analiz Özeti':'Günün Analiz Özeti')+'</small><span>Ortalama model güveni <b>%'+avg+'</b></span>':'';
+  if(summary.innerHTML!==text)summary.innerHTML=text;
+ }
+ if($('favoriteBoard').innerHTML!==markup)$('favoriteBoard').innerHTML=markup;
 }
 function render(){
  renderFavorites();
@@ -54,7 +103,7 @@ function render(){
  list=list.filter(m=>(!league||m.league===league)&&(!query||(m.home+' '+m.away+' '+m.league).toLocaleLowerCase('tr-TR').includes(query)));
  if($('sort').value==='favorite'||state==='top')list.sort((a,b)=>(probabilities(b)?.strength??-1)-(probabilities(a)?.strength??-1));
  else list.sort((a,b)=>state==='archive'?Date.parse(b.kickoff)-Date.parse(a.kickoff):Date.parse(a.kickoff)-Date.parse(b.kickoff));
- $('description').textContent=list.length+' maç gösteriliyor'+(state==='top'?' · Galibiyet olasılığı %55 ve üzerindeki en fazla üç yaklaşan karşılaşma.':' · Türkiye saati.');
+ $('description').textContent=list.length+' maç gösteriliyor'+(state==='top'?' · Model güveni en yüksek en fazla üç yaklaşan karşılaşma.':' · Türkiye saati.');
  let msg=state==='saved'?'Henüz takip ettiğiniz maç yok.':state==='archive'?'Geçmiş tahmin kaydı henüz yok.':state==='top'?'Bu görünümde öne çıkan güncel maç bulunamadı.':data?.date!==localDay()?'Bugünün bülteni henüz güncellenmedi. Geçmiş analizlere arşivden ulaşabilirsiniz.':'Bu filtrelere uygun maç bulunamadı.';
  $('cards').innerHTML=list.length?list.map(card).join(''):'<div class="empty">'+esc(msg)+'</div>';
 }
@@ -72,11 +121,11 @@ async function load(){
  $('sources').innerHTML=(Array.isArray(data.sources)?data.sources:[]).filter(s=>safeLink(s.url)).map(s=>'<li><a href="'+esc(safeLink(s.url))+'" rel="noopener noreferrer" target="_blank">'+esc(s.name)+'</a></li>').join('');
  const leagues=[...new Set([...records,...archive].map(x=>x.league))].sort((a,b)=>a.localeCompare(b,'tr'));for(const l of leagues){const opt=document.createElement('option');opt.value=l;opt.textContent=l;$('league').append(opt)}
  const finished=[...records,...archive].filter(m=>finalScore(m)&&probabilities(m));
- if(finished.length){const hits=finished.filter(m=>correct(m,probabilities(m))).length;$('accuracy').textContent='Arşivde sonuçlanan '+finished.length+' maçın '+hits+' tanesinde en yüksek olasılıklı sonuç gerçekleşti. Bu oran gelecek maçlar için garanti değildir.';}
+ if(finished.length){const hits=finished.filter(m=>correct(m,probabilities(m))).length;$('accuracy').textContent='Arşivde sonuçlanan '+finished.length+' maçın '+hits+' tanesinde en yüksek olasılıklı sonuç gerçekleşti. Bu sonuç gelecek maçlar için garanti değildir.';}
  render();
- }catch(e){$('day').textContent='Veri alınamadı';$('description').textContent='Bülten geçici olarak yüklenemedi.';$('favoriteBoard').innerHTML='<div class="fav-empty">Favori maç verisi alınamadı.</div>';$('cards').innerHTML='<div class="empty">Şu anda maç verisi alınamadı. Sayfayı daha sonra yenileyin.</div>';}
+ }catch(e){$('day').textContent='Veri alınamadı';$('description').textContent='Bülten geçici olarak yüklenemedi.';$('favoriteBoard').innerHTML='<div class="fav-empty">Günün seçimleri alınamadı.</div>';$('cards').innerHTML='<div class="empty">Şu anda maç verisi alınamadı. Sayfayı daha sonra yenileyin.</div>';}
 }
 load();
 setInterval(()=>{if(data)renderFavorites()},60000);
 }
-if(typeof module!=='undefined')module.exports={probabilities,validStats,favoriteMatches};
+if(typeof module!=='undefined')module.exports={probabilities,validStats,favoriteMatches,featuredInsight,featuredScore,featuredReason};
