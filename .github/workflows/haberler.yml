@@ -47,6 +47,11 @@ jobs:
         continue-on-error: true
         run: python3 scripts/fetch_weather.py
 
+      - name: Bay Elit fikstürlerini ve takım istatistiklerini güncelle
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python3 scripts/fetch_bay_elit.py --auto
+
       - name: Değişiklik varsa kaydet
         id: commit
         run: |
