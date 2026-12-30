@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/266e3fe4d97737aa/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T03:34:47+03:00</news:publication_date>
+      <news:title>İsrail Meclisi’nde yüksek tansiyon</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/43b3902353dfb3aa/</loc>
     <news:news>
       <news:publication>
@@ -472,17 +483,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T00:35:47+03:00</news:publication_date>
       <news:title>Çorum FK, Musa Mert Çetin ile anlaştı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/266e3fe4d97737aa/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T00:34:47+03:00</news:publication_date>
-      <news:title>İsrail Meclisi’nde yüksek tansiyon</news:title>
     </news:news>
   </url>
   <url>
