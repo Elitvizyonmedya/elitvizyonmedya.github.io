@@ -349,13 +349,27 @@ def fetch_full_texts(items):
 import time, urllib.error
 
 AI_MODEL = os.environ.get('GEMINI_MODEL', 'gemini-3.5-flash-lite')
+AI_MODELS = []
+for _m in [AI_MODEL, 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-3-flash-preview']:
+    if _m and _m not in AI_MODELS:
+        AI_MODELS.append(_m)
 AI_URL = 'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent'
-AI_BATCH = 4            # tek istekte gönderilen haber sayısı (uzun gövdeler için küçültüldü)
-AI_MAX_PER_RUN = 48     # bir çalışmada Gemini'ye gönderilecek en fazla (yeni) haber; 429 (kota/hız) durumunda yığılmayı sınırlar
+AI_BATCH = 4            # tek istekte gönderilen haber sayısı
+AI_MAX_PER_RUN = 15     # bir çalışmada Gemini'ye gönderilecek en fazla haber (12 yeni + 3 eski kısa haber iyileştirme)
+AI_RUN_NEW_CAP = 12     # 10 dakikalık çalışmada en fazla yeni haber (güne yaymak için)
+BACKFILL_PER_RUN = 3    # boş kota varken eski önemli kısa haberlerden iyileştirilecek en fazla sayı
+DAILY_NEW_CAP = 145     # günlük normal haber hedefi (Son Dakika ~55 ile toplam ~200/gün)
+CAT_DAILY_CAP = {'gundem': 45, 'ekonomi': 28, 'spor': 28, 'dunya': 20, 'teknoloji': 12, 'magazin': 12}
+MIN_SOURCE_WORDS = 85   # kaynak metin bu kelimenin altındaysa uydurmamak için atlanır
+MIN_REWRITE_WORDS = 105 # yayımlanacak yeniden yazılmış haber alt sınırı (kelime)
+MIN_REWRITE_CHARS = 650 # yayımlanacak haber alt sınırı (karakter)
+THIN_MIN_WORDS = 100    # mevcut sayfalarda bu sınırın altındakiler noindex yapılır ve site haritasından çıkarılır
+QUEUE_MAX_AGE_H = 24    # kuyrukta bekleyen haberin zaman aşımı (saat)
+QUEUE_MAX_ATTEMPTS = 4  # kuyrukta en fazla deneme sayısı
 AI_TIME_BUDGET = 330    # saniye; iş akışının 10 dakikalık sınırına takılmamak için
 AI_PAUSE = 2            # istekler arası bekleme (saniye)
-AI_UPGRADE_PER_RUN = int(os.environ.get('AI_UPGRADE_PER_RUN', '12'))  # eski sürüm haberlerden bir çalışmada yükseltilecek en fazla sayı
-AI_VERSION = 3          # istem/kurallar değişirse artırılır (2: kaynak sayfa tam metni + ayrıntılı ters piramit)
+AI_UPGRADE_PER_RUN = int(os.environ.get('AI_UPGRADE_PER_RUN', '3'))
+AI_VERSION = 4          # 4: çok modelli yedek, ham RSS yedeği yok, günlük ~145/200 hedefi, örtüşme kontrolü
 
 # Haber kaynağı / ajans / gazete adları (metinde geçmemeli)
 SOURCE_NAMES = [
@@ -470,7 +484,7 @@ def _ai_input_text(it):
     text = page if len(page.split()) > len(rss.split()) else rss
     return text[:PAGE_INPUT_MAX]
 
-def _ai_request(batch, key, timeout=120):
+def _ai_request(batch, key, timeout=90, model=None):
     payload = [{
         'id': it['id'],
         'baslik': it.get('rss_title', it['title']),
@@ -493,7 +507,7 @@ def _ai_request(batch, key, timeout=120):
             },
         },
     }
-    req = urllib.request.Request(AI_URL.format(model=AI_MODEL), data=json.dumps(body).encode('utf-8'),
+    req = urllib.request.Request(AI_URL.format(model=model or AI_MODELS[0]), data=json.dumps(body).encode('utf-8'),
                                  headers={'Content-Type': 'application/json', 'x-goog-api-key': key})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         d = json.load(r)
@@ -562,26 +576,49 @@ def _norm_paras(body):
         if split: paras = split
     return '\n\n'.join(paras)
 
+def _overlap_words(text):
+    no_quotes = re.sub(r'["“”«»][^"“”«»]{4,300}["“”«»]', ' ', text or '')
+    t = _fold_tr(no_quotes)
+    return [w for w in re.findall(r'[a-z0-9]+', t) if len(w) >= 2]
+
+def _has_verbatim_overlap(src_text, out_text):
+    sw = _overlap_words(src_text)
+    ow = _overlap_words(out_text)
+    if len(sw) < 20 or len(ow) < 20:
+        return False
+    s_joined = ' ' + ' '.join(sw) + ' '
+    for i in range(0, len(ow) - 10):
+        if (' ' + ' '.join(ow[i:i + 11]) + ' ') in s_joined:
+            return True
+    s5 = {' '.join(sw[i:i + 5]) for i in range(0, len(sw) - 4)}
+    hits = sum(1 for i in range(0, len(ow) - 4) if ' '.join(ow[i:i + 5]) in s5)
+    return (hits / max(1, len(ow) - 4)) > 0.35
+
 def _valid_rewrite(src, r):
     if not isinstance(r, dict): return None
     title = re.sub(r'\s+', ' ', str(r.get('title') or '')).strip()
     summary = re.sub(r'\s+', ' ', str(r.get('summary') or '')).strip()
     body = _norm_paras(str(r.get('body') or ''))
-    if not (8 <= len(title) <= 220) or not body or len(body) < 40: return None
+    if not (10 <= len(title) <= 220) or not body: return None
+    if len(body) < MIN_REWRITE_CHARS or len(body.split()) < MIN_REWRITE_WORDS:
+        return None
     if not summary: summary = clean(body.split('\n\n')[0], 180)
     if len(summary) > 320: summary = clean(summary, 300)
+    if re.search(r'(?i)ters\s+piramit', title + ' ' + summary + ' ' + body): return None
     if any(has_source_name(x) for x in (title, summary, body)): return None
     if re.search(r'(?i)kaynak\s*:', title + ' ' + summary + ' ' + body): return None
     if isinstance(src, dict):
+        if _has_verbatim_overlap(_ai_input_text(src), body):
+            _FACT_REJECTS.append((src.get('id'), 'birebir örtüşme'))
+            return None
         ok, why = _facts_supported(src, title, summary, body)
         if not ok:
             _FACT_REJECTS.append((src.get('id'), why))
             return None
     if body.rstrip().endswith(('...', '…')):
         body = trim_truncated_ending(body)
-        if not body: return None
+        if not body or len(body.split()) < MIN_REWRITE_WORDS: return None
     return {'title': title, 'summary': summary, 'body': body}
-
 
 _FACT_REJECTS = []
 
@@ -718,132 +755,480 @@ def _numbers_supported(it, out_text):
         return False
     return True
 
-def apply_ai_rewrites(out, old):
-    cache = {}
-    for items in (old.get('categories') or {}).values():
-        for it in items or []:
-            if it.get('ai_rewritten') and it.get('id'):
-                cache[it['id']] = it
-    all_items = [it for items in out['categories'].values() for it in items]
-    todo, seen, upgrade = [], set(), []
-    cached = 0
-    for it in all_items:
-        c = cache.get(it['id'])
-        if c and c.get('title') and c.get('body'):
-            it['title'], it['summary'], it['body'] = c['title'], c.get('summary', ''), c['body']
-            it['ai_rewritten'] = True
-            it['ai_version'] = int(c.get('ai_version') or 1)
-            cached += 1
-            if it['ai_version'] >= AI_VERSION:
-                continue
-            # eski sürümle yazılmış: ayrıntılı ters piramit için yeniden yazılacak (başarısız olursa mevcut metin korunur)
-            it['rss_title'], it['rss_summary'], it['rss_body'] = it['title'], it.get('summary', ''), it.get('body', '')
-            it['_upgrade'] = True
-            if it['id'] not in seen:
-                seen.add(it['id']); upgrade.append(it)
+_LOW_VALUE_RE = re.compile(
+    r'(?:\bşans\s+topu\b|\bsayısal\s+loto\b|\bsüper\s+loto\b|\bon\s+numara\b|'
+    r'\bmasterchef\b|\bsurvivor\b|yeni\s+yıl\s+mesajlar|bayram\s+mesajlar|cuma\s+mesajlar|'
+    r'okullar\s+tatil\s+mi|ne\s+zaman\s+yatacak|sonuçları\s+nasıl\s+öğrenilir|bölümünde\s+neler\s+olacak)',
+    re.I,
+)
+_IMPORTANT_TR_RE = re.compile(
+    r'(?:türkiye|tbmm|cumhurbaşkan|bakan|tcmb|merkez\s+banka|enflasyon|faiz|dolar|altın|borsa|'
+    r'asgari\s+ücret|emekli|memur|deprem|afad|süper\s+lig|galatasaray|fenerbahçe|beşiktaş|'
+    r'trabzonspor|milli\s+takım|savunma|enerji|doğalgaz|ihracat|vergi|kredi|operasyon|gözalt|tutukl)',
+    re.I,
+)
+_NEWS_STOP = {
+    'son', 'dakika', 'haber', 'haberleri', 'icin', 'olan', 'olarak', 'gore', 'daha',
+    'sonra', 'once', 'kadar', 'uzerine', 'hakkinda', 'aciklama', 'yapti', 'oldu',
+    'dedi', 'edildi', 'gelen', 'yeni', 'buyuk', 'onemli', 'dikkat', 'cekti', 'ortaya',
+    'cikti', 'belli', 'iste', 'neden', 'nasil', 'bugun', 'yarin', 'ancak', 'fakat',
+    'cunku', 'gibi', 'diger', 'ilgili', 'karsi', 'arasinda', 'tarafindan', 'yapilan',
+}
+
+def _is_low_value_headline(title):
+    if not title:
+        return True
+    if _LOW_VALUE_RE.search(title):
+        return True
+    letters = [c for c in title if c.isalpha()]
+    uppers = [c for c in letters if c.isupper()]
+    if len(letters) >= 25 and (len(uppers) / len(letters)) > 0.72:
+        return True
+    return False
+
+def _news_tokens(title):
+    t = _fold_tr(title or '')
+    return {w for w in re.findall(r'[a-z0-9]{4,}', t) if w not in _NEWS_STOP}
+
+def _is_similar_news(a, b):
+    if not a or not b:
+        return False
+    inter = len(a & b)
+    if inter >= 4:
+        return True
+    if inter >= 3 and (inter / min(len(a), len(b))) >= 0.45:
+        return True
+    return False
+
+def _cat_bucket(cid):
+    if cid in ('anasayfa', 'gundem'):
+        return 'gundem'
+    if cid in ('ekonomi', 'ekonomiSlayt'):
+        return 'ekonomi'
+    return cid if cid in CAT_DAILY_CAP else 'gundem'
+
+def _ist_day_and_pace():
+    now_ist = datetime.now(timezone(timedelta(hours=3)))
+    day = now_ist.date().isoformat()
+    h = now_ist.hour
+    frac = ((h + 1) / 7.0) * 0.14 if h <= 6 else 0.14 + ((h - 6) / 17.0) * 0.86
+    allowed = min(DAILY_NEW_CAP, int(-(-DAILY_NEW_CAP * frac // 1)) + 4)
+    return day, allowed
+
+def _load_queue_state(root):
+    p = os.path.join(root, 'news_queue.json')
+    day, _ = _ist_day_and_pace()
+    default = {'day': day, 'published_today': {'total': 0, 'by_cat': {}}, 'published_ids': [], 'queue': {}}
+    if not os.path.isfile(p):
+        return default
+    try:
+        st = json.load(open(p, encoding='utf-8'))
+        if not isinstance(st, dict):
+            return default
+        if st.get('day') != day:
+            st['day'] = day
+            st['published_today'] = {'total': 0, 'by_cat': {}}
+            st['published_ids'] = []
+        st.setdefault('published_today', {'total': 0, 'by_cat': {}})
+        st['published_today'].setdefault('by_cat', {})
+        st.setdefault('published_ids', [])
+        st.setdefault('queue', {})
+        return st
+    except Exception:
+        return default
+
+def _save_queue_state(root, st):
+    p = os.path.join(root, 'news_queue.json')
+    try:
+        with open(p, 'w', encoding='utf-8') as f:
+            json.dump(st, f, ensure_ascii=False, separators=(',', ':'))
+    except Exception as e:
+        print('UYARI: news_queue.json yazılamadı:', e)
+
+def _recent_thin_haber_ids(root, days=4):
+    out = set()
+    haber_dir = os.path.join(root, 'haber')
+    if not os.path.isdir(haber_dir):
+        return out
+    cutoff = datetime.now(timezone.utc) - timedelta(days=days)
+    vmap = load_video_map(root)
+    for name in os.listdir(haber_dir):
+        if name in HABER_KEEP_IDS or name in vmap or not SEO_ID_RE.match(name):
             continue
-        # özgün RSS metnini sakla (yeniden yazım yalnızca RSS verisine dayanır)
-        it['rss_title'], it['rss_summary'], it['rss_body'] = it['title'], it.get('summary', ''), it.get('body', '')
-        if it['id'] not in seen:
-            seen.add(it['id']); todo.append(it)
+        fp = os.path.join(haber_dir, name, 'index.html')
+        if not os.path.isfile(fp):
+            continue
+        try:
+            s = open(fp, encoding='utf-8', errors='replace').read()
+        except OSError:
+            continue
+        if 'http-equiv="refresh"' in s:
+            continue
+        dt = _page_published_dt(os.path.join(haber_dir, name))
+        if dt and dt < cutoff:
+            continue
+        m = re.search(r'<div class="art-body"[^>]*>(.*?)</div>', s, re.S)
+        if not m:
+            continue
+        txt = html.unescape(re.sub(r'<[^>]+>', ' ', m.group(1)))
+        if len(txt.split()) < THIN_MIN_WORDS:
+            out.add(name)
+    return out
+
+def _call_gemini_chain(batch, key, exhausted):
+    calls = 0
+    for model in AI_MODELS:
+        if model in exhausted:
+            continue
+        for attempt in range(2):
+            try:
+                calls += 1
+                arr = _ai_request(batch, key, timeout=75 if 'preview' not in model else 50, model=model)
+                return arr, model, calls
+            except urllib.error.HTTPError as e:
+                print(f'Gemini ({model}): HTTP {e.code} (deneme {attempt + 1})')
+                if e.code in (400, 401, 403, 404):
+                    exhausted.add(model)
+                    break
+                if e.code == 429:
+                    if attempt == 1:
+                        exhausted.add(model)
+                        break
+                    time.sleep(3)
+                else:
+                    time.sleep(3)
+            except Exception as e:
+                print(f'Gemini ({model}): hata {type(e).__name__} (deneme {attempt + 1})')
+                if attempt == 1:
+                    break
+                time.sleep(3)
+    return None, None, calls
+
+def apply_ai_rewrites(out, old, raw_feed_items=None):
+    """Kalite kapılı yeniden yazım: ham RSS yedeği ASLA yayımlanmaz; kuyruk, tekilleştirme ve günlük ~145 hedefi uygulanır."""
+    now_utc = datetime.now(timezone.utc)
+    day, allowed_today = _ist_day_and_pace()
+    st = _load_queue_state(ROOT)
+    pub_today = st['published_today']
+    pub_total = int(pub_today.get('total') or 0)
+    pub_by_cat = pub_today.get('by_cat') or {}
+    pub_ids = set(st.get('published_ids') or [])
+    queue = st.get('queue') or {}
+
+    good_cache = {}
+    old_by_cat = {}
+    for cid, items in (old.get('categories') or {}).items():
+        old_by_cat[cid] = []
+        for it in items or []:
+            if not isinstance(it, dict) or not it.get('id'):
+                continue
+            words = len((it.get('body') or '').split())
+            if it.get('ai_rewritten') and words >= 50:
+                good_cache[it['id']] = it
+                old_by_cat[cid].append(it)
+
+    sd_tokens = []
+    try:
+        sd_rows = fetch_breaking_news_rows(80) or []
+        for r in sd_rows:
+            if r.get('title') and len((r.get('body') or '').split()) >= THIN_MIN_WORDS:
+                sd_tokens.append(_news_tokens(r['title']))
+    except Exception:
+        pass
+
+    existing_tokens = [_news_tokens(it.get('title', '')) for it in good_cache.values()] + sd_tokens
+    thin_ids = _recent_thin_haber_ids(ROOT, days=4)
+
+    for qid in list(queue.keys()):
+        q = queue[qid]
+        if qid in good_cache or qid in pub_ids:
+            queue.pop(qid, None)
+            continue
+        fs = parse_date(q.get('first_seen'))
+        if (fs and (now_utc - fs) > timedelta(hours=QUEUE_MAX_AGE_H)) or int(q.get('attempts') or 0) >= QUEUE_MAX_ATTEMPTS:
+            queue.pop(qid, None)
+
+    fresh_by_id = {}
+    for cid, items in out['categories'].items():
+        for it in items:
+            aid = it['id']
+            if aid in good_cache:
+                continue
+            if _is_low_value_headline(it.get('title', '')):
+                continue
+            if aid not in fresh_by_id:
+                rec = dict(it)
+                rec['cats'] = [cid]
+                rec['sources'] = [it.get('source', '')] if it.get('source') else []
+                rec['alt_urls'] = []
+                fresh_by_id[aid] = rec
+            else:
+                if cid not in fresh_by_id[aid]['cats']:
+                    fresh_by_id[aid]['cats'].append(cid)
+
+    for it in (raw_feed_items or []):
+        aid = it.get('id')
+        if aid and aid in thin_ids and aid not in good_cache and aid not in fresh_by_id:
+            if not _is_low_value_headline(it.get('title', '')):
+                rec = dict(it)
+                rec['cats'] = ['gundem']
+                rec['sources'] = [it.get('source', '')] if it.get('source') else []
+                rec['alt_urls'] = []
+                rec['_backfill'] = True
+                fresh_by_id[aid] = rec
+
+    q_tokens = [(qid, _news_tokens(q.get('title', ''))) for qid, q in queue.items()]
+    for aid, rec in fresh_by_id.items():
+        if aid in queue:
+            for c in rec['cats']:
+                if c not in queue[aid].setdefault('cats', []):
+                    queue[aid]['cats'].append(c)
+            if not rec.get('_backfill'):
+                queue[aid]['_backfill'] = False
+            continue
+        toks = _news_tokens(rec.get('title', ''))
+        is_bf = bool(rec.get('_backfill'))
+        if not is_bf and any(_is_similar_news(toks, et) for et in existing_tokens):
+            continue
+        merged_qid = None
+        for qid, qt in q_tokens:
+            if _is_similar_news(toks, qt):
+                merged_qid = qid
+                break
+        if merged_qid and merged_qid in queue:
+            q = queue[merged_qid]
+            for s in rec.get('sources', []):
+                if s and s not in q.setdefault('sources', []):
+                    q['sources'].append(s)
+            if rec.get('url') and rec['url'] != q.get('url') and rec['url'] not in q.setdefault('alt_urls', []):
+                q['alt_urls'].append(rec['url'])
+            for c in rec['cats']:
+                if c not in q.setdefault('cats', []):
+                    q['cats'].append(c)
+            continue
+        queue[aid] = {
+            'id': aid,
+            'title': rec.get('title', ''),
+            'summary': rec.get('summary', ''),
+            'body': rec.get('body', ''),
+            'url': rec.get('url', ''),
+            'image': rec.get('image', ''),
+            'date': rec.get('date', ''),
+            'tag': rec.get('tag', 'GÜNDEM'),
+            'cats': rec.get('cats', ['gundem']),
+            'sources': rec.get('sources', []),
+            'alt_urls': rec.get('alt_urls', []),
+            'first_seen': now_utc.isoformat(timespec='seconds'),
+            'attempts': 0,
+            '_backfill': is_bf,
+        }
+        q_tokens.append((aid, toks))
+
+    rem_day = max(0, min(DAILY_NEW_CAP, allowed_today) - pub_total)
+    new_budget = min(AI_RUN_NEW_CAP, rem_day)
+    bf_budget = min(BACKFILL_PER_RUN, max(0, DAILY_NEW_CAP - pub_total - new_budget)) if rem_day > 0 else 0
+
+    def _score_item(q):
+        sc = 0.0
+        sc += 30.0 * max(0, len(q.get('sources') or []) - 1)
+        if _IMPORTANT_TR_RE.search(q.get('title', '')):
+            sc += 18.0
+        d = parse_date(q.get('date'))
+        if d:
+            age_h = max(0.0, (now_utc - d).total_seconds() / 3600.0)
+            sc += max(0.0, 12.0 - age_h * 1.5)
+        b = _cat_bucket((q.get('cats') or ['gundem'])[0])
+        cap = CAT_DAILY_CAP.get(b, 20)
+        used = int(pub_by_cat.get(b) or 0)
+        sc += max(0.0, (cap - used) / max(1.0, cap)) * 15.0
+        sc -= int(q.get('attempts') or 0) * 6.0
+        return sc
+
+    new_cands = [q for q in queue.values() if not q.get('_backfill')]
+    bf_cands = [q for q in queue.values() if q.get('_backfill')]
+    new_cands.sort(key=_score_item, reverse=True)
+    bf_cands.sort(key=_score_item, reverse=True)
+
+    picked = []
+    picked_cat_add = {}
+    for q in new_cands:
+        if len(picked) >= new_budget:
+            break
+        b = _cat_bucket((q.get('cats') or ['gundem'])[0])
+        if int(pub_by_cat.get(b) or 0) + picked_cat_add.get(b, 0) >= CAT_DAILY_CAP.get(b, 30):
+            continue
+        picked.append(q)
+        picked_cat_add[b] = picked_cat_add.get(b, 0) + 1
+    for q in bf_cands[:bf_budget]:
+        picked.append(q)
 
     key = os.environ.get('GEMINI_API_KEY', '').strip()
     results = {}
     calls = 0
+    used_models = set()
+    thin_dropped = 0
     if not key:
-        print('Gemini: GEMINI_API_KEY yok, yeniden yazım atlandı (RSS metni kaynak adlarından arındırılarak kullanılır).')
-    elif todo or upgrade:
+        print('Gemini: GEMINI_API_KEY yok, yeniden yazım atlandı (ham RSS yayımlanmaz, mevcut önbellek korunur).')
+    elif picked:
+        pages = fetch_full_texts(picked)
+        for q in picked:
+            p = pages.get(q['id'], '')
+            if len(p.split()) < MIN_SOURCE_WORDS and q.get('alt_urls'):
+                for au in q['alt_urls'][:2]:
+                    ap = fetch_article_text(au)
+                    if len(ap.split()) > len(p.split()):
+                        p = ap
+                        pages[q['id']] = p
+        ready = []
+        for q in picked:
+            p = pages.get(q['id'], '')
+            rss_b = strip_rss_noise(q.get('body', ''))
+            best_t = p if len(p.split()) > len(rss_b.split()) else rss_b
+            if len(best_t.split()) < MIN_SOURCE_WORDS:
+                queue.pop(q['id'], None)
+                thin_dropped += 1
+                continue
+            q['page_body'] = p
+            q['rss_title'] = q.get('title', '')
+            q['rss_summary'] = q.get('summary', '')
+            q['rss_body'] = q.get('body', '')
+            ready.append(q)
+
         start = time.time()
-        # önce yeni haberler, sonra en yeni eski-sürüm haberler (kalanlar sonraki çalışmalarda)
-        up = sorted(upgrade, key=lambda x: x.get('date') or '', reverse=True)
-        todo.sort(key=lambda x: x.get('date') or '', reverse=True)  # önce en yeni haberler
-        queue = (todo + up[:AI_UPGRADE_PER_RUN])[:AI_MAX_PER_RUN]
-        if queue:
-            pages = fetch_full_texts(queue)
-            for it in queue:
-                if pages.get(it['id']): it['page_body'] = pages[it['id']]
-        stop = False
-        for b in range(0, len(queue), AI_BATCH):
-            if stop or time.time() - start > AI_TIME_BUDGET: break
-            batch = queue[b:b + AI_BATCH]
+        exhausted = set()
+        _FACT_REJECTS.clear()
+        for b_idx in range(0, len(ready), AI_BATCH):
+            if len(exhausted) >= len(AI_MODELS) or time.time() - start > AI_TIME_BUDGET:
+                break
+            batch = ready[b_idx:b_idx + AI_BATCH]
             ids = {it['id']: it for it in batch}
-            for attempt in range(3):
-                try:
-                    calls += 1
-                    arr = _ai_request(batch, key)
-                    for r in arr:
-                        rid = str((r or {}).get('id', '')) if isinstance(r, dict) else ''
-                        if rid in ids:
-                            v = _valid_rewrite(ids[rid], r)
-                            if v: results[rid] = v
-                    break
-                except urllib.error.HTTPError as e:
-                    print(f'Gemini: HTTP {e.code} (grup {b // AI_BATCH + 1}, deneme {attempt + 1})')
-                    if e.code in (400, 401, 403, 404): stop = True; break
-                    if e.code == 429 and attempt == 2: stop = True; break
-                    time.sleep(6 * (attempt + 1))
-                except Exception as e:
-                    print(f'Gemini: hata {type(e).__name__} (grup {b // AI_BATCH + 1}, deneme {attempt + 1})')
-                    time.sleep(4)
+            arr, used_m, c_cnt = _call_gemini_chain(batch, key, exhausted)
+            calls += c_cnt
+            if used_m:
+                used_models.add(used_m)
+            for it in batch:
+                if it['id'] in queue:
+                    queue[it['id']]['attempts'] = int(queue[it['id']].get('attempts') or 0) + 1
+            if arr:
+                for r in arr:
+                    rid = str((r or {}).get('id', '')) if isinstance(r, dict) else ''
+                    if rid in ids:
+                        v = _valid_rewrite(ids[rid], r)
+                        if v:
+                            results[rid] = v
             time.sleep(AI_PAUSE)
 
-        # Sayı/ad kontrolünden dönenleri bir kez daha dene; 48 haber sınırının dışına çıkılmaz.
-        retry_items = [it for it in queue if it['id'] not in results and any(rid == it['id'] for rid, _ in _FACT_REJECTS)]
-        if retry_items and not stop and time.time() - start <= AI_TIME_BUDGET:
-            print(f'Olgu kontrolü: {len(retry_items)} haber bir kez daha denenecek.')
-            for b in range(0, len(retry_items), AI_BATCH):
-                if stop or time.time() - start > AI_TIME_BUDGET: break
-                batch = retry_items[b:b + AI_BATCH]
+        retry_items = [it for it in ready if it['id'] not in results and any(rid == it['id'] for rid, _ in _FACT_REJECTS)]
+        if retry_items and len(exhausted) < len(AI_MODELS) and time.time() - start <= AI_TIME_BUDGET:
+            for b_idx in range(0, len(retry_items), AI_BATCH):
+                if len(exhausted) >= len(AI_MODELS) or time.time() - start > AI_TIME_BUDGET:
+                    break
+                batch = retry_items[b_idx:b_idx + AI_BATCH]
                 ids = {it['id']: it for it in batch}
-                try:
-                    calls += 1
-                    arr = _ai_request(batch, key)
+                arr, used_m, c_cnt = _call_gemini_chain(batch, key, exhausted)
+                calls += c_cnt
+                if used_m:
+                    used_models.add(used_m)
+                if arr:
                     for r in arr:
                         rid = str((r or {}).get('id', '')) if isinstance(r, dict) else ''
                         if rid in ids:
                             v = _valid_rewrite(ids[rid], r)
-                            if v: results[rid] = v
-                except urllib.error.HTTPError as e:
-                    print(f'Gemini: HTTP {e.code} (olgu kontrolü tekrarı)')
-                    if e.code == 429: stop = True
-                except Exception as e:
-                    print(f'Gemini: hata {type(e).__name__} (olgu kontrolü tekrarı)')
+                            if v:
+                                results[rid] = v
                 time.sleep(AI_PAUSE)
-        if _FACT_REJECTS:
-            left = [x for x in _FACT_REJECTS if x[0] not in results]
-            print(f'Olgu kontrolü: {len(_FACT_REJECTS)} ret, tekrar sonrası kalan {len(left)}.')
-            for rid, why in left[:12]:
-                print(f'Olgu kontrolü: reddedildi {rid} {why}')
 
-    rewritten = fallback = upgraded = 0
-    for it in all_items:
-        r = results.get(it['id'])
-        if it.get('ai_rewritten') and not r:
-            it['source'] = ''
-            for k in ('rss_title', 'rss_summary', 'rss_body', 'page_body', '_upgrade'):
-                it.pop(k, None)
+    new_items_by_cat = {}
+    backfilled = 0
+    newly_published = 0
+    for qid, rw in results.items():
+        q = queue.pop(qid, None)
+        if not q:
             continue
-        was_upgrade = it.pop('_upgrade', False)
-        if r:
-            it['title'], it['summary'], it['body'] = r['title'], r['summary'], r['body']
-            it['ai_rewritten'] = True
-            it['ai_version'] = AI_VERSION
-            rewritten += 1
-            if was_upgrade: upgraded += 1
+        item = {
+            'id': qid,
+            'title': rw['title'],
+            'summary': rw['summary'],
+            'body': rw['body'],
+            'image': q.get('image', ''),
+            'source': '',
+            'url': '',
+            'date': q.get('date', ''),
+            'tag': q.get('tag', 'GÜNDEM'),
+            'ai_rewritten': True,
+            'ai_version': AI_VERSION,
+        }
+        good_cache[qid] = item
+        if q.get('_backfill'):
+            backfilled += 1
         else:
-            # Yedek: yalnızca kısa, temizlenmiş RSS özeti. Kaynak sayfanın tam metni (page_body) asla olduğu gibi yayımlanmaz.
-            # ai_rewritten işaretlenmediği için haber sonraki çalışmalarda yeniden denenir (akışta kaldığı sürece).
-            it['body'] = trim_truncated_ending(strip_rss_noise(it.get('rss_body', it.get('body', ''))))
-            it['summary'] = it.get('rss_summary', it.get('summary', ''))
-            it['title'] = it.get('rss_title', it.get('title', ''))
-            for k in ('title', 'summary', 'body'):
-                it[k] = strip_source_names(it.get(k, ''))
-            fallback += 1
-        for k in ('rss_title', 'rss_summary', 'rss_body', 'page_body', '_upgrade'):
-            it.pop(k, None)
-        it['source'] = ''
-    uniq_done = len(results)
-    print(f'Gemini ({AI_MODEL}): önbellekten {cached}, bu çalışmada yeniden yazılan {rewritten} (ayrıntılı sürüme yükseltilen {upgraded}), yedek RSS metni {fallback} (benzersiz yeni yazılan {uniq_done}/{len(todo)}), istek sayısı {calls}')
+            newly_published += 1
+            pub_total += 1
+            b = _cat_bucket((q.get('cats') or ['gundem'])[0])
+            pub_by_cat[b] = int(pub_by_cat.get(b) or 0) + 1
+        pub_ids.add(qid)
+        for cid in q.get('cats') or ['gundem']:
+            new_items_by_cat.setdefault(cid, []).append(dict(item))
+
+    for cid in list(out['categories'].keys()):
+        if cid == 'dergi':
+            continue
+        pool = []
+        seen_c = set()
+        for it in new_items_by_cat.get(cid, []):
+            if it['id'] not in seen_c:
+                seen_c.add(it['id'])
+                pool.append(it)
+        for it in out['categories'].get(cid, []):
+            c = good_cache.get(it['id'])
+            if c and c['id'] not in seen_c and len((c.get('body') or '').split()) >= THIN_MIN_WORDS:
+                seen_c.add(c['id'])
+                pool.append(dict(c))
+        for it in old_by_cat.get(cid, []):
+            if it['id'] not in seen_c and len((it.get('body') or '').split()) >= THIN_MIN_WORDS:
+                seen_c.add(it['id'])
+                pool.append(dict(it))
+        if len(pool) < 10:
+            for it in old_by_cat.get(cid, []):
+                if it['id'] not in seen_c:
+                    seen_c.add(it['id'])
+                    pool.append(dict(it))
+                if len(pool) >= 15:
+                    break
+        pool = sort_newest_first(pool)[:PER_CAT]
+        for x in pool:
+            x['source'] = ''
+            x['url'] = ''
+            for k in ('rss_title', 'rss_summary', 'rss_body', 'page_body', '_upgrade', '_backfill'):
+                x.pop(k, None)
+        out['categories'][cid] = pool
+
+    if len(out['categories'].get('gundem') or []) < 18:
+        have = {x['id'] for x in out['categories'].get('gundem', [])}
+        extra = [dict(it) for it in out['categories'].get('anasayfa', []) if it['id'] not in have and len((it.get('body') or '').split()) >= THIN_MIN_WORDS]
+        out['categories']['gundem'] = sort_newest_first(out['categories'].get('gundem', []) + extra)[:PER_CAT]
+    if len(out['categories'].get('anasayfa') or []) < 18:
+        have = {x['id'] for x in out['categories'].get('anasayfa', [])}
+        extra = []
+        for src_cid in ('gundem', 'ekonomi', 'dunya', 'spor'):
+            for it in out['categories'].get(src_cid, []):
+                if it['id'] not in have and len((it.get('body') or '').split()) >= THIN_MIN_WORDS:
+                    have.add(it['id'])
+                    extra.append(dict(it))
+        out['categories']['anasayfa'] = sort_newest_first(out['categories'].get('anasayfa', []) + extra)[:PER_CAT]
+    if len(out['categories'].get('ekonomiSlayt') or []) < 10:
+        have = {x['id'] for x in out['categories'].get('ekonomiSlayt', [])}
+        extra = [dict(it) for it in out['categories'].get('ekonomi', []) if it['id'] not in have]
+        out['categories']['ekonomiSlayt'] = sort_newest_first(out['categories'].get('ekonomiSlayt', []) + extra)[:PER_CAT]
+
+    st['day'] = day
+    st['published_today'] = {'total': pub_total, 'by_cat': pub_by_cat}
+    st['published_ids'] = list(pub_ids)[-500:]
+    st['queue'] = queue
+    _save_queue_state(ROOT, st)
+
+    m_str = ','.join(sorted(used_models)) if used_models else 'yok'
+    print(f'Gemini ({m_str}): yeni {newly_published}, iyileştirilen {backfilled}, ince kaynak elenen {thin_dropped}, kuyruk {len(queue)}, bugünkü toplam {pub_total}/{DAILY_NEW_CAP} (saatlik izin {allowed_today}), istek {calls}')
 
 def main():
     cfg, cfg_src = load_config()
@@ -876,15 +1261,12 @@ def main():
     total = sum(len(v) for v in out['categories'].values())
     if total < 20:
         print('Çok az haber alındı, news.json değiştirilmedi.'); sys.exit(1)
+    raw_feed_items = [it for lst in res.values() for it in (lst or [])]
     try:
-        apply_ai_rewrites(out, old)
+        apply_ai_rewrites(out, old, raw_feed_items=raw_feed_items)
     except Exception as e:
-        print('Gemini yeniden yazım adımında beklenmeyen hata, RSS metni korunuyor:', type(e).__name__)
-        for items in out['categories'].values():
-            for it in items:
-                if not it.get('ai_rewritten'):
-                    it['body'] = strip_source_names(trim_truncated_ending(strip_rss_noise(it.get('body', ''))))
-                for k in ('rss_title', 'rss_summary', 'rss_body'): it.pop(k, None)
+        print('Gemini yeniden yazım adımında beklenmeyen hata, mevcut kaliteli news.json korunuyor:', type(e).__name__, e)
+        out['categories'] = old.get('categories') or out['categories']
     for items in out['categories'].values():
         for it in items:
             for k in ('rss_title', 'rss_summary', 'rss_body', 'page_body', '_upgrade'):
@@ -3687,6 +4069,74 @@ def apply_text_overrides(root):
     print(f'Metin düzeltmeleri: {changed} sayfa uygulandı.')
     return changed
 
+
+def enforce_thin_page_noindex(root):
+    """100 kelimeden kısa (ve korumasız) /haber/ ve /son-dakika/ sayfalarına kalıcı noindex ekler ve site haritalarından çıkarır.
+    Hiçbir sayfayı silmez; köşe yazıları, röportajlar, biyografiler, elle korunanlar ve videolu haberlere dokunmaz."""
+    vmap = load_video_map(root)
+    protected_haber = set(HABER_KEEP_IDS) | {k for k in vmap if not k.startswith('son-dakika/')}
+    protected_sd = set(BREAKING_KEEP_SLUGS) | {k.split('/', 1)[1] for k in vmap if k.startswith('son-dakika/')}
+    thin_paths = set()
+    noindexed = 0
+    restored = 0
+    idx_meta = '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">'
+    no_meta = '<meta name="robots" content="noindex, follow">'
+    robots_re = re.compile(r'<meta\s+name="robots"\s+content="[^"]*"\s*/?>', re.I)
+
+    for sub, prot in (('haber', protected_haber), ('son-dakika', protected_sd)):
+        base = os.path.join(root, sub)
+        if not os.path.isdir(base):
+            continue
+        for name in os.listdir(base):
+            if name in prot:
+                continue
+            fp = os.path.join(base, name, 'index.html')
+            if not os.path.isfile(fp):
+                continue
+            try:
+                s = open(fp, encoding='utf-8', errors='replace').read()
+            except OSError:
+                continue
+            if _is_redirect_html(s):
+                continue
+            m = re.search(r'<div class="(?:art-body|sd-art-body)"[^>]*>(.*?)</div>', s, re.S)
+            if not m:
+                continue
+            txt = html.unescape(re.sub(r'<[^>]+>', ' ', m.group(1)))
+            words = len(txt.split())
+            if words < THIN_MIN_WORDS:
+                thin_paths.add(f'/{sub}/{name}/')
+                if robots_re.search(s):
+                    s2 = robots_re.sub(no_meta, s, count=1)
+                else:
+                    s2 = s.replace('</head>', no_meta + '\n</head>', 1)
+                if s2 != s:
+                    open(fp, 'w', encoding='utf-8').write(s2)
+                    noindexed += 1
+            else:
+                if 'noindex' in s and robots_re.search(s):
+                    s2 = robots_re.sub(idx_meta, s, count=1)
+                    if s2 != s:
+                        open(fp, 'w', encoding='utf-8').write(s2)
+                        restored += 1
+
+    if thin_paths:
+        for fn in ('sitemap.xml', 'news-sitemap.xml'):
+            xfp = os.path.join(root, fn)
+            if not os.path.isfile(xfp):
+                continue
+            xs = open(xfp, encoding='utf-8').read()
+            def _drop_thin(m):
+                loc = re.search(r'<loc>(.*?)</loc>', m.group(0))
+                if loc and loc.group(1).replace(SITE, '') in thin_paths:
+                    return ''
+                return m.group(0)
+            xs2 = re.sub(r'[ \t]*<url>.*?</url>\n?', _drop_thin, xs, flags=re.S)
+            if xs2 != xs:
+                open(xfp, 'w', encoding='utf-8').write(xs2)
+    print(f'İnce sayfa kontrolü (<{THIN_MIN_WORDS} kelime): {len(thin_paths)} sayfa noindex + site haritası dışı ({noindexed} yeni işlendi, {restored} iyileşip geri açıldı).')
+    return len(thin_paths)
+
 def generate_seo(root=None):
     """news.json'dan /haber/<id>/index.html, sitemap.xml ve robots.txt üretir; eski haber klasörlerini siler."""
     import shutil
@@ -3828,6 +4278,10 @@ def generate_seo(root=None):
         apply_internal_links(root)
     except Exception as e:
         print('UYARI: metin düzeltmeleri uygulanamadı:', type(e).__name__, e)
+    try:
+        enforce_thin_page_noindex(root)
+    except Exception as e:
+        print('UYARI: ince sayfa noindex adımı uygulanamadı:', type(e).__name__, e)
     render_home_crawl_links(root)
     print(f'SEO: {len(CAT_HUBS)} kategori sayfası ({n_cat} güncellendi).')
     print(f'SEO: {len(entries)} statik haber sayfası ({changed} güncellendi, {pruned} eski klasör silindi), sitemap.xml ({n_ret} saklanan sayfa dahil), news-sitemap.xml ({n_news} haber), rss.xml ({n_rss} haber) ve robots.txt hazır.')
