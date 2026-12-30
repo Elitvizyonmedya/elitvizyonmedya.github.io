@@ -2074,6 +2074,13 @@ def seo_sanitize_news_json(root, news):
                 new_img = SITE + local
                 if it.get('image') != new_img:
                     it['image'] = new_img; changed = True
+            else:
+                # Yerel kapak yoksa dış kaynak görsel adresini news.json'da bırakma:
+                # adres 404 olabilir ve kaynak alan adını gösterir. Site görseline çevir.
+                img = str(it.get('image') or '').strip()
+                if img.startswith('http') and not img.startswith(SITE + '/') and '/storage/v1/object/public/' not in img:
+                    if it.get('image') != SEO_DEFAULT_IMG:
+                        it['image'] = SEO_DEFAULT_IMG; changed = True
     if changed:
         path = os.path.join(root, 'news.json')
         tmp = path + '.tmp'
