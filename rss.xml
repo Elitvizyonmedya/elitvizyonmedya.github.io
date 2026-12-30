@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 15:10:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:14:04 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Erciyes 38 FK, Efecan Karaca'yı kadrosuna kattı</title>
@@ -45,6 +45,15 @@
       <media:content url="https://elitvizyon.net/haber/370ebcbb7a81e806/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
+      <title>Fenerbahçe’ye sürpriz golcü: Folarin Balogun</title>
+      <link>https://elitvizyon.net/haber/cb0e2982ec5c046c/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/cb0e2982ec5c046c/</guid>
+      <description>Fenerbahçe, ABD’li futbolcu Folarin Balogun için resmen harekete geçti.</description>
+      <pubDate>Wed, 30 Dec 2026 15:02:03 +0000</pubDate>
+      <category>SPOR</category>
+      <media:content url="https://elitvizyon.net/haber/cb0e2982ec5c046c/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
       <title>31 Aralık resmi tatil mi ve okullar açık mı</title>
       <link>https://elitvizyon.net/haber/a7e69ce4f397be27/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/a7e69ce4f397be27/</guid>
@@ -52,6 +61,15 @@
       <pubDate>Wed, 30 Dec 2026 15:00:46 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/a7e69ce4f397be27/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Bakan Çiftçi depremzedelerle bir araya geldi</title>
+      <link>https://elitvizyon.net/haber/91ffd068c9091993/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/91ffd068c9091993/</guid>
+      <description>İçişleri Bakanı Mustafa Çiftçi, Van'ın Muradiye ilçesinde 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin ardından Uygulama Oteli'nde ağırlanan…</description>
+      <pubDate>Wed, 30 Dec 2026 14:59:00 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/91ffd068c9091993/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>YILBAŞINDA İSTANBUL'DA HANGİ YOLLAR TRAFİĞE KAPALI? 31 Aralık'ta Hangi Yollar Kapalı? İstanbul Valiliği açıklaması: Alternatif güzergahlar - Ankara ve İzmir'de kapalı yollar...</title>
@@ -439,24 +457,6 @@
       <pubDate>Wed, 30 Dec 2026 13:31:56 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/4bffab3c51d41ecd/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>30 Aralık 2026 Çarşamba günü öne çıkan gelişmeler</title>
-      <link>https://elitvizyon.net/haber/6c25db38442b6718/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/6c25db38442b6718/</guid>
-      <description>30 Aralık 2026 Çarşamba gününde Türkiye'de ve dünyada yaşanan önemli gelişmeler derlendi.</description>
-      <pubDate>Wed, 30 Dec 2026 13:28:23 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/6c25db38442b6718/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Bakanlık yerel yönetimlere ve altyapı projelerine milyarlarca liralık destek sağladı</title>
-      <link>https://elitvizyon.net/haber/af95e60f7effddd4/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/af95e60f7effddd4/</guid>
-      <description>Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, 2026 yılında İLBANK aracılığıyla 28 milyar 245 milyon lira yatırım gerçekleştirildiğini açıkladı. Yıl boyunca KÖYDES ve SUKAP projeleriyle altyapı çalışmaları güçlendirildi.</description>
-      <pubDate>Wed, 30 Dec 2026 13:28:00 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/af95e60f7effddd4/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
