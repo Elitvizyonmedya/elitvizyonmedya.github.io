@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 23:20:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:30:30 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Küba lideri Diaz-Canel'den ABD'ye sert tepki</title>
+      <link>https://elitvizyon.net/haber/b584c84c4fa3f31b/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/b584c84c4fa3f31b/</guid>
+      <description>Küba Devlet Başkanı Miguel Diaz-Canel, ABD'nin ülkesine yönelik saldırılarını kınayarak teslim olmayacaklarını vurguladı.</description>
+      <pubDate>Wed, 30 Dec 2026 22:10:30 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/b584c84c4fa3f31b/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Kabine üyelerinden Galata Köprüsü'ndeki Filistin yürüyüşüne destek mesajları</title>
       <link>https://elitvizyon.net/haber/f4a90c06da612eaa/</link>
@@ -448,15 +457,6 @@
       <pubDate>Wed, 30 Dec 2026 13:14:13 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/14e119289527483b/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Kıvanç Tatlıtuğ Müzikal Projesi İçin Hazırlıklara Başladı</title>
-      <link>https://elitvizyon.net/haber/b2d0d8fc9c662780/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/b2d0d8fc9c662780/</guid>
-      <description>Başarılı oyuncu Kıvanç Tatlıtuğ, başrolünü üstleneceği yeni bir müzikal proje için hazırlıklara başlayarak şan dersleri alacağını açıkladı.</description>
-      <pubDate>Wed, 30 Dec 2026 13:13:27 +0000</pubDate>
-      <category>MAGAZİN</category>
-      <media:content url="https://elitvizyon.net/haber/b2d0d8fc9c662780/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
