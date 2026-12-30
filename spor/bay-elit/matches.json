@@ -1,59 +1,59 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T23:41:16+03:00",
-  "date": "2026-12-30",
-  "statsDate": "2026-12-30",
+  "updated": "2026-12-31T00:01:56+03:00",
+  "date": "2026-12-31",
+  "statsDate": "2026-12-31",
   "autoUpdated": true,
   "leagues": [
     {
       "id": "tur.1",
       "name": "Trendyol Süper Lig",
-      "updated": "2026-12-30T23:41:16+03:00"
+      "updated": "2026-12-31T00:01:56+03:00"
     },
     {
       "id": "uefa.champions",
       "name": "UEFA Şampiyonlar Ligi",
-      "updated": "2026-12-30T23:41:16+03:00"
+      "updated": "2026-12-31T00:01:56+03:00"
     },
     {
       "id": "uefa.europa",
       "name": "UEFA Avrupa Ligi",
-      "updated": "2026-12-30T23:41:16+03:00"
+      "updated": "2026-12-31T00:01:56+03:00"
     },
     {
       "id": "eng.1",
       "name": "Premier Lig",
-      "updated": "2026-12-30T23:41:16+03:00"
+      "updated": "2026-12-31T00:01:56+03:00"
     },
     {
       "id": "esp.1",
       "name": "La Liga",
-      "updated": "2026-12-30T23:41:16+03:00"
+      "updated": "2026-12-31T00:01:56+03:00"
     },
     {
       "id": "ita.1",
       "name": "Serie A",
-      "updated": "2026-12-30T23:41:16+03:00"
+      "updated": "2026-12-31T00:01:56+03:00"
     },
     {
       "id": "ger.1",
       "name": "Bundesliga",
-      "updated": "2026-12-30T23:41:16+03:00"
+      "updated": "2026-12-31T00:01:56+03:00"
     },
     {
       "id": "fra.1",
       "name": "Ligue 1",
-      "updated": "2026-12-30T23:41:16+03:00"
+      "updated": "2026-12-31T00:01:56+03:00"
     },
     {
       "id": "ned.1",
       "name": "Eredivisie",
-      "updated": "2026-12-30T23:41:16+03:00"
+      "updated": "2026-12-31T00:01:56+03:00"
     },
     {
       "id": "por.1",
       "name": "Primeira Liga",
-      "updated": "2026-12-30T23:41:16+03:00"
+      "updated": "2026-12-31T00:01:56+03:00"
     }
   ],
   "sources": [
@@ -99,174 +99,6 @@
     }
   ],
   "matches": [
-    {
-      "id": "72221538",
-      "espnId": "401878730",
-      "league": "Premier Lig",
-      "kickoff": "2026-12-30T22:30:00+03:00",
-      "home": "Coventry City",
-      "away": "Brentford",
-      "homeStats": {
-        "played": 17,
-        "gf": 18,
-        "ga": 37,
-        "points": 16
-      },
-      "awayStats": {
-        "played": 17,
-        "gf": 29,
-        "ga": 17,
-        "points": 26
-      },
-      "status": "live"
-    },
-    {
-      "id": "72221540",
-      "espnId": "401879193",
-      "league": "Premier Lig",
-      "kickoff": "2026-12-30T22:30:00+03:00",
-      "home": "Crystal Palace",
-      "away": "AFC Bournemouth",
-      "homeStats": {
-        "played": 17,
-        "gf": 23,
-        "ga": 39,
-        "points": 13
-      },
-      "awayStats": {
-        "played": 17,
-        "gf": 22,
-        "ga": 23,
-        "points": 23
-      },
-      "status": "live"
-    },
-    {
-      "id": "72221544",
-      "espnId": "401879191",
-      "league": "Premier Lig",
-      "kickoff": "2026-12-30T22:30:00+03:00",
-      "home": "Fulham",
-      "away": "Arsenal",
-      "homeStats": {
-        "played": 17,
-        "gf": 15,
-        "ga": 27,
-        "points": 13
-      },
-      "awayStats": {
-        "played": 17,
-        "gf": 29,
-        "ga": 15,
-        "points": 38
-      },
-      "status": "live"
-    },
-    {
-      "id": "72221550",
-      "espnId": "401879188",
-      "league": "Premier Lig",
-      "kickoff": "2026-12-30T22:30:00+03:00",
-      "home": "Manchester United",
-      "away": "Sunderland",
-      "homeStats": {
-        "played": 17,
-        "gf": 23,
-        "ga": 35,
-        "points": 14
-      },
-      "awayStats": {
-        "played": 17,
-        "gf": 16,
-        "ga": 25,
-        "points": 17
-      },
-      "status": "live"
-    },
-    {
-      "id": "72221552",
-      "espnId": "401879187",
-      "league": "Premier Lig",
-      "kickoff": "2026-12-30T22:30:00+03:00",
-      "home": "Newcastle United",
-      "away": "Nottingham Forest",
-      "homeStats": {
-        "played": 17,
-        "gf": 26,
-        "ga": 23,
-        "points": 25
-      },
-      "awayStats": {
-        "played": 17,
-        "gf": 17,
-        "ga": 23,
-        "points": 18
-      },
-      "status": "live"
-    },
-    {
-      "id": "72221536",
-      "espnId": "401879194",
-      "league": "Premier Lig",
-      "kickoff": "2026-12-30T23:15:00+03:00",
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "homeStats": {
-        "played": 17,
-        "gf": 31,
-        "ga": 23,
-        "points": 28
-      },
-      "awayStats": {
-        "played": 17,
-        "gf": 24,
-        "ga": 17,
-        "points": 30
-      },
-      "status": "live"
-    },
-    {
-      "id": "72221548",
-      "espnId": "401879189",
-      "league": "Premier Lig",
-      "kickoff": "2026-12-30T23:15:00+03:00",
-      "home": "Ipswich Town",
-      "away": "Chelsea",
-      "homeStats": {
-        "played": 17,
-        "gf": 18,
-        "ga": 35,
-        "points": 13
-      },
-      "awayStats": {
-        "played": 17,
-        "gf": 33,
-        "ga": 30,
-        "points": 26
-      },
-      "status": "live"
-    },
-    {
-      "id": "espn-401885356",
-      "espnId": "401885356",
-      "league": "Primeira Liga",
-      "kickoff": "2026-12-30T23:15:00+03:00",
-      "home": "Estoril",
-      "away": "Alverca",
-      "homeStats": {
-        "played": 14,
-        "gf": 9,
-        "ga": 26,
-        "points": 6
-      },
-      "awayStats": {
-        "played": 15,
-        "gf": 21,
-        "ga": 21,
-        "points": 18
-      },
-      "status": "live"
-    },
     {
       "id": "espn-401879182",
       "espnId": "401879182",
@@ -5077,5 +4909,174 @@
       "status": "scheduled"
     }
   ],
-  "archive": []
+  "archive": [
+    {
+      "id": "72221536",
+      "espnId": "401879194",
+      "league": "Premier Lig",
+      "kickoff": "2026-12-30T23:15:00+03:00",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "homeStats": {
+        "played": 17,
+        "gf": 31,
+        "ga": 23,
+        "points": 28
+      },
+      "awayStats": {
+        "played": 17,
+        "gf": 24,
+        "ga": 17,
+        "points": 30
+      },
+      "status": "live"
+    },
+    {
+      "id": "72221548",
+      "espnId": "401879189",
+      "league": "Premier Lig",
+      "kickoff": "2026-12-30T23:15:00+03:00",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "homeStats": {
+        "played": 17,
+        "gf": 18,
+        "ga": 35,
+        "points": 13
+      },
+      "awayStats": {
+        "played": 17,
+        "gf": 33,
+        "ga": 30,
+        "points": 26
+      },
+      "status": "live"
+    },
+    {
+      "id": "espn-401885356",
+      "espnId": "401885356",
+      "league": "Primeira Liga",
+      "kickoff": "2026-12-30T23:15:00+03:00",
+      "home": "Estoril",
+      "away": "Alverca",
+      "homeStats": {
+        "played": 14,
+        "gf": 9,
+        "ga": 26,
+        "points": 6
+      },
+      "awayStats": {
+        "played": 15,
+        "gf": 21,
+        "ga": 21,
+        "points": 18
+      },
+      "status": "live"
+    },
+    {
+      "id": "72221538",
+      "espnId": "401878730",
+      "league": "Premier Lig",
+      "kickoff": "2026-12-30T22:30:00+03:00",
+      "home": "Coventry City",
+      "away": "Brentford",
+      "homeStats": {
+        "played": 17,
+        "gf": 18,
+        "ga": 37,
+        "points": 16
+      },
+      "awayStats": {
+        "played": 17,
+        "gf": 29,
+        "ga": 17,
+        "points": 26
+      },
+      "status": "live"
+    },
+    {
+      "id": "72221540",
+      "espnId": "401879193",
+      "league": "Premier Lig",
+      "kickoff": "2026-12-30T22:30:00+03:00",
+      "home": "Crystal Palace",
+      "away": "AFC Bournemouth",
+      "homeStats": {
+        "played": 17,
+        "gf": 23,
+        "ga": 39,
+        "points": 13
+      },
+      "awayStats": {
+        "played": 17,
+        "gf": 22,
+        "ga": 23,
+        "points": 23
+      },
+      "status": "live"
+    },
+    {
+      "id": "72221544",
+      "espnId": "401879191",
+      "league": "Premier Lig",
+      "kickoff": "2026-12-30T22:30:00+03:00",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "homeStats": {
+        "played": 17,
+        "gf": 15,
+        "ga": 27,
+        "points": 13
+      },
+      "awayStats": {
+        "played": 17,
+        "gf": 29,
+        "ga": 15,
+        "points": 38
+      },
+      "status": "live"
+    },
+    {
+      "id": "72221550",
+      "espnId": "401879188",
+      "league": "Premier Lig",
+      "kickoff": "2026-12-30T22:30:00+03:00",
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "homeStats": {
+        "played": 17,
+        "gf": 23,
+        "ga": 35,
+        "points": 14
+      },
+      "awayStats": {
+        "played": 17,
+        "gf": 16,
+        "ga": 25,
+        "points": 17
+      },
+      "status": "live"
+    },
+    {
+      "id": "72221552",
+      "espnId": "401879187",
+      "league": "Premier Lig",
+      "kickoff": "2026-12-30T22:30:00+03:00",
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "homeStats": {
+        "played": 17,
+        "gf": 26,
+        "ga": 23,
+        "points": 25
+      },
+      "awayStats": {
+        "played": 17,
+        "gf": 17,
+        "ga": 23,
+        "points": 18
+      },
+      "status": "live"
+    }
+  ]
 }
