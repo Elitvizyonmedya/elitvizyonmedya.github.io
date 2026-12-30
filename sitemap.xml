@@ -2,15 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://elitvizyon.net/</loc>
-    <lastmod>2026-12-30T22:00:37+00:00</lastmod>
+    <lastmod>2026-12-30T22:05:44+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/son-dakika/</loc>
-    <lastmod>2026-12-30T22:00:37+00:00</lastmod>
+    <lastmod>2026-12-30T22:05:44+00:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/turkiye-den-mozambik-teki-teror-saldirilarina-sert-kinama-4a9082/</loc>
+    <lastmod>2026-12-30T21:58:07+00:00</lastmod>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/son-dakika/kars-ta-cenaze-donusu-feci-kaza-3-kisi-hayatini-kaybetti-5d8b18/</loc>
@@ -138,43 +143,38 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://elitvizyon.net/son-dakika/turkiye-nin-nikah-rekortmeni-belli-oldu-bir-yilda-9-bin-732-cift-dun-1dccae/</loc>
-    <lastmod>2026-12-30T14:44:23+00:00</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/gundem/</loc>
-    <lastmod>2026-12-30T22:00:37+00:00</lastmod>
+    <lastmod>2026-12-30T22:05:44+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/dunya/</loc>
-    <lastmod>2026-12-30T22:00:37+00:00</lastmod>
+    <lastmod>2026-12-30T22:05:44+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/ekonomi/</loc>
-    <lastmod>2026-12-30T22:00:37+00:00</lastmod>
+    <lastmod>2026-12-30T22:05:44+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/spor/</loc>
-    <lastmod>2026-12-30T22:00:37+00:00</lastmod>
+    <lastmod>2026-12-30T22:05:44+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/teknoloji/</loc>
-    <lastmod>2026-12-30T22:00:37+00:00</lastmod>
+    <lastmod>2026-12-30T22:05:44+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/magazin/</loc>
-    <lastmod>2026-12-30T22:00:37+00:00</lastmod>
+    <lastmod>2026-12-30T22:05:44+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -793,7 +793,7 @@
   </url>
   <url>
     <loc>https://elitvizyon.net/son-depremler/</loc>
-    <lastmod>2026-12-30T22:03:20+00:00</lastmod>
+    <lastmod>2026-12-30T22:06:05+00:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1046,6 +1046,11 @@
   <url>
     <loc>https://elitvizyon.net/haber/5bb14e7e1e7f3909/</loc>
     <lastmod>2026-12-30T14:49:43+00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/turkiye-nin-nikah-rekortmeni-belli-oldu-bir-yilda-9-bin-732-cift-dun-1dccae/</loc>
+    <lastmod>2026-12-30T14:44:23+00:00</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
