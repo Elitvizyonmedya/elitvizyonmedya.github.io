@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 10:37:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:40:33 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Tuzlu Kahve dizisinde yeni ayrılık sinyali</title>
@@ -34,6 +34,15 @@
       <pubDate>Wed, 30 Dec 2026 10:41:09 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/5d2312da1fc7aaa3/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>İBB Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılma davasında 9 sanık hakkında karar</title>
+      <link>https://elitvizyon.net/haber/5eeb5c36da6a18de/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/5eeb5c36da6a18de/</guid>
+      <description>İstanbul Büyükşehir Belediyesi (İBB) Kültür A.Ş. Genel Müdür Yardımcısı Erhan Karaal'ın 17 Haziran'da evinin önünden kaçırılarak alıkonulup işkenceye maruz bırakılmasına ilişkin…</description>
+      <pubDate>Wed, 30 Dec 2026 10:33:28 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/5eeb5c36da6a18de/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Ebeveynlerin çocukları için bilişim ve teknoloji sektörüne ilgisi artıyor</title>
@@ -447,15 +456,6 @@
       <pubDate>Wed, 30 Dec 2026 09:21:06 +0000</pubDate>
       <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/c1d1afbfc29fbc58/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Alışveriş biletinden milyonlar kazandılar</title>
-      <link>https://elitvizyon.net/haber/b0ccf779d93f0226/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/b0ccf779d93f0226/</guid>
-      <description>Sydney'de yaşayan bir çift, Oz Lotto çekilişinden 30 milyon dolar ikramiye kazandı. Şanslı biletin çekilişin kapanmasına sadece bir saat kala alındığı belirtildi.</description>
-      <pubDate>Wed, 30 Dec 2026 09:20:00 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/b0ccf779d93f0226/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
