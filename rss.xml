@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 23:40:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:48:09 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Cumhurbaşkanı Yardımcısı Yılmaz'dan kimlik siyasetine tepki</title>
+      <link>https://elitvizyon.net/haber/d9a00b891fccfccd/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/d9a00b891fccfccd/</guid>
+      <description>Alevilik ve Bektaşilik Ansiklopedisi Tanıtım Programı'nda konuşan Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, kimliklerin siyasete alet edilmesine karşı olduklarını belirtti.</description>
+      <pubDate>Wed, 30 Dec 2026 22:32:50 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/d9a00b891fccfccd/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Küba lideri Diaz-Canel'den ABD'ye sert tepki</title>
       <link>https://elitvizyon.net/haber/b584c84c4fa3f31b/</link>
@@ -448,15 +457,6 @@
       <pubDate>Wed, 30 Dec 2026 13:21:00 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/c2200b2fd5021296/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Milli Savunma Bakanlığı'ndan S-400 açıklaması</title>
-      <link>https://elitvizyon.net/haber/14e119289527483b/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/14e119289527483b/</guid>
-      <description>Milli Savunma Bakanlığı, Rus yapımı S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını ve Bakan Yaşar Güler'in ABD'li mevkidaşına mektup gönderdiğini açıkladı.</description>
-      <pubDate>Wed, 30 Dec 2026 13:14:13 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/14e119289527483b/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
