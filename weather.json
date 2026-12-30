@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T10:01:02Z",
+  "updated": "2026-12-30T10:10:56Z",
   "observed": "2026-12-30T13:00",
   "source": "Open-Meteo",
   "sourceUrl": "https://open-meteo.com/",
@@ -18,9 +18,9 @@
     {
       "city": "Ankara",
       "temp": 3.3,
-      "code": 1,
-      "desc": "Az bulutlu",
-      "icon": "🌤️",
+      "code": 2,
+      "desc": "Parçalı bulutlu",
+      "icon": "⛅",
       "isDay": true,
       "min": -0.6,
       "max": 4.2,
@@ -106,9 +106,9 @@
     {
       "city": "Mersin",
       "temp": 15.3,
-      "code": 0,
-      "desc": "Açık",
-      "icon": "☀️",
+      "code": 1,
+      "desc": "Az bulutlu",
+      "icon": "🌤️",
       "isDay": true,
       "min": 7.6,
       "max": 16.0,
