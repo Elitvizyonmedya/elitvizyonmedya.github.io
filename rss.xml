@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 21:27:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:30:32 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Eskipazar Belediye Başkanı Serkan Civa'nın çalışma arkadaşı Mustafa merak konusu oldu</title>
@@ -25,6 +25,15 @@
       <pubDate>Wed, 30 Dec 2026 20:37:59 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/e24941965f923865/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>1 Ocak 2027'de ücretsiz olacak toplu taşıma hatları belli oldu</title>
+      <link>https://elitvizyon.net/haber/81669bcaf3846047/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/81669bcaf3846047/</guid>
+      <description>Yeni yılın ilk gününde İstanbul, Ankara ve İzmir'deki bazı raylı sistem hatlarının ücretsiz hizmet vereceği açıklandı.</description>
+      <pubDate>Wed, 30 Dec 2026 20:35:08 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/81669bcaf3846047/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Oscar ödüllü oyuncu Javier Bardem'den Arda Güler'e övgü</title>
@@ -448,15 +457,6 @@
       <pubDate>Wed, 30 Dec 2026 13:03:00 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/fa129b04976e9db8/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Kültür ve sanat dünyasından acı kayıplar</title>
-      <link>https://elitvizyon.net/haber/9932fa5a096796c2/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/9932fa5a096796c2/</guid>
-      <description>Türkiye'de ve dünyada kültür, sanat ve edebiyat alanında iz bırakan çok sayıda önemli isim 2026 yılında hayata veda etti.</description>
-      <pubDate>Wed, 30 Dec 2026 12:35:54 +0000</pubDate>
-      <category>MAGAZİN</category>
-      <media:content url="https://elitvizyon.net/haber/9932fa5a096796c2/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
