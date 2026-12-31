@@ -1,0 +1,3002 @@
+{
+"000dd2f37f349e09be10640e00030453a35d00a7": {
+"model": "gemini-3-flash-preview",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"008977bcde67856643555074fabb024059a8eb13": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselde mikrofonların üzerinde basın kuruluşlarına ait AA, A Spor, IHA, beIN Sports gibi logo ve yazılar açıkça görülme"
+},
+"00dbc9bfc076fb5a6ad82f910d232fd0b20b4c82": {
+"model": "gemini-3-flash-preview",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, filigran, haber bandı veya büyük bir marka amblemi bulunmamaktadır."
+},
+"01093494389585b5a8c553ac390f7ee12173767b": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı, filigran veya metin bulunmamaktadır."
+},
+"014c014c4c8ec76046a399319bda60acb65b37b1": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol üst köşesinde '2026'dan kalanlar' yazısı, alt kısmında ise CNN Türk logosu ve haber bandı bulunmaktadır."
+},
+"015785a99d9d32ae971b6d3339b9c7088a0d3d6d": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"025a4ec5b731886781c2e8227d45455c673fb3d1": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Sol üst köşede büyük resmi kurum amblemi (filigran/logo) yer alıyor."
+},
+"029c366471009d943f06c7313fc9756936874beb": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"04b7219b5cd8ab89924c89e584154946ce91544e": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, alt bant, filigran veya metin bulunmamaktadır."
+},
+"04c2cb0f1e2b540913b34f18d768a5c6f2036012": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"054208de04912c5c875c68de2aa2ca09f1dddb21": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"0555340f6f1017573c15354a68c93a74e1720741": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, ajans logosu veya alt bant bulunmamaktadır."
+},
+"05890f202630ca6ccec0c4a30699d3a108dc50e7": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran veya metin bandı bulunmamaktadır."
+},
+"05e991617d39ef5e23e9a43c9e448b3beccdc130": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır. Yaka iğnesi haber unsuru sayılmaz."
+},
+"066f26e498d02ab9879785dd28e5ea75826a6a08": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"075e3ca3d67e12d6f82e70c6f791a235f4e6a540": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"0778c81f94d12ecaa173e0cf0b603724b32f7cf1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"08bfd245b988769566d786515e38f413d34b9cec": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, alt bant, filigran veya büyük marka logosu bulunmamaktadır."
+},
+"095a1aa74f30a8ca2081ad0c15fbbd4eb2866d6e": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu, filigran, alt bant veya metin bulunmamaktadır."
+},
+"09ef034982e8dd8b69ff94a3ac5ddf391e907954": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Yargıtay binasının üzerindeki yazı ku"
+},
+"0a377d829eb7fe479a1d2cc591dfa539c29453d2": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"0af7a2081c73992d95c637d24282aa8b269fb35c": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran veya alt bant bulunmamaktadır. Bloklar üzerindeki "
+},
+"0bc58c5bfc5f4698b812accabc19b814b447456b": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu, filigran, alt bant veya haber unsuru bulunmamaktadır. Kuyruk kısmı"
+},
+"0bcd19fdf5cd79762397b120c86ce286324e7355": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselin altında büyük harflerle 'ÜNLÜ MODACI' şeklinde bir ekran yazısı (alt bant) bulunmaktadır."
+},
+"0c019c725d664effdff9e92af6dc5f641bd7c1b4": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu, filigran, alt bant veya haber yazısı bulunmamaktadır. Görevlilerin"
+},
+"0c9b71a52e30bf7927544cca02ad94adef30e47d": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya metin bulunmamaktadır."
+},
+"0d9195ef1274eb492551aa89d999f02d95e24e81": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"0ddb5fab8f151955a6d61d57f7ff2bd6a3847755": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant, tarih/saat damgası veya filigran bulunmama"
+},
+"0f2958ea6358ec8d9544e3fa1276f479509dbd8c": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde TV kanalı logosu, ajans logosu, filigran, alt bant veya son dakika yazısı bulunmamaktadır. Arka plandaki amblem"
+},
+"100e3700cd08674812fc1bc085880bd38b9c3ae0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"1044b11669105324c6ce404d9cf7fe550a5aa8ce": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselin arka planında İstanbul Büyükşehir Belediyesi büyük logo ve yazısı yer almaktadır."
+},
+"10620f0f19a7c9d0923322a07ab6e89697d58771": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"1160b165b7c25c2d08cf50c47cff419f3b495398": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde haber kanalı logosu, alt bant veya haber ajansı filigranı bulunmamaktadır; ekrandaki yazılar içerik ile ilgilid"
+},
+"1198bcadf409ba863660f1c8907e961aa0efe3b0": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Arka plandaki panoda kurum logosu ve yazılar yer almaktadır."
+},
+"11d2dd694180488f7d3bce842603593a9898d515": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu, filigran, alt bant veya büyük marka logosu bulunmamaktadır."
+},
+"11f8bb8fdc3bec166c9382dd1b1f8fdaf00e580d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"120cc462ff35ef2259c6f3340ea8399ba282d42d": {
+"model": "gemini-3-flash-preview",
+"ok": false,
+"reason": "Görselde CNN Türk logosu ve büyük 'Son Dakika' yazısı bulunmaktadır."
+},
+"1224226c27e05000c3a95dd0ae9fd298f4c35340": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"1275a375420236517fd89de4b93735c11fcdcc35": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin orta alt kısmındaki kürsü üzerinde CNN TÜRK logosu bulunmaktadır."
+},
+"12c83d317c699e43cf37ddc77009333febc312bb": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"136ae01756a8c73c65a2d9d45f2aed2902e81172": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu, filigran, alt bant veya benzeri bir unsur bulunmamaktadır."
+},
+"13a9faacfd52e3ebada22741551e1824aa5d8b85": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Kişilerin üzerindeki Türk bayr"
+},
+"13fac3d5b47135e6a936427d4b0da3b672659d1d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"14344c77143237bed9ec0c659280799027cf932c": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri herhangi bir ekran yazısı bulunma"
+},
+"144950b7a3a46cf329af4f6115506f1cf9759121": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, ajans logosu, alt bant, yazı veya filigran bulunmamaktadır."
+},
+"14a8fc2918a50b20629c46d26506ebf271422418": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır. Forma üzerindeki logolar istisna kaps"
+},
+"14ad3fdb1a639fe22b6f2b3b24e12c531364e24d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"156952e93dfc6ea3bcf7307a39700b4d63e6effb": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"16adb154128c6ad066c40a98f79ef48d55cbc65a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"1717f925698633f246432aace6d56530e5577a42": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri herhangi bir yayın unsuru bulunma"
+},
+"175e071d755543cd077d5f0437cad6c007637fd3": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu, filigran, alt bant veya metin bulunmamaktadır."
+},
+"1799ea4ebf2381594d525427a255bc0e983080dd": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"181daf22132b5f4c0892f31e7db12fa81be6366f": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde büyük başlık ve yazı bantları bulunmaktadır."
+},
+"183aa38fee76df882162e21ab96a5b4950bb42dd": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"1899321d0da99f92d1a8aeb26aa675c076fb2ed5": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Forma üzerindeki sponsor logoları kural gereği önemsiz kabul edilmiştir ve TV/haber logosu, alt bant gibi unsurlar bulun"
+},
+"18ba36272d4000fc9bbf58a8150478998f8f89df": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin alt orta kısmında 'TEMMUZ' yazısı bulunmaktadır."
+},
+"19613ff6ada42ab0d2e0e3b50f6977c85fa2d771": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"19802d751453f1c45cb96fbfdfbe78b6a8e5bcf5": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"1ab052cf0a9c255a1d4ce3d9e6bc5dbe31e9158f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"1c03ec95abe245865fc63406a77a1116acb18584": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"1c1824ed7a0bbc391d4ee78da7f7d1cd3947f6e9": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"1c2124d4c141f2a7d84c16d71a9d4b27a849e526": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant, tarih/saat veya benzeri bir logo/yazı bulunmamakt"
+},
+"1cc41c7b36b94d616c05d4c5ed05a1ce875c81d2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"1e0255518ea80027d724465984ddad57f67601fe": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı logosu, haber ajansı logosu, filigran, ekran yazısı veya alt bant bulunmamaktadır. Görevlileri"
+},
+"1e173b2ab161f8260395df82e56063bc63b891f9": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu veya alt bant bulunmamaktadır."
+},
+"1f38a32463cbaeae71c7fb4e1d112680be369481": {
+"model": "gemini-flash-lite-latest",
+"ok": false,
+"reason": "Görselde Trabzonspor ve Turkcell logoları bulunmaktadır."
+},
+"204653ad09e6357d6bffa59397041c2617eb680a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı, haber ajansı logosu, filigran veya haber bandı bulunmamaktadır. Arka plandaki kurum amb"
+},
+"209d997f569e8eebf09f61c9e5fec500a582707b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Arka plandaki yazı sanatçının ismidir"
+},
+"20e4052b49f2315bbc41fa5fe67d5932cb00399e": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu, filigran, alt bant veya haber yazısı bulunmamaktadır."
+},
+"20f9d78d63eec65bc3ccc065aeef386cc7adceb9": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin arka planında T.C. İçişleri Bakanlığı ve Jandarma Genel Komutanlığı'na ait resmi kurum logoları ve yazıları bul"
+},
+"2220a2b146e8d79fec089dbb7290ea4514b30fa9": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde CİMER ve İletişim Başkanlığı logoları ile kurumsal metinler yer almaktadır."
+},
+"22710eb795649da0263331a31605d7ae000fc8f9": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant, yazı veya filigran bulunmamaktadır."
+},
+"227b4c72d3124e813cdd8c6a95cd5ba8ecc3bfb8": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"22abcada67565220af1675c1cfd54b2864e6a50b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"2340890f7b1417d74a552356fa608484347469cf": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"23a3b340064d54451082f12fda25b06e01e3c542": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"243c82d7a8d787575608616711ed5dd5b1c7cc8f": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görsel üzerinde CNN TÜRK kanal logosu ve 'SON DAKİKA' yazısı yer almaktadır."
+},
+"24d3b87b09b9a1bc49d9b072731e2b1575216d3d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin merkezinde belirgin bir şekilde Meta şirket logosu yer almaktadır."
+},
+"2519f6793a12149815da9a2c5b850a7a3fa4476d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Google Chrome logosu bulunmaktadır."
+},
+"251ef3089f3aea9542dbe4cffba71090c7a3a754": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, filigran, alt bant veya yazı bulunmamaktadır."
+},
+"254e0c7878c87629c55b6042479a456fb5a4523a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Forma üzerindeki logolar istisna kaps"
+},
+"256b8dc9afa24fe3a5b152d255d3e242c6d82747": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde Anadolu Ajansı (AA) logosu ve mikrofon üzerinde başka bir kurum logosu bulunmaktadır."
+},
+"258bef24c19a490948f0071ee1803384e1b2e782": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin arka planında büyük bir siyasi parti logosu ve amblemi yer almaktadır."
+},
+"262d3e1a9628308c1ee9aba63cbee2e219f5b58d": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Sağ altta köşe yazarına ait fotoğraf ve isim yer almaktadır."
+},
+"2685984ba2a1c8078584aee0afee8ad0d8287d1c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"2707c315bc958bb607857fa3396532fc36fb8589": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"271ccaf82c216fcb6ecde086f8d2c86f6e1eafe1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"2724e5b935fd563cfa17350ea10bd5bd81c42426": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"27b556ff7abe47150c36796a1472ce747e976984": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı logosu, haber ajansı logosu, filigran, ekran yazısı veya alt bant gibi unsurlar bulunmamaktadı"
+},
+"2813459f70ce09381eca03ee69bcd9120ea3091b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"29275ad54f790934ebe31efa823dc2fafea4100b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"29e19e6239ab0183e02e812e2fc41a200f89d19f": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde haber veya video başlığı niteliğinde büyük yazı bantları ve metinler yer almaktadır."
+},
+"2a89bf9cf2b1db95ff0e5392da6220e4dede4e33": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"2b17ca4fc62bf9da167fecf0fc2c071c1d60467b": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde kanal logosu, alt bant, filigran veya haber unsuru bulunmamaktadır."
+},
+"2b4ec28137229e6fa6a67d21fa1410fcae6a4893": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant, filigran veya metin bulunmuyor."
+},
+"2bc812deb9d0971db20a249092a4380f2a02dd41": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"2bf724831e6588320f09b290ed570fd572621d18": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde haber başlığı niteliğinde metin içeren bir alt bant/grafik bulunmaktadır."
+},
+"2bfaf507e4ccf528b3b83297e7d9e5e9df8a1776": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görselde TV kanalı, ajans logosu, filigran, alt bant veya haber yazısı bulunmamaktadır. Sağlık Bakanlığı amblemi yer alm"
+},
+"2c3ed5f2a5e015079576045fdcac2271d20be291": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselin sağ üst köşesinde ve kürsünün önünde Anadolu Ajansı (AA) logosu bulunmaktadır."
+},
+"2c864b7ecc470e4793015e6d630861173a9ddbdf": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin merkezinde büyük bir 'SURVIVOR 2027' program logosu bulunmaktadır."
+},
+"2d051af234d9fbd0bd0ff3d0d9e7fc751aff38b5": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ alt köşesinde CNN TÜRK logosu ve alt bant bulunmaktadır."
+},
+"2d7d5b0c4262e4b60e7ca2026d45629b408779bc": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde haber başlığı formatında büyük bir metin katmanı bulunmaktadır."
+},
+"2e48934425922f666fe1d068788a1af48cfe8be8": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"2fdf55c5ef9de8d03cca9a81f74a6f9475d07121": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Arka planda büyük harflerle 'cemil ipekçi' yazısı yer almaktadır."
+},
+"30a5ee98c2865c5fd5a0f5bcd80b3401647c4191": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"3217c00f2ddc7331ca0803955ef41acc8a2921e8": {
+"model": "gemini-3-flash-preview",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, filigran veya haber bandı bulunmamaktadır."
+},
+"328fae58d19ecda510916410a3d3d957ddd3342e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"330800d670e2dfee0836e00ab32d1ad452cf72eb": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu veya metin bulunmuyor."
+},
+"3390e154ea126f4c9165d77550fd7e346a836d75": {
+"model": "gemini-3-flash-preview",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, filigran veya haber bandı bulunmamaktadır."
+},
+"33bbfc3fc334d81f04970b03bebd6da79529d493": {
+"model": "gemini-3-flash-preview",
+"ok": false,
+"reason": "Görsel üzerinde 'hava durumu' yazısı ve grafiksel öğeler bulunmaktadır."
+},
+"33c99b8650432b5b06a534a13d7b9ab0567f093e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin arka planındaki dev ekranda TUSAŞ logosu ve metinleri yer almaktadır."
+},
+"34bf06ac209895f389a684dfe46c8ebe896ff2ab": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya son dakika yazısı bulunmamaktadır."
+},
+"34f2951fd64e733ca140cb773b16b95df9608218": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya metin bulunmamaktadır."
+},
+"358d92c2dfc5bdfdb4e4d05302206bff1c0eeea3": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"36384537f5fa77ffc1dae3eaf9832070a3b7fa5d": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görsel üzerinde haber başlığı, ekran yazısı ve resmi kurum amblemi (T.C. Hazine ve Maliye Bakanlığı) yer almaktadır."
+},
+"3704647cec9560db0d2cc60dd00313d364ceced5": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya büyük marka logosu bulunmamaktadır."
+},
+"3758f6246e23f5e8402d491539018b2de96c527c": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı, ajans logosu, filigran, alt bant veya benzeri herhangi bir logo veya yazı bulunmuyor."
+},
+"37bcad1c46f19448cd62dfe3499b929ec77d2e65": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"37bfc3ca14e47a0fd36a8d83bfcb8b17f5f298dc": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ alt köşesinde CNN TÜRK logosu ve alt bant bulunmaktadır."
+},
+"37fb3cd043884b7ccfee3dcf09f55be9f1269deb": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı logosu, haber ajansı logosu, alt bant, tarih/saat veya site adı yazısı bulunmamaktadır. Binanı"
+},
+"3862ea9026d40453abb64e696131afcaaa288c43": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu veya haber bandı bulunmamaktadır. Ambulans üzerindeki yazılar ve am"
+},
+"38715685e19560fe39a4b7141dc86573c8873a70": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"38ca753528ee5db611d9e09165beb7c22f6d6e13": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"391bb8c92b41cd9fbce83f5e64f34049a2624004": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu veya ekran bandı bulunmamaktadır."
+},
+"394637f760fad6a204fdd85c94c081cc2a24ec6a": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin arka planında bakanlık logoları ve kurumsal metinler yer almaktadır."
+},
+"3946f0162449e6ca31ebe7b063454f0959f24260": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"398cc464ebd11d9be9a4355e84d943abce4cf36b": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin merkezinde büyük bir marka logosu ve ismi yer almaktadır."
+},
+"3a8fc93e635907784869df50645f65cafecabdc6": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"3b9b502e7b555edc96628bccbcff942f8c50db31": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"3c1d971cf2114529a48f8a2bf0e8e110e59c73bf": {
+"model": "gemini-3-flash-preview",
+"ok": false,
+"reason": "Görsel üzerinde sonradan eklenmiş kırmızı bir ok işareti (grafik bindirme) bulunmaktadır."
+},
+"3e2d4cc36df5199ec8821f26f945bf3c61388e50": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Televizyon ekranında maç yayınına ait skor tabelası ve grafikler yer almaktadır."
+},
+"3f63c234ef56c5ef4b2b21516dcd11c1a6f410a5": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri eklenmiş bir öğe bulunmamaktadır; parala"
+},
+"3f72780f64211bdebb70eedec0e6fa422d95c316": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin merkezinde büyük bir Milli Piyango marka logosu bulunmaktadır."
+},
+"3f91118ec91ff880232c8f05f739686fc8156179": {
+"model": "gemini-3-flash-preview",
+"ok": false,
+"reason": "Sol üst köşede TV kanalı logosu ve alt kısımda bulanıklaştırılmış haber bandı/alt bant bulunmaktadır."
+},
+"403147337e22f15bc523a24e993b2baa2467d26e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"40fd23b2826eca1a26abe9b08b4e16fd6dffca7f": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde TV kanalı logosu, ajans logosu veya ekran yazısı gibi sonradan eklenmiş ögeler bulunmamaktadır; binanın üzerind"
+},
+"41ce67ef539504a95a9e8cfa0d07bb13dd258147": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya filigran bulunmamaktadır."
+},
+"42b798b3cef3f263ff92008a5b841ef7e9f23642": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır. Kıyafet üzerindeki küçük kulüp arması"
+},
+"432047534e057663e7ca9aa83497b99141fb92a7": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görselde TV kanalı logosu, ajans logosu, filigran, alt bant veya benzeri bir yayın unsuru bulunmamaktadır. Kıyafetler üz"
+},
+"43ce3da4ed990ac5cc77d932e0fa8ffbdeda656f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"442664ee2ac2f6cf9424b874bf0a5e859e10e602": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV logosu, haber bandı veya filigran bulunmamaktadır. İş makinesi üzerindeki marka yazısı i"
+},
+"4426cebc01fd9b89371d8036320ca0e0f6d7c302": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Görevlilerin üzerindeki ünifor"
+},
+"4496ea30e2b7cf6478cdaa9570c907287a0d3514": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"44da8b136e5fddd83ff7d0c6e721e4471653d68f": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Sağ alt köşede CNN haber kanalı logosu yer almaktadır."
+},
+"4542b252aac977b54e2194a985338fce9a2fdf55": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu veya ekran yazısı bulunmamaktadır. Arka plandaki metinler tö"
+},
+"457e61309ca8a4aec311d45260891fe5772f6f80": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Binanın üzerindeki tabela, binanın ke"
+},
+"462b301419b0166ef85e24dd9ea66f2a29964c2e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"462c6df798867e14ef7444e7149512aa6388864e": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, ajans logosu, alt bant veya filigran bulunmamaktadır."
+},
+"464fb93787acf6709a68a013614b132e5e7ec45e": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselin üst kısmındaki uydu fotoğraflarının sağ alt köşelerinde haber ajansı veya kaynak filigranı (planet logosu) yer "
+},
+"474dc6643ccbab5231bab23e4f4d02b25ac4ff55": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde büyük bir Anthropic ve Claude marka logosu/yazısı bulunmaktadır."
+},
+"481998ea5944a39e293dafabcd725642ed8cb9d5": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üst kısmında kamera arayüzüne ait 'Full HD' yazısı ve çeşitli ikonlar bulunmaktadır."
+},
+"4853d1c6cdf560cadfffaa9254d27a87739e4aec": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmuyor."
+},
+"485a7bded17c99f7e25415c7cc7d3f45cf18edc0": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu, filigran, alt bant veya haber unsuru bulunmamaktadır."
+},
+"488f4b24c3e69d97f0bed7d684ac4f7620a7bb9a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, filigran veya haber bandı bulunmamaktadır."
+},
+"48928381f0b49e376758f778ec69e2798fcd6421": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Kıyafet üzerindeki AFAD logoları kuru"
+},
+"48b38bd65a513f45908046d8fa01c449fb4d51a6": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı, ajans logosu, filigran, alt bant veya benzeri herhangi bir logo veya yazı öğesi bulunmamaktad"
+},
+"494b994e7e7744edba733c36cad83601f76f4eef": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Kıyafet üzerindeki küçük üretici logo"
+},
+"4aecb476dd831a3b91a7de37f633fbf8dc315fa1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde haber kanalı logosu, alt bant veya filigran bulunmamaktadır. Üzerindeki yazı ve logo ürünün kendisine aittir."
+},
+"4c9e1d6caa2df122b978be6340c9a030ae065f7a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya metin bulunmamaktadır."
+},
+"4cf372d953b588ad27f6dbc006843638ff7c2169": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır. Formadaki kulüp logosu ve sponsor yaz"
+},
+"4d0a5a101324b344676285c5711fbcdc524ad8ae": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"4d0d250c8253cf5033ee220b90714cdc68b5efc1": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde TV kanalı logosu, ajans logosu, filigran, alt bant veya benzeri bir yayın unsuru bulunmamaktadır; arkadaki yazı"
+},
+"4d75fa0b0fe47fafc81015185ab86281bdcc5574": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu, filigran, alt bant veya haber yazısı bulunmamaktadır. Araçlar üzer"
+},
+"4e6342f20c5c2ef60119cbe4823481f798ec7a7b": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı, filigran veya ek yazısı bulunmamaktadır."
+},
+"4e8abbd9e55b3deb7974a882de7f051731a4ad36": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Görevlilerin üzerindeki üniforma arma"
+},
+"4e945f148baa357295dabb6a5667d90f4abd5833": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri bir unsur bulunmamaktadır."
+},
+"4ecfc450c86a6033525c1e8abc0c067d633cd8f2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"4f37949d75b514b0af80a4913606ec48bb02ec49": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"4f8ced39bf87d48a1f3a9cc54d454fec0e0ed0b2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"4fbd0112be27fa28345d5893c8f014ef74d8afc0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Arka plandaki resmi kurum amblemi hab"
+},
+"507450ae9d00082020a0b7f1f23f18f14a31d7aa": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant, tarih/saat damgası veya filigran bulunmamaktadır."
+},
+"50ab938262bceeb23679c6c3364131f0729180d3": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"514184980a7e8f4c2ff271fc7f0d2d7dbfb5816b": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin merkezinde Sermaye Piyasası Kurulu'nun (SPK) büyük ve belirgin bir amblemi yer almaktadır."
+},
+"527148c501280ecff78c5417568d531abf96c930": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Fotoğrafta TV kanalı logosu, haber ajansı logosu, filigran, ekran yazısı, alt bant, son dakika bandı veya tarih/saat dam"
+},
+"544bb793e927f16e77407facea24a920b1834868": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"547227d0da35d1a73e0b444f28a606131a64e35e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı, haber ajansı logosu, alt bant veya filigran bulunmamaktadır. 'TOGG' yazısı aracın marka"
+},
+"559b732f15c17a4f7ea2ffd4281f0b38a11a6dfe": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin orta kısmındaki telefon ekranında 'yoy' uygulama logosu ve arayüz öğeleri bulunmaktadır."
+},
+"55b0eeedcb84cd66e2f2d25c9252a8f20f100096": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselin alt kısmında siyah şerit üzerinde 'İZMİR YILBAŞI ETKİNLİKLERİ' şeklinde ekran yazısı/alt bant bulunmaktadır."
+},
+"568b5e468e069ce49a62c1294ef3bc1f0a9f2ec3": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı, ajans logosu, filigran, alt bant veya benzeri haber unsurları bulunmamaktadır; kıyafet üzerin"
+},
+"5709139fd7ba9cfbb3a4d024dd692c7c5447f3a3": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol üst köşesinde TRT HABER logosu bulunmaktadır."
+},
+"5783a41309bff5fd0624472bc3bcd551f42e05e7": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde kanal logosu, alt bant veya ekran yazısı bulunmamaktadır, kürsü üzerindeki amblem resmi protokoldür."
+},
+"587343e5e49f18d549be29664f8771674ade14e7": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya filigran bulunmamaktadır."
+},
+"59651f2ef175bd4e72e3159955ecb17c377112aa": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselin sol tarafında haber küpürü veya ekran yazısı şeklinde eklenmiş bir görsel ve metin alanı bulunmaktadır."
+},
+"59eb5ca654c369dc8244f68ad0e695eaad0e3f56": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı logosu, alt bant, son dakika yazısı veya filigran bulunmamaktadır. Sporcunun formasındaki spon"
+},
+"5ae57efba3da0ca462c46c9af418e57b9850860d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. AFAD logoları kurum kıyafeti üzerinde"
+},
+"5b04319da54e857ca84f4ffcedf54ef667bb091c": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri bir unsur bulunmamak"
+},
+"5b5b748f5f1113ac1e763916003a89a63480c52a": {
+"model": "gemini-3-flash-preview",
+"ok": true,
+"reason": "Görselde herhangi bir logo, filigran veya haber bandı bulunmamaktadır."
+},
+"5ba84dbcd35b81a17103ad3e5a3862660c98f5e2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı, haber ajansı logosu veya haber bandı bulunmamaktadır; görünen simgeler stok görsel efek"
+},
+"5c7cc2ae25715a91382ba781dcbbd720000f65ea": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"5ca5cfbb10a43904d6d8508d058e5143f35654cd": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselin üst kısmında büyük harflerle 'ARALIK 2026' yazısı bulunmaktadır."
+},
+"5cd84ab6a9f3ae9331ab5affb9103c0cfa0d81da": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri bir unsur bulunmamaktadır."
+},
+"5d2af60f43c3fe4939b515618e4ed0c09310355c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"5d88252f1c3ee81f5386391b37a013c79fd97522": {
+"model": "gemini-3-flash-preview",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, filigran, haber bandı veya yapay eklenmiş bir yazı bulunmamaktadır. Arka plan"
+},
+"5d94b826f7d9c8084adbe598df89b7c7c9e6dbba": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran veya haber bandı bulunmamaktadır. Ekipman üzerinde"
+},
+"5eb2c5f3e71e833959319218e6b10b7d799dd355": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"5ece4483001fb87ea41ac58b36d2b01673227d38": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı, filigran veya metin bulunmamaktadır; yaka üzerindeki küçük Amerikan"
+},
+"5fc84029258aa4e3a7b321167ae3dbb9f773a5d2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"6098cd588f6915083b2bcb42694c126156260d3e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"60c37bb3103ed8e208c729589d3d7d06bf567a4a": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde 'SON DAKİKA' ibaresi ve arka planda tekrarlanan 'TRT HABER' filigranları bulunmaktadır."
+},
+"619138392d13fd2418c3efa5cc78558545c75f67": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı, filigran veya ekran yazısı bulunmamaktadır."
+},
+"61df3bef38c04dfc4316b0e628bfd010a302de45": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı, haber ajansı, filigran, alt bant veya büyük marka logosu gibi istenmeyen unsurlar bulunmamakt"
+},
+"6314fca19fae7192e22c9a241b377e831cdd129b": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Arka plandaki büyük ekranda TÜBİTAK, TÜBA ve bakanlık logoları ile etkinlik yazısı yer almaktadır."
+},
+"63d71e184c77eca8f4be20bc3a3cb9bd6ec1f2c4": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, ajans logosu, filigran, alt bant veya yazı bulunmamaktadır."
+},
+"64677b42599ba8f853359601b5f3c14bc096494e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"64fef3ccbf4738562c51b8d45b7409215aecd0a2": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu veya metin/alt bant bulunmamaktadır."
+},
+"65374aa85f828b29b996a1b570ca342d905ba3fa": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır. Forma üzerindeki logolar kural gereği"
+},
+"66c807b77ab73f6e08cf76c318a223eb8213b76d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"67135573c809768a0dd35a70319177b0aae3df28": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ tarafında DHA haber ajansının logosu bulunmaktadır."
+},
+"67354202014417a6e03d0f11842876a8f401e7fd": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, ajans logosu, alt bant veya filigran bulunmamaktadır."
+},
+"675ad873f5e2973e272011cb8d6e1928c27e0362": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"6829a9640fcd12ccd9c9f3508d6d94420defebc7": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"69284c14ae266ec4012606f8a6a573ca9a2fc664": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant, filigran veya metin bulunmamaktadır."
+},
+"693293b5d9e539db5c58c2d19c14a7c9f547b54b": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant, son dakika yazısı veya filigran bulunmamaktadır."
+},
+"695904777c75d8d5d0ee78887c72666cb827a417": {
+"model": "gemini-3-flash-preview",
+"ok": true,
+"reason": "Görselde herhangi bir logo, filigran veya haber bandı bulunmamaktadır."
+},
+"696ef2eb53c9713c0bb9fc21fb01282a6cf1bfbb": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin merkezinde Sermaye Piyasası Kurulu'nun kurumsal logosu yer almaktadır."
+},
+"69926e4fe2d2fab2539ccb364e5f277cb10b3d19": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"69db7bd027da89ff0bb3cb56287fa84046015f9d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"6a0c8a5984193f8d77f058dcef6693fa4c7094d2": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya büyük filigran bulunmamaktadır."
+},
+"6a5bb75e9be1aba987f0c0e5da76b0c9a238dd7b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"6abecd4572849f45d4fce0c0012ac0b617974680": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu veya alt bant bulunmuyor."
+},
+"6b083aed77424a914333241f4909a1f0bc3f2a71": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde kanal logosu, alt bant, son dakika yazısı veya filigran bulunmamaktadır."
+},
+"6bf68f68175499117aba84f59b936ac9eca7d424": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"6dfb7e45c938b0a5500474eb622654c28243be22": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"6eb46bce2e613cf80ebb83a6a172ef8be1f72ac6": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"6ebdc05ff15111e979ce56b07c7d07753cdb3be0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"6f4894d4bf9bc459d0517596a3c739b0cd2aecf0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"6f4d8a1b5b6bd14cd94360afee99b60cb9ceb26a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"6f4eafcf05458e6d015f6d018a4a7d1dd3d30c95": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, alt bant, filigran veya metin bulunmamaktadır."
+},
+"6faabe338d1015e031aa8a837e885c5742563037": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı logosu, haber ajansı logosu, alt bant, son dakika yazısı veya filigran bulunmamaktadır. Uçak ü"
+},
+"6fd09af5565c3beb9207d9178bebec27b1c3a256": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, ajans logosu veya alt bant bulunmamaktadır."
+},
+"70a0e9f1508e6a9b3eeed6190694deb88d02d5e2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya filigran bulunmamaktadır."
+},
+"712f985e5ed02047753513be0605661373876fb7": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya büyük marka logosu bulunmamaktadır."
+},
+"713ca0c440083f2081a1699176568ef942ba6944": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, alt bant veya filigran bulunmamaktadır."
+},
+"71cfd29f0e10a63cc38f3a38afab80758d11bfe4": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"72983847622c473643f0a9531454d5c1b3718cbc": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"72bda8748627e9ac319f1795852c6f8c744ec79a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"72c41c596f647159c2d4a246e7d796b12eb7ca30": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Soldaki bayrak kurumsal bir simgedir,"
+},
+"72c891d91db059d206df70c903600f3306ef3665": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı logosu, ajans logosu, filigran, alt bant veya benzeri bir yayın unsuru bulunmamaktadır; itfaiy"
+},
+"731141a219ab453e654d7a14de2e39bd2dc9b492": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant, son dakika bandı veya filigran bulunmamaktadır."
+},
+"7327a4aa4254a176a8d41dae4182903468784d7b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Sağ taraftaki görevlinin kıyaf"
+},
+"7349761b30d81b61d598257a49019845cd19a769": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya büyük marka logosu bulunmama"
+},
+"73a240091ca519fd7e4fdf764682926a3b9d311e": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"7458f439545cbc67afcea9925f3ef0ca3d950dea": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde haber kanalı logosu, alt bant veya filigran bulunmuyor; sadece bir otomobil markası logosu mevcut."
+},
+"759cf356cfcdf137d1609d92272c55b5531a9185": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Altın külçelerinin üzerindeki "
+},
+"75a30e2d94439f6952dd70f1db151c46677ddc6c": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı, filigran veya metin bulunmamaktadır."
+},
+"76837eccb423728b9cf95570577c0e592d7eead4": {
+"model": "gemini-3-flash-preview",
+"ok": false,
+"reason": "Görselde Microsoft marka logosu ve Davos Klosters etkinlik logoları bulunmaktadır."
+},
+"7688218e1d2a0ede6a46ec2f93ce1226155a8ad7": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"76976dbb16dd9951fd46d3f9b8569ce6de77757f": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin arka planında NATO logosu ve 'ANKARA SUMMIT' yazılı kurumsal panolar yer almaktadır."
+},
+"76a9897bdbc67a692451d33ca5d24dbc33d97f52": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Arka plandaki kulüp amblemi ve isim k"
+},
+"76f0dcbe755cdb977af3e35ca066877b1969a95d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"778e12f261546601d866e992598c0570b4778fab": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"779bdb776adcb385e95e02a937fd3970faf6875e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde mikrofonların üzerinde DHA, AA gibi haber ajansı logoları ve arka planda bakanlık logoları bulunmaktad"
+},
+"783448afb087662a929824b36f0d9cd65f5a5396": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı logosu, alt bant, filigran veya haber yazısı bulunmamaktadır."
+},
+"784478eef823496137d1f74b3356cad6bb81fc3f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Ambulans üzerindeki yazı bir kurum is"
+},
+"785ba50dcf23dfcf3881da1667babdf356e5ec7b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"785d81f0ddd509b7a18ff4c2831b2ac563f3cbc5": {
+"model": "gemini-3-flash-preview",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"78b0b131c3b6ee4d8d287967c3a60dec14de5c40": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Mikrofon üzerindeki logolar haber ajansı veya kanal logosu kategorisine girmemektedir."
+},
+"78e909c609bc6896737fca52c3bfd5326113ab6e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu veya ekran yazısı bulunmamaktadır."
+},
+"7a3ac9108d172b80a14ea4f1efacaf2dde04c9bd": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, filigran, alt bant veya metin bulunmamaktadır."
+},
+"7b0c1e1173e31b0723c3139544b042ffc1c15116": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"7b497d0a6d30faf5590c5aeca3935342667b59cc": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Ekranda görünen Borsa İstanbul logosu"
+},
+"7b4b4d41006d0dc497d772a03efa5665dfc09334": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"7b7328989c1bf8c31b7922e16fa8a3f4b5691e08": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri bir unsur bulunmamak"
+},
+"7ba775913116cb18e939b9a2755631d700cf455e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı, haber ajansı logosu veya haber bandı bulunmamaktadır. Görünen yazı kurumun kendi tabela"
+},
+"7bed221958461b43359e6f7aafe8faff83d9fc88": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde AFAD kurum logoları ve isim etiketleri yer almaktadır."
+},
+"7bf99a33b7e8225e2af20966de48703f6cc39ed9": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"7bfb9bb960fb6d665147fb235262b1683c437e24": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Cerrahi mikroskop cihazının üzerinde belirgin bir şekilde 'ZEISS S88' marka ve logo yazısı bulunmaktadır."
+},
+"7c42e8ac5947275daa7ba909c619f03bece9951a": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı logosu, filigran, alt bant veya haber unsuru bulunmamaktadır."
+},
+"7c9d7913710a87726e69859eceb31a57d3d63ce3": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"7d360e6061a35318d3aa20002396231bc351e53e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır. Uçakların üzerindeki logolar marka ki"
+},
+"7d8ed3e636a94f2c5c7701d61263cc7b389999c4": {
+"model": "gemini-flash-lite-latest",
+"ok": false,
+"reason": "Ekran üzerinde büyük Gemini marka logosu ve yazısı yer almaktadır."
+},
+"7d9f866aeae137cf3f9667f8b9c16f0302bf8822": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, filigran veya alt bant bulunmamaktadır."
+},
+"7dfd7203be017c3dfa9c99f711e40598c12f2aca": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant, filigran veya metin bulunmamaktadır."
+},
+"7f648f43aa7e4641e207924b4d467836cf64a71a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"7fbc6a85ea4f5c082d02c60b232cf285f780cd29": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Mikrofonun üzerinde Anadolu Ajansı'na ait logo bulunmaktadır."
+},
+"802af12ab6e76d39bb0c6d3008a36318f900c054": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Duvardaki yazılar bilgilendirme amaçl"
+},
+"810fc3df9ea3c3a2dcc6f8b5c675c5b730527891": {
+"model": "gemini-3-flash-preview",
+"ok": false,
+"reason": "Mikrofon üzerinde haber ajansı logosu bulunuyor."
+},
+"811561a5be245ce577513c3ad5e9f7f68b879bd3": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu veya alt bant bulunmamaktadır."
+},
+"81244038681a528f9dfd8eb0e5ea2da74db380d8": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde 'TÜRKİYE CUMHURİYETİ CUMHURBAŞKANLIĞI İLETİŞİM BAŞKANLIĞI' yazısı ve kurumsal amblemi yer almaktadır."
+},
+"81799bccc370a3ab3ef814cdab1b3f686b06a721": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, filigran veya metin bandı bulunmamaktadır."
+},
+"820f627ec4ad3543128c7a2a663a7e024aaf8109": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu, filigran, alt bant veya haber yazısı bulunmamaktadır."
+},
+"826b523ea5dd87757370d0e8191b833bb5688812": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır. Kıyafet üzerindeki AFAD logoları kuru"
+},
+"8301cb66cb7ed170716c31de7edf55ab1ce45afe": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ üst köşesinde Anadolu Ajansı'nın (AA) logosu bulunmaktadır."
+},
+"8319ad1d22dd9da0e103db4126b8a19edaf77635": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görsel üzerinde büyük ve belirgin şekilde Grok ve Anthropic marka logoları yer almaktadır."
+},
+"832eb1d1b14210ea9bd07e11271fca9ad6955772": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"84170d09e766e36dd8c281ec8caa8cc4ade3f6d3": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır. Arka plandaki yazı sanatçının ismidir"
+},
+"84313a357031972ebf616b3a5e6c42d55bc5a845": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin merkezinde 'O Ses Türkiye' programının büyük logosu ve marka ismi yer almaktadır."
+},
+"843192731572ed9297fb7cce744ec2c877a8df72": {
+"model": "gemini-flash-lite-latest",
+"ok": false,
+"reason": "Muhabirin tuttuğu mikrofonun üzerinde CNN Türk logosu bulunmaktadır."
+},
+"84384f6961b55d401ce457ea9908f1c3e4c6be35": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselin altında haber bandı ve üzerinde '2027 YILBAŞI PAZARLARI!' şeklinde büyük ekran yazısı/metin bulunmaktadır."
+},
+"847abe6c2537e720de9d7c78ab0c843d072530ef": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde belirgin bir şekilde Borsa İstanbul logoları ve ekran yazıları bulunmaktadır."
+},
+"848225a888e04ca59b7dc29d5ba8211312332b35": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, alt bant, filigran veya metin bulunmuyor."
+},
+"84c958f55f40a6ac886fc954c3bc1ba8ec07cb0f": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Sol üst köşede büyük Excalibur marka logosu ve yazısı bulunmaktadır."
+},
+"8578a26ca841960a42476428f4c565542a6c9f22": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"85f7c346223f145b0e02b65ffcc915c263849021": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant, son dakika yazısı veya filigran bulunmamaktadır."
+},
+"86503252d0dd52345b6c82a64d947adb37e8ecff": {
+"model": "gemini-flash-lite-latest",
+"ok": false,
+"reason": "Sol üst köşede büyük 'MARKALAR DERNEĞİ' yazısı ve logosu yer almaktadır."
+},
+"869b8f44b05acc83aa027913f948d2082f89df0a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"86f5b24c070d69e9062c7bf4b9f42be2c9a07c1d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"8713eeab1dcb9737b269905152fee7fe9957cbff": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol alt köşesinde UEFA Avrupa Konferans Ligi logosu bulunmaktadır."
+},
+"8860ba955e4ad48293774f41c747284ba821562d": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri bir unsur bulunmamaktadır."
+},
+"897d713866efcab0175e64a5667b1a3d0529a8e4": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya marka amblemi bulunmamaktadır."
+},
+"89b1d536b07a92ddda909328981b79d9b18629be": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"8aa599135a64b572a5d15c9a1e55285e0f00cb20": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı logosu, haber ajansı logosu, alt bant veya benzeri bir haber unsuru bulunmamaktadır. Pipet kut"
+},
+"8b018ed0e3d32a5c08bc373a9f2bd70cecb5ac18": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu, alt bant veya filigran bulunmamaktadır."
+},
+"8b07bf088dd8f4f32047fde9c5ab6b8ef3c92095": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"8b250402862d945ec10eb7b2d33f6a7740b8f05c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"8b4014abf57d1cec86b6ba18da0d0086a08299a5": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Ekranda görünen kurum logoları haber "
+},
+"8d3e085eecd43f5c926f2ca6b563d450739edad3": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri bir unsur bulunmamak"
+},
+"8dc43d90d24da0e3210ba13efd264e22819a7263": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"8e13655805275ea7d5f65b5c6e5635f9efa764e1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı, haber ajansı logosu, filigran veya haber bandı bulunmamaktadır. Görünen amblem kurumun "
+},
+"8e7f30f9cfb6b2a2227e51211848ec26f1816963": {
+"model": "gemini-3-flash-preview",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"8ea6677dae820645360c02e156b5c365626178c2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"8f442ffe803b545d94f1de178e404689f2da9cc9": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı, filigran veya ekran yazısı bulunmamaktadır."
+},
+"8f904fbf9403d4381f15c983e2ef97c638d33eaa": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde mikrofonların üzerinde birden fazla haber kanalı ve ajans logosu (AA, GTV, Urfa Gaste, GAP) bulunmaktadır."
+},
+"8f9e7ba4cbd8af93d7eeeddc7ac8079c3cc12815": {
+"model": "gemini-flash-lite-latest",
+"ok": false,
+"reason": "Görselin üzerinde CNN Türk kanal logosu, alt bant, haber yazısı ve tarih damgası bulunmaktadır."
+},
+"9024a536372271599ed8ac846f856cc02670961d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"90a7d6b1dcd7d82e9275f6695694876b2de560ce": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı filigranı veya alt bant bulunmamaktadır."
+},
+"9118f666b8e778106fda25c4379d553c3a9c057c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"911b7e44a65ea713eaf8bd598dbd1fd29d8da934": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, filigran veya haber bandı bulunmamaktadır. Üstteki ekran bir metro istasyonu "
+},
+"912f7aea8d336e0c1f00b69a5b4dc180387f5df3": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"91af4335c434036d9c10607fdacef537a21f7d42": {
+"model": "gemini-3-flash-preview",
+"ok": true,
+"reason": "Görselde herhangi bir logo, filigran veya yazı bulunmamaktadır."
+},
+"920a129313adb9acdd4b2f8625da90cfb508f40f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"921df552126adb36bfc0d44669b0d625df9042e4": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde İHA ve TRT Haber mikrofon logoları ile arka planda SETA kurum logosu ve yazıları bulunmaktadır."
+},
+"932b415ac79fb30180f0607ad3936e9d3e742ab6": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant, filigran veya ekran yazısı bulunmamaktadır. Sağda"
+},
+"9395a5a96ac525e9be0c46dcd15b011a9da70a76": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görselde TV kanalı veya haber ajansı logosu, alt bant, filigran gibi haber öğeleri bulunmamaktadır. Sağlık Bakanlığı amb"
+},
+"93b1fb07cfe554c13f2cd01352aa9102bf92eae6": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Forma üzerindeki sponsor yazıları (papara, YKT) ve üretici logosu kurallar gereği önemsizdir; TV kanalı veya haber ajans"
+},
+"93dfe821b8cf73b4d4464fa503f047d971b64da2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır; sadece bir kurumun amblemi yer almakt"
+},
+"945a955b1586c6fa17cabf87f1465471990254a7": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde büyük bir kurum/marka logosu ve tabela yazısı ('SINGAPORE POOLS') yer almaktadır."
+},
+"9466b5192744a275a92b46ac4a37d7c199cf8253": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselde Borsa İstanbul'a ait büyük logo ve yazılar yer almaktadır."
+},
+"94975f425553812238c76b68cdfef02d0c0effe2": {
+"model": "gemini-3-flash-preview",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, filigran veya haber bandı bulunmamaktadır."
+},
+"96249c439182a594bfd6914d590c9a68b73216ec": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde Borsa İstanbul'un kurumsal logosu ve ismi belirgin bir şekilde yer almaktadır."
+},
+"96a5e4baf3dcc8ce988905a0b90cc869e9f9760d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"96d288fbb9d5437abdabbda338a17efb0fd1943d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"96f27ef981baf1a144827cea6251f15b1e8e87af": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görselde TV kanalı logosu, haber ajansı logosu, filigran, ekran yazısı veya alt bant bulunmamaktadır. Kıyafet üzerindeki"
+},
+"976b0c6561de11543878c8d468eac69e4d3782a8": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"97d78ffeef18373f1615744e4fcc171dfa1cc0f2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"988bd6f2de55455d7f2ac6c18e54312ff67af635": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"990e9d0911baa2ea2bbd81f6f9319e6bdd73fc5a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmuyor."
+},
+"998713f23debb25d42e758433c209bc672ec088a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görseldeki logolar borsa ekranlarındaki şirket logolarıdır, haber kanalı veya ajans logosu değildir."
+},
+"99a8094902522071872cc5a5a20fafa09a2f478f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"9a3f269f99a234321e0f8adf006c2b4b3f8bbf6f": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya büyük marka logosu bulunmamaktadır."
+},
+"9b3d8134c3793bce2d05ef47898a9ce541b45f04": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, alt bant veya haber metni bulunmamaktadır."
+},
+"9b4b04de940b77bbf856bd69a4fc95a8006e34d0": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı filigranı, alt bant veya metin bulunmamaktadır."
+},
+"9b5e38bb1ee8cf788d01e5a875b307bf7ea5585d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Forma üzerindeki reklamlar ve logolar"
+},
+"9b66d7b859cb38ae5d9c36a2fdc41eb517afab98": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Orta paneldeki 'aselsan' yazısı saha "
+},
+"9bad462788b78938b5fe3ab25a50de5d853b807a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"9bff4c94f8632529c6ba5e7f14f6ca82a5eeb782": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, yazı veya filigran bulunmamaktadır."
+},
+"9c51149a7d166d3bebfb1ed49b5d7e81fea15ffb": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"9c7ac516aa4a8340154b4bab34e99e6317ce3a33": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde tarih damgaları ve meteorolojik bilgilendirme metinleri bulunmaktadır."
+},
+"9cdeddaad30871aa6351d53f3bb062f5d62655f8": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu veya alt bant bulunmamaktadır."
+},
+"9d07a5cc090aae70ed50677885a175af3f5a85a1": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, ajans logosu veya alt bant bulunmamaktadır."
+},
+"9d67d130d47d7b9130c452a8885796fbf0f1ae48": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"9da09df7deb980f64d1e5c2b9a1b7de0180b009c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya filigran bulunmamaktadır."
+},
+"9db8771cebd4a143a930de73b721535386496178": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"9df04fb3068223b6f710935f3afb8e50db9ad084": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı, filigran veya metin bulunmamaktadır."
+},
+"9dfd00746396c44cae4379b309f94ee840f03938": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant, filigran veya metin bulunmamaktadır."
+},
+"9e5329a86120337070b3ac66d4df40c6a7fc350b": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde A Haber kanalının logosu ve 'SON DAKİKA' ibaresi yer almaktadır."
+},
+"9e5b5463e61d58cf97a4932a7981e8b315f64fd2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır; görünen yazılar borsa ekranlarındaki "
+},
+"9e69747db2c31536a6e421734953b40da9e47d34": {
+"model": "gemini-3-flash-preview",
+"ok": false,
+"reason": "Görselin ortasında büyük bir haber bandı/ekran yazısı bulunmaktadır."
+},
+"9edb4da0672e79bdb15f365b40c963d1f4d136b5": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya metin bulunmamaktadır."
+},
+"9fd99f2025e3edf389527de7e76134c85ff139ed": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, haber bandı, filigran veya metin bulunmamaktadır."
+},
+"a2044558832787d4d52e2df05112dbe0ec36c8f1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı, haber ajansı logosu, filigran veya haber bandı bulunmamaktadır. Kişinin üzerindeki kıya"
+},
+"a2c8e1f47fbd2d47ec986e32fcb81359ed013a3e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"a32f358977a3c3e06d4d2b0b1c4b91ef9fb15458": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde haber başlığı niteliğinde büyük metinler (ekran yazısı) bulunmaktadır."
+},
+"a3de9b63022c95704d5a411f579d64e5f6fcfa24": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin arka planında büyük bir MasterChef logosu ve sol taraftaki kişinin elinde aynı logoyu taşıyan bir materyal bulu"
+},
+"a54329745a75b1655e8814462b1daf72dadf3204": {
+"model": "gemini-3-flash-preview",
+"ok": true,
+"reason": "Görselde herhangi bir logo, filigran veya haber bandı bulunmamaktadır."
+},
+"a570dabe2d22770d173a299fbaae62bb2c8dfca0": {
+"model": "gemini-3-flash-preview",
+"ok": true,
+"reason": "Görselde herhangi bir logo, filigran veya haber bandı bulunmamaktadır."
+},
+"a59e166ede4f48eb1b20dbf6430defbfc359e017": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, filigran, alt bant veya metin bulunmamaktadır."
+},
+"a7b5532d2537a07258cf5f8b86d279eede63c5be": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı, filigran veya metin bulunmamaktadır."
+},
+"a8020cfef93efb88d8d47c75edddcea43d1056e2": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, filigran, alt bant veya metin bulunmamaktadır."
+},
+"a81c9c3b4deda7113c38c8f54b29b117eac57de2": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı logosu, alt bant, filigran veya haber unsuru bulunmamaktadır."
+},
+"a8a4687512c9a5314848b17aae327db1b3ded5ae": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Sadece kimlik kartlarının üzerindeki "
+},
+"a8dfd52d6fc4c8858911fe3cb07da24dc600d611": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"a9413d4410657212e93d3480f45c7c790c83dc23": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Fotoğrafta TV kanalı logosu, haber bandı, filigran veya ekran yazısı bulunmamaktadır. Formalar üzerindeki sponsor yazıla"
+},
+"a98651ee5bb76bb6aaeeaef204ef4612e6dcd2bf": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya filigran bulunmamaktadır."
+},
+"a9874092811c1685f10b17fc29aa8ace63a1b98e": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı, filigran veya ekran yazısı bulunmamaktadır."
+},
+"aaece76de688714369d758d0d28ed88745e3b5ec": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"aaf511eba073b32fab97796d4a11f60ad42719f2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"ab1ad29c89ca384bff98abbbb18220b2996754cc": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"ab52565404c51e5757c2c90ecbd784e4c489a94e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, filigran veya metin bandı bulunmamaktadır."
+},
+"abc9f04e81da0ab6b75e5c32ce5fec41829034eb": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görsel üzerinde sosyal medya platformuna (Twitter/X) ait arayüz öğeleri ve kullanıcı paylaşımları bulunmaktadır."
+},
+"ac02c011c1218ac70c058a6072cdae50cd3b8fae": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"ac2650ca9ed0093c33c0d4181c00b207f0295371": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol alt köşesinde kurum logosu ve sağ alt köşesinde metin bulunmaktadır."
+},
+"acd7305a6331ab88fb7cc6bc8a94d675366ee047": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, ajans logosu, alt bant, filigran veya ekran yazısı bulunmamaktadır."
+},
+"ad15308eebde92848b3de7dd5e89874c3833ec3c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"ad6afc533dab48e445758c2a459c91851d44ffd9": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"ad77b6cb7317e15b44c6a49ea87ade16e8c9ae59": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görselde TV kanalı, ajans logosu, filigran, alt bant veya haber yazısı bulunmamaktadır. Polis üniformasındaki armalar ku"
+},
+"adb6d3547ecfe2c98baacc40b86eb489b7f106ad": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, filigran veya metin bulunmamaktadır."
+},
+"adc558644b00cde56e3c623b96f862f074e3d4a6": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"aea3f8e5ea910967ed18065b158152b18c68ff8d": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"af1a42bf7b06dcc111f8afbd2fb07e95978343fb": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"afb5cfd8135a5216a9027a63438ca4b0e9038c19": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV logosu, alt bant, filigran veya haber unsuru bulunmamaktadır."
+},
+"b06ab6569717919b9824a4ec9b997c3005c0b050": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, alt bant, filigran veya haber yazısı bulunmamaktadır."
+},
+"b0caa6d9d8ecb4a57deefa02d9202f6d6c2a5ea9": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"b1514a72fd27a19e8d4800df960c38688ff11743": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde TV kanalı logosu, ajans logosu veya alt bant bulunmuyor, sadece eylemcilerin taşıdığı pankart yazıları var."
+},
+"b2502bad295126d55630e4053979f9747058688d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran veya haber bandı bulunmamaktadır."
+},
+"b3be827e4a129d744da5167505896e848bd371e5": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı, filigran veya ekran yazısı bulunmamaktadır."
+},
+"b5008a4adea448052a75a9fd654aaf9815434b0e": {
+"model": "gemini-3-flash-preview",
+"ok": true,
+"reason": "Görselde herhangi bir logo, filigran veya haber bandı bulunmamaktadır."
+},
+"b5320f0c3e2531485287befca342e3843464a87a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"b537dc4a9f9fd1b698eca55eb2c03bce1666283e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ alt köşesinde haber ajansına ait bir logo ve metin bulunmaktadır."
+},
+"b5877dfc9bf7eb0a35f2a9af449903d59f41e876": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir logo, kanal işareti veya yazı bulunmamaktadır."
+},
+"b58ec0e6a76102fcc108805128c052160fff203e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin arka planında COP ve Birleşmiş Milletler'e ait kurumsal logolar ve yazılar yer almaktadır."
+},
+"b5997939b9e4b3fc96a3e5a79b5c9917ed0fb1b1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya metin bulunmuyor."
+},
+"b5a7202de029dcd84682c3b01b87a418c1d2d238": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"b701f5ce8116df89d9fd019a487365727cb68d27": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde belirgin bir şekilde Google logosu bulunmaktadır."
+},
+"b72d55bc9a8c4fe504ea8dc4ecd670577ef0cdc4": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır. Altın külçelerinin üzerindeki "
+},
+"b789a4298025b27e4d0b0c979c4152975cef8583": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı, filigran veya metin bulunmamaktadır."
+},
+"b7a8089059fa7861bdf732ce01c990e1b51b01f6": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"b85deba409dd5a527a34e542e12578242214fd27": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Arka plandaki yazı kurum tabelasıdır."
+},
+"b88289319020fa849afd91afe5168bcfd7ad2487": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, alt bant, filigran veya büyük marka amblemi bulunmamaktadır."
+},
+"b8840b7c8588b80591d0b25574bcbbc2d67b0f59": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Heykelin altındaki yazı sanatsal bir "
+},
+"b99456f8b43bb10a2a8b1bf4ab10a97925ed230d": {
+"model": "gemini-3-flash-preview",
+"ok": false,
+"reason": "İş makinesi üzerinde belirgin CAT marka logosu ve askerlerin üniformalarında amblemler bulunmaktadır."
+},
+"b9b9f336f8e3014324a8db55f6af4a86076d4d4a": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görselde herhangi bir logo, altyazı veya filigran bulunmamaktadır."
+},
+"ba17f6d6a87e7fa5ec308dd4c475dd11a6c81dac": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"ba88a08388cdaaa8bb557295db21c9c736b0df4e": {
+"model": "gemini-3-flash-preview",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, filigran, haber bandı veya sonradan eklenmiş yazı bulunmamaktadır."
+},
+"bb32f696a5dd71e2fd590350994ef137734452c9": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin merkezinde büyük bir Google marka logosu bulunmaktadır."
+},
+"bc04ebdea4a868dabce4782f91c13030f90db8a2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"bc374f78c7fb3ac51cb4d8f4a7e7b912b8dcfea5": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Arka plandaki dev ekranlarda 'VAR MISIN YOK MUSUN' program logosu ve yazıları bulunmaktadır."
+},
+"bc3e6ad88cf6b6d6a57fa95f815aceef6073c6d1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"bc57584b219574ce6de84650a990d2077b33ca84": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"bd0b2c8e34be0c71cd56fb918cbbea1ff8592b02": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üst kısmında İHA (İhlas Haber Ajansı) logosu ve altında haber metni içeren bir bant bulunmaktadır."
+},
+"bd6c6a8c1041305c0d54eef9031c8e8bae06c4b0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya metin bulunmamaktadır."
+},
+"bde9c483ab89daa3130849f50f741bd6b51f9774": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"bec92fb66b9036d99e70ceeeb431822961e10d39": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin hem sağ tarafında devasa bir Borsa İstanbul logosu hem de arka plandaki ekranlarda tekrarlanan Borsa İstanbul l"
+},
+"bf1b04069bf11c4996ed58cf372f3d8434e91ee7": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant, filigran veya metin bulunmamaktadır."
+},
+"bfa86054d447ea3b04fbc7a22481163c475a71c9": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görüntüde güvenlik kamerası veya ekran arayüzüne ait 'AI IPC' yazısı ve nesne tespiti gösteren kırmızı çerçeve bulunmakt"
+},
+"c0b43282739a456ed43f87e8ee3f92303c423d1b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"c0d568c3d30924f004584dca96d75a15db68eab4": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görsel üzerinde sosyal medya gönderilerini (tweet ekran görüntülerini) ve bunlara ait profil fotoğrafları ile kullanıcı "
+},
+"c1c11aea28fcd2c378489fb7de88f5d954163629": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"c1e0a637e52734ae241be66c9ff16fe04c17803b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"c250f943f755742a7a43f90ea697e85c12a1ae97": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"c2640552a8d74dc992e8e1efb26ae22eeed401ed": {
+"model": "gemini-3-flash-preview",
+"ok": false,
+"reason": "Görselin sol üst kısmında büyük bir TÜBİTAK logosu ve yazısı bulunmaktadır."
+},
+"c32cbb33f009df32dbc6b43bd1086ab1d8419894": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"c3faed148f0ad1af15d886ba13e4710bd056e1c8": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"c4b5fcbd3cf50063f2752dd51e04dc32a3a5aee5": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Sol üst köşede TRT HABER logosu bulunmaktadır."
+},
+"c4ce0aa1d40ca55cbf60bd0afa28a2f3c5cc1fe8": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmuyor."
+},
+"c5e9824cd93bd80ef1d8b1c04a4cd5c5541c9034": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"c60b4695c77280813296bcef5d5b67ff86c64043": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"c60bb6d29d651e5ce996779a8a128b14329be801": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı, haber ajansı logosu, alt bant veya filigran bulunmamaktadır. Görünen yazı ve amblem kur"
+},
+"c620af741afb95f7b0b126ed9273f683ea083a28": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant, yazı veya filigran bulunmamaktadır."
+},
+"c6256f8fdf1b41c02f01c01e1e5f495f1a71288d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde haber kanalı logosu, alt bant veya filigran bulunmamaktadır. Ürün üzerindeki bakanlık mührü ve etiket, h"
+},
+"c628fae449e73a3973e7764ec755d0ae898373d0": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"c6ae3b86305cbc85077e611d8a43404b499576d2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"c6db72e07fcf82b3f1817f4ff2927de0c5d00402": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ alt köşesinde CNN TÜRK logosu ve sol alt kısımda isim/unvan içeren alt bant yazısı bulunmaktadır."
+},
+"c7be7073b0e2fe62e9542bf42864ddc1fdbe2073": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görseldeki logolar forma üzerindeki sponsor ve üretici logolarıdır, talimat gereği bunlar önemsiz kabul edilmiştir."
+},
+"c7c88594c684e356b917950a951018ed253965a5": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"c7ca0122a6e6150115f3ee9c5328d7b774d0b818": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin arka planında ve kürsü üzerinde belirgin bir şekilde SETA kurum logosu ve yazısı yer almaktadır."
+},
+"c7cc094b1a864f1560c429a6b084063237f70ba0": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"c7dc544c2b1584251ac43812ffdae22e31cff731": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Sol altta Ahmet Hakan'a ait köşe yazarı/haber künyesi görseli ve ismi yer almaktadır."
+},
+"c83afb0754a292aa393c28512a39a18ceb468743": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, yazı veya filigran bulunmamaktadır."
+},
+"c862c48e39890053e7f9738d32caac2ea462232e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"c8b21450015674aa42464c9611baa771d943e3b5": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Sol üst köşede Nedim Şener'e ait portre ve isim içeren bir grafik/künye yer almaktadır."
+},
+"c92bdbb37f295796ab7dd5f4e42ed02f6f5624c3": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"c99138f0e08d429877dd80bd8b75d274e5866ec4": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"ca6af13ef9834837a048117db592a81d3330a139": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri eklenmiş bir logo bulunmama"
+},
+"ca732f0a2ae04fc8425892a1ecc13193ef182307": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri bir öğe bulunmamaktadır."
+},
+"ca7cbfbb519449654c1f607558e7cee42dfff314": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görsel üzerinde VUB ve VKS gibi üniversite/kurum logoları ve bayrakları yer almaktadır."
+},
+"cab11a37e4a3d8270ab5f2172e3356b99339fb4f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"cc1197cec36271faa0e0e5353dcbd18dc0e0687c": {
+"model": "gemini-flash-lite-latest",
+"ok": false,
+"reason": "Görselin üzerinde devasa bir şekilde SpaceX marka logosu ve yazısı yer almaktadır."
+},
+"cc7758a35811e1fa7c898eb1a171e7d5cee71d84": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Forma üzerindeki sponsor ve üretici l"
+},
+"cc8dc145b0b4416a4bd78e1214315f02d43141c6": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"cc9096153074a992acba63e3abeb36bf55450630": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Arka plandaki bayraklar siyasi parti "
+},
+"cd0ab7047f0186f581638b88cf906661477ab319": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"cd1238b18878091cede27eb8c6cd0f314efaf31b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"cdf65097307ed59767e7e5a156f699cefb1b905f": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde büyük bir marka logosu (Milli Piyango) bulunmaktadır."
+},
+"ce26e64fdb4a117dd14bd2a10d589e9bca86f283": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri bir unsur bulunmamaktadır."
+},
+"ce316325ccb1c2d7a3db7fb4ddf107d374885677": {
+"model": "gemini-3-flash-preview",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, filigran, haber bandı veya sonradan eklenmiş metin bulunmamaktadır."
+},
+"cf446d8830fe6a16f738885e38f258054ff1560d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran veya haber bandı bulunmamaktadır. Sadece bilgilend"
+},
+"d0641c83dfca51d7c780729ee734bf8ebdeb33c1": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde CNN Türk kanal logosu, isim bantları ve haber ekranı arayüzü bulunmaktadır."
+},
+"d11eeb57e73b30e4f6da89abd18b93ee16cdbd6d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin arka planında çok sayıda sponsor ve yapım şirketi logosu bulunmaktadır."
+},
+"d275af49247a62a5b05fedc559fd5633659c7eb0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır. Uçak üzerindeki marka yazısı haber iç"
+},
+"d28f08f90a917ee2164c3b7a1b6618f03c43b4e4": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, yazı veya filigran bulunmamaktadır."
+},
+"d2a9cb3aa1abfd6baf5cef6dfed4ea31fdf7812e": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, filigran, alt bant veya benzeri bir unsur bulunmamaktadır."
+},
+"d36681be7011fc7e1d160d25bce45f1a5011399c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya metin bulunmamaktadır."
+},
+"d38205e0df5ca2aaae1493cb4d54317efe2de1f7": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya metin bulunmamaktadır."
+},
+"d38b687963936f5b432e03e285287c228189bc71": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Çılgın Sayısal Loto markasına ait logo ve metin bulunmaktadır."
+},
+"d3d85ec4a804883f56f0d07f96f7804662cacb6e": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri bir unsur bulunmamak"
+},
+"d460644befe353010a101a371aab8439cb47fcd6": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin merkezinde Emniyet Müdürlüğü'ne ait kurumsal logo ve yazıların bulunduğu bir tabela yer almaktadır."
+},
+"d46cda7de7831648900a2763649f78da67d03e2c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"d49cd955d5d71ffaa8eebdaffc7ad7e9ef8e678f": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin alt kısmında haber başlığı niteliğinde metinler (ekran yazısı/manşet) bulunmaktadır."
+},
+"d5ed8456b87c82e4d84252960113299e35a8974e": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselin sağ alt köşesinde CNN TÜRK kanalı logosu ve alt bant bulunmaktadır."
+},
+"d6566357b05b5fbeafbb52741d22f5311c4eabf3": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"d6a733d1f04c2627bd56dbdad23598e2ea18f5bf": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"d6cefd30a4bf7fc7cf600d61e56ded1f84dd6cb2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"d6f6b77028898450ff4a334ba3ca2b61ea843918": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Mikrofonlar üzerindeki kanal logoları haber fotoğrafçılığında doğal ortam öğesidir, yasaklı arayüz logolarından değildir"
+},
+"d6f8cba81fee7986d4ed645fcd14eb64c9948c47": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant, filigran veya metin bulunmuyor."
+},
+"d77260e7a40a20aad2f220eb9d36e6cc06cffffc": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Sol üst köşede TV8 kanal logosu ve alt kısımda haber/soru bandı yer almaktadır."
+},
+"d7fb952c1ebd58314aaa6075712f29f4a87dfd50": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselin sağ üst köşesinde AA haber ajansı logosu bulunmaktadır."
+},
+"d80b491a272775fef5fe856740a1c6f094e0a1e7": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde TV kanalı, ajans logosu, filigran, alt bant veya benzeri yayın öğeleri bulunmamaktadır. Bot üzerindeki motor ma"
+},
+"d82a13c6b41dba006fc6d8b4823cc6cb747d0586": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant, filigran veya metin bulunmamaktadır."
+},
+"d84a60dd50d1c117ebecf7a9a5ca513f22bee609": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"d88df183a216fd63aa0a50e5a25dfd7918a63b62": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde TV kanalı logosu, haber ajansı filigranı, alt bant veya benzeri yayın öğeleri bulunmamaktadır; arka plandaki be"
+},
+"d8aa250f3552c15e418433cabcac865d1ba84af7": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Sağ taraftaki görevlilerin kıyafetler"
+},
+"d8c783365cae0a1268d5f37f80169e8a2f864898": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"da3546557418521b1587293fdeabb94de9afb24d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya filigran bulunmamaktadır."
+},
+"daaad72af87f5c60224772bd4ffa27e184e613f7": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Yelek üzerindeki kurum amblemi, talim"
+},
+"db14f8b531c80926b2a89a9dc5eaa0607795a896": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselde arka planda ve telefon ekranında Meta şirketinin büyük logosu ve yazısı yer almaktadır."
+},
+"db3d99050a40547c588d467f6d77d2fd8e157b1e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, filigran veya haber bandı bulunmamaktadır."
+},
+"db9b9d786609ee6023cfb386513dfad5ca775a3a": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu, alt bant veya filigran bulunmamaktadır."
+},
+"dbec7af7773791899f0b08a37dfe0130718f0a52": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"dcc2e88b3cbadf15242896c03e0b800827e4a0ee": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"dd7ac40d0ad6284c73b02ee07333e21ef66c7714": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, filigran veya metin bulunmamaktadır."
+},
+"dd8f94b810f018a216142f57dbd7235c8f500601": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu veya alt bant bulunmamaktadır."
+},
+"ddbcf13b5beafb27f2de1aebc4f30409cfdd97d0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"de4ea0c130f4c0cdf13db535168e2c382d78f91e": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"df1bc646daa4499b454e9e3500a0fe365ba18336": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya haber metni bulunmamaktadır."
+},
+"df6ae16e4e95a1e88963fea280c4932d7400acd6": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, haber bandı veya metin bulunmamaktadır."
+},
+"dfada637c56ce4d27971213a64c3e5ad93df5d2c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"dfe87d63fe8bfbf0bfd34d421d1a16ff092bb353": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Formaların üzerindeki reklamlar ve lo"
+},
+"e08d1b89c9484ee4f60d51c93bcf55f6c92f2699": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV logosu, haber bandı veya filigran bulunmamaktadır. Kişilerin yakalarındaki küçük fotoğra"
+},
+"e0d20d3d1b2af1f9ed72c452f5363dbb94191045": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"e152ec76805fc71ce893609bbd00257595ff4ea3": {
+"model": "gemini-3-flash-preview",
+"ok": false,
+"reason": "Görselin merkezindeki büyük dijital ekranda Borsa İstanbul logosu ve ismi belirgin bir şekilde yer almaktadır."
+},
+"e16b7ea529bc8ca21e748d6a8c3a19e7a04a00f4": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, filigran veya metin bulunmamaktadır."
+},
+"e2402b0367b442da6c1cb89ccdc6293c9ec4eb16": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Arka plandaki yazı ve amblem kurumsal"
+},
+"e2f14d449113377168a2934a8fd2463c7b59c088": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin arka planındaki ekranlarda Corendon ve Alanyaspor logoları ile çeşitli sponsor logoları yer almaktadır."
+},
+"e3dd99811b03d3dc6f5dc8905aadbb72299fa820": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"e3f1460bea1e5e97641e596cb69c6aded8ad2281": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde 'CANLI YAYIN' şeklinde ekran yazısı/grafiği yer almaktadır."
+},
+"e5ec46ee9e64fd21bf2884cfc67df2964ad5bbf9": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde TRT Haber logosu ve Trabzonspor kulüp logoları ile web sitesi adresi yer almaktadır."
+},
+"e5ee42aa76455354f763d9c145173426eadbb542": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"e6860792599b743e86716fb0a6e5ac54f1056380": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"e699b4a37249ad1fa078d557e5d55a3b9b637e0a": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, alt bant veya filigran bulunmamaktadır."
+},
+"e69b6f4091cd16b9b08c1d273c0d90138638d826": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Görünen amblem kurumun kendi tabelası"
+},
+"e716d97fb66512085fe75b984c7b9f26c12e630b": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Mikrofon üzerindeki haber ajansı logoları standart basın mikrofonu amblemleridir, görsel üzerine sonradan eklenmiş TV ka"
+},
+"e730073bda1f8e6c2f2233f2e6ee5b6cca87eb33": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"e7956ce10d4d46e7cfc2ad27f79bbcb80353032e": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, filigran, alt bant veya haber grafiği bulunmamaktadır, yalnızca coğrafi i"
+},
+"e7e34e6668abf7eeed1502d578a9f96146a3a1a8": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Türk Dil Kurumu'nun (TDK) kurumsal logosu yer almaktadır."
+},
+"e81760bc48ada8b2df0d9061f3e9f98bd1c7b69b": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu veya haber bandı bulunmamaktadır."
+},
+"e81ddc544a2525555a3f90425f949fedd2fc439c": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ üst köşesinde Anadolu Ajansı logosu, mikrofonların üzerinde NTV ve TRT Haber logoları bulunmaktadır."
+},
+"e864607d1876f5f3ffa288acc0debe0f246b25b0": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde binaya ait büyük bir Google logosu bulunmaktadır."
+},
+"e8964c2489d42803070b4b4c93775b6035c04ed5": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"e8b7c5cc4a8accd42ad7151203876932c558c0bc": {
+"model": "gemini-flash-lite-latest",
+"ok": true,
+"reason": "Uçak üzerindeki havayolu yazısı ve kuyruk deseni hariç herhangi bir haber kanalı logosu, filigran, alt bant veya harici "
+},
+"e9607c2461e708f374cc0658d0aaf665ff803f88": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı logosu, haber bandı, filigran veya benzeri bir unsur bulunmamaktadır."
+},
+"e966ea804d2388ddc3ed4ef705edca1669b5ee64": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"e9db4f3337b6b50c62b77468f652f951bd239992": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"e9dde3a3940f179cd9fcc1de41172b71f2fa5d38": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran veya haber bandı bulunmamaktadır."
+},
+"ea4054ee31d8eff0c62da97590e2ceba5a41bcae": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"eb08f64d5ca252e6489ab50c74f84fc344a6d126": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Fotoğrafta TV kanalı logosu, haber bandı, filigran veya ekran yazısı bulunmamaktadır; kıyafet üzerindeki standart üretic"
+},
+"eb1183033493ffba662e8cc060e5345711125d2e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ üst köşesinde 'Yayımlandı' marka logosu ve alt kısımda bakanlık ile kurum logoları bulunmaktadır."
+},
+"eb1a6a981aada6cf3bef3895cc9f3df6a387ee69": {
+"model": "gemini-flash-lite-latest",
+"ok": false,
+"reason": "Görselde CNN TÜRK mikrofon logoları bulunmaktadır."
+},
+"eb67e583fc904bd6be2b8f1e10a9be85acb14da8": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı logosu, ajans logosu veya ekran yazısı gibi herhangi bir dijital ekleme bulunmamaktadır."
+},
+"ec0bce277fc6b49ec430a6300b6967bf06c8dc7a": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı, filigran veya metin bulunmamaktadır."
+},
+"ed0be5eaf31b5fa6d6b645025d20873e3ebe3779": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, filigran, alt bant veya metin bulunmamaktadır."
+},
+"ed1fd1515a60768d2899e758ec2ded6901804df5": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselin sol üst köşesinde T.C. Dışişleri Bakanlığı amblemi yer almaktadır."
+},
+"ed41cea78dd446bbfe7f6bac78af1e446d8f73b8": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol üst köşesinde bir etkinlik veya organizasyon logosu bulunmaktadır."
+},
+"edc8407a01a586d40da6a9b755165b699c21c293": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"edee306202eef3fa599bb271aa0ea4b2c0611582": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu veya alt bant bulunmamaktadır."
+},
+"ee7243b26e95e04010d2007d56cc94d6541cb8a2": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, alt bant, son dakika yazısı veya filigran bulunmuyor."
+},
+"eecf3feb191742004bcc446de8332367b2e1e3be": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmuyor."
+},
+"ef55d529f6b97cd9f3e042b6e2dfa0784035091e": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"eff476d4f444f91bb90b1ad1b94aae74740d1ed5": {
+"model": "gemini-3-flash-preview",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"f05440284afd95ac1b2e41923ee0529aa2a2f335": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"f059cd841dbda6aec93273324ad2dc74ffe40ca2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran veya ekran yazısı bulunmamaktadır."
+},
+"f0b7195376c9b43cb0eb50d7812d405635f1da2c": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde TV kanalı logosu, ajans logosu, filigran, alt bant veya son dakika yazısı gibi unsurlar bulunmamaktadır. Arkada"
+},
+"f10343d7a26a4f3451bd5dc0f5d2d822ec66eb23": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, alt bant, filigran veya metin bulunmamaktadır."
+},
+"f14cc95a841f29324e934635ff2ff383fb5f015d": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselin sağ alt köşesinde haber ajansı (AA) logosu bulunmaktadır."
+},
+"f317d17491e083aa27089fb273ae76810828bc3b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"f32cdfef4fd0572847f5a61c5ac2919a0e9d1af2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Forma üzerindeki sponsor logoları tal"
+},
+"f32eec5b89f7002aee9e4d7ffeedfae498ce9733": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, tarih, saat damgası veya haber bandı bulunmamaktadır."
+},
+"f39066a8c5632c42149fcc0ef434bb1af97fd972": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya haber ajansı filigranı bulunmamaktadır."
+},
+"f3a73b4d1ce14b59748547edb977a0b2f521cb91": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu, alt bant, filigran veya ekran yazısı bulunmamaktadır."
+},
+"f3e099027a5f9055663dcf51a4c9ed1ed2b37f7b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde haber kanalı logosu, alt bant veya filigran bulunmamaktadır; arka plandaki yazılar kurumun kendi etkinlik panos"
+},
+"f4734372defc8532da6792f983eb3bd46600077f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"f47af5cc2c19f2a3eca78ecc5ebf1d26fb15880f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır. Formaların üzerindeki marka ve etkinl"
+},
+"f567f51e0cb71e742bbf12033ed4e79df31b7d0e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"f5aef14ac4de1defd6feb253996a2f3a5e934cc8": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde TV kanalı veya ajans logosu, alt bant veya filigran bulunmamaktadır. Sağ taraftaki dev ekran üzerindeki 'Borsa "
+},
+"f5bf0973446130283f63a9b75246902188c1b87b": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "İtfaiye ve otobüs üzerindeki kurumsal yazılar dışarıda, haber kanalı veya ajans logosu/alt bant bulunmuyor."
+},
+"f5ca65b4a1e859d1899ddc0fdcd6cabbf49995fa": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"f5e4fdeae008abf9450906bb4d37dfa755e28187": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin alt kısmında mikrofonların üzerinde birden fazla haber kanalı ve ajans logosu (CHP, CUMHA, TRT HABER, ANKA, AA)"
+},
+"f5f6482784503d2e3b6d5dffdcfeefb5a84ff452": {
+"model": "gemini-3-flash-preview",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, filigran veya haber bandı bulunmamaktadır; sadece ABD ve Küba bayrakları görünmekted"
+},
+"f61481760925406938446cac31d32d10b32346b0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"f623a4ef4535c614fdd8d1402db69cf4130ea3f0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"f627c919935f21602f25553f2201352c79967f5e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin merkezinde büyük bir Nissan marka logosu/yazısı bulunmaktadır."
+},
+"f628cc1ed99c1010d0ed9a96eeae5f23e60e675f": {
+"model": "gemini-3.5-flash-lite",
+"ok": false,
+"reason": "Görselin ön planındaki büyük sütun ekranlarda ve iç mekan panolarında Borsa İstanbul'un büyük logo ve yazıları açıkça ye"
+},
+"f6c8cd49e197240094c3331b05f92e0f0555a0dc": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya haber ajansı filigranı bulunmamaktadır."
+},
+"f736872b171a1d558387d9c65c671cc9540e498e": {
+"model": "gemini-3-flash-preview",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, filigran veya haber bandı bulunmamaktadır."
+},
+"f79366585de9f093afb876ca8362096a57dbe1a0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"f7b708e0eed5aa0f1f4bc3c1b17cabe9a4e46bcf": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Arka planda kurum logoları ve amblemleri yer almaktadır."
+},
+"f8068252ca5b3991ad135a1c5bacb370790c33cc": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir kanal logosu, filigran veya haber bandı bulunmamaktadır."
+},
+"f830f8b780b7f9917da0e20a324c7c67015dd513": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı, haber ajansı logosu, filigran, alt bant veya haber grafiği bulunmamaktadır. Akaryakıt tabanca"
+},
+"f87740306326617599e1c5652e66dc175b5182b0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"f8e9c6423f48d77aeeb3cc8694408f45eb5c0af1": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin merkezinde Trabzonspor kulüp amblemi yer almaktadır."
+},
+"f93db212b1b4d05a7dab098946ddf1056034a3a3": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin alt kısmında 'RAMAZAN BAYRAMI NE ZAMAN?' yazılı bir haber bandı/alt bant bulunmaktadır."
+},
+"f94eb51d5ea81ba6ce75fbdacd8cfcc65d613299": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant, filigran veya metin bulunmamaktadır."
+},
+"fa8d4153ddc78cd869eb9ce287629936c802596c": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı filigranı veya alt bant bulunmamaktadır. Arkadaki amblem dev"
+},
+"fad2114e939cfe007913983229c8ec12a34ec6fe": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, filigran veya haber bandı bulunmamaktadır."
+},
+"fb0239f4e01540a3be6a172834611201b853367a": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu veya alt bant bulunmuyor."
+},
+"fb0a105d28fb256ffca9f979979e7c8a794d7b5f": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Forma üzerindeki sponsor yazıları ve küçük üretici logoları kural gereği önemsiz kabul edilmiştir, haber kanalı logosu v"
+},
+"fb4212c902506344cb913eff49c40a0085d8162a": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde 'hava durumu' yazısı ve grafiksel öğeler bulunmaktadır, bu bir televizyon programı veya haber bülteni "
+},
+"fb5627eb03a6b1562400a4c41cf780010f8bb966": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde TV kanalı veya ajans logosu bulunmamaktadır. Sağ üstteki metin ve amblemler sahne dekoruna aittir."
+},
+"fbf41a8c962db13f7ab0927e2e23d4f4a5b92320": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Fotoğrafta TV kanalı logosu, alt bant, son dakika yazısı veya filigran bulunmamaktadır. Sporcunun formasındaki sponsor y"
+},
+"fbf9456660922de446d8ef3e6adcc0ce1067c11a": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu, alt bant veya ekran yazısı bulunmamaktadır."
+},
+"fc3c27dbb7294b555d08193a774095a9fd368e96": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri bir yazı/logo bulunmamaktad"
+},
+"fdb6faeece560ca26c81ecc166ecc1cd3c59179b": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant, yazı veya filigran bulunmamaktadır."
+},
+"fdd95b95b067ccc5ce4638093abd4cd6b3683dd0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya filigran bulunmamaktadır."
+},
+"fe034fb57942270bd7b83c714d50387210d01767": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"fe28962b3ce75bcb103e0eac0a0274fd45f9304c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Forma üzerindeki logolar talimat gere"
+},
+"fe614a816a35fb81e2dff93d103cf199f82586b9": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde TV kanalı, ajans logosu, filigran, alt bant veya benzeri eklenmiş bir logo bulunmamaktadır; kıyafetler ü"
+},
+"fe8501178dbe87d354876e7e416812d17208abac": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"ff57c995afc3e5beeadadcf0a7d5ceb017645c48": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu veya ekran yazısı bulunmamaktadır."
+},
+"ff585016eb3d17009e5c0dec650f63777dd10e1a": {
+"model": "gemini-flash-lite-latest",
+"ok": false,
+"reason": "Görselin sağ alt kısmında haber yayınına ait alt bant ve isim yazısı bulunmaktadır."
+},
+"ff66dab3e89c5b925ae35b5999f1d34db160b91e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Araç üzerindeki polis amblemleri ve y"
+}
+}

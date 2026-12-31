@@ -1471,7 +1471,11 @@ def seo_fetch_images(root, entries):
         if aid in protected and os.path.exists(dst) and os.path.getsize(dst) > 0:
             LOCAL_IMG[aid] = f'/haber/{aid}/{SEO_IMG_NAME}'; kept += 1
             continue
-        rel = owned_image_path(root, aid, it.get('title'), it.get('summary'), it.get('tag') or cid)
+        kaynak_remember('h/' + aid, it.get('image'))
+        if ('h/' + aid) not in _kaynak_load('sources'):
+            q = _kaynak_queue(root).get(aid) or {}
+            kaynak_remember('h/' + aid, q.get('image'))
+        rel = kaynak_image(aid, 'h') or owned_image_path(root, aid, it.get('title'), it.get('summary'), it.get('tag') or cid)
         src = os.path.join(root, rel.lstrip('/'))
         try:
             with open(src, 'rb') as f:
@@ -1494,6 +1498,7 @@ def seo_fetch_images(root, entries):
             if os.path.exists(dst):
                 LOCAL_IMG[aid] = f'/haber/{aid}/{SEO_IMG_NAME}'
     save_cover_people()
+    kaynak_save()
     print(f'SEO: kapaklar özgün görsel kütüphanesinden ({len(LOCAL_IMG)}/{len(entries)} yerelde, {changed} güncellendi, {kept} korunan/videolu).')
 
 
@@ -2842,6 +2847,121 @@ def save_cover_people():
             json.dump(_COVER_PEOPLE, f, ensure_ascii=False, indent=0, sort_keys=True)
 
 
+# ---------- WEB-130: haberin kendi kaynak fotoğrafı (logo kontrolünden geçerse) ----------
+KAYNAK_DIR = os.path.join(ROOT, 'img', 'kaynak')
+_KAYNAK_STATE = {'sources': None, 'approved': None, 'checks': None, 'dirty': False, 'checked': 0}
+KAYNAK_MAX_CHECKS = int(os.environ.get('KAYNAK_MAX_CHECKS', '40'))  # çalışma başına yeni Gemini kontrolü üst sınırı
+try:
+    import logo_check as _LOGO
+except Exception as _e:  # pragma: no cover
+    _LOGO = None
+    print('UYARI: logo_check yüklenemedi', _e)
+
+
+def _kaynak_load(name):
+    if _KAYNAK_STATE[name] is None:
+        try:
+            with open(os.path.join(KAYNAK_DIR, name + '.json'), encoding='utf-8') as f:
+                _KAYNAK_STATE[name] = json.load(f)
+        except Exception:
+            _KAYNAK_STATE[name] = {}
+    return _KAYNAK_STATE[name]
+
+
+def kaynak_save():
+    if not _KAYNAK_STATE['dirty']:
+        return
+    os.makedirs(KAYNAK_DIR, exist_ok=True)
+    for name in ('sources', 'approved', 'checks'):
+        if _KAYNAK_STATE[name] is not None:
+            with open(os.path.join(KAYNAK_DIR, name + '.json'), 'w', encoding='utf-8') as f:
+                json.dump(_KAYNAK_STATE[name], f, ensure_ascii=False, indent=0, sort_keys=True)
+    _KAYNAK_STATE['dirty'] = False
+
+
+_KAYNAK_QUEUE = None
+
+
+def _kaynak_queue(root):
+    global _KAYNAK_QUEUE
+    if _KAYNAK_QUEUE is None:
+        try:
+            _KAYNAK_QUEUE = (_load_queue_state(root) or {}).get('queue') or {}
+        except Exception:
+            _KAYNAK_QUEUE = {}
+    return _KAYNAK_QUEUE
+
+
+def kaynak_remember(key, url):
+    """Kaynak fotoğraf adresini saklar (news.json'dan dış adresler silindiği için)."""
+    url = str(url or '').strip()
+    if url.startswith('//'):
+        url = 'https:' + url
+    if not key or not url.startswith('https://') or url.startswith(SITE + '/'):
+        return
+    src = _kaynak_load('sources')
+    if src.get(key) != url:
+        src[key] = url
+        _KAYNAK_STATE['dirty'] = True
+
+
+def _kaynak_download(url):
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124 Safari/537.36', 'Accept': 'image/*,*/*'})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            data = r.read(12 * 1024 * 1024)
+        return data
+    except Exception:
+        return None
+
+
+def kaynak_image(key, kind='h', data=None):
+    """Onaylı kendi fotoğrafın site içi yolu (/img/kaynak/<kind>/<key>.webp) ya da None.
+    kind 'h' = normal haber (key=id), 'sd' = son dakika (key=slug)."""
+    if not _LOGO or not key:
+        return None
+    approved = _kaynak_load('approved')
+    rel = f'/img/kaynak/{kind}/{key}.webp'
+    path = os.path.join(ROOT, rel.lstrip('/'))
+    ak = f'{kind}/{key}'
+    if approved.get(ak) and os.path.exists(path):
+        return rel
+    if approved.get(ak) is False:
+        return None  # daha önce reddedildi
+    url = _kaynak_load('sources').get(ak) or ''
+    if data is None:
+        if not url:
+            return None
+        data = _kaynak_download(url)
+        if not data:
+            return None
+    checks = _kaynak_load('checks')
+    h = _LOGO.sha1(data)
+    if h not in checks and _KAYNAK_STATE['checked'] >= KAYNAK_MAX_CHECKS:
+        return None
+    prep, why = _LOGO.prepare(data)
+    if prep is None:
+        approved[ak] = False
+        _KAYNAK_STATE['dirty'] = True
+        return None
+    before = len(checks)
+    ok, reason = _LOGO.check(data, checks, url=url)
+    if len(checks) != before:
+        _KAYNAK_STATE['checked'] += 1
+        _KAYNAK_STATE['dirty'] = True
+    if h not in checks:
+        return None  # kontrol yapılamadı: güvenli taraf, sonraki çalışmada yeniden denenir
+    approved[ak] = bool(ok)
+    _KAYNAK_STATE['dirty'] = True
+    if not ok:
+        return None
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path + '.tmp', 'wb') as f:
+        f.write(prep)
+    os.replace(path + '.tmp', path)
+    return rel
+
+
 def breaking_topic_image(title, summary='', category=''):
     """Konuya uygun yerel yedek görsel (https://elitvizyon.net/img/sd/<konu>.webp)."""
     t = f'{title or ""} {summary or ""}'.lower()
@@ -2870,6 +2990,9 @@ def breaking_image(row):
     if slug and ('son-dakika/' + slug) in load_video_map() and u.startswith('https://') and (u.startswith(SITE + '/') or u.startswith(BREAKING_STORAGE_PREFIX)):
         return u
     key = slug or str(row.get('id') or '') or str(row.get('title') or '')
+    own = kaynak_image(slug, 'sd') if slug else None
+    if own:
+        return SITE + own
     return SITE + owned_image_path(ROOT, key, row.get('title'), row.get('summary'), row.get('category'))
 
 
