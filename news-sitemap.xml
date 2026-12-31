@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/3ad0534d23c4762d/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T14:59:02+03:00</news:publication_date>
+      <news:title>2026&#x27;da Kanal D dizileriyle ekranlardan sokağa yansıyan rotalar</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/almanya-da-skandal-olay-aracta-can-cekisen-surucuye-park-cezasi-kesi-9ebfd7/</loc>
     <news:news>
       <news:publication>
@@ -5818,17 +5829,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T20:52:55+03:00</news:publication_date>
       <news:title>Ünlü modacı Cemil İpekçi hastaneye kaldırıldı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/b03f4d392cf5a9ef/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T20:52:29+03:00</news:publication_date>
-      <news:title>29 Aralık 2026 Güncel Altın Fiyatları ve Piyasa Verileri</news:title>
     </news:news>
   </url>
 </urlset>
