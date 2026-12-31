@@ -69,9 +69,9 @@ RULES = [
     ('futbol', 3, ['futbol', 'futbolcu', 'galatasaray', 'fenerbahçe', 'beşiktaş', 'trabzonspor', 'başakşehir',
                    'süper lig', 'teknik direktör', 'derbi', 'gol', 'golcü', 'stadyum', 'penaltı', 'hakem',
                    'kadro', 'forvet', 'kaleci', 'defans', 'orta saha', 'şampiyonlar ligi',
-                   'uefa', 'fifa', 'milli takım', 'tff', 'krampon', 'sahalara', 'trendyol süper',
+                   'stoper', 'bonservis', 'ofsayt', 'uefa', 'fifa', 'milli takım', 'tff', 'krampon', 'sahalara', 'trendyol süper',
                    'premier lig', 'la liga', 'serie a', 'real madrid', 'barcelona', 'forma giy',
-                   'spor toto', 'puan durumu', 'lig', 'kupa', 'spor kulübü', 'futbol federasyonu', 'sahadan', 'futbol takımı', 'teknik heyet', 'forvet', 'gol attı']),
+                   'spor toto', 'puan durumu', 'lig', 'türkiye kupası', 'dünya kupası', 'kupa finali', 'kupa töreni', 'spor kulübü', 'futbol federasyonu', 'sahadan', 'futbol takımı', 'teknik heyet', 'forvet', 'gol attı']),
     ('futbol', 2, ['spor', 'sporcu', 'antrenör', 'menajer', 'taraftar', 'sezon', 'transfer dönemi']),
     ('basketbol', 6, ['basketbol', 'basketbolcu', 'potada', 'euroleague', 'nba', 'potanın', 'basketbol süper ligi', 'anadolu efes', 'fenerbahçe beko', 'beşiktaş fuzul', 'fuzul', 'smaç', 'ribaund']),
     ('voleybol', 4, ['voleybol', 'voleybolcu', 'filenin', 'sultanlar ligi']),
@@ -125,10 +125,12 @@ RULES = [
     ('polis', 3, ['polis', 'jandarma', 'uyuşturucu', 'kaçakçı', 'çete', 'cinayet', 'gözaltı', 'suç örgüt',
                   'operasyon', 'şüpheli', 'hırsız', 'dolandırıc', 'silah', 'saldırı', 'öldür', 'gasp', 'suikast',
                   'kavga', 'darp', 'kaçak', 'gözaltına', 'yakalandı', 'asayiş', 'terör örgüt', 'pkk']),
-    ('savunma', 4, ['s-400', 's400', 'f-35', 'f-16', 'kaan', 'bayraktar', 'iha', 'siha', 'tb2', 'akıncı',
-                    'savunma sanayi', 'savunma bakan', 'milli savunma', 'msb', 'tsk', 'türk ordusu', 'ordu birlik', 'asker',
-                    'füze', 'savaş uçağı', 'denizaltı', 'fırkateyn', 'drone', 'eurofighter', 'hava kuvvet',
-                    'genelkurmay', 'savunma', 'silahlı kuvvet', 'aselsan', 'roketsan', 'tusas', 'tusaş', 'askerler', 'askeri']),
+    ('savunma', 4, ['s-400', 's400', 'f-35', 'f-16', 'kaan', 'bayraktar', 'iha', 'siha', 'tb2',
+                    'savunma sanayi', 'savunma sanayii', 'savunma bakan', 'milli savunma', 'msb', 'tsk', 'ssb',
+                    'türk ordusu', 'ordu birlik', 'füze', 'füzesi', 'füzeler', 'akıncı tiha', 'bayraktar akıncı', 'mke', 'savaş uçağı', 'denizaltı', 'fırkateyn',
+                    'silahlı drone', 'askeri drone', 'eurofighter', 'hava kuvvet', 'genelkurmay',
+                    'silahlı kuvvet', 'aselsan', 'roketsan', 'tusas', 'tusaş', 'havelsan', 'askeri', 'askerler',
+                    'tank', 'hava savunma', 'milgem', 'savunma devi', 'savunma programı', 'savunma projeleri', 'savunma ürünleri', 'savunma ihracatı', 'askerî']),
     ('savas', 3, ['savaş', 'çatışma', 'ateşkes', 'esir takası', 'bombardıman', 'hava saldırısı', 'saldırılar',
                   'işgal', 'cephede', 'cephesinde', 'ön cephe', 'roket saldırı', 'füze saldırı']),
     ('siyaset', 3, ['cumhurbaşkan', 'erdoğan', 'milletvekil', 'meclis', 'tbmm', 'bakan', 'bakanlık', 'kabine',
@@ -272,18 +274,80 @@ def _best(sc, order_bonus=None):
     return max(sc, key=keyf)
 
 
+
+# Spor bağlamı her zaman önceliklidir. "transfer", "kupa", "hücum", "savunma" tek başına spor sayılmaz.
+SPORT_STRONG = ["galatasaray", "fenerbahçe", "fenerbahce", "trabzonspor", "beşiktaş jk", "başakşehir fk", "istanbul başakşehir", "sarı lacivert", "sarı-lacivert", "sarı kırmızılı", "konyaspor", "gençlerbirliği", "cimbom", "real madrid", "barcelona", "manchester united", "manchester city", "liverpool", "bayern", "juventus", "paris saint", "psg", "inter milan", "anadolu efes", "futbol", "futbolcu", "stoper", "forvet", "teknik direktör", "teknik sorumlu", "teknik heyet", "kaleci", "defans", "orta saha", "orta sahacı", "penaltı", "penaltılar", "ofsayt", "bonservis", "basketbol", "basketbolcu", "voleybol", "voleybolcu", "tenisçi", "tenis", "süper lig", "şampiyonlar ligi", "avrupa ligi", "konferans ligi", "premier lig", "la liga", "serie a", "bundesliga", "uefa", "fifa", "tff", "milli takım", "milli futbolcu", "derbi", "stadyum", "krampon", "maç", "sporcu", "antrenör", "euroleague", "nba", "filenin sultanları", "atletizm", "spor kulübü", "futbol kulübü", "forma giy", "transfer dönemi", "gol attı", "golcü", "türkiye kupası", "dünya kupası", "kupa finali", "kupa töreni", "şampiyonluk kupası"]
+SPORT_WEAK = ["transfer", "transferi", "forma", "forması", "formasıyla", "oyuncu", "takım", "kupa", "lig", "ligde", "lige", "ligin", "ligler", "gol", "goller", "golü", "golüyle", "hücum", "savunma", "sezon", "kadrosu", "kadro", "taraftar", "hakem", "turnuva", "kaptan", "sakatlık", "kulüp", "kulübü", "sözleşme", "ilk 11", "yıldız"]
+SPORT_CLUB_RE = re.compile(r"^[a-zçğıöşü]{2,}spor(lu|lular|un|a|da|dan|u|la|lar|luların)?$")
+MILITARY_TOPICS = ('savunma', 'savas')
+
+
+def sport_tokens_hit(toks):
+    strong = [k for k in SPORT_STRONG if phrase_in(toks, k)]
+    for w in toks:
+        if SPORT_CLUB_RE.match(w) and w not in ('etnospor', 'dataspor', 'transport'):
+            strong.append(w)
+        # Beşiktaş hem kulüp hem ilçe: yalnızca kulüp çekimleri doğrudan spor sayılır
+        elif w in ('beşiktaş', 'besiktas', 'beşiktaşın', 'beşiktaştan', 'beşiktaşa', 'beşiktaşı', 'beşiktaşlı', 'beşiktaşlılar', 'beşiktaşla', 'beşiktaşın'):
+            strong.append(w)
+    return strong
+
+
+def sports_context(title, summary='', category=''):
+    if cat_key(category) == 'spor':
+        return True
+    tt, st = tokens(title), tokens(summary)
+    if sport_tokens_hit(tt):
+        return True
+    title_txt = ' '.join(tt)
+    # Beşiktaş'ta / Başakşehir'de geçen spor haberi
+    if any(w.startswith('beşiktaş') or w.startswith('başakşehir') for w in tt):
+        weak = [k for k in SPORT_WEAK if phrase_in(tt, k)]
+        if len(weak) >= 2 or sport_tokens_hit(st):
+            return True
+    # Özet tek başına: birden fazla açık spor sinyali varsa spor haberi kabul et.
+    # Tek bir dolaylı spor sözcüğü yalnızca askeri görsel seçimini engeller.
+    sh = set(sport_tokens_hit(st))
+    if len(sh) >= 2:
+        return True
+    tw = set(k for k in SPORT_WEAK if phrase_in(tt, k))
+    # Oyuncuyla sözleşme, forma, takımdan transfer gibi birleşik sinyaller
+    if tw & {'forma', 'forması', 'formasıyla', 'takım', 'gol', 'goller', 'kupa', 'lig', 'ligde', 'lige', 'ligin', 'transfer', 'transferi', 'oyuncu'}:
+        sw = set(k for k in SPORT_WEAK if phrase_in(st, k))
+        combined = tw | sw
+        player = {'forma', 'forması', 'formasıyla', 'takım', 'gol', 'goller', 'lig', 'ligde', 'lige', 'ligin'}
+        if (combined & player) and len(combined) >= 3 and len(tw) >= 2:
+            return True
+    return False
+
+
+def sport_pick(sc):
+    sp = {k: v for k, v in sc.items() if k in SPORT_TOPICS}
+    specific = {k: v for k, v in sp.items() if k != 'futbol'}
+    if specific and max(specific.values()) >= 8:
+        return _best(specific)
+    if sp:
+        return _best(sp)
+    return 'futbol'
+
 def classify(title, summary='', category=''):
     cat = cat_key(category)
     sc = scores(title, summary)
-    if cat == 'spor':
-        sp = {k: v for k, v in sc.items() if k in SPORT_TOPICS}
-        mg = sc.get('magazin', 0)
-        sport_title = any(phrase_in(tokens(title), k) for k in ('futbol', 'futbolcu', 'galatasaray', 'fenerbahçe', 'beşiktaş', 'trabzonspor', 'maç', 'transfer', 'gol', 'lig', 'basketbol', 'voleybol'))
-        if mg and mg > max(list(sp.values()) or [0]) and not sport_title:
-            return 'magazin'
-        if sp:
-            return _best(sp)
-        return 'futbol'
+    if sports_context(title, summary, category):
+        # Magazin bölümündeki kişisel yaşam haberleri magazin görselinde kalabilir; askeri görsel almaz.
+        if cat == 'magazin':
+            return _classify_base(title, summary, category)
+        result = sport_pick(sc)
+        return result
+    result = _classify_base(title, summary, category)
+    if result in MILITARY_TOPICS and sport_tokens_hit(tokens(summary)):
+        return sport_pick(sc)
+    return result
+
+
+def _classify_base(title, summary='', category=''):
+    cat = cat_key(category)
+    sc = scores(title, summary)
     if cat == 'magazin':
         m = {k: v for k, v in sc.items() if k in MAG_TOPICS}
         if m:

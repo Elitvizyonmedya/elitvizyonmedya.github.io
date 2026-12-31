@@ -2925,7 +2925,27 @@ def kaynak_image(key, kind='h', data=None):
     path = os.path.join(ROOT, rel.lstrip('/'))
     ak = f'{kind}/{key}'
     if approved.get(ak) and os.path.exists(path):
-        return rel
+        checks = _kaynak_load('checks')
+        with open(path, 'rb') as f:
+            stored = f.read()
+        strict = _LOGO.strict_result(stored, checks)
+        if strict is True:
+            return rel
+        if strict is False:
+            approved[ak] = False
+            _KAYNAK_STATE['dirty'] = True
+            return None
+        # Eski, daha gevşek kontrolle onaylanan fotoğrafı sıkı kontrolden geçir.
+        if _KAYNAK_STATE['checked'] >= KAYNAK_MAX_CHECKS:
+            return None
+        ok, reason = _LOGO.check(stored, checks)
+        h = _LOGO.sha1(stored)
+        if h in checks and checks[h].get('strict') == _LOGO.STRICT_VERSION:
+            _KAYNAK_STATE['checked'] += 1
+            _KAYNAK_STATE['dirty'] = True
+            approved[ak] = bool(ok)
+            return rel if ok else None
+        return None
     if approved.get(ak) is False:
         return None  # daha önce reddedildi
     url = _kaynak_load('sources').get(ak) or ''
@@ -2937,19 +2957,31 @@ def kaynak_image(key, kind='h', data=None):
             return None
     checks = _kaynak_load('checks')
     h = _LOGO.sha1(data)
-    if h not in checks and _KAYNAK_STATE['checked'] >= KAYNAK_MAX_CHECKS:
+    cached = checks.get(h) or {}
+    need_check = cached.get('strict') != _LOGO.STRICT_VERSION and cached.get('ok') is not False
+    if need_check and _KAYNAK_STATE['checked'] >= KAYNAK_MAX_CHECKS:
         return None
     prep, why = _LOGO.prepare(data)
     if prep is None:
         approved[ak] = False
         _KAYNAK_STATE['dirty'] = True
         return None
-    before = len(checks)
-    ok, reason = _LOGO.check(data, checks, url=url)
-    if len(checks) != before:
-        _KAYNAK_STATE['checked'] += 1
+    before = dict(checks.get(h) or {})
+    # Yayımlanacak kırpılmış görseli de kontrol edilebilecek şekilde, hazırlanmış dosyayı denetle.
+    ph = _LOGO.sha1(prep)
+    ok, reason = _LOGO.check(prep, checks, url=url)
+    if before.get('ok') is False:
+        ok = False
+    pc = checks.get(ph) or {}
+    if pc.get('strict') == _LOGO.STRICT_VERSION:
+        if need_check:
+            _KAYNAK_STATE['checked'] += 1
+        checks[h] = dict(checks[ph])
+        if not ok:
+            checks[h]['ok'] = False
+            checks[ph]['ok'] = False
         _KAYNAK_STATE['dirty'] = True
-    if h not in checks:
+    elif before.get('ok') is not False:
         return None  # kontrol yapılamadı: güvenli taraf, sonraki çalışmada yeniden denenir
     approved[ak] = bool(ok)
     _KAYNAK_STATE['dirty'] = True

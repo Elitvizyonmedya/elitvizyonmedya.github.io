@@ -7,14 +7,8 @@ Sonuçlar görselin sha1 özetiyle önbelleğe alınır (aynı görsel tekrar so
 import base64, hashlib, io, json, os, re, urllib.request, urllib.error
 
 MODELS = ['gemini-3.1-flash-lite', 'gemini-3-flash-preview', 'gemini-3.5-flash-lite', 'gemini-flash-lite-latest']
-PROMPT = (
-    "Bu bir haber fotoğrafı adayı. Şunlardan HERHANGİ biri görselin üzerinde görünüyor mu dikkatle bak: "
-    "TV kanalı logosu (ör. köşedeki kanal logosu), haber ajansı logosu, filigran (watermark), "
-    "ekran yazısı, kayan yazı, alt bant, haber bandı, son dakika bandı, tarih/saat damgası, "
-    "büyük marka logosu veya amblemi, site adı yazısı. Uzaktaki küçük tabela önemsizdir; "
-    "forma/kıyafet üzerindeki küçük üretici logosu önemsizdir. "
-    "Emin değilsen logo var kabul et. Sadece JSON döndür: {\"logo\": true veya false, \"reason\": \"kısa\"}"
-)
+STRICT_VERSION = 2
+PROMPT = 'Bu görseli çok sıkı bir yayın kontrolünden geçir. Görselin tamamını, köşelerini, arka planını ve küçük ayrıntılarını incele. 1) Herhangi bir görünür yazı var mı? Okunabilen veya okunamayan harf, rakam, tabela, afiş, pankart, forma yazısı, giysi yazısı, araç yazısı, plaka, ekran yazısı, belge, tarih/saat, altyazı, alt bant, kayan yazı, haber bandı ve küçük uzaktaki tabelalar dahil. 2) Herhangi bir logo, marka adı, marka işareti, amblem, filigran, TV kanalı veya haber ajansı işareti, mikrofon bayrağı/mikrofon logosu (mikrofona takılı sünger veya kart), forma veya kıyafetteki küçük üretici logosu, ekrana eklenmiş grafik, bölünmüş ekran veya kolaj var mı? Hiçbir istisna yoktur. Emin değilsen uncertain alanını true yap. Yalnızca hiçbir yazı, logo, marka veya grafik kesinlikle yoksa hepsi false olsun. Yalnızca şu JSON nesnesini döndür: {"has_any_text": true veya false, "has_logo": true veya false, "uncertain": true veya false, "reason": "kısa"}'
 BAD_URL = re.compile(r'logo|placeholder|default|no[-_]?image|noimage|blank|avatar|sprite|banner|reklam', re.I)
 _EXHAUSTED = set()
 
@@ -66,7 +60,7 @@ def prepare(data, min_w=400, min_h=220):
 def _ask(data, model, key, timeout=40):
     from PIL import Image
     im = Image.open(io.BytesIO(data)).convert('RGB')
-    im.thumbnail((768, 768))
+    im.thumbnail((1200, 1200))
     b = io.BytesIO()
     im.save(b, 'JPEG', quality=85)
     body = {'contents': [{'parts': [{'text': PROMPT}, {'inline_data': {'mime_type': 'image/jpeg', 'data': base64.b64encode(b.getvalue()).decode()}}]}],
@@ -83,8 +77,8 @@ def check(data, cache, key=None, url=''):
     if url and BAD_URL.search(url):
         return False, 'url deseni'
     h = sha1(data)
-    if h in cache:
-        c = cache[h]
+    c = cache.get(h) or {}
+    if c.get('strict') == STRICT_VERSION or (c and c.get('ok') is False):
         return bool(c.get('ok')), c.get('reason', 'onbellek')
     key = key or os.environ.get('GEMINI_API_KEY', '').strip()
     if not key:
@@ -95,14 +89,20 @@ def check(data, cache, key=None, url=''):
             continue
         try:
             res = _ask(data, m, key)
-            logo = res.get('logo')
-            if logo is False:
-                cache[h] = {'ok': True, 'reason': str(res.get('reason', ''))[:120], 'model': m}
-                return True, cache[h]['reason']
-            if logo is True:
-                cache[h] = {'ok': False, 'reason': str(res.get('reason', ''))[:120], 'model': m}
+            if not isinstance(res, dict):
+                last = 'belirsiz yanit'
+                continue
+            fields = [res.get('has_any_text'), res.get('has_logo'), res.get('uncertain')]
+            reason = str(res.get('reason', ''))[:120]
+            if all(v is False for v in fields):
+                cache[h] = {'ok': True, 'strict': STRICT_VERSION, 'reason': reason, 'model': m}
+                return True, reason
+            if any(v is True for v in fields):
+                cache[h] = {'ok': False, 'strict': STRICT_VERSION, 'reason': reason or 'yazi/logo/belirsiz', 'model': m}
                 return False, cache[h]['reason']
-            last = 'belirsiz yanit'
+            # Eksik ya da belirsiz yanıt: bu görseli reddet.
+            cache[h] = {'ok': False, 'strict': STRICT_VERSION, 'reason': 'belirsiz yanit', 'model': m}
+            return False, 'belirsiz yanit'
         except urllib.error.HTTPError as e:
             last = f'HTTP {e.code}'
             if e.code in (403, 404):
@@ -115,3 +115,10 @@ def check(data, cache, key=None, url=''):
             last = type(e).__name__
             continue
     return False, last  # önbelleğe yazılmaz; sonraki çalışmada yeniden denenir
+
+
+def strict_result(data, cache):
+    c = cache.get(sha1(data)) or {}
+    if c.get('strict') == STRICT_VERSION:
+        return bool(c.get('ok'))
+    return None

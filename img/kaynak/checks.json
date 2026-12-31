@@ -1489,6 +1489,12 @@
 "ok": false,
 "reason": "Görselin sol alt köşesinde UEFA Avrupa Konferans Ligi logosu bulunmaktadır."
 },
+"8830a676597b72dbfac6f74e6016e403d1b111d9": {
+"model": "gemini-3.5-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir okunabilir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
 "8860ba955e4ad48293774f41c747284ba821562d": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
