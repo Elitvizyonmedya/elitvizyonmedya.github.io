@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 10:40:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:50:26 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Kraliyet onurlarını reddeden veya iade eden ünlüler yeniden gündemde</title>
@@ -61,6 +61,24 @@
       <pubDate>Thu, 31 Dec 2026 09:57:59 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/4eea76489015099c/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Emekli İsrailli komutandan canlı kalkan itirafı</title>
+      <link>https://elitvizyon.net/haber/b96c069aeb90777b/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/b96c069aeb90777b/</guid>
+      <description>İsrailli emekli Yarbay Eltsafan Granevitch, Gazze'de Filistinlilerin canlı kalkan yapılmasından Genelkurmay Başkanı dahil tüm komuta kademesinin haberdar olduğunu söyledi.</description>
+      <pubDate>Thu, 31 Dec 2026 09:57:20 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/b96c069aeb90777b/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>İçişleri Bakanı Çiftçi'den yılbaşı ve güvenlik tedbirleri uyarısı</title>
+      <link>https://elitvizyon.net/haber/78f6f39062c8ed1c/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/78f6f39062c8ed1c/</guid>
+      <description>İçişleri Bakanı Mustafa Çiftçi, güvenlik alanında ihmal ve rehavete yer olmadığını belirterek yılbaşı tedbirlerinin sahada titizlikle uygulanacağını bildirdi.</description>
+      <pubDate>Thu, 31 Dec 2026 09:30:00 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/78f6f39062c8ed1c/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Türkiye 2026 yılında küresel diplomasinin merkez üssü oldu</title>
@@ -439,24 +457,6 @@
       <pubDate>Wed, 30 Dec 2026 19:54:02 +0000</pubDate>
       <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/95ae373256231ce0/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Evlilik kredisinde yeni dönem: Kredi tutarları yükseltildi</title>
-      <link>https://elitvizyon.net/haber/320f49376ae2c4f3/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/320f49376ae2c4f3/</guid>
-      <description>Aile ve Sosyal Hizmetler Bakanlığı, Aile ve Gençlik Fonu kapsamında gençlere verilen faizsiz evlilik kredisi tutarlarını yaş gruplarına göre artırdı.</description>
-      <pubDate>Wed, 30 Dec 2026 19:38:01 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/320f49376ae2c4f3/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Ünlü isimlerden Gazze'ye destek yürüyüşü için ortak çağrı</title>
-      <link>https://elitvizyon.net/haber/7e17d7fe72a2d0c7/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/7e17d7fe72a2d0c7/</guid>
-      <description>Sanat, televizyon ve spor dünyasından tanınan çok sayıda isim, 1 Ocak'ta Galata Köprüsü'nde düzenlenecek Filistin ve Gazze'ye destek yürüyüşü için çağrı yaptı.</description>
-      <pubDate>Wed, 30 Dec 2026 19:30:48 +0000</pubDate>
-      <category>MAGAZİN</category>
-      <media:content url="https://elitvizyon.net/haber/7e17d7fe72a2d0c7/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
