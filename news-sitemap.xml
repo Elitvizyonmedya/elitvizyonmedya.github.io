@@ -46,6 +46,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://elitvizyon.net/haber/b27b5421a2ba7ab4/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T00:32:44+03:00</news:publication_date>
+      <news:title>TÜGVA&#x27;dan Gazze yürüyüşü açıklaması</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/besiktas-fuzul-bayern-munih-deplasmaninda-son-saniyede-kazandi-0322e9/</loc>
     <news:news>
       <news:publication>
@@ -5422,17 +5433,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T18:03:00+03:00</news:publication_date>
       <news:title>Yoğunluk yüzde 85&#x27;e çıktı! İşte İstanbul trafiğinde son durum</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/0123c2e30b00e909/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T17:53:00+03:00</news:publication_date>
-      <news:title>Asya-Pasifik ülkelerinden ABD&#x27;nin Küba&#x27;ya yönelik saldırısına tepki</news:title>
     </news:news>
   </url>
 </urlset>

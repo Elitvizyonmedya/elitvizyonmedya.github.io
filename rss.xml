@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 00:19:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:20:33 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Cumhurbaşkanı Yardımcısı Yılmaz'dan kimlik siyasetine tepki</title>
@@ -25,6 +25,15 @@
       <pubDate>Wed, 30 Dec 2026 22:10:30 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/b584c84c4fa3f31b/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>TÜGVA'dan Gazze yürüyüşü açıklaması</title>
+      <link>https://elitvizyon.net/haber/b27b5421a2ba7ab4/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/b27b5421a2ba7ab4/</guid>
+      <description>TÜGVA Genel Başkanı İbrahim Beşinci, 1 Ocak'ta düzenlenecek Gazze yürüyüşünün İsrail üzerinde baskı oluşturduğunu belirterek, eylemlerin kararlılıkla süreceğini vurguladı.</description>
+      <pubDate>Wed, 30 Dec 2026 21:32:44 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/b27b5421a2ba7ab4/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Kabine üyelerinden Galata Köprüsü'ndeki Filistin yürüyüşüne destek mesajları</title>
@@ -448,15 +457,6 @@
       <pubDate>Wed, 30 Dec 2026 13:31:56 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/4bffab3c51d41ecd/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Bakanlık yerel yönetimlere ve altyapı projelerine milyarlarca liralık destek sağladı</title>
-      <link>https://elitvizyon.net/haber/af95e60f7effddd4/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/af95e60f7effddd4/</guid>
-      <description>Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, 2026 yılında İLBANK aracılığıyla 28 milyar 245 milyon lira yatırım gerçekleştirildiğini açıkladı. Yıl boyunca KÖYDES ve SUKAP projeleriyle altyapı çalışmaları güçlendirildi.</description>
-      <pubDate>Wed, 30 Dec 2026 13:28:00 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/af95e60f7effddd4/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
