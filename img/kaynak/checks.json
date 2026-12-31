@@ -1174,6 +1174,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Kıyafet üzerindeki küçük üretici logo"
 },
+"4962761e3958cb53826f9d6dffe429f114b43eec": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde klavye tuşları üzerindeki harfler, 'Gemini' yazısı ve Gemini logosu bulunmaktadır.",
+"strict": 2
+},
 "4a64a9b2cbb62fd5940441d8fcbc29cf3fbff1b9": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -2377,6 +2383,12 @@
 "reason": "Görselde banknotların üzerinde '200' yazıları, banka isimleri ve imzalar bulunmaktadır. Ayrıca arka plandaki bankların ü",
 "strict": 2
 },
+"930bf663d8f5e9071e94715a25ade488fd38838c": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde klavye tuşları üzerindeki harfler, 'Gemini' yazısı ve Gemini logosu bulunmaktadır.",
+"strict": 2
+},
 "932b415ac79fb30180f0607ad3936e9d3e742ab6": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -2853,6 +2865,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV logosu, alt bant, filigran veya haber unsuru bulunmamaktadır."
+},
+"b03b5957823cfcc3a6a6f23749f6029506200f53": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Türk Lirası banknotları üzerinde '200', '100', '20', '10', 'TÜRK LİRASI', 'T.C. MERKEZ BANKASI' gibi çok sayıda",
+"strict": 2
 },
 "b066ea59970204e6990a36e8d423364aeb525065": {
 "model": "gemini-3.1-flash-lite",
