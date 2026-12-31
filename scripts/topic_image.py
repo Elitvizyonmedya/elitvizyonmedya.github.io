@@ -334,6 +334,11 @@ def classify(title, summary='', category=''):
     cat = cat_key(category)
     sc = scores(title, summary)
     if sports_context(title, summary, category):
+        # Spor bölümünde yayımlanan, spor sinyali taşımayan ünlü haberleri magazin görselinde kalır.
+        if cat == 'spor' and sc.get('magazin', 0) > max([v for k, v in sc.items() if k in SPORT_TOPICS] or [0]):
+            tt = tokens(title)
+            if not sport_tokens_hit(tt) and not any(phrase_in(tt, k) for k in ('gol', 'lig', 'transfer')):
+                return 'magazin'
         # Magazin bölümündeki kişisel yaşam haberleri magazin görselinde kalabilir; askeri görsel almaz.
         if cat == 'magazin':
             return _classify_base(title, summary, category)
