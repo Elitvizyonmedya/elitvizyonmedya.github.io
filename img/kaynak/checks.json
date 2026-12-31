@@ -535,6 +535,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
 },
+"23cfaa7d7383154173e82de3efed1575e8193321": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
 "23d4907c26b075dfa9ad3225438b94d9953406e0": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -915,6 +921,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
 },
+"3b3cf9cd339c224ce9e9857031152dfdadccfbfb": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
 "3b4d187cfd9e9fd7c1f45c9d1faa3f1944cf2f6a": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1109,6 +1121,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": false,
 "reason": "Görselin üst kısmındaki uydu fotoğraflarının sağ alt köşelerinde haber ajansı veya kaynak filigranı (planet logosu) yer "
+},
+"472fc751229e26e8cc96ca5392367496b090183b": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Arka planda T.C. Sanayi ve Teknoloji Bakanlığı'na ait yazı ve amblem bulunmaktadır.",
+"strict": 2
 },
 "474dc6643ccbab5231bab23e4f4d02b25ac4ff55": {
 "model": "gemini-3.5-flash-lite",
@@ -1778,6 +1796,12 @@
 "ok": true,
 "reason": "Görselde haber kanalı logosu, alt bant veya filigran bulunmuyor; sadece bir otomobil markası logosu mevcut."
 },
+"74b3f1076db42c6d3ad0bc876275df80e668f9ef": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde banknotların üzerinde '200' yazıları, banka isimleri ve imzalar bulunmaktadır. Ayrıca arka plandaki bankların ü",
+"strict": 2
+},
 "7598d00e88103d8d1ac51ba6132d150265d56940": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2347,6 +2371,12 @@
 "ok": false,
 "reason": "Görselin üzerinde İHA ve TRT Haber mikrofon logoları ile arka planda SETA kurum logosu ve yazıları bulunmaktadır."
 },
+"9275ebdca6e936f8b69e7715ebfb748b2c430d4e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde banknotların üzerinde '200' yazıları, banka isimleri ve imzalar bulunmaktadır. Ayrıca arka plandaki bankların ü",
+"strict": 2
+},
 "932b415ac79fb30180f0607ad3936e9d3e742ab6": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -2914,6 +2944,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
 },
+"b64daca87f5411b41dc35a544b37964f1b60de41": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin arka planındaki uçak gövdesinde 'CUMHUR' yazısı ve merdivenlerin yan tarafında 'TURKISH AIRLINES' logosu/yazısı",
+"strict": 2
+},
 "b701f5ce8116df89d9fd019a487365727cb68d27": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -3082,6 +3118,12 @@
 "ok": false,
 "reason": "Görsel üzerinde sosyal medya gönderilerini (tweet ekran görüntülerini) ve bunlara ait profil fotoğrafları ile kullanıcı "
 },
+"c109cab59735f392f8c055e85b45efcb133ccc90": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "c10e442e06e73eb2dc175c062c7bee62c0baa33f": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -3144,6 +3186,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin sol üst köşesinde bir haber kanalı veya platform logosunu andıran küçük, renkli bir grafik/ikon bulunmaktadır.",
+"strict": 2
+},
+"c5af1cd124d3baefdf459a25cfe058ad56055df1": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin arka planındaki uçak gövdesinde 'CUMHUR' yazısı ve merdivenlerin yan tarafında 'TURKISH AIRLINES' logosu/yazısı",
 "strict": 2
 },
 "c5e9824cd93bd80ef1d8b1c04a4cd5c5541c9034": {
@@ -3771,6 +3819,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
 },
+"e64c3f6eb669c3964f4dd5d8f41a9e3c73e7847c": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Arka planda T.C. Sanayi ve Teknoloji Bakanlığı'na ait yazı ve amblem bulunmaktadır.",
+"strict": 2
+},
 "e6860792599b743e86716fb0a6e5ac54f1056380": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3931,6 +3985,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin sol üst köşesinde bir etkinlik veya organizasyon logosu bulunmaktadır."
+},
+"ed8e10250637077a27a18a65db9a970cec18b1ae": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "edc8407a01a586d40da6a9b755165b699c21c293": {
 "model": "gemini-3.5-flash-lite",
