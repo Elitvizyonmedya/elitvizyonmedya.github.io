@@ -1464,18 +1464,29 @@ def seo_fetch_images(root, entries):
         vmap = load_video_map(root)
     except Exception:
         vmap = {}
-    protected = set(globals().get('HABER_KEEP_IDS') or ()) | {k for k in vmap if not str(k).startswith('son-dakika/')}
+    import editorial_cover as _EDITORIAL
+    protected = set(globals().get('HABER_KEEP_IDS') or ()) | _EDITORIAL.KEEP | {k for k in vmap if not str(k).startswith('son-dakika/')}
     changed = kept = 0
     for aid, it, cid in entries:
         dst = os.path.join(root, 'haber', aid, SEO_IMG_NAME)
         if aid in protected and os.path.exists(dst) and os.path.getsize(dst) > 0:
             LOCAL_IMG[aid] = f'/haber/{aid}/{SEO_IMG_NAME}'; kept += 1
             continue
-        kaynak_remember('h/' + aid, it.get('image'))
-        if ('h/' + aid) not in _kaynak_load('sources'):
-            q = _kaynak_queue(root).get(aid) or {}
-            kaynak_remember('h/' + aid, q.get('image'))
-        rel = kaynak_image(aid, 'h') or owned_image_path(root, aid, it.get('title'), it.get('summary'), it.get('tag') or cid)
+        # Kaynak fotoğrafının logosuz olması kullanım izni anlamına gelmez.
+        # Güvenli yerel/özgür lisanslı portre veya başlığa özel temsili grafik kullan.
+        title, summary, category = it.get('title'), it.get('summary'), it.get('tag') or cid
+        rel = owned_image_path(root, aid, title, summary, category)
+        spec = _EDITORIAL.plan(aid, title, summary, category, _TOPIC, portrait='/img/kisi/' in rel)
+        if spec:
+            try:
+                changed += int(_EDITORIAL.render(dst, spec))
+                LOCAL_IMG[aid] = f'/haber/{aid}/{SEO_IMG_NAME}'
+                record_cover_person(aid, None)
+                continue
+            except Exception as e:
+                print('UYARI: temsili kapak hazırlanamadı', aid, type(e).__name__)
+                # Yanlış olayı gösteren fotoğraf seçmektense nötr marka görseline dön.
+                rel = '/img/sd/gundem.webp'
         src = os.path.join(root, rel.lstrip('/'))
         try:
             with open(src, 'rb') as f:
