@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 10:00:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:10:30 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Türkiye'nin süs bitkileri ihracatı 152 milyon dolara ulaştı</title>
+      <link>https://elitvizyon.net/haber/4eea76489015099c/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/4eea76489015099c/</guid>
+      <description>Türkiye, 2026 yılında 70 ülkeye toplam 152 milyon dolarlık süs bitkisi ve mamulü ihraç ederek sektördeki dış satımını sürdürdü.</description>
+      <pubDate>Thu, 31 Dec 2026 09:57:59 +0000</pubDate>
+      <category>EKONOMİ</category>
+      <media:content url="https://elitvizyon.net/haber/4eea76489015099c/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Türkiye 2026 yılında küresel diplomasinin merkez üssü oldu</title>
       <link>https://elitvizyon.net/haber/f518ab67b1355cf2/</link>
@@ -448,15 +457,6 @@
       <pubDate>Wed, 30 Dec 2026 17:34:47 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/d7e303defd98fe5b/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Aralık ayı enflasyonu ve emekli, memur zammı için tarih netleşti</title>
-      <link>https://elitvizyon.net/haber/39978ee1c8e62972/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/39978ee1c8e62972/</guid>
-      <description>TÜİK tarafından açıklanacak aralık ayı enflasyon verileri 4 Ocak 2027'de duyurulacak; bu veri emekli, memur maaşları ile yeni kira artış oranını belirleyecek.</description>
-      <pubDate>Wed, 30 Dec 2026 17:34:29 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/39978ee1c8e62972/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>

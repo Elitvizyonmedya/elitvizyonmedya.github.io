@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/4eea76489015099c/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T12:57:59+03:00</news:publication_date>
+      <news:title>Türkiye&#x27;nin süs bitkileri ihracatı 152 milyon dolara ulaştı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/trabzon-da-tatil-rezervasyonu-kavgasi-1-milyon-tl-harac-ve-darp-iddi-1a4152/</loc>
     <news:news>
       <news:publication>
@@ -10,6 +21,17 @@
       </news:publication>
       <news:publication_date>2026-12-31T12:55:27+03:00</news:publication_date>
       <news:title>Trabzon&#x27;da tatil rezervasyonu kavgası: 1 milyon TL haraç ve darp iddiası</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/galata-koprusu-nde-filistin-e-destek-yuruyusu-icin-hazirliklar-tamam-df4218/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T12:53:37+03:00</news:publication_date>
+      <news:title>Galata Köprüsü&#x27;nde Filistin&#x27;e Destek Yürüyüşü İçin Hazırlıklar Tamamlandı</news:title>
     </news:news>
   </url>
   <url>
@@ -5664,28 +5686,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T20:27:21+03:00</news:publication_date>
       <news:title>Türkiye&#x27;de elektrikli araç şarj tüketimi yüzde 79,6 arttı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/turkiye-nin-helikopter-vizyonunda-buyuk-basari-ihracat-ve-ekonomik-k-a70071/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T20:25:00+03:00</news:publication_date>
-      <news:title>Türkiye&#x27;nin Helikopter Vizyonunda Büyük Başarı: İhracat ve Ekonomik Katkı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/bakirkoy-de-park-halindeki-otomobile-silahli-saldiri-7614e7/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T20:17:42+03:00</news:publication_date>
-      <news:title>Bakırköy’de park halindeki otomobile silahlı saldırı</news:title>
     </news:news>
   </url>
 </urlset>
