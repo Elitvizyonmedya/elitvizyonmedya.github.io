@@ -2052,6 +2052,18 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri bir unsur bulunmamaktadır."
 },
+"888e305f7b048a4aee6e423a0fd3fa49a85f15ac": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Forma üzerinde 'Chobani' marka yazısı ve Fenerbahçe kulüp logosu bulunmaktadır.",
+"strict": 2
+},
+"8891e31b7ccc5463aff3ce0e2cadaacb82d5194e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel sadece bir kişinin vesikalık tarzı portre fotoğrafıdır; herhangi bir yazı, logo veya marka işareti içermemektedir",
+"strict": 2
+},
 "897d713866efcab0175e64a5667b1a3d0529a8e4": {
 "model": "gemini-flash-lite-latest",
 "ok": true,
@@ -2441,6 +2453,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir kanal logosu, haber bandı, filigran veya metin bulunmamaktadır."
 },
+"a0cd484a4a591d6ba83a5a13359953f57269c28c": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ üst köşesindeki küçük pencerede 'aselsan' logosu ve 'SİPER' yazısı açıkça görülmektedir.",
+"strict": 2
+},
 "a2044558832787d4d52e2df05112dbe0ec36c8f1": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2758,6 +2776,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Arka plandaki yazı kurum tabelasıdır."
+},
+"b879ceac0b9daa156377fbf6b724d4168dc0ad48": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel sadece bir kişinin vesikalık tarzı portre fotoğrafıdır; herhangi bir yazı, logo veya marka işareti içermemektedir",
+"strict": 2
 },
 "b88289319020fa849afd91afe5168bcfd7ad2487": {
 "model": "gemini-3.5-flash-lite",
@@ -3111,6 +3135,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"cd880202f79220119fa82ce2111361d65efd5fe6": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ üst köşesindeki küçük pencerede 'aselsan' logosu ve 'SİPER' yazısı açıkça görülmektedir.",
+"strict": 2
 },
 "cdf65097307ed59767e7e5a156f699cefb1b905f": {
 "model": "gemini-3.5-flash-lite",
