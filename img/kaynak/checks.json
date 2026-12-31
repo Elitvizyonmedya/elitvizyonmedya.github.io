@@ -229,6 +229,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
 },
+"136732feb0af87b4bae3b50d8fc56e19afdd20b6": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır. Masadaki belgeler üzerinde sadece grafiksel",
+"strict": 2
+},
 "136ae01756a8c73c65a2d9d45f2aed2902e81172": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -395,6 +401,12 @@
 "ok": false,
 "reason": "Görselde Trabzonspor ve Turkcell logoları bulunmaktadır."
 },
+"201a24dc5f67a4b9d28518ffadf7972f120280d6": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "204653ad09e6357d6bffa59397041c2617eb680a": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -548,6 +560,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": false,
 "reason": "Görselin üzerinde haber veya video başlığı niteliğinde büyük yazı bantları ve metinler yer almaktadır."
+},
+"2a0efac170f0c7e4ac2af39569b11fc43fd202d7": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "2a7844ad4cb5936f40d0531ae480c849c0f0bf08": {
 "model": "gemini-3.1-flash-lite",
@@ -776,10 +794,22 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
 },
+"3bb6f28fa9bfc0c6fe9efae08e3aeaceeb17cf40": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "3c1d971cf2114529a48f8a2bf0e8e110e59c73bf": {
 "model": "gemini-3-flash-preview",
 "ok": false,
 "reason": "Görsel üzerinde sonradan eklenmiş kırmızı bir ok işareti (grafik bindirme) bulunmaktadır."
+},
+"3d3c0b8d0416047dde0ac9f644033313c5aafbd5": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "3d6f912a71a157c5c577f28ba146faa927066b84": {
 "model": "gemini-3.1-flash-lite",
@@ -837,6 +867,18 @@
 "model": "gemini-flash-lite-latest",
 "ok": true,
 "reason": "Görselde TV kanalı logosu, ajans logosu, filigran, alt bant veya benzeri bir yayın unsuru bulunmamaktadır. Kıyafetler üz"
+},
+"4384bd983802d82a9d51cf05ee31e3481c02da94": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"4395778c734539709acd669c7092be59e252f782": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "43ce3da4ed990ac5cc77d932e0fa8ffbdeda656f": {
 "model": "gemini-3.1-flash-lite",
@@ -1628,6 +1670,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
+"7ee57faad4169494607a1940b14502842514eced": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "7f648f43aa7e4641e207924b4d467836cf64a71a": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1739,6 +1787,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"8579c134be564f6e53f88b90a1157737c81ca397": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görseldeki konteynerlerin üzerinde 'MAERSK' yazıları ve logoları, ayrıca geminin gövdesinde gemi ismi bulunmaktadır.",
+"strict": 2
 },
 "85f7c346223f145b0e02b65ffcc915c263849021": {
 "model": "gemini-3.5-flash-lite",
@@ -2064,6 +2118,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir metin veya marka logosu bulunmamaktadır; sadece dijital temalı grafiksel öğeler ve kilit simgeleri",
+"strict": 2
+},
+"9be1991e959305c04a06dc75ef38d000be22d84e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin ceketinin yakasında Türk bayrağı rozeti bulunmaktadır.",
 "strict": 2
 },
 "9bff4c94f8632529c6ba5e7f14f6ca82a5eeb782": {
@@ -2496,6 +2556,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
 },
+"ba5c94c4691c21180ef4b9fe8300aec35443075b": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde trafik tabelaları, sokak isimleri (Street 5), araç plakaları ve arka planda bir işletmeye ait logo ve yazı içer",
+"strict": 2
+},
 "ba88a08388cdaaa8bb557295db21c9c736b0df4e": {
 "model": "gemini-3-flash-preview",
 "ok": true,
@@ -2809,6 +2875,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
+"cec0e38116b623ee515b79922604956989f07b3f": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görseldeki konteynerlerin üzerinde 'MAERSK' yazıları ve logoları, ayrıca geminin gövdesinde gemi ismi bulunmaktadır.",
+"strict": 2
+},
 "cf446d8830fe6a16f738885e38f258054ff1560d": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2863,6 +2935,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"d42e2b481d711a8dd4e0c0468069db8aec0fa9ff": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin ceketinin yakasında Türk bayrağı rozeti bulunmaktadır.",
 "strict": 2
 },
 "d460644befe353010a101a371aab8439cb47fcd6": {
@@ -3093,6 +3171,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, filigran veya metin bulunmamaktadır."
 },
+"e1dec28de5c50cbcf9f3b460316327b84c043cf1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır. Masadaki belgeler üzerinde sadece grafiksel",
+"strict": 2
+},
 "e2402b0367b442da6c1cb89ccdc6293c9ec4eb16": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3277,6 +3361,12 @@
 "ok": false,
 "reason": "Görselde CNN TÜRK mikrofon logoları bulunmaktadır."
 },
+"eb48fc99b347e9cd543f11b243d166909bda6578": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "eb67e583fc904bd6be2b8f1e10a9be85acb14da8": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -3420,6 +3510,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır. Formaların üzerindeki marka ve etkinl"
+},
+"f52e558738954b3161c7761e4113fbddf1e79a99": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde trafik tabelaları, sokak isimleri (Street 5), araç plakaları ve arka planda bir işletmeye ait logo ve yazı içer",
+"strict": 2
 },
 "f567f51e0cb71e742bbf12033ed4e79df31b7d0e": {
 "model": "gemini-3.1-flash-lite",
