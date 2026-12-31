@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 09:10:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:20:34 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Cumhurbaşkanı Erdoğan: Terörsüz Türkiye sürecinde önemli mesafe katettik</title>
@@ -16,6 +16,15 @@
       <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/861642022311a745/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Türkiye enerjide 2027 hedeflerini açıkladı</title>
+      <link>https://elitvizyon.net/haber/264e198cc1376716/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/264e198cc1376716/</guid>
+      <description>Enerji ve Tabii Kaynaklar Bakanlığı, 2026 yılındaki projelerin ardından 2027'de Karadeniz'de doğal gaz üretimini günlük 20 milyon metreküpe, Şırnak'taki petrol üretimini ise 100 bin varilin üzerine çıkarmayı hedefliyor.</description>
+      <pubDate>Thu, 31 Dec 2026 08:59:00 +0000</pubDate>
+      <category>EKONOMİ</category>
+      <media:content url="https://elitvizyon.net/haber/264e198cc1376716/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Türkiye enerjide tam bağımsızlık hedefiyle 2027'ye hazırlanıyor</title>
@@ -52,6 +61,15 @@
       <pubDate>Thu, 31 Dec 2026 08:39:12 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/eb6c2b3d1f1a61df/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Anker soundcore P42i kulaklık tanıtıldı</title>
+      <link>https://elitvizyon.net/haber/e167cb100796e3b4/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/e167cb100796e3b4/</guid>
+      <description>Gerçek zamanlı gürültü engelleme teknolojisine sahip Anker soundcore P42i kulaklık, 55 dB'ye kadar gürültü azaltma ve uzun pil ömrüyle kullanıcıların beğenisine sunuldu.</description>
+      <pubDate>Thu, 31 Dec 2026 08:16:29 +0000</pubDate>
+      <category>TEKNOLOJİ</category>
+      <media:content url="https://elitvizyon.net/haber/e167cb100796e3b4/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Yeni yılda vergi, harç ve cezalara yüzde 27,83 oranında zam</title>
@@ -439,24 +457,6 @@
       <pubDate>Wed, 30 Dec 2026 17:20:08 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/da98a44710f10069/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Alüminyum fiyatlarında Haziran 2025'ten bu yana en sert düşüş</title>
-      <link>https://elitvizyon.net/haber/f2df760755c1c1e3/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/f2df760755c1c1e3/</guid>
-      <description>Alüminyumun ton fiyatı, arz beklentilerindeki değişim ve yapay zeka yatırımlarına yönelik endişelerin etkisiyle Londra Metal Borsası'nda 2 bin 516 dolara geriledi.</description>
-      <pubDate>Wed, 30 Dec 2026 17:04:21 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/f2df760755c1c1e3/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Ukrayna ve Rusya'dan 700 esir takası ve ateşkes öncesi karşılıklı saldırılar</title>
-      <link>https://elitvizyon.net/haber/e3f3c7ce78ec7611/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/e3f3c7ce78ec7611/</guid>
-      <description>Ukrayna ve Rusya planlanan ateşkesin başlamasına saatler kala 700 savaş esirini takas ederken, iki ülkede düzenlenen saldırılarda ölen ve yaralananlar oldu.</description>
-      <pubDate>Wed, 30 Dec 2026 17:03:54 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/e3f3c7ce78ec7611/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
