@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/dd89359dd037de7b/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T11:43:00+03:00</news:publication_date>
+      <news:title>Beşiktaş 2026 yılını sportif ve idari gelişmelerle geride bıraktı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/eb6c2b3d1f1a61df/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T11:39:12+03:00</news:publication_date>
+      <news:title>Türkiye&#x27;den S-400 sistemlerinin çıkarılması sonrası F-35 beklentisi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/erzurum-daki-23-can-alan-faciada-yeni-ayrintilar-ortaya-cikti-b5cdd4/</loc>
     <news:news>
       <news:publication>
@@ -252,6 +274,17 @@
       </news:publication>
       <news:publication_date>2026-12-31T10:38:53+03:00</news:publication_date>
       <news:title>Bosna Hersek Savunma Bakanı Helez: Türkiye&#x27;den alınan Bayraktar TB2&#x27;lerle Sırbistan&#x27;a karşı avantaj sağladık</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/f43b5785ac1db978/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T10:18:04+03:00</news:publication_date>
+      <news:title>Amerika Birleşik Devletleri&#x27;nden Çin yapımı otomobillere yönelik kapsamlı yasak</news:title>
     </news:news>
   </url>
   <url>
@@ -5576,28 +5609,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T19:45:39+03:00</news:publication_date>
       <news:title>MOSSAD ve CIA&#x27;in gözü burada! İran üssünü görüntüledi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/fe15ece81e04c5ac/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T19:42:00+03:00</news:publication_date>
-      <news:title>İngiltere&#x27;de fare nüfusu zehre karşı direnç nedeniyle artıyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/bakan-kurum-dan-kentsel-donusum-cagrisi-yarisi-bizden-kampanyasina-d-bb72b3/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T19:34:00+03:00</news:publication_date>
-      <news:title>Bakan Kurum&#x27;dan kentsel dönüşüm çağrısı: Yarısı Bizden kampanyasına destek büyüyor</news:title>
     </news:news>
   </url>
 </urlset>
