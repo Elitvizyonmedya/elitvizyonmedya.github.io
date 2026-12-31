@@ -296,6 +296,8 @@
     return blocks.map(function (b) {
       b = b.trim(); if (!b) return '';
       if (/^&?/.test(b) && /^###\s+/.test(b)) return '<h3>' + inlineMd(b.replace(/^###\s+/, '')) + '</h3>';
+      if (b === '---') return '<hr style="border:0;border-top:1px solid #ddd;margin:1.6em 0">';
+      if (b.split('\n').every(function (line) { return /^\* /.test(line); })) return '<ul style="list-style:disc;padding-left:1.5em;margin:0 0 1.05em">' + b.split('\n').map(function (line) { return '<li style="margin:0 0 .35em">' + inlineMd(line.slice(2)) + '</li>'; }).join('') + '</ul>';
       if (/^##\s+/.test(b)) return '<h2>' + inlineMd(b.replace(/^##\s+/, '')) + '</h2>';
       if (/^#\s+/.test(b)) return '<h2>' + inlineMd(b.replace(/^#\s+/, '')) + '</h2>';
       if (/^&gt;\s?/.test(esc(b))) return '<blockquote>' + inlineMd(b.replace(/^>\s?/, '')).replace(/\n/g, '<br>') + '</blockquote>';
