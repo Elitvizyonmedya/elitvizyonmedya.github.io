@@ -118,6 +118,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu, filigran, alt bant veya metin bulunmamaktadır."
 },
+"0993a57ba68b7cad1ee07c9252730c4bdb2f4d37": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır; sadece büyüteç altında iğnelenmiş çekirgele",
+"strict": 2
+},
 "09ef034982e8dd8b69ff94a3ac5ddf391e907954": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -619,6 +625,12 @@
 "ok": false,
 "reason": "Görselin merkezinde büyük bir 'SURVIVOR 2027' program logosu bulunmaktadır."
 },
+"2c956560140c135a70bdc788395ac2d722de441c": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol üst köşesinde bir haber kanalı veya platform logosunu andıran küçük, renkli bir grafik/ikon bulunmaktadır.",
+"strict": 2
+},
 "2d051af234d9fbd0bd0ff3d0d9e7fc751aff38b5": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -718,6 +730,12 @@
 "reason": "Uçağın gövdesinde 'IranAir' yazısı ve kuyruk kısmında havayolu şirketine ait logo bulunmaktadır.",
 "strict": 2
 },
+"36b12f6f432ebb8ac23f72c79c60f829bf916615": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır.",
+"strict": 2
+},
 "3704647cec9560db0d2cc60dd00313d364ceced5": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -809,6 +827,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"3d5088387c6d966d282ea9215764db11e163b518": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
 "strict": 2
 },
 "3d6f912a71a157c5c577f28ba146faa927066b84": {
@@ -1080,6 +1104,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"50ec52f2f202cce9d438bf0e66bb05c89393f7d7": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
 },
 "514184980a7e8f4c2ff271fc7f0d2d7dbfb5816b": {
 "model": "gemini-3.1-flash-lite",
@@ -1549,6 +1579,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
 },
+"77342ac9355ffa95ec293ed6cf96b06ce4eaed1a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "778e12f261546601d866e992598c0570b4778fab": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1685,6 +1721,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Mikrofonun üzerinde Anadolu Ajansı'na ait logo bulunmaktadır."
+},
+"8009b353f7f6afdacbb34196c59209d68ff0ff9e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "802af12ab6e76d39bb0c6d3008a36318f900c054": {
 "model": "gemini-3.1-flash-lite",
@@ -1831,6 +1873,12 @@
 "reason": "Görseldeki Türk Lirası banknotlarının üzerinde 'Türkiye Cumhuriyet Merkez Bankası' ibaresi, banknot değerlerini belirten",
 "strict": 2
 },
+"87e1019ba373b8e5702755588a793a81da16fba2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır; sadece büyüteç altında iğnelenmiş çekirgele",
+"strict": 2
+},
 "87fafac933f6c2098abbb1aa39d20c9d25d3d29f": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -1841,6 +1889,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir okunabilir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
+"8833b6cd73af56ce6e859c713881fd263195c2a6": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır.",
 "strict": 2
 },
 "8860ba955e4ad48293774f41c747284ba821562d": {
@@ -2130,6 +2184,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir haber kanalı logosu, yazı veya filigran bulunmamaktadır."
+},
+"9c2253f86d3b4991ec14d569fced756e1b249ab1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır; sadece üç adet akıllı telefonun arka yüzü yer almak",
+"strict": 2
 },
 "9c51149a7d166d3bebfb1ed49b5d7e81fea15ffb": {
 "model": "gemini-3.1-flash-lite",
@@ -2696,6 +2756,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmuyor."
 },
+"c544e8341ee74eab09a8521e2cb0ccc9ba4fe6b0": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol üst köşesinde bir haber kanalı veya platform logosunu andıran küçük, renkli bir grafik/ikon bulunmaktadır.",
+"strict": 2
+},
 "c5e9824cd93bd80ef1d8b1c04a4cd5c5541c9034": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2823,6 +2889,12 @@
 "ok": false,
 "reason": "Görselin üzerinde devasa bir şekilde SpaceX marka logosu ve yazısı yer almaktadır."
 },
+"cc41b336d5e17b4832a920c4f5e51cbb71a9138b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "cc7758a35811e1fa7c898eb1a171e7d5cee71d84": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2885,6 +2957,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran veya haber bandı bulunmamaktadır. Sadece bilgilend"
+},
+"d01088ff518c9ec3f99a371e0f475cf1fc965835": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "d0641c83dfca51d7c780729ee734bf8ebdeb33c1": {
 "model": "gemini-3.1-flash-lite",
@@ -3011,6 +3089,12 @@
 "reason": "Görselde T.C. Ticaret Bakanlığı'nın amblemi ve üzerinde 'TÜRKİYE CUMHURİYETİ TİCARET BAKANLIĞI' yazısı bulunmaktadır.",
 "strict": 2
 },
+"d7e384dc86082c2e027b3463d97f1cfee382e283": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin giydiği tişörtün üzerinde kısmen görünen bir grafik/yazı bulunmaktadır.",
+"strict": 2
+},
 "d7fb952c1ebd58314aaa6075712f29f4a87dfd50": {
 "model": "gemini-3.5-flash-lite",
 "ok": false,
@@ -3026,6 +3110,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant, filigran veya metin bulunmamaktadır."
 },
+"d82fa9765be5e871f7b05ceea2435ad4b1e23d12": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin giydiği tişörtün üzerinde kısmen görünen bir grafik/yazı bulunmaktadır.",
+"strict": 2
+},
 "d84a60dd50d1c117ebecf7a9a5ca513f22bee609": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3040,6 +3130,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Sağ taraftaki görevlilerin kıyafetler"
+},
+"d8af08dcf4dda05b97bc2e17668bd803e943f761": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır; sadece üç adet akıllı telefonun arka yüzü yer almak",
+"strict": 2
 },
 "d8c783365cae0a1268d5f37f80169e8a2f864898": {
 "model": "gemini-3.1-flash-lite",
