@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 18:00:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:10:38 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Konya'da eşini öldüren zanlı tutuklandı</title>
+      <link>https://elitvizyon.net/haber/2f72e50bdc3dc9bc/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/2f72e50bdc3dc9bc/</guid>
+      <description>Konya'da 11 çocuk annesi eşini bıçaklayarak öldüren zanlı, emniyetteki işlemlerinin ardından çıkarıldığı mahkemece tutuklandı.</description>
+      <pubDate>Thu, 31 Dec 2026 17:42:41 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/2f72e50bdc3dc9bc/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Hürmüz Boğazı'nda dört petrol tankerinde patlama ve yangın çıktı</title>
       <link>https://elitvizyon.net/haber/49cfb6327cf3a85c/</link>
@@ -448,15 +457,6 @@
       <pubDate>Thu, 31 Dec 2026 11:04:08 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/6b4bb824dcc4fdf6/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>İsrail'de hükümet politikaları ve yerleşim kararları tartışılıyor</title>
-      <link>https://elitvizyon.net/haber/5cfbf6661b7fd1c9/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/5cfbf6661b7fd1c9/</guid>
-      <description>İsrail Savunma Bakanı Avigdor Liberman, ülkede yaşanan hükümet karşıtı gösteriler ve Batı Şeria'daki yasa dışı yerleşim onaylarına ilişkin açıklamalarda bulundu.</description>
-      <pubDate>Thu, 31 Dec 2026 10:32:00 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/5cfbf6661b7fd1c9/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>

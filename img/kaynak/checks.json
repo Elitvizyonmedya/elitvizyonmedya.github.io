@@ -416,6 +416,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
 },
+"1dae07def14b6330e35560aa7472275309a9fd12": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "1df5b24c16a1a7533e90e823f6fa2c7d2d3a56e1": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2197,6 +2203,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Karakterlerin cübbelerinin üzerinde okul armalarını temsil eden logolar bulunmaktadır.",
+"strict": 2
+},
+"901443ee1017671ce137c83393bcf673f48daa55": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
 "9024a536372271599ed8ac846f856cc02670961d": {
