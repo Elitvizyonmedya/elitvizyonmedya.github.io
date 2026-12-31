@@ -832,6 +832,12 @@
 "ok": false,
 "reason": "Görselin merkezinde büyük bir marka logosu ve ismi yer almaktadır."
 },
+"39cd2643a58d6226e589cacaaf7b5c77bc859737": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
 "3a8fc93e635907784869df50645f65cafecabdc6": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -881,6 +887,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin sol tarafındaki binanın üzerinde 'ESOGÜ' yazısı bulunmaktadır.",
+"strict": 2
+},
+"3df54e09fc63a7c911c1e3e099f5c5295bb6de7a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
 "3e2d4cc36df5199ec8821f26f945bf3c61388e50": {
@@ -1344,6 +1356,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı, filigran veya metin bulunmamaktadır; yaka üzerindeki küçük Amerikan"
+},
+"5ee1f33930ba3438ad68f986d44b69c2143a8891": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Galatasaray futbol forması üzerinde 'PASIFIK HOLDING' yazısı, Puma logosu, Galatasaray kulüp arması, Türk bayra",
+"strict": 2
 },
 "5fc84029258aa4e3a7b321167ae3dbb9f773a5d2": {
 "model": "gemini-3.1-flash-lite",
@@ -1859,6 +1877,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
+"80d417292090d7498d75d313ae8f5eb4328429b1": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde futbolcunun formasında 'beko' yazısı, kulüp arması, üretici logosu ve arka planda reklam panosunda 'MEDICANA' y",
+"strict": 2
+},
 "810fc3df9ea3c3a2dcc6f8b5c675c5b730527891": {
 "model": "gemini-3-flash-preview",
 "ok": false,
@@ -2360,6 +2384,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, ajans logosu veya alt bant bulunmamaktadır."
+},
+"9d1e1d6e4c317d7d017ba6ecbf42dc4547677ef0": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde futbolcunun formasında 'beko' yazısı, kulüp arması, üretici logosu ve arka planda reklam panosunda 'MEDICANA' y",
+"strict": 2
 },
 "9d67d130d47d7b9130c452a8885796fbf0f1ae48": {
 "model": "gemini-3.1-flash-lite",
@@ -2946,6 +2976,12 @@
 "ok": false,
 "reason": "Görselin sağ alt köşesinde CNN TÜRK logosu ve sol alt kısımda isim/unvan içeren alt bant yazısı bulunmaktadır."
 },
+"c6f5375b2edea714012dca1e1cbb40fd17a7f3fa": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "c7be7073b0e2fe62e9542bf42864ddc1fdbe2073": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3304,6 +3340,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
+"d9d546ad8336843392a5d4d125e0eb7a9840765b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "d9e3256ef9e056ec4c4a6e4338353805b30bd67f": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -3382,6 +3424,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"dea0a103298d15681ae35e7c6ca377a66fb64ce1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "df1bc646daa4499b454e9e3500a0fe365ba18336": {
 "model": "gemini-3.1-flash-lite",
@@ -3936,6 +3984,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde sadece ABD, Küba ve İsrail bayrakları bulunmaktadır; herhangi bir yazı veya logo yoktur.",
+"strict": 2
+},
+"fda95239f9c33000fe6dc02379fc724b3bbf9c9a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
 "strict": 2
 },
 "fdb6faeece560ca26c81ecc166ecc1cd3c59179b": {
