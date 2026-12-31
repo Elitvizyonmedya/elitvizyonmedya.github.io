@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/a41b0139abb5de70/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T13:29:20+03:00</news:publication_date>
+      <news:title>Kraliyet onurlarını reddeden veya iade eden ünlüler yeniden gündemde</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/3f7118cd36634165/</loc>
     <news:news>
       <news:publication>
@@ -21,6 +32,17 @@
       </news:publication>
       <news:publication_date>2026-12-31T13:16:27+03:00</news:publication_date>
       <news:title>Aziz Yıldırım’dan yeni yıl mesajı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/3dd6b08215b3107d/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T13:09:00+03:00</news:publication_date>
+      <news:title>Cammu Keşmir&#x27;deki çığ felaketinde 28 kişi yaşamını yitirdi</news:title>
     </news:news>
   </url>
   <url>
@@ -406,6 +428,17 @@
       </news:publication>
       <news:publication_date>2026-12-31T11:02:00+03:00</news:publication_date>
       <news:title>İstanbul&#x27;daki havalimanları yolcu ve uçuş sayısında rekor kırdı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/375ee4e3780ddef9/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T10:58:34+03:00</news:publication_date>
+      <news:title>İş yerleri için otomatik şok cihazı zorunluluğu getirildi</news:title>
     </news:news>
   </url>
   <url>
@@ -5697,28 +5730,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T20:47:00+03:00</news:publication_date>
       <news:title>İletişim Başkanı Fahrettin Duran: Türkiye Küresel Barış İçin Kurucu Bir Rol Üstleniyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/4176d99b6898825c/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T20:38:18+03:00</news:publication_date>
-      <news:title>Metehan Mimaroğlu Alanyaspor&#x27;da</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/26e7580a01e1cde3/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T20:36:00+03:00</news:publication_date>
-      <news:title>Şanlıurfa&#x27;da Ortak Gelecekte Biriz Çalıştayı Gerçekleştirildi</news:title>
     </news:news>
   </url>
 </urlset>
