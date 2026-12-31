@@ -39,6 +39,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
 },
+"040c22c27f278813f4a291d5c6aba92c45f35be5": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin ceket yakasında Türkiye Cumhuriyeti bayrağı rozeti bulunmaktadır.",
+"strict": 2
+},
 "04b7219b5cd8ab89924c89e584154946ce91544e": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -109,6 +115,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"0a42814cb867b4ebaf1dc7c75b9af3082ba81b1d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin ceket yakasında Türkiye Cumhuriyeti bayrağı rozeti bulunmaktadır.",
+"strict": 2
 },
 "0af7a2081c73992d95c637d24282aa8b269fb35c": {
 "model": "gemini-3.5-flash-lite",
@@ -214,6 +226,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Kişilerin üzerindeki Türk bayr"
+},
+"13ce8fdca2e6fb25b44b09fa97cb3b395fc221a1": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin arka planında Türkiye Cumhuriyeti Yatırım Ofisi'ne ait logo ve kurum ismi yazıları bulunmaktadır.",
+"strict": 2
 },
 "13fac3d5b47135e6a936427d4b0da3b672659d1d": {
 "model": "gemini-3.1-flash-lite",
@@ -542,6 +560,12 @@
 "model": "gemini-flash-lite-latest",
 "ok": true,
 "reason": "Görselde TV kanalı, ajans logosu, filigran, alt bant veya haber yazısı bulunmamaktadır. Sağlık Bakanlığı amblemi yer alm"
+},
+"2c1e4bf52baf59055d003d2d400b43fdc0323dea": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kürsü üzerinde Türkiye Cumhuriyeti İçişleri Bakanlığı'nın resmi logosu ve bu logonun etrafında kurumun adı yazılıdır.",
+"strict": 2
 },
 "2c3ed5f2a5e015079576045fdcac2271d20be291": {
 "model": "gemini-3.5-flash-lite",
@@ -975,6 +999,12 @@
 "reason": "Görseldeki kişinin giydiği kıyafetin üzerinde Fenerbahçe kulüp logosu ve kısmen görünen metinler bulunmaktadır.",
 "strict": 2
 },
+"5030e56f2b02fedba18c6b29cc00418cacfb6917": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde T.C. Ticaret Bakanlığı ve Gümrükler Muhafaza'ya ait logolar, yazılar, personelin üzerindeki 'NARKOKİM' yazıları",
+"strict": 2
+},
 "507450ae9d00082020a0b7f1f23f18f14a31d7aa": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -1145,6 +1175,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, ajans logosu, filigran, alt bant veya yazı bulunmamaktadır."
+},
+"63e056935afe2149db546bbbd73b3ca6c576f88f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "6440f83d08a71a5a233dc6de0bf669d781397af4": {
 "model": "gemini-3.1-flash-lite",
@@ -1526,6 +1562,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, alt bant, filigran veya metin bulunmamaktadır."
 },
+"7e420c25788cc9be9a2cdd014eb5d97e0bd6b348": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "7f648f43aa7e4641e207924b4d467836cf64a71a": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1824,6 +1866,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant, filigran veya ekran yazısı bulunmamaktadır. Sağda"
 },
+"9366f63cde8e32ce9eb35f1309531f2c079474de": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin arka planında Türkiye Cumhuriyeti Yatırım Ofisi'ne ait logo ve kurum ismi yazıları bulunmaktadır.",
+"strict": 2
+},
 "9395a5a96ac525e9be0c46dcd15b011a9da70a76": {
 "model": "gemini-flash-lite-latest",
 "ok": true,
@@ -2069,6 +2117,12 @@
 "model": "gemini-3-flash-preview",
 "ok": true,
 "reason": "Görselde herhangi bir logo, filigran veya haber bandı bulunmamaktadır."
+},
+"a559511784778b16dceb5aa80f3b31ae586e9f6f": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde ekran üzerinde 'T.C. MALIYE BAKANLIĞI' ve 'GELIR IDARESI BAŞKANLIĞI' yazıları, Gelir İdaresi Başkanlığı logosu,",
+"strict": 2
 },
 "a570dabe2d22770d173a299fbaae62bb2c8dfca0": {
 "model": "gemini-3-flash-preview",
@@ -2727,6 +2781,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri bir unsur bulunmamak"
 },
+"d402915ff7bef9d1d6a4e524524aea865b332c23": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "d460644befe353010a101a371aab8439cb47fcd6": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -2830,6 +2890,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
 },
+"d918a6e1ad1dc5f73cdb398ca2caebde81e18b57": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "d9e3256ef9e056ec4c4a6e4338353805b30bd67f": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -2840,6 +2906,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya filigran bulunmamaktadır."
+},
+"da4a8cc5523bdefc210c3d43c5d8c5d83568d8db": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde ekran üzerinde 'T.C. MALIYE BAKANLIĞI' ve 'GELIR IDARESI BAŞKANLIĞI' yazıları, Gelir İdaresi Başkanlığı logosu,",
+"strict": 2
 },
 "daaad72af87f5c60224772bd4ffa27e184e613f7": {
 "model": "gemini-3.1-flash-lite",
@@ -3021,6 +3093,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, filigran, alt bant veya haber grafiği bulunmamaktadır, yalnızca coğrafi i"
 },
+"e7d9c2a2310e0d04b0ba122a2022dd03f31f2b7d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kürsü üzerinde Türkiye Cumhuriyeti İçişleri Bakanlığı'nın resmi logosu ve bu logonun etrafında kurumun adı yazılıdır.",
+"strict": 2
+},
 "e7e34e6668abf7eeed1502d578a9f96146a3a1a8": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -3040,6 +3118,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde futbolcuların formalarında sponsor yazıları (Japara), kulüp logoları, üretici logoları (Macron) ve arka plandak",
+"strict": 2
+},
+"e84ece1dd1bff21e5d5924185a927f8ce939bca5": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde T.C. Ticaret Bakanlığı ve Gümrükler Muhafaza'ya ait logolar, yazılar, personelin üzerindeki 'NARKOKİM' yazıları",
 "strict": 2
 },
 "e864607d1876f5f3ffa288acc0debe0f246b25b0": {
