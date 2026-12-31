@@ -292,8 +292,17 @@
       .replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
   }
   function yaziHtml(ic) {
-    var blocks = Array.isArray(ic) ? ic.map(function (x) { return String(x == null ? '' : x); }) : String(ic || '').split(/\n\s*\n/);
+    var blocks = Array.isArray(ic) ? ic.map(function (x) { return x && typeof x === 'object' && x.tur === 'gorsel' ? x : String(x == null ? '' : x); }) : String(ic || '').split(/\n\s*\n/);
     return blocks.map(function (b) {
+      if (b && typeof b === 'object') {
+        var imageSrc = imgSrc(b.src);
+        if (!imageSrc) return '';
+        var iw = parseInt(b.width, 10), ih = parseInt(b.height, 10), mw = parseInt(b.maxWidth, 10);
+        if (!(mw > 0)) mw = 640;
+        return '<figure style="margin:0 0 1.05em;text-align:center"><img src="' + esc(imageSrc) + '" alt="' + esc(String(b.alt || '')) + '"' +
+          (iw > 0 ? ' width="' + iw + '"' : '') + (ih > 0 ? ' height="' + ih + '"' : '') +
+          ' loading="lazy" decoding="async" style="width:auto;max-width:min(100%,' + mw + 'px);max-height:none;height:auto;border-radius:8px;box-shadow:0 6px 22px rgba(0,0,0,.14)"></figure>';
+      }
       b = b.trim(); if (!b) return '';
       if (/^&?/.test(b) && /^###\s+/.test(b)) return '<h3>' + inlineMd(b.replace(/^###\s+/, '')) + '</h3>';
       if (b === '---') return '<hr style="border:0;border-top:1px solid #ddd;margin:1.6em 0">';
@@ -305,7 +314,7 @@
     }).join('');
   }
   function plainText(ic) {
-    var s = Array.isArray(ic) ? ic.join(' ') : String(ic || '');
+    var s = Array.isArray(ic) ? ic.filter(function (x) { return !(x && typeof x === 'object' && x.tur === 'gorsel'); }).join(' ') : String(ic || '');
     return s.replace(/[#*>]/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\s+/g, ' ').trim();
   }
   function koseCard(y) {
