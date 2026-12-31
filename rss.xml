@@ -6,8 +6,26 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 22:50:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:00:23 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Türkiye'de 2027 yılının ilk bebekleri dünyaya gözlerini açtı</title>
+      <link>https://elitvizyon.net/haber/958262dfad8692c5/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/958262dfad8692c5/</guid>
+      <description>Türkiye'nin farklı illerinde hastanelerde yeni yılın ilk dakikalarında doğan bebekler ailelerine büyük mutluluk yaşattı.</description>
+      <pubDate>Thu, 31 Dec 2026 22:04:32 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/958262dfad8692c5/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Ünlüler dünyasından yeni yıl paylaşımları</title>
+      <link>https://elitvizyon.net/haber/a711470e3d0511cd/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/a711470e3d0511cd/</guid>
+      <description>Televizyon ve müzik dünyasının tanınmış isimleri, sosyal medya hesapları üzerinden yaptıkları paylaşımlarla 2027 yılını karşıladı.</description>
+      <pubDate>Thu, 31 Dec 2026 21:07:13 +0000</pubDate>
+      <category>MAGAZİN</category>
+      <media:content url="https://elitvizyon.net/haber/a711470e3d0511cd/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Taksim'de yılbaşı coşkusu: Meydanı canlı izleyin</title>
       <link>https://elitvizyon.net/haber/115be1859acb3162/</link>
@@ -439,24 +457,6 @@
       <pubDate>Thu, 31 Dec 2026 14:26:24 +0000</pubDate>
       <category>EKONOMİ</category>
       <media:content url="https://elitvizyon.net/haber/58a42839b716e798/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>İsrail hükümetinden Doha saldırısı açıklaması</title>
-      <link>https://elitvizyon.net/haber/f76ce6f2833b7318/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/f76ce6f2833b7318/</guid>
-      <description>Eski İsrail Başbakanı Binyamin Netanyahu liderliğindeki hükümetin Genel Sekreteri Yossi Fuchs, Doha'daki Hamas heyetine yönelik saldırının başarısız olmasından ABD'yi sorumlu tuttu.</description>
-      <pubDate>Thu, 31 Dec 2026 14:25:00 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/f76ce6f2833b7318/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Filistin lideri Abbas: Önceliğimiz Gazze'deki acıların son bulmasıdır</title>
-      <link>https://elitvizyon.net/haber/62fd205d8a52863a/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/62fd205d8a52863a/</guid>
-      <description>Filistin Devlet Başkanı Mahmud Abbas, Fetih hareketinin kuruluş yıl dönümü dolayısıyla yayımladığı mesajda önceliklerinin Gazze'deki insani krizin bitirilmesi olduğunu belirtti.</description>
-      <pubDate>Thu, 31 Dec 2026 14:16:00 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/62fd205d8a52863a/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>

@@ -326,6 +326,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, ajans logosu, alt bant, yazı veya filigran bulunmamaktadır."
 },
+"149e14e84ab8898e41f1e2866d7e1fa1003bb0f3": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin orta kısmındaki kapı üzerinde 'DOĞUM SALONU' ve 'GİRİLMEZ' yazıları bulunmaktadır. Ayrıca sağdaki kişinin kolun",
+"strict": 2
+},
 "14a8fc2918a50b20629c46d26506ebf271422418": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -408,6 +414,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"1993298cfe5b2922e43f3323ab9c36e4a51f831b": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol tarafında bulunan beyaz hediye çantasının üzerinde kısmen görünen bir marka logosu ve harf bulunmaktadır.",
+"strict": 2
 },
 "1ab052cf0a9c255a1d4ce3d9e6bc5dbe31e9158f": {
 "model": "gemini-3.1-flash-lite",
@@ -1122,6 +1134,12 @@
 "ok": false,
 "reason": "Görselin üst kısmındaki uydu fotoğraflarının sağ alt köşelerinde haber ajansı veya kaynak filigranı (planet logosu) yer "
 },
+"46ec7308de140e19037f32c9b7cb5c07ec0bc5a5": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol tarafında bulunan beyaz hediye çantasının üzerinde kısmen görünen bir marka logosu ve harf bulunmaktadır.",
+"strict": 2
+},
 "472fc751229e26e8cc96ca5392367496b090183b": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -1349,6 +1367,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde TV kanalı, ajans logosu, filigran, alt bant veya benzeri haber unsurları bulunmamaktadır; kıyafet üzerin"
+},
+"56b14d6a5d2be96052e4aaad5af11394197dfb8c": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde hem arka planda hem de telefon ekranında Meta logosu ve yazısı bulunmaktadır.",
+"strict": 2
 },
 "5709139fd7ba9cfbb3a4d024dd692c7c5447f3a3": {
 "model": "gemini-3.1-flash-lite",
@@ -1665,6 +1689,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"6e30e02d99d9982cdae3b577b542e51d7be9d90f": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde hem arka planda hem de telefon ekranında Meta logosu ve yazısı bulunmaktadır.",
+"strict": 2
 },
 "6e396b18759dfe551e79242ffc41b75d9cef04c0": {
 "model": "gemini-3.1-flash-lite",
@@ -2588,6 +2618,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, ajans logosu veya alt bant bulunmamaktadır."
+},
+"9d0ce962016a5149d277ddf46d63b893ffb353d3": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin orta kısmındaki kapı üzerinde 'DOĞUM SALONU' ve 'GİRİLMEZ' yazıları bulunmaktadır. Ayrıca sağdaki kişinin kolun",
+"strict": 2
 },
 "9d1e1d6e4c317d7d017ba6ecbf42dc4547677ef0": {
 "model": "gemini-3.1-flash-lite",
