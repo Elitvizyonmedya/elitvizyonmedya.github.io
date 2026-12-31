@@ -2565,7 +2565,7 @@ OWNED_PINNED = {'69838547b74c9b02': 'belediye-ofis',
     # WEB-129: ana sayfa / manşette konuyla uyuşmayan görseller elle sabitlendi
     '3f7118cd36634165': 'spor-2',            # Abdülkerim Bardakcı (futbol)
     'bd343667c2d2e805': 'spor',              # Marco Asensio sahalara dönüyor
-    '4eea76489015099c': 'tarim',             # süs bitkileri ihracatı
+    '4eea76489015099c': 'cicek-1',           # süs bitkileri ihracatı
     'f5edf0523cbf6f8e': 'enerji-hat-1',      # enerjide tam bağımsızlık
     '264e198cc1376716': 'enerji-hat-3',      # enerjide 2027 hedefleri
     'ac615bd2a21c53bb': 'enerji-hat-2',      # EPDK elektrik ve doğal gaz
@@ -2779,7 +2779,10 @@ def image_credit_alt(img_path_or_url, title):
     u = str(img_path_or_url or '')
     i = u.find('/img/kisi/')
     if i == -1:
-        return title
+        aid = _haber_cover_id(u)
+        slug = _cover_people().get(aid) if aid else None
+        c = _credit_for_slug(slug) if slug else ''
+        return f'{title} ({c})' if c else title
     rel = u[i:]
     c = PERSON_CREDIT.get(rel)
     if not c and _PEOPLE_MAP:
