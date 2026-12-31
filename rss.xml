@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 08:50:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:00:25 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Beşiktaş 2026 yılını sportif ve idari gelişmelerle geride bıraktı</title>
@@ -16,6 +16,15 @@
       <pubDate>Thu, 31 Dec 2026 08:43:00 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/dd89359dd037de7b/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Pedro Pascal'dan 'Behemoth' filminin gişe performansını eleştirenlere yanıt</title>
+      <link>https://elitvizyon.net/haber/8e0ab564e1391209/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/8e0ab564e1391209/</guid>
+      <description>Başrolünde yer aldığı Behemoth filminin gişe sonuçları nedeniyle eleştirilen Pedro Pascal, sosyal medya üzerinden kendisine yöneltilen olumsuz yorumlara sert tepki gösterdi.</description>
+      <pubDate>Thu, 31 Dec 2026 08:40:24 +0000</pubDate>
+      <category>MAGAZİN</category>
+      <media:content url="https://elitvizyon.net/haber/8e0ab564e1391209/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Türkiye'den S-400 sistemlerinin çıkarılması sonrası F-35 beklentisi</title>
@@ -448,15 +457,6 @@
       <pubDate>Wed, 30 Dec 2026 16:06:00 +0000</pubDate>
       <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/b25e9297d903fb1b/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Lübnan'ın güneyinde büyük yıkım ve göç dalgası</title>
-      <link>https://elitvizyon.net/haber/545f71258604e525/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/545f71258604e525/</guid>
-      <description>İsrail'in Lübnan'ın güneyine düzenlediği saldırılar binlerce köyü yerle bir ederken yaklaşık 1 milyon kişi göç etmek zorunda kaldı. Bölgedeki ailelere Türkiye'den gıda ve nakit para yardımı ulaştırıldı.</description>
-      <pubDate>Wed, 30 Dec 2026 16:05:22 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/545f71258604e525/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
