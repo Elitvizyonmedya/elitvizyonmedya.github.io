@@ -21,6 +21,31 @@
     return e;
   }
 
+  /* Kurumsal kitap reklamı: haber içeriğinden bağımsız. */
+  function mountBookAd() {
+    if (!detectArticle() || document.getElementById('ev-kod-sifir-ad')) return;
+    var art = document.querySelector('main article.art') || document.querySelector('#view-haber article.art');
+    if (!art) return;
+    var ad = el('aside'); ad.id = 'ev-kod-sifir-ad';
+    ad.setAttribute('aria-label','Reklam');
+    ad.style.cssText='margin:24px 0;padding:12px;border:1px solid #ddd;border-radius:12px;background:#fff;color:#222';
+    var label=el('p',null,'REKLAM · ELİTVİZYON MEDYA YAYINLARI');
+    label.style.cssText='font:12px Arial,sans-serif;color:#555;margin:0 0 8px';
+    ad.appendChild(label);
+    var frame=el('iframe'); frame.title='KOD SIFIR kitap tanıtımı'; frame.src='/kod-sifir/banner.html?v=54892459'; frame.loading='lazy';
+    frame.style.cssText='display:block;width:100%;height:clamp(242px,21vw,300px);border:0;border-radius:8px';
+    ad.appendChild(frame);
+    var links=el('div'); links.style.cssText='display:flex;flex-wrap:wrap;gap:12px;margin-top:10px';
+    var preview=el('a',null,'İlk 15 sayfayı oku'); preview.href='/kod-sifir/'; preview.style.color='#cb1020';
+    var buy=el('a',null,'149,90 TL · Satın al'); buy.href='https://shopier.com/54892459'; buy.rel='sponsored'; buy.style.color='#cb1020';
+    links.appendChild(preview); links.appendChild(buy); ad.appendChild(links);
+    var paragraphs=Array.prototype.slice.call(art.querySelectorAll('p')).filter(function(p){return p.textContent.trim().length>100;});
+    var anchor=paragraphs[2] || paragraphs[paragraphs.length-1];
+    if(anchor && anchor.parentNode) anchor.parentNode.insertBefore(ad,anchor.nextSibling); else art.appendChild(ad);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',mountBookAd); else mountBookAd();
+  window.addEventListener('hashchange',function(){var old=document.getElementById('ev-kod-sifir-ad');if(old)old.remove();setTimeout(mountBookAd,300);});
+
   /* ---------- Supabase istemcisi ---------- */
   function getClient() {
     if (sb) return sb;
