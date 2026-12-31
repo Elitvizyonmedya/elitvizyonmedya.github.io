@@ -691,6 +691,7 @@
     nSlides = out.length;
     pager.innerHTML = out.map(function (_, k) { return '<button type="button" role="tab" aria-label="Manşet ' + (k + 1) + '" data-i="' + k + '"' + (k === 0 ? ' class="on"' : '') + '>' + (k + 1) + '</button>'; }).join('');
     cur = 0;
+    slides.scrollTo({ left: 0, behavior: 'instant' });
   }
   function go(i, user) {
     if (!nSlides) return;
@@ -716,7 +717,7 @@
   slides.addEventListener('touchend', restart, { passive: true });
 
   /* ---------- sayfayı doldur ---------- */
-  function render(posters) {
+  function render(posters, newsOnly) {
     used = {};
     var hasNews = NEWS && NEWS.categories && cat('anasayfa').length;
     qsa('[data-news]').forEach(function (el) { el.hidden = !hasNews; });
@@ -792,11 +793,13 @@
     buildSlider(sliderNews, []);
     if (tkItems.length) { tkShow(); clearInterval(tkTimer); tkTimer = setInterval(tkNext, 5000); } else { $('tkN').hidden = true; }
     restart();
-    renderMarket();
-    renderTape();
-    renderAstro();
-    renderWeather();
-    route();
+    if (!newsOnly) {
+      renderMarket();
+      renderTape();
+      renderAstro();
+      renderWeather();
+      route();
+    }
   }
 
 
@@ -995,7 +998,7 @@
   var posters = null;
   render(null); // önce statik içerik (afişler)
   Promise.all([
-    fetchJson('news.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; }),
+    fetchJson('news.json?v=' + Math.floor(Date.now() / 120000), 8000, { cache: 'no-cache' }).catch(function () { return null; }),
     fetchJson('market.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; }),
     fetchJson(CONFIG_URL, 6000, { cache: 'no-cache' }).catch(function () { return null; }),
     fetchJson('astro.json?v=' + Math.floor(Date.now() / 600000), 8000).catch(function () { return null; }),
@@ -1010,5 +1013,34 @@
     ASTRO = r[3];
     WEATHER = r[4];
     render(posters);
+    startNewsRefresh();
   });
+
+  // Açık ana sayfada manşetleri haber kaynağı değiştiğinde yenile.
+  // Aynı haber dizisi yalnızca zaman damgası değişti diye yeniden çizilmez.
+  var refreshingNews = false;
+  function refreshNews() {
+    var hash = location.hash || '#/';
+    if (document.hidden || (hash !== '#' && hash !== '#/') || refreshingNews) return;
+    refreshingNews = true;
+    fetchJson('news.json?v=' + Math.floor(Date.now() / 120000), 8000, { cache: 'no-cache' }).then(function (next) {
+      if (!next || !next.categories || !Array.isArray(next.categories.anasayfa) || !next.categories.anasayfa.length) return;
+      if (Object.keys(next.categories).some(function (k) { return !Array.isArray(next.categories[k]); })) return;
+      if (NEWS && Date.parse(next.updated) < Date.parse(NEWS.updated)) return;
+      // Görünüm değişmişse açık başka sayfayı yeniden çizme.
+      var currentHash = location.hash || '#/';
+      if (document.hidden || (currentHash !== '#' && currentHash !== '#/')) return;
+      var changed = !NEWS || JSON.stringify(NEWS.categories) !== JSON.stringify(next.categories);
+      NEWS = next;
+      if (changed) render(posters, true);
+      else if (NEWS.updated) $('upd').textContent = 'Haberler en son ' + clock(NEWS.updated) + ' (İstanbul) itibarıyla derlendi.';
+    }).catch(function () {
+      // Ağ hatasında mevcut manşetler korunur.
+    }).then(function () { refreshingNews = false; });
+  }
+  function startNewsRefresh() {
+    setInterval(refreshNews, 120000);
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) refreshNews(); });
+    window.addEventListener('pageshow', function (e) { if (e.persisted) refreshNews(); });
+  }
 })();
