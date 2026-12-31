@@ -1,0 +1,10 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>KOD SIFIR • Cedkan B.</title>
+<style>*{box-sizing:border-box}body{margin:0}main{position:relative;max-width:1200px;margin:auto}a,video{width:100%;display:block}video{aspect-ratio:4/1;background:#090a10}button{position:absolute;right:5px;bottom:5px;color:white;background:#ffffff18;border:1px solid #fff6;border-radius:50%;width:30px;height:30px;cursor:pointer}a:focus-visible{outline:3px solid white;outline-offset:-3px}@media(max-width:699px){video{aspect-ratio:9/5}button{bottom:auto;top:3px;right:3px;width:26px;height:26px}}</style>
+<main><a href="/kod-sifir/" target="_top" rel="noopener" aria-label="Cedkan B. KOD SIFIR, Siber Güvenliğin Anatomisi. İlk 15 sayfayı ücretsiz oku, Kitabı incele."><video muted playsinline loop poster="yatay.jpg" aria-hidden="true"></video></a><button aria-label="Oynat">▶</button></main>
+<script>
+const video=document.querySelector('video'),button=document.querySelector('button'),small=matchMedia('(max-width:699px)'),reduce=matchMedia('(prefers-reduced-motion: reduce)');
+let play=!reduce.matches;
+function update(){button.textContent=video.paused?'▶':'Ⅱ';button.setAttribute('aria-label',video.paused?'Oynat':'Duraklat')}
+function load(){const name=small.matches?'mobil':'yatay';video.poster=name+'.jpg';video.muted=true;video.preload=play?'auto':'none';video.src=name+'.mp4';if(play)video.play().catch(update);update()}
+video.onplaying=video.onpause=update;button.onclick=()=>{play=video.paused;if(play)video.play().catch(update);else video.pause()};small.onchange=load;reduce.onchange=()=>{play=!reduce.matches;load()};load()
+</script></html>
