@@ -213,7 +213,7 @@ NOISE_RE = re.compile(
     r'(?i)^\s*(?:kaynak\s*[:,]|foto(?:ğraf)?\s*[:,]|haberin sonu|.*uygulama(?:sını| reklamının sonu)|'
     r'indirmek için tıklayın|.*haberlerimiz.*(?:uygulama|takip)|google(?:\'|’)da takip|ilginizi çekebilir|'
     r'bunlar da ilginizi|göz atın|devamını oku|devamı için tıklayınız|ilgili haber(?:ler)?\s*:?|'
-    r'çerez|cookie|abone ol|bizi takip|paylaş|facebook|twitter-x|whatsapp|linkedin|e-posta ile gönder|'
+    r'çerez|cookie|abone ol|bizi takip|paylaş(?!ım)|facebook|twitter-x|whatsapp|linkedin|e-posta ile gönder|'
     r'tüm hakları saklıdır|copyright|güncelleme tarihi|^\s*$)')
 RELATED_CLASS_RE = re.compile(r'(?i)related|recommend|widget|banner|share|social|breadcrumb|tag-list|newsletter|promo|advert|reklam|copyright|caption|gallery-nav|read-more|sidebar')
 
@@ -361,7 +361,9 @@ for _m in [AI_MODEL, 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-3
 AI_URL = 'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent'
 AI_BATCH = 4            # tek istekte gönderilen haber sayısı
 AI_MAX_PER_RUN = 15     # bir çalışmada Gemini'ye gönderilecek en fazla haber (12 yeni + 3 eski kısa haber iyileştirme)
-AI_RUN_NEW_CAP = 12     # 10 dakikalık çalışmada en fazla yeni haber (güne yaymak için)
+AI_RUN_NEW_CAP = 8      # 10 dakikalık çalışmada hedeflenen başarılı yeni haber
+AI_MAX_CALLS = 12       # yeniden yazım için çalışma başına istek sınırı
+AI_PREFETCH = 24        # ince kaynakların yerini doldurmak için önceden okunan sayfa
 BACKFILL_PER_RUN = 3    # boş kota varken eski önemli kısa haberlerden iyileştirilecek en fazla sayı
 DAILY_NEW_CAP = 145     # günlük normal haber hedefi (Son Dakika ~55 ile toplam ~200/gün)
 CAT_DAILY_CAP = {'gundem': 45, 'ekonomi': 28, 'spor': 28, 'dunya': 20, 'teknoloji': 12, 'magazin': 12}
@@ -466,12 +468,16 @@ YAPI:
 
 AYRINTI DÜZEYİ:
 - Bu bir özet değil, haberin ayrıntılı tam metnidir. Kaynaktaki somut olguları, rakamları, isimleri, unvanları, tarihleri, yerleri, kararları, gerekçeleri, doğrudan alıntıları, sonraki adımları ve bağlamı kendi cümlelerinle aktar. Kaynakta olan önemli bir ayrıntıyı atarak metni kısa bir özete indirme. Yalnızca kaynakta bulunan bilgileri kullan; dolgu cümle, genel yorum veya kaynakta olmayan arka plan ekleme.
-- Kaynak metin 150 kelimeden uzunsa çıktı yaklaşık kaynak uzunluğunun %60–90 kadarı olsun (en fazla ~330 kelime). Kaynak metin kısaysa yalnızca kaynaktaki bilgiyi kullan ve uzatma.
+- Her haberin GÖVDESİ (body) en az 120 kelime ve 800 karakter olmalıdır. Kaynak uzunsa kendi cümlelerinle 180–320 kelime yaz. Kaynak kısaysa özetleme: başlıktaki, özetteki ve metindeki tüm somut bilgileri eksiksiz kullan; kim, ne, nerede, ne zaman, nasıl ve neden ayrıntılarını açık cümlelerle aktar. Kaynakta olmayan bilgi ekleme.
 - Gövdeyi MUTLAKA en az 3, kaynak elveriyorsa 4–6 ayrı paragraf olarak yaz; her paragraf 2–4 cümle olsun. Tüm haberi tek bir uzun paragraf halinde yazma.
 
 UZUNLUK:
 - Kaynak metin yeterince bilgi içeriyorsa 4–6 dolu paragraf ve yaklaşık 180–320 kelime yaz. Kaynak metin kısaysa paragraf sayısını ve uzunluğu kaynaktaki bilgi miktarıyla orantılı tut; kısa bir kaynağı uzatmak için asla bilgi ekleme veya aynı şeyi farklı cümlelerle tekrarlama.
 - Paragrafları "\n\n" ile ayır. Kaynak metindeki ara başlıkları gövdeye taşıma; düz haber paragrafları yaz.
+
+ÖZGÜNLÜK:
+- Kaynağın cümle yapısını ve anlatım sırasını mümkün olduğunca değiştir. Özel adlar, resmi kurum adları, rakamlar ve doğrudan alıntılar dışında kaynaktaki ardışık kelimeleri aynı şekilde tekrarlama. Sayıları kaynakta yazıldığı gibi koru; yeni toplam veya hesap üretme.
+- Girdide 'onceki_deneme_reddi' alanı varsa yeni metni bu geri bildirime göre düzelt.
 
 KURALLAR:
 1. Her haber için ayrıca kaynak bilgilerine sıkı sıkıya bağlı, özgün ve kısa bir haber başlığı (title) ve 1–2 cümlelik kısa bir özet/spot (summary) yaz. Başlıkları BÜYÜK HARFLE yazma; normal Türkçe başlık düzeni kullan.
@@ -495,6 +501,7 @@ def _ai_request(batch, key, timeout=90, model=None):
         'baslik': it.get('rss_title', it['title']),
         'ozet': it.get('rss_summary', it.get('summary', '')),
         'metin': _ai_input_text(it),
+        **({'onceki_deneme_reddi': it['_retry_note']} if it.get('_retry_note') else {}),
     } for it in batch]
     body = {
         'contents': [{'role': 'user', 'parts': [{'text': PROMPT_RULES + json.dumps(payload, ensure_ascii=False)}]}],
@@ -584,20 +591,87 @@ def _norm_paras(body):
 def _overlap_words(text):
     no_quotes = re.sub(r'["“”«»][^"“”«»]{4,300}["“”«»]', ' ', text or '')
     t = _fold_tr(no_quotes)
-    return [w for w in re.findall(r'[a-z0-9]+', t) if len(w) >= 2]
+    # Türkçe harfler kelimeyi bölmemeli.
+    return [w for w in re.findall(r'[^\W_]+', t, re.UNICODE) if len(w) >= 2]
+
+def _overlap_spans(src_text, out_text):
+    sw = _overlap_words(src_text)
+    ow = _overlap_words(out_text)
+    if len(sw) < 20 or len(ow) < 20:
+        return [], ow
+    s11 = {tuple(sw[i:i + 11]) for i in range(len(sw) - 10)}
+    covered = [False] * len(ow)
+    for i in range(len(ow) - 10):
+        if tuple(ow[i:i + 11]) in s11:
+            for j in range(i, i + 11):
+                covered[j] = True
+    spans = []
+    i = 0
+    while i < len(ow):
+        if covered[i]:
+            j = i
+            while j < len(ow) and covered[j]:
+                j += 1
+            spans.append((i, j))
+            i = j
+        else:
+            i += 1
+    return spans, ow
 
 def _has_verbatim_overlap(src_text, out_text):
     sw = _overlap_words(src_text)
     ow = _overlap_words(out_text)
     if len(sw) < 20 or len(ow) < 20:
         return False
-    s_joined = ' ' + ' '.join(sw) + ' '
-    for i in range(0, len(ow) - 10):
-        if (' ' + ' '.join(ow[i:i + 11]) + ' ') in s_joined:
-            return True
+    spans, _ = _overlap_spans(src_text, out_text)
+    covered = sum(b - a for a, b in spans)
+    # Resmi adlar, rakam sıraları veya tek bir kısa ortak ifade özgün haberin tamamını geçersiz kılmaz.
+    if any(b - a >= 24 for a, b in spans):
+        return True
+    if covered > max(18, int(len(ow) * 0.15)):
+        return True
     s5 = {' '.join(sw[i:i + 5]) for i in range(0, len(sw) - 4)}
-    hits = sum(1 for i in range(0, len(ow) - 4) if ' '.join(ow[i:i + 5]) in s5)
+    hits = sum(1 for i in range(0, len(ow) - 4) if (' '.join(ow[i:i + 5])) in s5)
     return (hits / max(1, len(ow) - 4)) > 0.35
+
+def _combined_source(q, page):
+    """Kısa haberlerde kaynak sayfa ile RSS girişindeki farklı bilgileri yalnızca Gemini girdisi için birleştirir."""
+    rss = strip_rss_noise(q.get('body', ''))
+    best = page if len(page.split()) > len(rss.split()) else rss
+    if len(best.split()) >= 180:
+        return best
+    extras = [strip_rss_noise(q.get('summary', '')), rss if best == page else page]
+    parts = [best] if best else []
+    for extra in extras:
+        for sent in re.split(r'(?<=[.!?]) +|[' + chr(10) + r']+', extra or ''):
+            sent = sent.strip().rstrip('…').strip()
+            words = set(_overlap_words(sent))
+            if len(sent.split()) < 5 or not words:
+                continue
+            have = set(_overlap_words(' '.join(parts)))
+            if len(words - have) / len(words) >= 0.45:
+                parts.append(sent)
+    return (chr(10) * 2).join(parts)
+
+def _rewrite_reject_reason(src, r, facts):
+    if not isinstance(r, dict):
+        return 'yanıt eksik', 'Haber yanıtta eksikti; tüm alanları doldur.'
+    title = re.sub(r' +', ' ', str(r.get('title') or '')).strip()
+    summary = str(r.get('summary') or '')
+    body = _norm_paras(str(r.get('body') or ''))
+    if not (10 <= len(title) <= 220):
+        return 'başlık', 'Başlık 10–220 karakter arasında olmalı.'
+    if len(body) < MIN_REWRITE_CHARS or len(body.split()) < MIN_REWRITE_WORDS:
+        return 'kısa metin', f'Önceki gövde yalnızca {len(body.split())} kelimeydi. Kaynaktaki tüm ayrıntıları kullanarak gövdeyi en az 120 kelime ve 800 karakter yaz; bilgi uydurma.'
+    if any(has_source_name(x) for x in (title, summary, body)) or re.search(r'(?i)kaynak *:', title + ' ' + summary + ' ' + body):
+        return 'kaynak adı', 'Önceki metinde ajans, gazete, kanal veya site adı ya da kaynak ifadesi vardı. Bunları tamamen çıkar.'
+    if facts:
+        if facts == 'birebir örtüşme':
+            spans, ow = _overlap_spans(_ai_input_text(src), body)
+            phrases = [' '.join(ow[a:min(b, a + 30)]) for a, b in spans[:4]]
+            return 'birebir örtüşme', 'Önceki metin kaynağa çok benziyordu. Cümle yapılarını tamamen değiştir. Özellikle şu ortak ifadeleri farklı anlat: ' + ' | '.join(phrases)
+        return 'olgu kontrolü', 'Önceki metindeki şu sayı veya adlar kaynakta bulunamadı: ' + json.dumps(facts, ensure_ascii=False) + '. Yalnızca kaynaktaki sayı ve adları kullan.'
+    return 'diğer', 'Önceki metin yayımlama koşullarını karşılamadı; kurallara uygun, en az 120 kelimelik eksiksiz bir metin yaz.'
 
 def _valid_rewrite(src, r):
     if not isinstance(r, dict): return None
@@ -944,13 +1018,51 @@ def apply_ai_rewrites(out, old, raw_feed_items=None):
     existing_tokens = [_news_tokens(it.get('title', '')) for it in good_cache.values()] + sd_tokens
     thin_ids = _recent_thin_haber_ids(ROOT, days=4)
 
+    skipped = {}
+    for k, v in (st.get('skipped') or {}).items():
+        until = parse_date(v) if isinstance(v, str) else None
+        if until and until > now_utc:
+            skipped[k] = v
+
+    try:
+        with open(os.path.join(ROOT, 'redirects.json'), encoding='utf-8') as rf:
+            _red = json.load(rf)
+        blocked_pages = set((_red.get('redirects') or {}).keys()) | set(_red.get('unlisted') or [])
+    except Exception:
+        blocked_pages = set()
+
+    def _remember_skip(qid, hours):
+        skipped[qid] = (now_utc + timedelta(hours=hours)).isoformat(timespec='seconds')
+
+    def _already_published_page(qid):
+        pth = f'/haber/{qid}/'
+        if pth in blocked_pages:
+            return True
+        fp = os.path.join(ROOT, 'haber', qid, 'index.html')
+        if not os.path.isfile(fp):
+            return False
+        try:
+            with open(fp, encoding='utf-8', errors='replace') as pf:
+                t = pf.read()
+        except OSError:
+            return False
+        m = re.search(r'<div class="art-body"[^>]*>(.*?)</div>', t, re.S)
+        if not m:
+            return False
+        return len(html.unescape(re.sub(r'<[^>]+>', ' ', m.group(1))).split()) >= THIN_MIN_WORDS
+
     for qid in list(queue.keys()):
         q = queue[qid]
         if qid in good_cache or qid in pub_ids:
             queue.pop(qid, None)
             continue
         fs = parse_date(q.get('first_seen'))
-        if (fs and (now_utc - fs) > timedelta(hours=QUEUE_MAX_AGE_H)) or int(q.get('attempts') or 0) >= QUEUE_MAX_ATTEMPTS:
+        if int(q.get('attempts') or 0) >= QUEUE_MAX_ATTEMPTS:
+            queue.pop(qid, None)
+            _remember_skip(qid, 36)
+        elif fs and (now_utc - fs) > timedelta(hours=QUEUE_MAX_AGE_H):
+            queue.pop(qid, None)
+        elif not q.get('_backfill') and _already_published_page(qid):
             queue.pop(qid, None)
 
     fresh_by_id = {}
@@ -984,6 +1096,10 @@ def apply_ai_rewrites(out, old, raw_feed_items=None):
 
     q_tokens = [(qid, _news_tokens(q.get('title', ''))) for qid, q in queue.items()]
     for aid, rec in fresh_by_id.items():
+        if aid in skipped or aid in pub_ids:
+            continue
+        if not rec.get('_backfill') and aid not in queue and (f'/haber/{aid}/' in blocked_pages or (aid not in thin_ids and _already_published_page(aid))):
+            continue
         if aid in queue:
             for c in rec['cats']:
                 if c not in queue[aid].setdefault('cats', []):
@@ -1054,98 +1170,268 @@ def apply_ai_rewrites(out, old, raw_feed_items=None):
     new_cands.sort(key=_score_item, reverse=True)
     bf_cands.sort(key=_score_item, reverse=True)
 
-    picked = []
-    picked_cat_add = {}
-    for q in new_cands:
-        if len(picked) >= new_budget:
-            break
-        b = _cat_bucket((q.get('cats') or ['gundem'])[0])
-        if int(pub_by_cat.get(b) or 0) + picked_cat_add.get(b, 0) >= CAT_DAILY_CAP.get(b, 30):
-            continue
-        picked.append(q)
-        picked_cat_add[b] = picked_cat_add.get(b, 0) + 1
-    for q in bf_cands[:bf_budget]:
-        picked.append(q)
-
     key = os.environ.get('GEMINI_API_KEY', '').strip()
     results = {}
     calls = 0
     used_models = set()
     thin_dropped = 0
+
+    def _bucket(q):
+        return _cat_bucket((q.get('cats') or ['gundem'])[0])
+
+    def _new_results():
+        return [rid for rid in results if rid in queue and not queue[rid].get('_backfill')]
+
+    def _category_open(q, relaxed=False):
+        b = _bucket(q)
+        used = int(pub_by_cat.get(b) or 0)
+        used += sum(1 for rid in _new_results() if _bucket(queue[rid]) == b)
+        cap = CAT_DAILY_CAP.get(b, 30)
+        if relaxed:
+            cap += max(3, cap // 4)
+        return used < cap
+
+    # Eski tarihli kaynaklar en güncel haberlerin önüne geçmesin.
+    def _priority(q):
+        sc = _score_item(q)
+        d = parse_date(q.get('date'))
+        if d:
+            age = (now_utc - d).total_seconds() / 3600
+            if age > 48:
+                sc -= 40
+            elif age > 24:
+                sc -= 22
+        previous = len(_ai_input_text(q).split()) if q.get('page_body') else 0
+        if previous >= 160:
+            sc += 6
+        return sc
+
+    new_cands.sort(key=_priority, reverse=True)
     if not key:
         print('Gemini: GEMINI_API_KEY yok, yeniden yazım atlandı (ham RSS yayımlanmaz, mevcut önbellek korunur).')
-    elif picked:
-        pages = fetch_full_texts(picked)
-        for q in picked:
+
+    start = time.time()
+    exhausted = set()
+    _FACT_REJECTS.clear()
+    rejection_counts = {}
+    cursor = 0
+    ready = []
+    retries = []
+    retried = set()
+    fresh_done = set()
+    api_failed = False
+
+    def _available():
+        return (bool(key) and not api_failed and len(exhausted) < len(AI_MODELS)
+                and calls < AI_MAX_CALLS and time.time() - start <= AI_TIME_BUDGET)
+
+    def _load_group(group):
+        nonlocal thin_dropped
+        if not group:
+            return []
+        pages = fetch_full_texts(group)
+        loaded = []
+        for q in group:
             p = pages.get(q['id'], '')
-            if len(p.split()) < MIN_SOURCE_WORDS and q.get('alt_urls'):
+            best = _combined_source(q, p)
+            if len(best.split()) < MIN_SOURCE_WORDS and q.get('alt_urls'):
                 for au in q['alt_urls'][:2]:
                     ap = fetch_article_text(au)
-                    if len(ap.split()) > len(p.split()):
-                        p = ap
-                        pages[q['id']] = p
-        ready = []
-        for q in picked:
-            p = pages.get(q['id'], '')
-            rss_b = strip_rss_noise(q.get('body', ''))
-            best_t = p if len(p.split()) > len(rss_b.split()) else rss_b
-            if len(best_t.split()) < MIN_SOURCE_WORDS:
+                    combined = _combined_source(q, ap)
+                    if len(combined.split()) > len(best.split()):
+                        p, best = ap, combined
+                    if len(best.split()) >= MIN_SOURCE_WORDS:
+                        break
+            if len(best.split()) < MIN_SOURCE_WORDS:
                 queue.pop(q['id'], None)
                 thin_dropped += 1
+                _remember_skip(q['id'], 8 if (p or q.get('alt_urls')) else 2)
                 continue
-            q['page_body'] = p
+            q['page_body'] = best
             q['rss_title'] = q.get('title', '')
             q['rss_summary'] = q.get('summary', '')
             q['rss_body'] = q.get('body', '')
-            ready.append(q)
+            loaded.append(q)
+        return loaded
 
-        start = time.time()
-        exhausted = set()
-        _FACT_REJECTS.clear()
-        for b_idx in range(0, len(ready), AI_BATCH):
-            if len(exhausted) >= len(AI_MODELS) or time.time() - start > AI_TIME_BUDGET:
-                break
-            batch = ready[b_idx:b_idx + AI_BATCH]
-            ids = {it['id']: it for it in batch}
-            arr, used_m, c_cnt = _call_gemini_chain(batch, key, exhausted)
-            calls += c_cnt
-            if used_m:
-                used_models.add(used_m)
+    def _fetch_more():
+        nonlocal cursor
+        if cursor >= len(new_cands):
+            return False
+        group = []
+        reserved = {}
+        while cursor < len(new_cands) and len(group) < AI_PREFETCH:
+            q = new_cands[cursor]
+            cursor += 1
+            b = _bucket(q)
+            used = int(pub_by_cat.get(b) or 0) + sum(1 for rid in _new_results() if _bucket(queue[rid]) == b)
+            cap = CAT_DAILY_CAP.get(b, 30)
+            if used >= cap:
+                continue
+            # Tek bir kategori tüm ön okumayı tüketmesin.
+            if used + reserved.get(b, 0) >= cap + 8:
+                continue
+            group.append(q)
+            reserved[b] = reserved.get(b, 0) + 1
+        loaded = _load_group(group)
+        # Daha dolu kaynaklar geçerli ve tekrarsız haber üretmeye daha elverişlidir.
+        def input_rank(q):
+            n = len(_ai_input_text(q).split())
+            sc = _priority(q)
+            if n >= 180:
+                sc += 12
+            elif n < 120:
+                sc -= 18
+            sc -= int(q.get('attempts') or 0) * 3
+            return sc
+        loaded.sort(key=input_rank, reverse=True)
+        ready.extend(loaded)
+        return True
+
+    def _process(batch):
+        nonlocal calls, api_failed
+        ids = {it['id']: it for it in batch}
+        arr, used_m, c_cnt = _call_gemini_chain(batch, key, exhausted)
+        calls += c_cnt
+        if used_m:
+            used_models.add(used_m)
+        if arr is None:
+            api_failed = True
+            return
+        returned = {}
+        for r in arr:
+            if isinstance(r, dict):
+                rid = str(r.get('id', ''))
+                if rid in ids and rid not in returned:
+                    returned[rid] = r
+        for it in batch:
+            rid = it['id']
+            before = len(_FACT_REJECTS)
+            r = returned.get(rid)
+            v = _valid_rewrite(it, r) if r is not None else None
+            if v:
+                topics = [_news_tokens(it.get('title', '')), _news_tokens(v['title'])]
+                if not it.get('_backfill') and any(
+                    _is_similar_news(topics[1], et) for et in existing_tokens
+                ):
+                    print(f'Kopya: yeniden yazılan haber yayımlanmadı: {v["title"][:120]}')
+                    queue.pop(rid, None)
+                    _remember_skip(rid, 36)
+                    rejection_counts['kopya'] = rejection_counts.get('kopya', 0) + 1
+                    continue
+                dup = False
+                if not it.get('_backfill'):
+                    for other_id, other in results.items():
+                        if _is_similar_news(topics[1], _news_tokens(other['title'])) or _is_similar_news(
+                            topics[0], _news_tokens(queue.get(other_id, {}).get('title', ''))
+                        ):
+                            dup = True
+                            break
+                if dup:
+                    print(f'Kopya: aynı çalışmadaki benzer haber yayımlanmadı: {v["title"][:120]}')
+                    queue.pop(rid, None)
+                    _remember_skip(rid, 36)
+                    rejection_counts['kopya'] = rejection_counts.get('kopya', 0) + 1
+                    continue
+                results[rid] = v
+                it.pop('_retry_note', None)
+                if rid in queue:
+                    queue[rid]['attempts'] = int(queue[rid].get('attempts') or 0) + 1
+                continue
+
+            facts = next((why for fid, why in reversed(_FACT_REJECTS[before:]) if fid == rid), None)
+            reason, note = _rewrite_reject_reason(it, r, facts)
+            rejection_counts[reason] = rejection_counts.get(reason, 0) + 1
+            if rid in queue and rid not in retried:
+                queue[rid]['attempts'] = int(queue[rid].get('attempts') or 0) + 1
+            if rid not in retried:
+                it['_retry_note'] = note
+                retries.append(it)
+        time.sleep(AI_PAUSE)
+
+    if key and new_budget > 0:
+        while len(_new_results()) < new_budget and _available():
+            remaining = new_budget - len(_new_results())
+            ready[:] = [q for q in ready if q['id'] in queue and _category_open(q)]
+            retries[:] = [q for q in retries if q['id'] in queue and _category_open(q)]
+
+            batch = []
+            # Önce geri bildirim bekleyenleri dene; yalnızca kısa kaynak nedeniyle başarısız olanlar yerine
+            # yeterli içeriği olmayan diğer haberleri de değerlendirebilmek için karışık ilerle.
+            if retries and (len(_new_results()) > 0 or calls >= 2 or not ready):
+                retry_count = min(len(retries), 2 if ready else AI_BATCH, remaining)
+                for _ in range(retry_count):
+                    q = retries.pop(0)
+                    b = _bucket(q)
+                    used = int(pub_by_cat.get(b) or 0)
+                    used += sum(1 for rid in _new_results() if _bucket(queue[rid]) == b)
+                    used += sum(1 for it in batch if _bucket(it) == b)
+                    if used >= CAT_DAILY_CAP.get(b, 30):
+                        continue
+                    retried.add(q['id'])
+                    batch.append(q)
+
+            if not batch and not ready:
+                if not _fetch_more():
+                    if retries:
+                        q = retries.pop(0)
+                        retried.add(q['id'])
+                        batch.append(q)
+                    else:
+                        break
+                continue
+
+            while ready and len(batch) < min(AI_BATCH, remaining):
+                q = ready.pop(0)
+                b = _bucket(q)
+                # Aynı istekte kategori sınırını aşacak kadar haber gönderme.
+                used = int(pub_by_cat.get(b) or 0)
+                used += sum(1 for rid in _new_results() if _bucket(queue[rid]) == b)
+                used += sum(1 for it in batch if _bucket(it) == b)
+                if used >= CAT_DAILY_CAP.get(b, 30):
+                    continue
+                batch.append(q)
+
+            if not batch:
+                continue
             for it in batch:
-                if it['id'] in queue:
-                    queue[it['id']]['attempts'] = int(queue[it['id']].get('attempts') or 0) + 1
-            if arr:
-                for r in arr:
-                    rid = str((r or {}).get('id', '')) if isinstance(r, dict) else ''
-                    if rid in ids:
-                        v = _valid_rewrite(ids[rid], r)
-                        if v:
-                            results[rid] = v
-            time.sleep(AI_PAUSE)
+                fresh_done.add(it['id'])
+            _process(batch)
 
-        retry_items = [it for it in ready if it['id'] not in results and any(rid == it['id'] for rid, _ in _FACT_REJECTS)]
-        if retry_items and len(exhausted) < len(AI_MODELS) and time.time() - start <= AI_TIME_BUDGET:
-            for b_idx in range(0, len(retry_items), AI_BATCH):
-                if len(exhausted) >= len(AI_MODELS) or time.time() - start > AI_TIME_BUDGET:
-                    break
-                batch = retry_items[b_idx:b_idx + AI_BATCH]
-                ids = {it['id']: it for it in batch}
-                arr, used_m, c_cnt = _call_gemini_chain(batch, key, exhausted)
-                calls += c_cnt
-                if used_m:
-                    used_models.add(used_m)
-                if arr:
-                    for r in arr:
-                        rid = str((r or {}).get('id', '')) if isinstance(r, dict) else ''
-                        if rid in ids:
-                            v = _valid_rewrite(ids[rid], r)
-                            if v:
-                                results[rid] = v
-                time.sleep(AI_PAUSE)
+        # Kalan son kategori kapasiteleri nedeniyle haber yazılamadıysa esnek tamamla.
+        if len(_new_results()) < min(5, new_budget) and cursor >= len(new_cands) and _available():
+            extra = [q for q in new_cands if q['id'] in queue and q['id'] not in fresh_done
+                     and not _category_open(q) and _category_open(q, relaxed=True)]
+            if extra:
+                loaded = _load_group(extra[:AI_PREFETCH])
+                while loaded and len(_new_results()) < new_budget and _available():
+                    remaining = new_budget - len(_new_results())
+                    batch = loaded[:min(AI_BATCH, remaining)]
+                    loaded = loaded[len(batch):]
+                    for it in batch:
+                        fresh_done.add(it['id'])
+                    _process(batch)
+
+    # Eski kısa haberlerin iyileştirilmesi yeni haberlerin önüne geçmez.
+    # Saatlik iki çalışmada, yeni haberler tamamlandıktan sonra eski sayfaları iyileştir.
+    if key and bf_budget > 0 and rem_day > 0 and (
+        not new_cands or (len(_new_results()) >= new_budget and calls <= 3 and datetime.now(timezone.utc).minute < 20
+                          and datetime.now(timezone.utc).minute >= 10)
+    ) and _available():
+        bf_group = _load_group(bf_cands[:bf_budget])
+        if bf_group:
+            _process(bf_group)
+
+    for q in queue.values():
+        q.pop('_retry_note', None)
+
+    if rejection_counts:
+        print('Yeniden yazım ret nedenleri: ' + json.dumps(rejection_counts, ensure_ascii=False))
 
     new_items_by_cat = {}
     backfilled = 0
     newly_published = 0
+    _initial_published = set()
     for qid, rw in results.items():
         q = queue.pop(qid, None)
         if not q:
@@ -1166,6 +1452,7 @@ def apply_ai_rewrites(out, old, raw_feed_items=None):
         good_cache[qid] = item
         if q.get('_backfill'):
             backfilled += 1
+            _initial_published.add(qid)
         else:
             newly_published += 1
             pub_total += 1
@@ -1174,6 +1461,28 @@ def apply_ai_rewrites(out, old, raw_feed_items=None):
         pub_ids.add(qid)
         for cid in q.get('cats') or ['gundem']:
             new_items_by_cat.setdefault(cid, []).append(dict(item))
+
+    # Yeni haberler ana sayfada da görünsün; güncel olanlardan her çalışmadaki en fazla 4 haber eklenir.
+    if 'anasayfa' in out['categories']:
+        home = new_items_by_cat.setdefault('anasayfa', [])
+        home_ids = {it['id'] for it in home}
+        added_home = len(home)
+        candidates_home = []
+        seen_home = set()
+        for cid, items in new_items_by_cat.items():
+            for it in items:
+                qid = it['id']
+                if qid in pub_ids and qid not in seen_home and qid not in _initial_published:
+                    seen_home.add(qid)
+                    candidates_home.append(it)
+        for it in sort_newest_first(candidates_home):
+            if added_home >= 4:
+                break
+            d = parse_date(it.get('date'))
+            if it['id'] not in home_ids and d and now_utc - d <= timedelta(hours=12):
+                home.append(dict(it))
+                home_ids.add(it['id'])
+                added_home += 1
 
     for cid in list(out['categories'].keys()):
         if cid == 'dergi':
@@ -1230,6 +1539,7 @@ def apply_ai_rewrites(out, old, raw_feed_items=None):
     st['published_today'] = {'total': pub_total, 'by_cat': pub_by_cat}
     st['published_ids'] = list(pub_ids)[-500:]
     st['queue'] = queue
+    st['skipped'] = skipped
     _save_queue_state(ROOT, st)
 
     m_str = ','.join(sorted(used_models)) if used_models else 'yok'
