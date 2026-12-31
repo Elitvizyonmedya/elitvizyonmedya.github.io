@@ -2559,7 +2559,33 @@ OWNED_CAT_ALLOWED = {
     'gündem': None,
 }
 OWNED_CAT_NEUTRAL = {'spor': 'spor', 'teknoloji': 'teknoloji', 'magazin': 'magazin', 'ekonomi': 'ekonomi', 'dünya': 'dunya', 'gündem': 'gundem'}
-OWNED_PINNED = {'69838547b74c9b02': 'belediye-ofis'}
+OWNED_PINNED = {'69838547b74c9b02': 'belediye-ofis',
+    # WEB-129: ana sayfa / manşette konuyla uyuşmayan görseller elle sabitlendi
+    '3f7118cd36634165': 'spor-2',            # Abdülkerim Bardakcı (futbol)
+    'bd343667c2d2e805': 'spor',              # Marco Asensio sahalara dönüyor
+    '4eea76489015099c': 'tarim',             # süs bitkileri ihracatı
+    'f5edf0523cbf6f8e': 'enerji-hat-1',      # enerjide tam bağımsızlık
+    '264e198cc1376716': 'enerji-hat-3',      # enerjide 2027 hedefleri
+    'ac615bd2a21c53bb': 'enerji-hat-2',      # EPDK elektrik ve doğal gaz
+    'eb6c2b3d1f1a61df': 'savunma-jet-1',     # S-400 / F-35
+    '9adccfd4face7672': 'savunma-jet-2',     # Kremlin S-400
+    '14e119289527483b': 'savunma-jet-3',     # MSB S-400 açıklaması
+    'a6b6f90739326668': 'savunma-jet-3',     # Bayraktar TB2
+    'b7b248bd09aa2e70': 'savunma-jet-2',     # Sudan İHA saldırısı
+    '03e0436f04feb30a': 'ekonomi',           # dış ticaret açığı
+    '9d941b6075f2e051': 'yargi',             # adli kontrol cezası
+    '6dbf6b2ba1584949': 'yargi-2',           # Hukuk Muhakemeleri Kanunu
+    'f43b5785ac1db978': 'trafik',            # Çin yapımı otomobiller
+    '1c7fb25aaffea095': 'kaza',              # tur otobüsü devrildi
+    'b27b5421a2ba7ab4': 'gundem',            # Gazze yürüyüşü
+    '69fff3cb54bd1901': 'dunya',             # ABD Küba
+    'dd89359dd037de7b': 'spor',              # Beşiktaş
+    'c1d1afbfc29fbc58': 'spor',              # Trabzonspor açıklaması
+    'trabzon-da-tatil-rezervasyonu-kavgasi-1-milyon-tl-harac-ve-darp-iddi-1a4152': 'yargi',
+    'hindistan-in-gurez-vadisi-nde-cig-felaketi-60-tan-fazla-kisi-mahsur-d99c60': 'kar-2',
+    'erzurum-daki-23-can-alan-faciada-yeni-ayrintilar-ortaya-cikti-b5cdd4': 'kaza',
+    'galata-koprusu-nde-filistin-e-destek-yuruyusu-icin-hazirliklar-tamam-df4218': 'gundem',
+}
 
 _OWNED_SUFFIXES = set('''
 a e ı i u ü ya ye
