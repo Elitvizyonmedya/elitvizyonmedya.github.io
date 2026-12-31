@@ -75,6 +75,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır. Yaka iğnesi haber unsuru sayılmaz."
 },
+"061c825dfcee771d321885d416edf1e05032cb9a": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Askerin kaskının üzerinde küçük bir logo ve yazı etiketi bulunmaktadır.",
+"strict": 2
+},
 "066f26e498d02ab9879785dd28e5ea75826a6a08": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -89,6 +95,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"07d744e346e298727b2ba0e00c4bb48aa557964e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "0800f88ea979d55a3917b64d3ffc30929ded6465": {
 "model": "gemini-3.1-flash-lite",
@@ -372,6 +384,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu veya alt bant bulunmamaktadır."
 },
+"1e844bc5134939454bdb02724328eb7c0ae80b15": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "1f38a32463cbaeae71c7fb4e1d112680be369481": {
 "model": "gemini-flash-lite-latest",
 "ok": false,
@@ -492,6 +510,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"273c5ac27cb984628fe5a871a18b605e72f21a13": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "27b556ff7abe47150c36796a1472ce747e976984": {
 "model": "gemini-3.5-flash-lite",
@@ -1035,6 +1059,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı, haber ajansı logosu, alt bant veya filigran bulunmamaktadır. 'TOGG' yazısı aracın marka"
 },
+"552e5848074af67307b19c019c6a70fc772bc356": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "559b732f15c17a4f7ea2ffd4281f0b38a11a6dfe": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -1054,6 +1084,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin sol üst köşesinde TRT HABER logosu bulunmaktadır."
+},
+"5758fd3e6cc0bf1aa9720cd3e59a244331054bcc": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde İran bayrağının orta kısmında yer alan amblem ve bayrağın üst ve alt şeritlerinde bulunan stilize edilmiş yazı ",
+"strict": 2
 },
 "5783a41309bff5fd0624472bc3bcd551f42e05e7": {
 "model": "gemini-3.5-flash-lite",
@@ -1275,6 +1311,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya büyük filigran bulunmamaktadır."
 },
+"6a4350f7a668cbfcfd66eea255baf8acc5069ebe": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde İran bayrağının orta kısmında yer alan amblem ve bayrağın üst ve alt şeritlerinde bulunan stilize edilmiş yazı ",
+"strict": 2
+},
 "6a5bb75e9be1aba987f0c0e5da76b0c9a238dd7b": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1294,6 +1336,18 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"6c35fd2881701dbcf849e835719e93d91e8513ff": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin zemininde 'TEŞEKKÜRLER TÜRKİYE' ve Arapça yazılar ile sol alt köşede 'Deniz' logolu bir imza bulunmaktadır.",
+"strict": 2
+},
+"6d68d2c127a067e4cec62c67e089c9a7c1b42b4f": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Askerin kaskının üzerinde küçük bir logo ve yazı etiketi bulunmaktadır.",
+"strict": 2
 },
 "6dfb7e45c938b0a5500474eb622654c28243be22": {
 "model": "gemini-3.5-flash-lite",
@@ -1329,6 +1383,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde TV kanalı logosu, haber ajansı logosu, alt bant, son dakika yazısı veya filigran bulunmamaktadır. Uçak ü"
+},
+"6fc7f8b76fbdeab70ef49bbf797c8af03798d3d6": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "6fd09af5565c3beb9207d9178bebec27b1c3a256": {
 "model": "gemini-3.5-flash-lite",
@@ -1715,6 +1775,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görseldeki Türk Lirası banknotlarının üzerinde 'Türkiye Cumhuriyet Merkez Bankası' ibaresi, banknot değerlerini belirten",
+"strict": 2
+},
+"87fafac933f6c2098abbb1aa39d20c9d25d3d29f": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin zemininde 'TEŞEKKÜRLER TÜRKİYE' ve Arapça yazılar ile sol alt köşede 'Deniz' logolu bir imza bulunmaktadır.",
 "strict": 2
 },
 "8830a676597b72dbfac6f74e6016e403d1b111d9": {
@@ -2163,6 +2229,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde bir bilgisayar ekranı üzerinde kod satırları ve teknik metinler bulunmaktadır.",
+"strict": 2
+},
+"a9137750071eb0ffd08da36f240e58da3ec0409b": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde hesap makinesi tuşları üzerinde rakamlar ve matematiksel semboller, ayrıca arka plandaki kağıt üzerinde sayısal",
 "strict": 2
 },
 "a9413d4410657212e93d3480f45c7c790c83dc23": {
@@ -2731,6 +2803,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, filigran, haber bandı veya sonradan eklenmiş metin bulunmamaktadır."
 },
+"ce588ae85b08e7045d15ab3cc65b325ae94d2ec4": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "cf446d8830fe6a16f738885e38f258054ff1560d": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3047,10 +3125,22 @@
 "reason": "Görselin üzerinde 'JUSTICE FOR GAZA' ve 'GAZZE İÇİN ADALET' yazıları açıkça okunmaktadır.",
 "strict": 2
 },
+"e43f62ce2c13872d2ef73c9ed26f091c8265f366": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "e490ece1f4f72a651b29d308336b61777a7db434": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Ekranın sağ alt köşesinde tarih ve saat bilgisi, alt kısımda ise Windows görev çubuğu simgeleri ve Windows logosu bulunm",
+"strict": 2
+},
+"e50a3936d8215e792e10a55c93fba213b12bfdbf": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde hesap makinesi tuşları üzerinde rakamlar ve matematiksel semboller, ayrıca arka plandaki kağıt üzerinde sayısal",
 "strict": 2
 },
 "e5ec46ee9e64fd21bf2884cfc67df2964ad5bbf9": {
@@ -3435,6 +3525,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde sadece Türkiye ve İtalya bayrakları yer almaktadır, herhangi bir yazı veya logo bulunmamaktadır.",
+"strict": 2
+},
+"fa6e48a1c9a2989559653bc2b6779a7634798084": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
 "fa8d4153ddc78cd869eb9ce287629936c802596c": {
