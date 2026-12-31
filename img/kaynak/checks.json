@@ -199,6 +199,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant, tarih/saat damgası veya filigran bulunmama"
 },
+"0e5167209d2823b5d20634d12636f4b30c07c7f5": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde kürsü üzerinde T.C. İçişleri Bakanlığı logosu ve yazısı, ayrıca arka planda jandarma araçları üzerinde jandarma",
+"strict": 2
+},
 "0f2958ea6358ec8d9544e3fa1276f479509dbd8c": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -597,6 +603,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"299bbaff6d86f97ff6938c8e00a35f9acc3a3f4d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde 'YILBAŞI KONSERLERİ 2026' şeklinde büyük ve net bir yazı bulunmaktadır.",
+"strict": 2
 },
 "29e19e6239ab0183e02e812e2fc41a200f89d19f": {
 "model": "gemini-3.5-flash-lite",
@@ -1115,6 +1127,12 @@
 "ok": true,
 "reason": "Görselde TV kanalı logosu, ajans logosu, filigran, alt bant veya benzeri bir yayın unsuru bulunmamaktadır; arkadaki yazı"
 },
+"4d6005a99f5190e0a917c41ddb1a8d51d0ec2f31": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "4d75fa0b0fe47fafc81015185ab86281bdcc5574": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -1557,6 +1575,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
 },
+"6eb8405841ad108ca768edc1645135786dda3e52": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
 "6ebdc05ff15111e979ce56b07c7d07753cdb3be0": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1670,6 +1694,12 @@
 "ok": true,
 "reason": "Görselde haber kanalı logosu, alt bant veya filigran bulunmuyor; sadece bir otomobil markası logosu mevcut."
 },
+"7598d00e88103d8d1ac51ba6132d150265d56940": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "759cf356cfcdf137d1609d92272c55b5531a9185": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1726,6 +1756,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin üzerinde mikrofonların üzerinde DHA, AA gibi haber ajansı logoları ve arka planda bakanlık logoları bulunmaktad"
+},
+"77e13bd300e7af77ca3902b101ef6e6292aad251": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde 'ÇELİKKUBBE', 'SAVUNMA SANAYİİ BAŞKANLIĞI' ve 'aselsan' yazıları ile birlikte kurum logoları ve amblemler bulun",
+"strict": 2
 },
 "783448afb087662a929824b36f0d9cd65f5a5396": {
 "model": "gemini-3.5-flash-lite",
@@ -2001,6 +2037,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
 },
+"86a669d0376875e18a842da71137f698db82e920": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
 "86f5b24c070d69e9062c7bf4b9f42be2c9a07c1d": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2228,6 +2270,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır; sadece bir kurumun amblemi yer almakt"
+},
+"9416dd8d70968a6adf8c1f05206b52931ce25a4a": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin ceket yakasında Türk bayrağı rozeti bulunmaktadır.",
+"strict": 2
 },
 "945a955b1586c6fa17cabf87f1465471990254a7": {
 "model": "gemini-3.5-flash-lite",
@@ -2468,6 +2516,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"a2ebae873055d01d2bb702e44d6c97ced5a0bfec": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin ceket yakasında Türk bayrağı rozeti bulunmaktadır.",
+"strict": 2
 },
 "a31b1d39fa4e29a4b4db1de30ccbd3c6051f782c": {
 "model": "gemini-3.1-flash-lite",
@@ -2793,6 +2847,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Heykelin altındaki yazı sanatsal bir "
 },
+"b8b4e163a674ea72aaa5260697ebab35396cd71c": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde 'YILBAŞI KONSERLERİ 2026' şeklinde büyük ve net bir yazı bulunmaktadır.",
+"strict": 2
+},
 "b940d7a0f55d3094df62fa2d27beeb60c533d4c3": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -2943,6 +3003,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"c401dd4b17000bd989b1fe68106a677f6ed538e1": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde kürsü üzerinde T.C. İçişleri Bakanlığı logosu ve yazısı, ayrıca arka planda jandarma araçları üzerinde jandarma",
+"strict": 2
 },
 "c4b5fcbd3cf50063f2752dd51e04dc32a3a5aee5": {
 "model": "gemini-3.1-flash-lite",
@@ -3368,6 +3434,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"d96b235cd778ee68129978883b161ab5f6cd0789": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin ceket yakasında Türkiye Cumhuriyeti bayrağı rozeti ve sağ tarafta Türk bayrağı bulunmaktadır.",
 "strict": 2
 },
 "d9d546ad8336843392a5d4d125e0eb7a9840765b": {
@@ -3908,6 +3980,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya haber ajansı filigranı bulunmamaktadır."
 },
+"f6dbff32a82751724b2ea8b1c64ffd74d9151e6e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde 'ÇELİKKUBBE', 'SAVUNMA SANAYİİ BAŞKANLIĞI' ve 'aselsan' yazıları ile birlikte kurum logoları ve amblemler bulun",
+"strict": 2
+},
 "f736872b171a1d558387d9c65c671cc9540e498e": {
 "model": "gemini-3-flash-preview",
 "ok": true,
@@ -4014,6 +4092,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde sadece ABD, Küba ve İsrail bayrakları bulunmaktadır; herhangi bir yazı veya logo yoktur.",
+"strict": 2
+},
+"fd60579c2b0dc8fb352ae4f6b985ab173445391c": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin ceket yakasında Türkiye Cumhuriyeti bayrağı rozeti ve sağ tarafta Türk bayrağı bulunmaktadır.",
 "strict": 2
 },
 "fda95239f9c33000fe6dc02379fc724b3bbf9c9a": {
