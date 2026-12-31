@@ -252,6 +252,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu, filigran, alt bant veya büyük marka logosu bulunmamaktadır."
 },
+"11d8b41ad63b1275306b5fb28d3e03f2f8e22088": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
 "11f8bb8fdc3bec166c9382dd1b1f8fdaf00e580d": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -428,6 +434,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
 },
+"1cf1f8c624552793828cda8e73dd8ea8dde9b718": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
 "1dae07def14b6330e35560aa7472275309a9fd12": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -600,6 +612,12 @@
 "ok": true,
 "reason": "Görsel üzerinde TV kanalı logosu, haber ajansı logosu, filigran, ekran yazısı veya alt bant gibi unsurlar bulunmamaktadı"
 },
+"2801493d52eadb73d2717c744f9c98130e69ac70": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
 "2813459f70ce09381eca03ee69bcd9120ea3091b": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -707,6 +725,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin sağ alt köşesinde CNN TÜRK logosu ve alt bant bulunmaktadır."
+},
+"2d48bde18ad4435c5084c548728113be595facb9": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde klavye tuşları üzerinde harfler, rakamlar ve semboller bulunmaktadır. Ayrıca ekran kısmında dijital kodları tem",
+"strict": 2
 },
 "2d7d5b0c4262e4b60e7ca2026d45629b408779bc": {
 "model": "gemini-3.1-flash-lite",
@@ -1154,6 +1178,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya metin bulunmamaktadır."
 },
+"4cba8cf3814649e1820008ca17b00ca18990e1f6": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde klavye tuşları üzerinde harfler, rakamlar ve semboller bulunmaktadır. Ayrıca ekran kısmında dijital kodları tem",
+"strict": 2
+},
 "4cf372d953b588ad27f6dbc006843638ff7c2169": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1300,6 +1330,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin sol üst köşesinde TRT HABER logosu bulunmaktadır."
+},
+"5727935d7f949e8a9cef7a57b7c1b810862a548f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
 },
 "573a48fb34823c4c9f4b26340d0ae00d2ff2b00b": {
 "model": "gemini-3.1-flash-lite",
