@@ -1619,7 +1619,7 @@ SEO_LOGO = SITE + '/img/icon-512.png'
 SEO_DEFAULT_IMG = SITE + '/img/og-image.jpg'
 SEO_MORE = 6
 SEO_HESAPLAMA_PAGES = ('hesaplama/netten-brute-maas-2027', 'ekonomi/2027-asgari-ucret-isveren-maliyeti')
-SEO_STATIC_PAGES = ('hakkimizda', 'iletisim', 'gizlilik-politikasi', 'cerez-politikasi', 'kullanim-kosullari', 'spor/bay-elit')
+SEO_STATIC_PAGES = ('canli-kameralar', 'hakkimizda', 'iletisim', 'gizlilik-politikasi', 'cerez-politikasi', 'kullanim-kosullari', 'spor/bay-elit')
 TR_MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık']
 IST = timezone(timedelta(hours=3))
 
@@ -2283,7 +2283,7 @@ def render_article_page(aid, it, cat_id, entries):
     beacon = BEACON_JS.replace('__ID__', json.dumps(aid))
     video_html = video_player_html(video_for_haber(aid, it), title)
     if aid == '115be1859acb3162':
-        video_html += '<div class="taksim-live" style="margin:22px 0;text-align:center"><a href="https://istanbuluseyret.ibb.istanbul/" target="_blank" rel="noopener" style="display:inline-block;background:#e30613;color:#fff;font-weight:800;font-size:1.3rem;line-height:1.2;padding:16px 42px;border-radius:8px;text-decoration:none;box-shadow:0 4px 14px rgba(227,6,19,.25)">Canlı İzle</a><p style="font-size:.9rem;margin:8px 0 0">İstanbul Büyükşehir Belediyesi kamuya açık kamera yayını</p></div>'
+        video_html += '<div class="taksim-live" style="margin:22px 0;text-align:center"><a href="https://istanbuluseyret.ibb.istanbul/" target="_blank" rel="noopener" style="display:inline-block;background:#e30613;color:#fff;font-weight:800;font-size:1.3rem;line-height:1.2;padding:16px 42px;border-radius:8px;text-decoration:none;box-shadow:0 4px 14px rgba(227,6,19,.25)">Canlı İzle</a><p style="font-size:.9rem;margin:8px 0 0">İstanbul Büyükşehir Belediyesi kamuya açık kamera yayını</p><p style="margin:12px 0 0"><a href="/canli-kameralar/" style="color:#e30613;font-weight:700">Diğer canlı kameraları görüntüleyin →</a></p></div>'
     return f"""<!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -2351,7 +2351,7 @@ def render_article_page(aid, it, cat_id, entries):
   {('<section class="wrap sh-more" aria-label="Daha fazla haber"><div class="sh"><h2>DAHA FAZLA HABER</h2></div><ul>' + ''.join(more) + '</ul></section>') if more else ''}
   {_ozel_strip()}
 </main>
-<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
+<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/canli-kameralar/">Canlı Kameralar</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
 <div class="share-toast" id="shareToast" role="status" aria-live="polite"></div>
 <script>{SHARE_JS}</script>
 <script>{beacon}</script>
@@ -2402,6 +2402,7 @@ def _cat_nav(active=None):
     links.append(f'<a href="{ROPORTAJ_URL}">Röportajlar</a>')
     links.append('<a href="/astroloji/"' + (' class="on" aria-current="page"' if active == 'astroloji' else '') + '>Astroloji</a>')
     links.append('<a href="/son-depremler/"' + (' class="on" aria-current="page"' if active == 'son-depremler' else '') + '>Son Depremler</a>')
+    links.append('<a href="/canli-kameralar/"' + (' class="on" aria-current="page"' if active == 'canli-kameralar' else '') + '>Canlı Kameralar</a>')
     links.append(f'<a href="{KOSE_URL}">Köşe Yazıları</a>')
     return '<nav class="cat-nav" aria-label="Kategoriler"><div class="wrap cat-nav-in">' + ''.join(links) + '</div></nav>'
 
@@ -2690,7 +2691,7 @@ def render_category_page(slug, news, entries):
   </div>
   {_ozel_strip()}
 </main>
-<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a><a href="{KOSE_URL}">Köşe Yazıları</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
+<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/canli-kameralar/">Canlı Kameralar</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a><a href="{KOSE_URL}">Köşe Yazıları</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
 <script>{beacon}</script>
 </body>
 </html>
@@ -3662,7 +3663,7 @@ def render_breaking_article_page(row, all_rows):
   </div>
   {_ozel_strip()}
 </main>
-<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a><a href="{KOSE_URL}">Köşe Yazıları</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
+<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/canli-kameralar/">Canlı Kameralar</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a><a href="{KOSE_URL}">Köşe Yazıları</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
 <script>{beacon}</script>
 </body>
 </html>
@@ -4062,7 +4063,7 @@ def render_breaking_hub_page(rows):
   </div>
   {_ozel_strip()}
 </main>
-<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a><a href="{KOSE_URL}">Köşe Yazıları</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
+<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/canli-kameralar/">Canlı Kameralar</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a><a href="{KOSE_URL}">Köşe Yazıları</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
 <script>{live_js}</script>
 <script>{beacon}</script>
 </body>
@@ -5280,7 +5281,7 @@ def _site_header():
 def _site_footer():
     return (f'<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal">'
             f'<a href="/son-dakika/">Son Dakika</a><a href="/astroloji/">Astroloji</a><a href="/son-depremler/">Son Depremler</a>'
-            f'<a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a>'
+            f'<a href="/canli-kameralar/">Canlı Kameralar</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a>'
             f'<a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a>'
             f'<a href="/roportaj/">Röportajlar</a><a href="{KOSE_URL}">Köşe Yazıları</a></nav>'
             f'<div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>')

@@ -502,7 +502,7 @@
     if (i.image) { $('artImg').hidden = false; $('artImg').src = i.image; $('artImg').alt = i.title; }
     else { $('artImg').hidden = true; $('artImg').removeAttribute('src'); }
     $('artBody').innerHTML = bodyHtml(i.body || i.summary || '');
-    if (i.id === "115be1859acb3162") $('artBody').insertAdjacentHTML('afterbegin', "<div class=\"taksim-live\" style=\"margin:22px 0;text-align:center\"><a href=\"https://istanbuluseyret.ibb.istanbul/\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;background:#e30613;color:#fff;font-weight:800;font-size:1.3rem;line-height:1.2;padding:16px 42px;border-radius:8px;text-decoration:none;box-shadow:0 4px 14px rgba(227,6,19,.25)\">Canlı İzle</a><p style=\"font-size:.9rem;margin:8px 0 0\">İstanbul Büyükşehir Belediyesi kamuya açık kamera yayını</p></div>");
+    if (i.id === "115be1859acb3162") $('artBody').insertAdjacentHTML('afterbegin', "<div class=\"taksim-live\" style=\"margin:22px 0;text-align:center\"><a href=\"https://istanbuluseyret.ibb.istanbul/\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;background:#e30613;color:#fff;font-weight:800;font-size:1.3rem;line-height:1.2;padding:16px 42px;border-radius:8px;text-decoration:none;box-shadow:0 4px 14px rgba(227,6,19,.25)\">Canlı İzle</a><p style=\"font-size:.9rem;margin:8px 0 0\">İstanbul Büyükşehir Belediyesi kamuya açık kamera yayını</p><p style=\"margin:12px 0 0\"><a href=\"/canli-kameralar/\" style=\"color:#e30613;font-weight:700\">Diğer canlı kameraları görüntüleyin →</a></p></div>");
     $('artSrc').innerHTML = '';
     $('artSrc').hidden = true;
     var rel = (catId ? cat(catId) : cat('anasayfa')).filter(function (x) { return x.id !== i.id; }).slice(0, 6);
