@@ -1488,10 +1488,12 @@ def seo_fetch_images(root, entries):
                 os.replace(tmp, dst)
                 changed += 1
             LOCAL_IMG[aid] = f'/haber/{aid}/{SEO_IMG_NAME}'
+            record_cover_person(aid, rel)
         except Exception as e:
             print('UYARI: özgün kapak yazılamadı', aid, type(e).__name__, e)
             if os.path.exists(dst):
                 LOCAL_IMG[aid] = f'/haber/{aid}/{SEO_IMG_NAME}'
+    save_cover_people()
     print(f'SEO: kapaklar özgün görsel kütüphanesinden ({len(LOCAL_IMG)}/{len(entries)} yerelde, {changed} güncellendi, {kept} korunan/videolu).')
 
 
@@ -1926,7 +1928,7 @@ def render_article_page(aid, it, cat_id, entries):
                     + ''.join(related) + '</ul>' + (f'<p><a class="sh-all" href="/{cat_slug}/">Tüm {_e(cat_name)} Haberleri →</a></p>' if cat_slug else '') + '</section>') if related else ''
 
     hd = _img_dims(img_rel) or (1200, 675)
-    hero = (f'<img class="art-img" src="{_e(img_rel)}" alt="{_e(title)}" width="{int(hd[0])}" height="{int(hd[1])}" decoding="async" fetchpriority="high">'
+    hero = (f'<img class="art-img" src="{_e(img_rel)}" alt="{_e(image_credit_alt(img_rel, title))}" width="{int(hd[0])}" height="{int(hd[1])}" decoding="async" fetchpriority="high">'
             if img_rel != SEO_DEFAULT_IMG else '')
     date_html = f'<p class="art-date"><time datetime="{_e(_iso(d))}">{_e(_tr_date(d))}</time></p>' if d else ''
     beacon = BEACON_JS.replace('__ID__', json.dumps(aid))
@@ -2696,19 +2698,145 @@ def _fnv1a(s):
     return h
 
 
-def owned_image_name(key, title, summary='', category=''):
+# WEB-129: konu sınıflandırıcı (scripts/topic_image.py) + tanınmış kişi fotoğrafı (scripts/people_image.py)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+try:
+    import topic_image as _TOPIC
+except Exception as _e:  # pragma: no cover
+    _TOPIC = None
+    print('UYARI: topic_image yüklenemedi', _e)
+try:
+    import people_image as _PEOPLE
+    _PEOPLE_MAP = _PEOPLE.load_map()
+except Exception as _e:  # pragma: no cover
+    _PEOPLE = None
+    _PEOPLE_MAP = None
+    print('UYARI: people_image yüklenemedi', _e)
+PERSON_CREDIT = {}  # site içi görsel yolu -> fotoğrafçı/lisans bilgisi (alt metni için)
+PERSON_FETCH = os.environ.get('KISI_FETCH', '1') != '0'
+
+
+def _person_image(title):
+    """Başlıktaki tanınmış kişi için özgür lisanslı portre yolu (/img/kisi/<ad>.webp) ya da None."""
+    if not _PEOPLE or not _PEOPLE_MAP:
+        return None
+    try:
+        before = len(_PEOPLE_MAP.get('names', {}))
+        p = _PEOPLE.person_for(title, _PEOPLE_MAP, allow_fetch=PERSON_FETCH)
+        if len(_PEOPLE_MAP.get('names', {})) != before:
+            _PEOPLE.save_map(_PEOPLE_MAP)
+    except Exception as e:
+        print('UYARI: kişi görseli', type(e).__name__, e)
+        return None
+    if not p:
+        return None
+    rel = '/img/kisi/' + p['slug'] + '.webp'
+    if not os.path.exists(os.path.join(ROOT, rel.lstrip('/'))):
+        return None
+    c = _PEOPLE.credit(p)
+    if c:
+        PERSON_CREDIT[rel] = c
+    return rel
+
+
+_RECENT_IMGS = []  # son atanan görseller (yan yana aynı görsel olmasın)
+
+
+def owned_image_name(key, title, summary='', category='', avoid=None):
     if key in OWNED_PINNED:
         return OWNED_PINNED[key]
+    if _TOPIC:
+        variants = _TOPIC.VARIANTS.get(_TOPIC.classify(title, summary, category)) or _TOPIC.VARIANTS['gundem']
+        idx = _TOPIC.fnv1a(key or title) % len(variants)
+        name = variants[idx]
+        if avoid:
+            for j in range(len(variants)):
+                alt = variants[(idx + j) % len(variants)]
+                if alt not in avoid:
+                    return alt
+        return name
     variants = OWNED_TOPIC_VARIANTS.get(owned_topic(title, summary, category)) or OWNED_TOPIC_VARIANTS['gundem']
     return variants[_fnv1a(key or title) % len(variants)]
 
 
 def owned_image_path(root, key, title, summary='', category=''):
-    """Site içi yol: /img/sd/<ad>.webp (dosya yoksa gundem.webp)."""
-    name = owned_image_name(key, title, summary, category)
+    """Site içi yol: kişi portresi (/img/kisi/) ya da /img/sd/<ad>.webp (dosya yoksa gundem.webp)."""
+    pr = _person_image(title)
+    if pr:
+        _RECENT_IMGS.append(pr)
+        del _RECENT_IMGS[:-2]
+        return pr
+    name = owned_image_name(key, title, summary, category, avoid=set(_RECENT_IMGS))
+    _RECENT_IMGS.append(name)
+    del _RECENT_IMGS[:-2]
     if not os.path.exists(os.path.join(root, 'img', 'sd', name + '.webp')):
         name = 'gundem'
     return OWNED_IMG_PREFIX + name + '.webp'
+
+
+def image_credit_alt(img_path_or_url, title):
+    """Kişi portresi kullanıldıysa alt metnine fotoğrafçı ve lisans bilgisini ekler."""
+    u = str(img_path_or_url or '')
+    i = u.find('/img/kisi/')
+    if i == -1:
+        return title
+    rel = u[i:]
+    c = PERSON_CREDIT.get(rel)
+    if not c and _PEOPLE_MAP:
+        slug = rel.rsplit('/', 1)[-1].replace('.webp', '')
+        for p in _PEOPLE_MAP.get('people', {}).values():
+            if p.get('slug') == slug:
+                c = _PEOPLE.credit(p)
+                break
+    if not c:
+        aid = _haber_cover_id(rel)
+        slug = _cover_people().get(aid) if aid else None
+        if slug:
+            c = _credit_for_slug(slug)
+    return f'{title} ({c})' if c else title
+
+
+def _haber_cover_id(u):
+    mm = re.search(r'/haber/([0-9a-f]+)/kapak\.webp', str(u or ''))
+    return mm.group(1) if mm else None
+
+
+def _credit_for_slug(slug):
+    if not _PEOPLE_MAP:
+        return ''
+    for p in _PEOPLE_MAP.get('people', {}).values():
+        if p.get('slug') == slug:
+            return _PEOPLE.credit(p)
+    return ''
+
+
+_COVER_PEOPLE = None
+
+
+def _cover_people():
+    """img/kisi/covers.json: /haber/<id>/kapak.webp içine kopyalanmış kişi portreleri (id -> slug)."""
+    global _COVER_PEOPLE
+    if _COVER_PEOPLE is None:
+        try:
+            with open(os.path.join(ROOT, 'img', 'kisi', 'covers.json'), encoding='utf-8') as f:
+                _COVER_PEOPLE = json.load(f)
+        except Exception:
+            _COVER_PEOPLE = {}
+    return _COVER_PEOPLE
+
+
+def record_cover_person(aid, rel):
+    cp = _cover_people()
+    if rel and '/img/kisi/' in rel:
+        cp[aid] = rel.rsplit('/', 1)[-1].replace('.webp', '')
+    else:
+        cp.pop(aid, None)
+
+
+def save_cover_people():
+    if _COVER_PEOPLE is not None:
+        with open(os.path.join(ROOT, 'img', 'kisi', 'covers.json'), 'w', encoding='utf-8') as f:
+            json.dump(_COVER_PEOPLE, f, ensure_ascii=False, indent=0, sort_keys=True)
 
 
 def breaking_topic_image(title, summary='', category=''):
@@ -2980,7 +3108,7 @@ def render_breaking_article_page(row, all_rows):
         <time datetime="{_e(iso)}" style="font-size:.86rem;color:var(--mut);font-weight:600">{_e(tr_dt)} · {_e(clock)} TSİ</time>
       </div>
       <h1>{_e(title)}</h1>
-      <figure class="sd-cover"><img src="{_e(img)}" alt="{_e(title)}" width="1200" height="675" fetchpriority="high" decoding="async" {BREAKING_IMG_ONERROR}></figure>
+      <figure class="sd-cover"><img src="{_e(img)}" alt="{_e(image_credit_alt(img, title))}" width="1200" height="675" fetchpriority="high" decoding="async" {BREAKING_IMG_ONERROR}></figure>
       {(sd_video_html + chr(10) + '      ') if sd_video_html else ''}<p class="sd-lead">{_e(summary)}</p>
       <div class="sd-art-body">{_breaking_paragraphs_html(body)}</div>
       <div class="sd-share">
@@ -3186,6 +3314,8 @@ def render_breaking_hub_page(rows):
     var u = String(r.image_url || '').trim();
     if(r.slug && OWNED_KEEP.indexOf(r.slug) !== -1 && u.indexOf('https://elitvizyon.net/img/') === 0) return u;
     if(r.slug && OWNED_VIDEO_SD[r.slug] && /^https:[/][/]/.test(u) && (u.indexOf('https://elitvizyon.net/') === 0 || u.indexOf(SB_STORE) === 0)) return u;
+    var own = u.indexOf('https://elitvizyon.net/') === 0 ? u.slice('https://elitvizyon.net'.length) : u;
+    if((new RegExp('^/img/(sd|kisi)/[a-z0-9._-]+[.]webp$')).test(own)) return own;
     var v = OWNED_VARIANTS[ownedTopic(r)] || OWNED_VARIANTS['gundem'];
     var key = r.slug || r.id || r.title || '';
     return '/img/sd/' + v[fnv1a(key) % v.length] + '.webp';

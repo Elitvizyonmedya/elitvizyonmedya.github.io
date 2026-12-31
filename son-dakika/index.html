@@ -310,6 +310,8 @@
     var u = String(r.image_url || '').trim();
     if(r.slug && OWNED_KEEP.indexOf(r.slug) !== -1 && u.indexOf('https://elitvizyon.net/img/') === 0) return u;
     if(r.slug && OWNED_VIDEO_SD[r.slug] && /^https:[/][/]/.test(u) && (u.indexOf('https://elitvizyon.net/') === 0 || u.indexOf(SB_STORE) === 0)) return u;
+    var own = u.indexOf('https://elitvizyon.net/') === 0 ? u.slice('https://elitvizyon.net'.length) : u;
+    if((new RegExp('^/img/(sd|kisi)/[a-z0-9._-]+[.]webp$')).test(own)) return own;
     var v = OWNED_VARIANTS[ownedTopic(r)] || OWNED_VARIANTS['gundem'];
     var key = r.slug || r.id || r.title || '';
     return '/img/sd/' + v[fnv1a(key) % v.length] + '.webp';
