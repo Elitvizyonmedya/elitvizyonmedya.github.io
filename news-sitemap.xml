@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/4fd4b4b01912e9c2/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T12:24:00+03:00</news:publication_date>
+      <news:title>Hamas&#x27;tan Filistinli gazetecilere yönelik saldırılara tepki</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/861642022311a745/</loc>
     <news:news>
       <news:publication>
@@ -230,6 +241,17 @@
       </news:publication>
       <news:publication_date>2026-12-31T11:10:41+03:00</news:publication_date>
       <news:title>Yeni yılda vergi, harç ve cezalara yüzde 27,83 oranında zam</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/92134f83c99a701d/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T11:08:00+03:00</news:publication_date>
+      <news:title>AB&#x27;nin uluslararası krizlerdeki söylem farklılıkları dikkat çekiyor</news:title>
     </news:news>
   </url>
   <url>
@@ -5631,28 +5653,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T20:06:06+03:00</news:publication_date>
       <news:title>Bakırköy Başsavcılığından Nilperi Şahinkaya açıklaması</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/05dbee79cfaa8aa1/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T19:59:31+03:00</news:publication_date>
-      <news:title>Danıştay&#x27;dan Şahap Kavcıoğlu ve yöneticiler için soruşturma kararı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/913ae11ed8e596f7/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T19:56:58+03:00</news:publication_date>
-      <news:title>İçişleri Bakanı Çiftçi&#x27;den Van depremi açıklaması: 190 milyon TL kaynak aktarıldı</news:title>
     </news:news>
   </url>
 </urlset>
