@@ -67,6 +67,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
 },
+"04e4841d3d7cd9f5affd23266ea1e5a50b0d6ab2": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "The shipping containers have various alphanumeric codes and identification markings printed on them.",
+"strict": 2
+},
 "054208de04912c5c875c68de2aa2ca09f1dddb21": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -146,6 +152,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Yargıtay binasının üzerindeki yazı ku"
+},
+"0a057518ebede5187734f24511e353aedfb07a49": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol tarafında büyük puntolarla 'KARMA' yazısı yer almaktadır.",
+"strict": 2
 },
 "0a377d829eb7fe479a1d2cc591dfa539c29453d2": {
 "model": "gemini-3.5-flash-lite",
@@ -475,6 +487,12 @@
 "ok": false,
 "reason": "Görselin arka planında T.C. İçişleri Bakanlığı ve Jandarma Genel Komutanlığı'na ait resmi kurum logoları ve yazıları bul"
 },
+"21d12d1479f928639184d54e7ffbf0870ea1d4ea": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ tarafında arka planda bir belediye logosu ve üzerinde yazı bulunmaktadır.",
+"strict": 2
+},
 "2220a2b146e8d79fec089dbb7290ea4514b30fa9": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -758,6 +776,12 @@
 "ok": false,
 "reason": "Görselin arka planındaki dev ekranda TUSAŞ logosu ve metinleri yer almaktadır."
 },
+"348566a061d831c4dab7cfde8d9b881b692c056f": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ tarafında arka planda bir belediye logosu ve üzerinde yazı bulunmaktadır.",
+"strict": 2
+},
 "34bf06ac209895f389a684dfe46c8ebe896ff2ab": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -814,6 +838,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde TV kanalı logosu, haber ajansı logosu, alt bant, tarih/saat veya site adı yazısı bulunmamaktadır. Binanı"
+},
+"382c39c627d334416f3f3cb00550f9336afa7a83": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol tarafında büyük puntolarla 'KARMA' yazısı yer almaktadır.",
+"strict": 2
 },
 "3862ea9026d40453abb64e696131afcaaa288c43": {
 "model": "gemini-flash-lite-latest",
@@ -948,6 +978,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde TV kanalı logosu, ajans logosu veya ekran yazısı gibi sonradan eklenmiş ögeler bulunmamaktadır; binanın üzerind"
+},
+"410266fa45ead148c722b5f3da83c3576faa3899": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üst kısmında 'YILBAŞI HAVA DURUMU 2027' yazısı ve görselin merkezinde büyük puntolarla '2027' sayısı yer almakt",
+"strict": 2
 },
 "41ce67ef539504a95a9e8cfa0d07bb13dd258147": {
 "model": "gemini-3.1-flash-lite",
@@ -1663,6 +1699,12 @@
 "ok": true,
 "reason": "Görsel üzerinde TV kanalı logosu, ajans logosu, filigran, alt bant veya benzeri bir yayın unsuru bulunmamaktadır; itfaiy"
 },
+"72d1e914d144d120bd020249a0a0d1f1736cbe9e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "The headscarf worn by the healthcare worker features a repeating Gucci logo pattern, and the medical waste bin contains ",
+"strict": 2
+},
 "731141a219ab453e654d7a14de2e39bd2dc9b492": {
 "model": "gemini-flash-lite-latest",
 "ok": true,
@@ -2038,12 +2080,24 @@
 "ok": false,
 "reason": "Sol üst köşede büyük 'MARKALAR DERNEĞİ' yazısı ve logosu yer almaktadır."
 },
+"8696ff88d63b82005c89f2b5b994cdcb7f5f1591": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Hesap makinesinin tuşları üzerinde rakamlar ve fonksiyon yazıları bulunmaktadır.",
+"strict": 2
+},
 "869b8f44b05acc83aa027913f948d2082f89df0a": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
 },
 "86a669d0376875e18a842da71137f698db82e920": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
+"86f1513943936d11925fc8841e1aebb005fbe598": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
@@ -2665,6 +2719,12 @@
 "ok": false,
 "reason": "Görselin sol alt köşesinde kurum logosu ve sağ alt köşesinde metin bulunmaktadır."
 },
+"ac2f0d6493b8c7f976299d5c31228bd8b02b955c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
 "acd7305a6331ab88fb7cc6bc8a94d675366ee047": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -2748,6 +2808,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde TV kanalı logosu, ajans logosu veya alt bant bulunmuyor, sadece eylemcilerin taşıdığı pankart yazıları var."
+},
+"b1970cbd00059ed60ec171ebd079a8b502ef72aa": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "The shipping containers have various alphanumeric codes and identification markings printed on them.",
+"strict": 2
 },
 "b1dc180d2fa94972297deba20e69ad251f1e96d6": {
 "model": "gemini-3.1-flash-lite",
@@ -2836,6 +2902,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
+"b8310f8693230ae4e557a87bdcc2866d1e79997e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üst kısmında 'YILBAŞI HAVA DURUMU 2027' yazısı ve görselin merkezinde büyük puntolarla '2027' sayısı yer almakt",
 "strict": 2
 },
 "b85deba409dd5a527a34e542e12578242214fd27": {
@@ -3268,6 +3340,12 @@
 "ok": false,
 "reason": "Görselin arka planında çok sayıda sponsor ve yapım şirketi logosu bulunmaktadır."
 },
+"d19b30941e89bdd9bf76120156e16fc01bc09f3f": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "The headscarf worn by the healthcare worker features a repeating Gucci logo pattern, and the medical waste bin contains ",
+"strict": 2
+},
 "d242ab40438d3a226fd5682ca9c5365a1a11ae49": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -3606,6 +3684,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin arka planındaki ekranlarda Corendon ve Alanyaspor logoları ile çeşitli sponsor logoları yer almaktadır."
+},
+"e3bdff9478938dd40477d68101c08e2460fb3b7f": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Hesap makinesinin tuşları üzerinde rakamlar ve fonksiyon yazıları bulunmaktadır.",
+"strict": 2
 },
 "e3dd99811b03d3dc6f5dc8905aadbb72299fa820": {
 "model": "gemini-3.1-flash-lite",
