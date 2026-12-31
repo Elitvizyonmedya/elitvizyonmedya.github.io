@@ -11,6 +11,11 @@ import html, json, os, re, sys
 from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+import sys as _ads_sys
+_ads_dir = os.path.dirname(os.path.abspath(__file__))
+if _ads_dir not in _ads_sys.path:
+    _ads_sys.path.append(_ads_dir)
+from adsense import add_adsense, apply_site as apply_adsense
 SITE = 'https://elitvizyon.net'
 E = html.escape
 SLUG_RE = re.compile(r'^[a-z0-9-]+$')
@@ -165,6 +170,7 @@ def render_article(x, tpl):
 
 
 def write(p, s):
+    s = add_adsense(p, s)
     old = open(p, encoding='utf-8').read() if os.path.isfile(p) else None
     if old != s:
         with open(p, 'w', encoding='utf-8') as f:

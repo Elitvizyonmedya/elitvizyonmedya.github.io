@@ -52,12 +52,18 @@ jobs:
         timeout-minutes: 3
         run: python3 scripts/fetch_bay_elit.py --auto
 
+      - name: Herkese açık sayfalarda AdSense kodunu koru
+        run: python3 scripts/adsense.py
+
       - name: Değişiklik varsa kaydet
         id: commit
         run: |
           git config user.name  "Elitvizyon Haber Botu"
           git config user.email "actions@users.noreply.github.com"
           git add -A -- index.html news.json news_queue.json market.json astro.json weather.json haber son-dakika gundem dunya ekonomi spor teknoloji magazin astroloji son-depremler depremler.json sitemap.xml robots.txt news-sitemap.xml rss.xml redirects.json text_overrides.json
+          for d in kose-yazilari roportaj biyografi kod-sifir hesaplama interaktif hakkimizda iletisim gizlilik-politikasi cerez-politikasi kullanim-kosullari; do
+            if [ -d "$d" ]; then git add -u -- "$d"; fi
+          done
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"; echo "Değişiklik yok."
           else

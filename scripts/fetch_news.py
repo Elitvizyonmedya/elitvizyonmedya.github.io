@@ -9,6 +9,11 @@ from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+import sys as _ads_sys
+_ads_dir = os.path.dirname(os.path.abspath(__file__))
+if _ads_dir not in _ads_sys.path:
+    _ads_sys.path.append(_ads_dir)
+from adsense import add_adsense, apply_site as apply_adsense
 CONFIG_URL = 'https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/config.json'
 UA = 'Mozilla/5.0 (compatible; ElitvizyonHaberBot/1.0; +https://elitvizyon.net)'
 PER_CAT = 30
@@ -2093,6 +2098,8 @@ def _cat_beacon(path, pid):
             .replace("path:'/haber/'+id+'/'", 'path:' + json.dumps(path)))
 
 def _write_if_changed(path, content):
+    if os.fspath(path).lower().endswith('.html'):
+        content = add_adsense(path, content)
     try:
         with open(path, encoding='utf-8') as f:
             if f.read() == content: return False
@@ -4389,6 +4396,13 @@ def enforce_thin_page_noindex(root):
     return len(thin_paths)
 
 def generate_seo(root=None):
+    root = root or ROOT
+    try:
+        return _generate_seo(root)
+    finally:
+        apply_adsense(root)
+
+def _generate_seo(root=None):
     """news.json'dan /haber/<id>/index.html, sitemap.xml ve robots.txt üretir; eski haber klasörlerini siler."""
     import shutil
     root = root or ROOT
