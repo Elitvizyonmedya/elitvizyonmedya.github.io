@@ -2564,7 +2564,7 @@ OWNED_CAT_NEUTRAL = {'spor': 'spor', 'teknoloji': 'teknoloji', 'magazin': 'magaz
 OWNED_PINNED = {'69838547b74c9b02': 'belediye-ofis',
     # WEB-129: ana sayfa / manşette konuyla uyuşmayan görseller elle sabitlendi
     '3f7118cd36634165': 'spor-2',            # Abdülkerim Bardakcı (futbol)
-    'bd343667c2d2e805': 'spor',              # Marco Asensio sahalara dönüyor
+    'bd343667c2d2e805': 'futbol-2',              # Marco Asensio sahalara dönüyor
     '4eea76489015099c': 'cicek-1',           # süs bitkileri ihracatı
     'f5edf0523cbf6f8e': 'enerji-hat-1',      # enerjide tam bağımsızlık
     '264e198cc1376716': 'enerji-hat-3',      # enerjide 2027 hedefleri
@@ -2580,9 +2580,9 @@ OWNED_PINNED = {'69838547b74c9b02': 'belediye-ofis',
     'f43b5785ac1db978': 'trafik',            # Çin yapımı otomobiller
     '1c7fb25aaffea095': 'kaza',              # tur otobüsü devrildi
     'b27b5421a2ba7ab4': 'gundem',            # Gazze yürüyüşü
-    '69fff3cb54bd1901': 'dunya',             # ABD Küba
-    'dd89359dd037de7b': 'spor',              # Beşiktaş
-    'c1d1afbfc29fbc58': 'spor',              # Trabzonspor açıklaması
+    '69fff3cb54bd1901': 'dunya-2',           # ABD Küba
+    'dd89359dd037de7b': 'futbol-3',           # Beşiktaş
+    'c1d1afbfc29fbc58': 'spor-2',             # Trabzonspor açıklaması
     'trabzon-da-tatil-rezervasyonu-kavgasi-1-milyon-tl-harac-ve-darp-iddi-1a4152': 'yargi',
     'hindistan-in-gurez-vadisi-nde-cig-felaketi-60-tan-fazla-kisi-mahsur-d99c60': 'kar-2',
     'erzurum-daki-23-can-alan-faciada-yeni-ayrintilar-ortaya-cikti-b5cdd4': 'kaza',

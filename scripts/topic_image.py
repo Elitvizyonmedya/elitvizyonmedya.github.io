@@ -9,7 +9,7 @@ Meclis / Türk bayrağı / toplantı salonu görselleri yalnızca siyaset-devlet
 import re
 
 VARIANTS = {
-    'futbol': ['spor', 'spor-2', 'futbol-1', 'futbol-2', 'futbol-3', 'futbol-4', 'futbol-5', 'futbol-6'],
+    'futbol': ['spor-2', 'futbol-2', 'futbol-3'],
     'basketbol': ['basketbol', 'basketbol-1', 'basketbol-2', 'basketbol-3'],
     'voleybol': ['voleybol-1'],
     'tenis': ['tenis-1', 'tenis-2'],
@@ -48,8 +48,8 @@ VARIANTS = {
     'savunma': ['savunma-jet-1', 'savunma-jet-2', 'savunma-jet-3', 'savunma-drone-1', 'savunma-drone-2'],
     'savas': ['savas-1', 'savas-2'],
     'siyaset': ['meclis', 'siyaset', 'gundem-3', 'toren-1'],
-    'diplomasi': ['dunya', 'siyaset-2', 'dunya-2'],
-    'dunya': ['dunya', 'dunya-2'],
+    'diplomasi': ['dunya-2', 'dunya-3'],
+    'dunya': ['dunya-2', 'dunya-3'],
     'belediye': ['belediye', 'belediye-ofis'],
     'magazin': ['magazin', 'magazin-2'],
     'dizi': ['dizi', 'magazin-3'],
