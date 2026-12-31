@@ -1,0 +1,44 @@
+/* KOD SIFIR bekleme listesi */
+.ksw{--ksw-red:#d9000d;position:relative;display:block;box-sizing:border-box;width:100%;margin:24px 0;padding:22px 18px;background:#fff;color:#191919;border:1px solid #e7e7e7;border-top:4px solid var(--ksw-red);border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.06);font-family:Inter,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5;text-align:left}
+.ksw,.ksw *{box-sizing:border-box}
+.ksw [hidden]{display:none!important}
+.ksw .ksw-kicker{display:block;margin:0 0 6px;color:var(--ksw-red);font:700 12px/1.4 Inter,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.ksw .ksw-title{display:block;margin:0 0 8px;padding:0;color:#171717;font:800 29px/1.12 "Barlow Condensed",Inter,Arial,sans-serif;letter-spacing:0}
+.ksw .ksw-intro{margin:0 0 18px;color:#4b4b4b;font-size:15px;line-height:1.55}
+.ksw .ksw-form{display:grid;gap:14px;margin:0;padding:0}
+.ksw .ksw-fields{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.ksw .ksw-label{display:block;margin:0;color:#222;font-size:14px;font-weight:600;line-height:1.4}
+.ksw .ksw-optional{font-weight:400;color:#666}
+.ksw .ksw-input{display:block;width:100%;min-width:0;height:46px;margin:6px 0 0;padding:10px 12px;border:1px solid #cfcfcf;border-radius:7px;background:#fff;color:#191919;font:400 16px/1.4 Inter,Arial,sans-serif;box-shadow:none}
+.ksw .ksw-input:focus{outline:3px solid rgba(217,0,13,.2);border-color:var(--ksw-red)}
+.ksw .ksw-input[aria-invalid="true"]{border-color:var(--ksw-red)}
+.ksw .ksw-consent{display:flex;align-items:flex-start;gap:10px;margin:0;color:#333;font-size:13.5px;font-weight:400;line-height:1.5;cursor:pointer}
+.ksw .ksw-check{flex:0 0 18px;width:18px;height:18px;min-width:18px;margin:2px 0 0;padding:0;accent-color:var(--ksw-red);cursor:pointer}
+.ksw .ksw-note{margin:0;color:#555;font-size:12.5px;line-height:1.55}
+.ksw a.ksw-link,.ksw-book a.ksw-preview{display:inline;width:auto;color:#c4000c;font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.ksw a:focus-visible{outline:3px solid #d9000d;outline-offset:3px}
+.ksw button.ksw-submit{position:static;display:block;width:100%;min-height:46px;margin:0;padding:11px 20px;border:1px solid var(--ksw-red);border-radius:7px;background:var(--ksw-red);color:#fff;font:700 15px/1.4 Inter,Arial,sans-serif;cursor:pointer;box-shadow:none}
+.ksw button.ksw-submit:hover{background:#b5000a;border-color:#b5000a}
+.ksw button.ksw-submit:focus-visible,.ksw .ksw-check:focus-visible{outline:3px solid #171717;outline-offset:3px}
+.ksw button.ksw-submit:disabled{opacity:.65;cursor:wait}
+.ksw .ksw-status{margin:0;padding:0;font-size:14px;line-height:1.5}
+.ksw .ksw-status:not(:empty){margin-top:14px;padding:11px 13px;border-radius:7px;background:#f5f5f5;color:#222}
+.ksw .ksw-status.ksw-success{background:#edf7ef;color:#155b2b}
+.ksw .ksw-status.ksw-error{background:#fff0f0;color:#a8000a}
+.ksw .ksw-status.ksw-duplicate{background:#f5f5f5;color:#222}
+.ksw .ksw-trap{position:absolute!important;left:-10000px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%)!important}
+.ksw.ksw-compact{padding:18px 16px;background:#fffafa}
+.ksw.ksw-compact .ksw-title{font-size:25px}
+.ksw.ksw-compact .ksw-intro{margin-bottom:14px;font-size:14px}
+.ksw-book{max-width:760px;margin:0 auto;padding:8px 16px 32px;font-family:Inter,Arial,Helvetica,sans-serif;color:#191919}
+.ksw-book .ksw-reading{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin:18px 0 0;font-size:14px;line-height:1.5}
+.ksw-book a.ksw-home{display:inline;width:auto;color:#333;text-decoration:underline;text-underline-offset:2px}
+.ksw-book a:focus-visible{outline:3px solid #d9000d;outline-offset:3px}
+html.ksw-embedded body{overflow:hidden}
+html.ksw-embedded .ksw-book{display:none}
+@media(min-width:600px){
+.ksw{padding:28px 30px;margin:28px 0}
+.ksw .ksw-fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ksw button.ksw-submit{justify-self:start;width:auto;min-width:210px}
+.ksw.ksw-compact{padding:22px}
+}
