@@ -98,6 +98,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
 },
+"07253df09729bb5484b27414f6a04b9984f786f2": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde çok sayıda konteyner üzerinde 'MAERSK', 'HAMBURG SÜD' gibi marka isimleri ve logoları açıkça okunabilmektedir.",
+"strict": 2
+},
 "075e3ca3d67e12d6f82e70c6f791a235f4e6a540": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -176,6 +182,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya metin bulunmamaktadır."
+},
+"0d099a4f3a942782640eafb796e230e7d2105475": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde 'Grok' ve 'Anthropic' yazıları ile bu şirketlere ait logolar açıkça yer almaktadır.",
+"strict": 2
 },
 "0d9195ef1274eb492551aa89d999f02d95e24e81": {
 "model": "gemini-3.1-flash-lite",
@@ -299,6 +311,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"14c9dd3be708fe1389cd15ac059f195b64171401": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin alt kısmında 'BİGG' ve 'BİREYSEL GENÇ GİRİŞİM' yazıları açıkça yer almaktadır.",
+"strict": 2
 },
 "156952e93dfc6ea3bcf7307a39700b4d63e6effb": {
 "model": "gemini-3.1-flash-lite",
@@ -567,6 +585,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde polis üniforması üzerinde 'POLİS' yazısı ve Emniyet Genel Müdürlüğü'nün resmi logosu bulunmaktadır.",
+"strict": 2
+},
+"28d84338464347684c272648516c3ed5f6c298f7": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır, sadece bir tablet ekranı ve soyut bir duvar kağıdı yer almaktadır.",
 "strict": 2
 },
 "29275ad54f790934ebe31efa823dc2fafea4100b": {
@@ -841,6 +865,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
+"3d504876e51c8dfec050344c558dd78a05f79689": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır, sadece bir tablet ekranı ve soyut bir duvar kağıdı yer almaktadır.",
+"strict": 2
+},
 "3d5088387c6d966d282ea9215764db11e163b518": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -941,6 +971,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"44c8b268f50c9274e6cae4fe58a55b5806aa44b3": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "44da8b136e5fddd83ff7d0c6e721e4471653d68f": {
 "model": "gemini-3.5-flash-lite",
@@ -1091,6 +1127,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"4ed9440cbe62e09c94c303b871a0691cd3136088": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin alt kısmında 'BİGG' ve 'BİREYSEL GENÇ GİRİŞİM' yazıları açıkça yer almaktadır.",
+"strict": 2
 },
 "4f37949d75b514b0af80a4913606ec48bb02ec49": {
 "model": "gemini-flash-lite-latest",
@@ -1250,6 +1292,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı, haber ajansı logosu veya haber bandı bulunmamaktadır; görünen simgeler stok görsel efek"
+},
+"5be6241d4b22cb0fe5ac8c02460b3e432b9f95a5": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde futbolcunun formasında Nike logosu, Atletico Madrid kulüp arması ve forma sponsoru olan 'Riyadh Air' yazısı ve ",
+"strict": 2
 },
 "5c7cc2ae25715a91382ba781dcbbd720000f65ea": {
 "model": "gemini-3.1-flash-lite",
@@ -1908,6 +1956,12 @@
 "reason": "Görseldeki konteynerlerin üzerinde 'MAERSK' yazıları ve logoları, ayrıca geminin gövdesinde gemi ismi bulunmaktadır.",
 "strict": 2
 },
+"85f2923a802221a72f85f8bc290cfe47eaabb035": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
 "85f7c346223f145b0e02b65ffcc915c263849021": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -2024,6 +2078,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"8de2e48d135e6bb96fde7d28dee4d854e7c9327a": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde çok sayıda konteyner üzerinde 'MAERSK', 'HAMBURG SÜD' gibi marka isimleri ve logoları açıkça okunabilmektedir.",
+"strict": 2
 },
 "8e13655805275ea7d5f65b5c6e5635f9efa764e1": {
 "model": "gemini-3.1-flash-lite",
@@ -2240,6 +2300,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Orta paneldeki 'aselsan' yazısı saha "
+},
+"9b86da4be1ef587dde42b7547f3157a98910c40a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
 },
 "9bad462788b78938b5fe3ab25a50de5d853b807a": {
 "model": "gemini-3.1-flash-lite",
@@ -2961,6 +3027,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"cbaca746aeffeab2b119f68d5ab64d68850711da": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "cc1197cec36271faa0e0e5353dcbd18dc0e0687c": {
 "model": "gemini-flash-lite-latest",
@@ -3901,6 +3973,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"fecbd73fa73c975b765847f99f67d9bdee1a17cb": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde futbolcunun formasında Nike logosu, Atletico Madrid kulüp arması ve forma sponsoru olan 'Riyadh Air' yazısı ve ",
+"strict": 2
 },
 "feda22796af87af5637451a7be480e5cc8e477a1": {
 "model": "gemini-3.1-flash-lite",
