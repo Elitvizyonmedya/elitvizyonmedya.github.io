@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 12:16:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:20:25 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Adalet Bakanı Gürlek'ten 13. Yargı Paketi açıklaması: Sanal medyaya e-Devlet kodu</title>
+      <link>https://elitvizyon.net/haber/77351a02205740dc/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/77351a02205740dc/</guid>
+      <description>Adalet Bakanı Akın Gürlek, 13. Yargı Paketi ile sanal medya hesaplarına e-Devlet tabanlı kimlik doğrulama zorunluluğu getirileceğini ve boşanma davalarının hızlandırılacağını açıkladı.</description>
+      <pubDate>Thu, 31 Dec 2026 12:00:01 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/77351a02205740dc/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>2026'da Kanal D dizileriyle ekranlardan sokağa yansıyan rotalar</title>
       <link>https://elitvizyon.net/haber/3ad0534d23c4762d/</link>
@@ -448,15 +457,6 @@
       <pubDate>Thu, 31 Dec 2026 00:26:21 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/ee44a9cec1b436d9/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Cumhurbaşkanı Yardımcısı Yılmaz'dan kimlik siyasetine tepki</title>
-      <link>https://elitvizyon.net/haber/d9a00b891fccfccd/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/d9a00b891fccfccd/</guid>
-      <description>Alevilik ve Bektaşilik Ansiklopedisi Tanıtım Programı'nda konuşan Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, kimliklerin siyasete alet edilmesine karşı olduklarını belirtti.</description>
-      <pubDate>Wed, 30 Dec 2026 22:32:50 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/d9a00b891fccfccd/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>

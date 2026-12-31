@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/77351a02205740dc/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T15:00:01+03:00</news:publication_date>
+      <news:title>Adalet Bakanı Gürlek&#x27;ten 13. Yargı Paketi açıklaması: Sanal medyaya e-Devlet kodu</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/3ad0534d23c4762d/</loc>
     <news:news>
       <news:publication>
@@ -5829,17 +5840,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T20:55:00+03:00</news:publication_date>
       <news:title>Hürmüz Boğazı&#x27;nda Petrol Tankeri Mayına Çarptı: Gemi Alevler İçinde Kaldı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/a1662292bfeaf387/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T20:54:20+03:00</news:publication_date>
-      <news:title>Galata Köprüsü&#x27;nde Gazze İçin Dördüncü Büyük Buluşma</news:title>
     </news:news>
   </url>
 </urlset>
