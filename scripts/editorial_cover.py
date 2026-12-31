@@ -4,7 +4,7 @@ import os
 import re
 
 # Önceden editoryal olarak hazırlanmış özgün görseller otomatik işte ezilmez.
-KEEP = {'e7a12183261231ab'}  # IPA III: bilgi grafiği yerine sabit diplomasi kütüphanesi görseli
+KEEP = {'e7a12183261231ab', '115be1859acb3162'}  # IPA III: bilgi grafiği yerine sabit diplomasi kütüphanesi görseli
 PINNED = {
     '6151b861f6c8dffe': ('spor', 'TRANSFER GÜNDEMİ', 'Beşiktaş • Amir Rrahmani'),
     'af7cd9edc2b71344': ('spor', 'FUTBOLA VEFA', 'Serhat ve Emircan’ın kulüp ziyareti'),

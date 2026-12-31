@@ -2282,6 +2282,8 @@ def render_article_page(aid, it, cat_id, entries):
     date_html = f'<p class="art-date"><time datetime="{_e(_iso(d))}">{_e(_tr_date(d))}</time></p>' if d else ''
     beacon = BEACON_JS.replace('__ID__', json.dumps(aid))
     video_html = video_player_html(video_for_haber(aid, it), title)
+    if aid == '115be1859acb3162':
+        video_html += '<div class="taksim-live" style="margin:22px 0;text-align:center"><a href="https://istanbuluseyret.ibb.istanbul/" target="_blank" rel="noopener" style="display:inline-block;background:#e30613;color:#fff;font-weight:800;font-size:1.3rem;line-height:1.2;padding:16px 42px;border-radius:8px;text-decoration:none;box-shadow:0 4px 14px rgba(227,6,19,.25)">Canlı İzle</a><p style="font-size:.9rem;margin:8px 0 0">İstanbul Büyükşehir Belediyesi kamuya açık kamera yayını</p></div>'
     return f"""<!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -4229,7 +4231,7 @@ def generate_breaking_news(root):
 
 
 # Korunan /haber/ sayfaları: news.json'dan düşse de silinmez (paylaşılan / kullanıcıya verilen bağlantılar)
-HABER_KEEP_IDS = {'6eecc3fe0972c04f', '0da3a9b0cb236d3e', '60d743e88f11b9e1', '552bd482c9c6e381', 'a685758f8a840b33', '4026bb6226208b0d'}
+HABER_KEEP_IDS = {'115be1859acb3162', '6eecc3fe0972c04f', '0da3a9b0cb236d3e', '60d743e88f11b9e1', '552bd482c9c6e381', 'a685758f8a840b33', '4026bb6226208b0d'}
 
 
 
