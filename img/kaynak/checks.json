@@ -4,6 +4,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
 },
+"007a1be1dbeb740ead9ad12f90d2d7435d7972bf": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin alt kısmında 'Migros ve CarrefourSA yılbaşı sepeti fiyatları 2027' şeklinde açıkça okunabilen bir metin bulunma",
+"strict": 2
+},
 "008977bcde67856643555074fabb024059a8eb13": {
 "model": "gemini-3.5-flash-lite",
 "ok": false,
@@ -28,6 +34,12 @@
 "model": "gemini-flash-lite-latest",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"020db429f01b762f9bd14c353c7d7c928a1e172d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde dijital arayüzü temsil eden soyut ikonlar ve grafiksel öğeler bulunmaktadır ancak herhangi bir metin, marka log",
+"strict": 2
 },
 "025a4ec5b731886781c2e8227d45455c673fb3d1": {
 "model": "gemini-3.5-flash-lite",
@@ -866,6 +878,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
 },
+"40bf4eaa463f21b5c46286b8076af974fae07d5f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde dijital arayüzü temsil eden soyut ikonlar ve grafiksel öğeler bulunmaktadır ancak herhangi bir metin, marka log",
+"strict": 2
+},
 "40fd23b2826eca1a26abe9b08b4e16fd6dffca7f": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -1012,6 +1030,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Kıyafet üzerindeki küçük üretici logo"
 },
+"4a64a9b2cbb62fd5940441d8fcbc29cf3fbff1b9": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin alt kısmında 'Migros ve CarrefourSA yılbaşı sepeti fiyatları 2027' şeklinde açıkça okunabilen bir metin bulunma",
+"strict": 2
+},
 "4aecb476dd831a3b91a7de37f633fbf8dc315fa1": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1131,6 +1155,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı, haber ajansı logosu, alt bant veya filigran bulunmamaktadır. 'TOGG' yazısı aracın marka"
 },
+"54c4012adc1a921521ca2d15a5153daaef13e5ed": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "552e5848074af67307b19c019c6a70fc772bc356": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1157,10 +1187,22 @@
 "ok": false,
 "reason": "Görselin sol üst köşesinde TRT HABER logosu bulunmaktadır."
 },
+"573a48fb34823c4c9f4b26340d0ae00d2ff2b00b": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görseldeki 100 TL banknot üzerinde 'Türkiye Cumhuriyet Merkez Bankası' yazısı, banknotun değeri ve Atatürk portresi bulu",
+"strict": 2
+},
 "5758fd3e6cc0bf1aa9720cd3e59a244331054bcc": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde İran bayrağının orta kısmında yer alan amblem ve bayrağın üst ve alt şeritlerinde bulunan stilize edilmiş yazı ",
+"strict": 2
+},
+"577d81923d6bf3888c138a32df0c4196e52e63bc": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde Bitcoin sembolü (logo) ve madeni paranın kenarlarında 'BITCOIN DIGITAL DECENTRALIZED PEER TO PEER' ve ",
 "strict": 2
 },
 "5783a41309bff5fd0624472bc3bcd551f42e05e7": {
@@ -1177,6 +1219,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": false,
 "reason": "Görselin sol tarafında haber küpürü veya ekran yazısı şeklinde eklenmiş bir görsel ve metin alanı bulunmaktadır."
+},
+"5976017e0437f5b2a901c800fce26371812904b2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "59eb5ca654c369dc8244f68ad0e695eaad0e3f56": {
 "model": "gemini-3.5-flash-lite",
@@ -1415,6 +1463,12 @@
 "reason": "Görselin zemininde 'TEŞEKKÜRLER TÜRKİYE' ve Arapça yazılar ile sol alt köşede 'Deniz' logolu bir imza bulunmaktadır.",
 "strict": 2
 },
+"6d4fb40d1bb340c41c19bd352f2cd34546b9747c": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde mikrofon süngerleri üzerinde haber ajansı logoları ve yazıları (HAYAT, İLKHA, AA vb.) bulunmaktadır.",
+"strict": 2
+},
 "6d68d2c127a067e4cec62c67e089c9a7c1b42b4f": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -1425,6 +1479,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"6e396b18759dfe551e79242ffc41b75d9cef04c0": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görseldeki 100 TL banknot üzerinde 'Türkiye Cumhuriyet Merkez Bankası' yazısı, banknotun değeri ve Atatürk portresi bulu",
+"strict": 2
 },
 "6eb46bce2e613cf80ebb83a6a172ef8be1f72ac6": {
 "model": "gemini-3.1-flash-lite",
@@ -1579,6 +1639,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
 },
+"76f2fced5797e2446cfd1a69a1f3e17605eeed0d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde mikrofon süngerleri üzerinde haber ajansı logoları ve yazıları (HAYAT, İLKHA, AA vb.) bulunmaktadır.",
+"strict": 2
+},
 "77342ac9355ffa95ec293ed6cf96b06ce4eaed1a": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1732,6 +1798,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Duvardaki yazılar bilgilendirme amaçl"
+},
+"8035c8bfe68c2a3c02b3f13aab2b56268baa9acf": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "8092540304076aebcbcec1cf25792325b4f30136": {
 "model": "gemini-3.1-flash-lite",
@@ -2117,6 +2189,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"97ed58dcca638da46eba53df7be0a019fe298f09": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "988bd6f2de55455d7f2ac6c18e54312ff67af635": {
 "model": "gemini-3.1-flash-lite",
@@ -2974,6 +3052,12 @@
 "ok": false,
 "reason": "Görselin arka planında çok sayıda sponsor ve yapım şirketi logosu bulunmaktadır."
 },
+"d242ab40438d3a226fd5682ca9c5365a1a11ae49": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde BDDK logosu ve 'BANKACILIK DÜZENLEME VE DENETLEME KURUMU' yazısı açıkça yer almaktadır.",
+"strict": 2
+},
 "d275af49247a62a5b05fedc559fd5633659c7eb0": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3394,6 +3478,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde T.C. Ticaret Bakanlığı ve Gümrükler Muhafaza'ya ait logolar, yazılar, personelin üzerindeki 'NARKOKİM' yazıları",
+"strict": 2
+},
+"e85b1a7c098f69de2832556498342e8dffbf3128": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde Bitcoin sembolü (logo) ve madeni paranın kenarlarında 'BITCOIN DIGITAL DECENTRALIZED PEER TO PEER' ve ",
 "strict": 2
 },
 "e864607d1876f5f3ffa288acc0debe0f246b25b0": {
