@@ -1467,16 +1467,37 @@ def seo_fetch_images(root, entries):
     import editorial_cover as _EDITORIAL
     protected = set(globals().get('HABER_KEEP_IDS') or ()) | _EDITORIAL.KEEP | {k for k in vmap if not str(k).startswith('son-dakika/')}
     changed = kept = 0
+    own_by_id = {}
+    pending = []
+    for aid, it, cid in entries:
+        dst = os.path.join(root, 'haber', aid, SEO_IMG_NAME)
+        if aid in protected and os.path.exists(dst) and os.path.getsize(dst) > 0:
+            continue
+        kaynak_remember('h/' + aid, it.get('image'))
+        if ('h/' + aid) not in _kaynak_load('sources'):
+            q = _kaynak_queue(root).get(aid) or {}
+            kaynak_remember('h/' + aid, q.get('image'))
+        own_by_id[aid] = kaynak_image(aid, 'h')
+        if not own_by_id[aid]:
+            pending.append({'key': aid, 'title': it.get('title'), 'summary': it.get('summary'), 'category': it.get('tag') or cid})
+    if _TOPIC:
+        try:
+            _TOPIC.sem_prefetch(pending, 'h')
+        except Exception as e:
+            print('UYARI: anlamlı görsel seçimi', type(e).__name__)
     for aid, it, cid in entries:
         dst = os.path.join(root, 'haber', aid, SEO_IMG_NAME)
         if aid in protected and os.path.exists(dst) and os.path.getsize(dst) > 0:
             LOCAL_IMG[aid] = f'/haber/{aid}/{SEO_IMG_NAME}'; kept += 1
             continue
-        # Kaynak fotoğrafının logosuz olması kullanım izni anlamına gelmez.
-        # Güvenli yerel/özgür lisanslı portre veya başlığa özel temsili grafik kullan.
+        # Öncelik: sıkı kontrolden geçen kendi fotoğrafı, kişi portresi, konuya uygun görsel.
         title, summary, category = it.get('title'), it.get('summary'), it.get('tag') or cid
-        rel = owned_image_path(root, aid, title, summary, category)
-        spec = _EDITORIAL.plan(aid, title, summary, category, _TOPIC, portrait='/img/kisi/' in rel)
+        rel = own_by_id.get(aid) or owned_image_path(root, aid, title, summary, category)
+        sem = _TOPIC.sem_choice(aid, title, summary, category) if _TOPIC else None
+        if own_by_id.get(aid) or sem:
+            spec = None
+        else:
+            spec = _EDITORIAL.plan(aid, title, summary, category, _TOPIC, portrait='/img/kisi/' in rel)
         if spec:
             try:
                 changed += int(_EDITORIAL.render(dst, spec))
@@ -1510,6 +1531,8 @@ def seo_fetch_images(root, entries):
                 LOCAL_IMG[aid] = f'/haber/{aid}/{SEO_IMG_NAME}'
     save_cover_people()
     kaynak_save()
+    if _TOPIC:
+        _TOPIC.sem_save()
     print(f'SEO: kapaklar özgün görsel kütüphanesinden ({len(LOCAL_IMG)}/{len(entries)} yerelde, {changed} güncellendi, {kept} korunan/videolu).')
 
 
@@ -2759,10 +2782,12 @@ _RECENT_IMGS = []  # son atanan görseller (yan yana aynı görsel olmasın)
 
 
 def owned_image_name(key, title, summary='', category='', avoid=None):
-    if key in OWNED_PINNED:
+    sem = _TOPIC.sem_choice(key, title, summary, category) if _TOPIC else None
+    if key in OWNED_PINNED and not sem:
         return OWNED_PINNED[key]
     if _TOPIC:
-        variants = _TOPIC.VARIANTS.get(_TOPIC.classify(title, summary, category)) or _TOPIC.VARIANTS['gundem']
+        topic = sem['category'] if sem else _TOPIC.classify(title, summary, category)
+        variants = _TOPIC.VARIANTS.get(topic) or _TOPIC.VARIANTS['gundem']
         idx = _TOPIC.fnv1a(key or title) % len(variants)
         name = variants[idx]
         if avoid:
@@ -2777,7 +2802,15 @@ def owned_image_name(key, title, summary='', category='', avoid=None):
 
 def owned_image_path(root, key, title, summary='', category=''):
     """Site içi yol: kişi portresi (/img/kisi/) ya da /img/sd/<ad>.webp (dosya yoksa gundem.webp)."""
-    pr = _person_image(title)
+    sem = _TOPIC.sem_choice(key, title, summary, category) if _TOPIC else None
+    if sem:
+        pr = None
+        if sem.get('slug'):
+            candidate = '/img/kisi/' + sem['slug'] + '.webp'
+            if os.path.exists(os.path.join(root, candidate.lstrip('/'))):
+                pr = candidate
+    else:
+        pr = _person_image(title)
     if pr:
         _RECENT_IMGS.append(pr)
         del _RECENT_IMGS[:-2]
@@ -2861,7 +2894,7 @@ def save_cover_people():
 # ---------- WEB-130: haberin kendi kaynak fotoğrafı (logo kontrolünden geçerse) ----------
 KAYNAK_DIR = os.path.join(ROOT, 'img', 'kaynak')
 _KAYNAK_STATE = {'sources': None, 'approved': None, 'checks': None, 'dirty': False, 'checked': 0}
-KAYNAK_MAX_CHECKS = int(os.environ.get('KAYNAK_MAX_CHECKS', '40'))  # çalışma başına yeni Gemini kontrolü üst sınırı
+KAYNAK_MAX_CHECKS = int(os.environ.get('KAYNAK_MAX_CHECKS', '8'))  # çalışma başına yeni Gemini kontrolü üst sınırı
 try:
     import logo_check as _LOGO
 except Exception as _e:  # pragma: no cover
@@ -3020,6 +3053,23 @@ def breaking_topic_image(title, summary='', category=''):
     return BREAKING_FALLBACK_IMG
 
 
+def _reusable_breaking_image(row):
+    u = str((row or {}).get('image_url') or '').strip()
+    if not _TOPIC or not (u.startswith(SITE + '/img/sd/') or u.startswith(SITE + '/img/kisi/')):
+        return False
+    if not os.path.exists(os.path.join(ROOT, u[len(SITE) + 1:])):
+        return False
+    name = u.rsplit('/', 1)[-1].replace('.webp', '')
+    title, summary, cat = row.get('title'), row.get('summary'), row.get('category')
+    if (name.startswith('savunma') or name.startswith('savas')) and _TOPIC.sports_context(title, summary, cat):
+        return False
+    if name in _TOPIC.VARIANTS.get('siyaset', []) and _TOPIC.classify(title, summary, cat) != 'siyaset':
+        return False
+    if name in ('spor', 'futbol-1', 'futbol-4', 'futbol-5', 'futbol-6', 'dunya', 'ekonomi', 'ekonomi-3'):
+        return False
+    return True
+
+
 def breaking_image(row):
     """Son Dakika görseli: yalnızca sitemize ait özgün konu kütüphanesi (img/sd/) kullanılır.
     Kaynak kuruluş fotoğraflarının kopyalandığı sd-gorsel deposu artık gösterilmez.
@@ -3033,9 +3083,19 @@ def breaking_image(row):
     if slug and ('son-dakika/' + slug) in load_video_map() and u.startswith('https://') and (u.startswith(SITE + '/') or u.startswith(BREAKING_STORAGE_PREFIX)):
         return u
     key = slug or str(row.get('id') or '') or str(row.get('title') or '')
+    if u.startswith(BREAKING_STORAGE_PREFIX + 'ok/'):
+        return u
     own = kaynak_image(slug, 'sd') if slug else None
     if own:
         return SITE + own
+    sem = _TOPIC.sem_choice(key, row.get('title'), row.get('summary'), row.get('category')) if _TOPIC else None
+    # Servisin veritabanına yazdığı görseli koru; aynı haber için ek Gemini isteği yapma.
+    if not sem and _reusable_breaking_image(row):
+        name = u.rsplit('/', 1)[-1].replace('.webp', '')
+        if name not in _RECENT_IMGS:
+            _RECENT_IMGS.append(name)
+            del _RECENT_IMGS[:-2]
+            return u
     return SITE + owned_image_path(ROOT, key, row.get('title'), row.get('summary'), row.get('category'))
 
 
@@ -3829,6 +3889,14 @@ def generate_breaking_news(root):
     os.makedirs(sd_dir, exist_ok=True)
     if rows is None:
         return []
+    if _TOPIC:
+        try:
+            _TOPIC.sem_prefetch([{'key': r.get('slug'), 'title': r.get('title'), 'summary': r.get('summary'), 'category': r.get('category')}
+                                 for r in rows if not str(r.get('image_url') or '').startswith(BREAKING_STORAGE_PREFIX + 'ok/')
+                                 and not _reusable_breaking_image(r)
+                                 and not _kaynak_load('approved').get('sd/' + str(r.get('slug') or ''))], 'sd')
+        except Exception as e:
+            print('UYARI: son dakika görsel seçimi', type(e).__name__)
     changed = 0
     hub_rows = [r for r in rows if not is_hidden_sd(r['slug'])]
     if _write_if_changed(os.path.join(sd_dir, 'index.html'), render_breaking_hub_page(hub_rows)):
@@ -3843,6 +3911,9 @@ def generate_breaking_news(root):
         if _write_if_changed(os.path.join(sd_dir, slug, 'index.html'), render_breaking_article_page(r, [x for x in rows if not is_hidden_sd(x['slug'])])):
             changed += 1
     pruned = prune_retained_pages(sd_dir, valid_slugs, set(BREAKING_KEEP_SLUGS) | _redirect_target_keep_names('son-dakika'), re.compile(r'^[a-z0-9-]+$'), 'Son Dakika saklama')
+    kaynak_save()
+    if _TOPIC:
+        _TOPIC.sem_save()
     print(f'Son Dakika: {len(rows)} canlı haber işlendi ({changed} sayfa güncellendi, {pruned} eski klasör silindi).')
     return rows
 

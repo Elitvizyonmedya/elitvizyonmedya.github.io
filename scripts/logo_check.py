@@ -6,11 +6,21 @@ Sonuçlar görselin sha1 özetiyle önbelleğe alınır (aynı görsel tekrar so
 """
 import base64, hashlib, io, json, os, re, urllib.request, urllib.error
 
-MODELS = ['gemini-3.1-flash-lite', 'gemini-3-flash-preview', 'gemini-3.5-flash-lite', 'gemini-flash-lite-latest']
+MODELS = ['gemini-3.1-flash-lite', 'gemini-3.5-flash-lite']
 STRICT_VERSION = 2
 PROMPT = 'Bu görseli çok sıkı bir yayın kontrolünden geçir. Görselin tamamını, köşelerini, arka planını ve küçük ayrıntılarını incele. 1) Herhangi bir görünür yazı var mı? Okunabilen veya okunamayan harf, rakam, tabela, afiş, pankart, forma yazısı, giysi yazısı, araç yazısı, plaka, ekran yazısı, belge, tarih/saat, altyazı, alt bant, kayan yazı, haber bandı ve küçük uzaktaki tabelalar dahil. 2) Herhangi bir logo, marka adı, marka işareti, amblem, filigran, TV kanalı veya haber ajansı işareti, mikrofon bayrağı/mikrofon logosu (mikrofona takılı sünger veya kart), forma veya kıyafetteki küçük üretici logosu, ekrana eklenmiş grafik, bölünmüş ekran veya kolaj var mı? Hiçbir istisna yoktur. Emin değilsen uncertain alanını true yap. Yalnızca hiçbir yazı, logo, marka veya grafik kesinlikle yoksa hepsi false olsun. Yalnızca şu JSON nesnesini döndür: {"has_any_text": true veya false, "has_logo": true veya false, "uncertain": true veya false, "reason": "kısa"}'
 BAD_URL = re.compile(r'logo|placeholder|default|no[-_]?image|noimage|blank|avatar|sprite|banner|reklam', re.I)
 _EXHAUSTED = set()
+import time
+MAX_HTTP_CALLS = int(os.environ.get('LOGO_MAX_HTTP_CALLS', '8'))
+MAX_SECONDS = 60
+_RUN = {'calls': 0, 'start': None, 'stopped': False}
+
+
+def budget_available():
+    if _RUN['stopped'] or _RUN['calls'] >= MAX_HTTP_CALLS:
+        return False
+    return _RUN['start'] is None or time.time() - _RUN['start'] < MAX_SECONDS
 
 
 def sha1(data):
@@ -57,7 +67,7 @@ def prepare(data, min_w=400, min_h=220):
     return out.getvalue(), 'ok'
 
 
-def _ask(data, model, key, timeout=40):
+def _ask(data, model, key, timeout=20):
     from PIL import Image
     im = Image.open(io.BytesIO(data)).convert('RGB')
     im.thumbnail((1200, 1200))
@@ -87,6 +97,11 @@ def check(data, cache, key=None, url=''):
     for m in MODELS:
         if m in _EXHAUSTED:
             continue
+        if not budget_available():
+            return False, 'çalışma sınırı'
+        if _RUN['start'] is None:
+            _RUN['start'] = time.time()
+        _RUN['calls'] += 1
         try:
             res = _ask(data, m, key)
             if not isinstance(res, dict):
@@ -107,9 +122,9 @@ def check(data, cache, key=None, url=''):
             last = f'HTTP {e.code}'
             if e.code in (403, 404):
                 _EXHAUSTED.add(m)
-            if e.code == 429:
-                import time
-                time.sleep(3)
+            if e.code in (429, 402):
+                _RUN['stopped'] = True
+                return False, last
             continue
         except Exception as e:
             last = type(e).__name__
