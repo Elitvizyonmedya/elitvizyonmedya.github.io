@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 11:40:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:50:39 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Süper Lig oyuncuları Serhat ve Emircan'dan ilk kulüplerine vefa ziyareti</title>
+      <link>https://elitvizyon.net/haber/af7cd9edc2b71344/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/af7cd9edc2b71344/</guid>
+      <description>Kocaelispor kalecisi Serhat Öztaşdelen ve Çorum FK oyuncusu Emircan Gürlük, futbola başladıkları İzmir'deki amatör kulübü ve eski antrenörlerini ziyaret etti.</description>
+      <pubDate>Thu, 31 Dec 2026 11:38:41 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/af7cd9edc2b71344/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Kraliyet onurlarını reddeden veya iade eden ünlüler yeniden gündemde</title>
       <link>https://elitvizyon.net/haber/a41b0139abb5de70/</link>
@@ -448,15 +457,6 @@
       <pubDate>Wed, 30 Dec 2026 21:03:00 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/118b0066f394fd71/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>2027 yılı için bütçe dostu yılbaşı hediye önerileri</title>
-      <link>https://elitvizyon.net/haber/ff02df236ca633e0/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/ff02df236ca633e0/</guid>
-      <description>Yeni yıla girerken sevdiklerini mutlu etmek isteyenler için 250 TL'den 2000 TL'ye kadar farklı bütçelere uygun hediye seçenekleri öne çıkıyor.</description>
-      <pubDate>Wed, 30 Dec 2026 20:53:53 +0000</pubDate>
-      <category>EKONOMİ</category>
-      <media:content url="https://elitvizyon.net/haber/ff02df236ca633e0/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
