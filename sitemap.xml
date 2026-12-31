@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://elitvizyon.net/</loc>
-    <lastmod>2026-12-31T10:20:30+00:00</lastmod>
+    <lastmod>2026-12-31T10:30:32+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/son-dakika/</loc>
-    <lastmod>2026-12-31T10:20:30+00:00</lastmod>
+    <lastmod>2026-12-31T10:30:32+00:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.95</priority>
   </url>
@@ -239,39 +239,49 @@
   </url>
   <url>
     <loc>https://elitvizyon.net/gundem/</loc>
-    <lastmod>2026-12-31T10:20:30+00:00</lastmod>
+    <lastmod>2026-12-31T10:30:32+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/dunya/</loc>
-    <lastmod>2026-12-31T10:20:30+00:00</lastmod>
+    <lastmod>2026-12-31T10:30:32+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/ekonomi/</loc>
-    <lastmod>2026-12-31T10:20:30+00:00</lastmod>
+    <lastmod>2026-12-31T10:30:32+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/spor/</loc>
-    <lastmod>2026-12-31T10:20:30+00:00</lastmod>
+    <lastmod>2026-12-31T10:30:32+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/teknoloji/</loc>
-    <lastmod>2026-12-31T10:20:30+00:00</lastmod>
+    <lastmod>2026-12-31T10:30:32+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/magazin/</loc>
-    <lastmod>2026-12-31T10:20:30+00:00</lastmod>
+    <lastmod>2026-12-31T10:30:32+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/3f7118cd36634165/</loc>
+    <lastmod>2026-12-31T10:21:17+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/dc0258feb402bc53/</loc>
+    <lastmod>2026-12-31T10:16:27+00:00</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/haber/4eea76489015099c/</loc>
@@ -316,6 +326,11 @@
   <url>
     <loc>https://elitvizyon.net/haber/a6b6f90739326668/</loc>
     <lastmod>2026-12-31T07:38:53+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/9d941b6075f2e051/</loc>
+    <lastmod>2026-12-31T07:31:07+00:00</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -409,21 +424,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://elitvizyon.net/haber/38bf8e13ae78e844/</loc>
-    <lastmod>2026-12-30T18:15:03+00:00</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/b6ba09b632aca9ab/</loc>
-    <lastmod>2026-12-30T18:09:46+00:00</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/39978ee1c8e62972/</loc>
-    <lastmod>2026-12-30T17:34:29+00:00</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/haber/f518ab67b1355cf2/</loc>
     <lastmod>2026-12-31T09:28:00+00:00</lastmod>
     <priority>0.8</priority>
@@ -474,8 +474,23 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://elitvizyon.net/haber/38bf8e13ae78e844/</loc>
+    <lastmod>2026-12-30T18:15:03+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/b6ba09b632aca9ab/</loc>
+    <lastmod>2026-12-30T18:09:46+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/8f493f9a907e9e33/</loc>
     <lastmod>2026-12-30T18:06:33+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/39978ee1c8e62972/</loc>
+    <lastmod>2026-12-30T17:34:29+00:00</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -656,11 +671,6 @@
   <url>
     <loc>https://elitvizyon.net/haber/40c329c5c39415ae/</loc>
     <lastmod>2026-12-29T21:46:17+00:00</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/dc0258feb402bc53/</loc>
-    <lastmod>2026-12-31T10:16:27+00:00</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -1005,85 +1015,85 @@
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/</loc>
-    <lastmod>2026-12-31T10:13:01+00:00</lastmod>
+    <lastmod>2026-12-31T10:21:37+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/koc/</loc>
-    <lastmod>2026-12-31T10:13:01+00:00</lastmod>
+    <lastmod>2026-12-31T10:21:37+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/boga/</loc>
-    <lastmod>2026-12-31T10:13:01+00:00</lastmod>
+    <lastmod>2026-12-31T10:21:37+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/ikizler/</loc>
-    <lastmod>2026-12-31T10:13:01+00:00</lastmod>
+    <lastmod>2026-12-31T10:21:37+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/yengec/</loc>
-    <lastmod>2026-12-31T10:13:01+00:00</lastmod>
+    <lastmod>2026-12-31T10:21:37+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/aslan/</loc>
-    <lastmod>2026-12-31T10:13:01+00:00</lastmod>
+    <lastmod>2026-12-31T10:21:37+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/basak/</loc>
-    <lastmod>2026-12-31T10:13:01+00:00</lastmod>
+    <lastmod>2026-12-31T10:21:37+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/terazi/</loc>
-    <lastmod>2026-12-31T10:13:01+00:00</lastmod>
+    <lastmod>2026-12-31T10:21:37+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/akrep/</loc>
-    <lastmod>2026-12-31T10:13:01+00:00</lastmod>
+    <lastmod>2026-12-31T10:21:37+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/yay/</loc>
-    <lastmod>2026-12-31T10:13:01+00:00</lastmod>
+    <lastmod>2026-12-31T10:21:37+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/oglak/</loc>
-    <lastmod>2026-12-31T10:13:01+00:00</lastmod>
+    <lastmod>2026-12-31T10:21:37+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/kova/</loc>
-    <lastmod>2026-12-31T10:13:01+00:00</lastmod>
+    <lastmod>2026-12-31T10:21:37+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/balik/</loc>
-    <lastmod>2026-12-31T10:13:01+00:00</lastmod>
+    <lastmod>2026-12-31T10:21:37+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/son-depremler/</loc>
-    <lastmod>2026-12-31T10:21:19+00:00</lastmod>
+    <lastmod>2026-12-31T10:31:12+00:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.9</priority>
   </url>
