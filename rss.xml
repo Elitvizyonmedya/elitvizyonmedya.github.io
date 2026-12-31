@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 12:10:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:16:51 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>2026'da Kanal D dizileriyle ekranlardan sokağa yansıyan rotalar</title>
@@ -34,6 +34,15 @@
       <pubDate>Thu, 31 Dec 2026 11:38:41 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/af7cd9edc2b71344/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Yunanistan'da dinleme skandalı: Miçotakis'in açıklamaları tartışma yarattı</title>
+      <link>https://elitvizyon.net/haber/6b4bb824dcc4fdf6/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/6b4bb824dcc4fdf6/</guid>
+      <description>Yunanistan'da casus yazılım skandalı sürerken Başbakan Miçotakis'in yargı sürecine yansıyan ulusal güvenlik bilgilerinin Türkiye'de dolaşıma girdiğini öne sürmesi muhalefetin ve basının tepkisini çekti.</description>
+      <pubDate>Thu, 31 Dec 2026 11:04:08 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/6b4bb824dcc4fdf6/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>İsrail'de hükümet politikaları ve yerleşim kararları tartışılıyor</title>
@@ -448,15 +457,6 @@
       <pubDate>Wed, 30 Dec 2026 22:32:50 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/d9a00b891fccfccd/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Küba lideri Diaz-Canel'den ABD'ye sert tepki</title>
-      <link>https://elitvizyon.net/haber/b584c84c4fa3f31b/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/b584c84c4fa3f31b/</guid>
-      <description>Küba Devlet Başkanı Miguel Diaz-Canel, ABD'nin ülkesine yönelik saldırılarını kınayarak teslim olmayacaklarını vurguladı.</description>
-      <pubDate>Wed, 30 Dec 2026 22:10:30 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/b584c84c4fa3f31b/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
