@@ -112,6 +112,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran veya metin bandı bulunmamaktadır."
 },
+"05994a9caeb49613b86afa235a1aa79e556a3bd2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
 "05e991617d39ef5e23e9a43c9e448b3beccdc130": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -127,6 +133,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"07000cc4b1656a8794c18d54c948ad751491df0e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "07253df09729bb5484b27414f6a04b9984f786f2": {
 "model": "gemini-3.1-flash-lite",
@@ -713,6 +725,12 @@
 "ok": false,
 "reason": "Sağ altta köşe yazarına ait fotoğraf ve isim yer almaktadır."
 },
+"2656bcec01f0aa777cdfd1ea00e332c22eec8e9a": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde '2027 DÜNYA GÜNDEMİ TAKVİMİ' yazısı ve büyük '2027' rakamları bulunmaktadır.",
+"strict": 2
+},
 "2685984ba2a1c8078584aee0afee8ad0d8287d1c": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -820,6 +838,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde CNN Türk mikrofon bayrağı ve arka planda kısmen görünen bir yazı bulunmaktadır.",
+"strict": 2
+},
+"2ba7af6b300831c0416a52ceaabe66ea0369f816": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ tarafında bulunan beyaz bayrağın üzerinde Türkiye Cumhuriyeti kurumlarına ait resmi mühür/logo ve yazı bulu",
 "strict": 2
 },
 "2bc812deb9d0971db20a249092a4380f2a02dd41": {
@@ -1631,6 +1655,12 @@
 "ok": true,
 "reason": "Fotoğrafta TV kanalı logosu, haber ajansı logosu, filigran, ekran yazısı, alt bant, son dakika bandı veya tarih/saat dam"
 },
+"532bd73951ae1c8d6d518136fa6579e4f9e7fd87": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol alt kısmında müzik aletinin üzerinde 'KRONOS' yazısı açıkça görülmektedir.",
+"strict": 2
+},
 "533755e6a9f7ffb94ee5715f7b7d0ff6bdf92efb": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -1647,6 +1677,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"538c4a18070322f29274e05d1e59390f36787894": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde Türkçe metinler (altyazı/başlık formatında) bulunmaktadır.",
 "strict": 2
 },
 "5409cecc86ddc6e404ebc26976d4d7cbc572a8d3": {
@@ -1713,6 +1749,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görseldeki 100 TL banknot üzerinde 'Türkiye Cumhuriyet Merkez Bankası' yazısı, banknotun değeri ve Atatürk portresi bulu",
+"strict": 2
+},
+"574922621475bbc90607f7e16e10f7bcecb57a46": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol alt kısmında müzik aletinin üzerinde 'KRONOS' yazısı açıkça görülmektedir.",
 "strict": 2
 },
 "5758fd3e6cc0bf1aa9720cd3e59a244331054bcc": {
@@ -1983,6 +2025,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır. Forma üzerindeki logolar kural gereği"
 },
+"65e1e3ca4237fac4e662d3e1f19e077a0d247c28": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Türk bayrağı, T.C. Ulaştırma ve Altyapı Bakanlığı logosu, KGM logosu, çift başlı kartal figürü ve 'ALACABEL TÜN",
+"strict": 2
+},
 "6601ff79960bf8b4893f5fb288a3e3fc32242e5a": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -2077,6 +2125,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu veya alt bant bulunmuyor."
 },
+"6acd643a7f2dd3f939acc9e34a32c650851d5ef6": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
 "6b083aed77424a914333241f4909a1f0bc3f2a71": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -2121,6 +2175,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Askerin kaskının üzerinde küçük bir logo ve yazı etiketi bulunmaktadır.",
+"strict": 2
+},
+"6d9365fed2d4fcb7c177b0a79e3d386c69ba00f5": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
 "6dfb7e45c938b0a5500474eb622654c28243be22": {
@@ -2192,6 +2252,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, ajans logosu veya alt bant bulunmamaktadır."
+},
+"70863c7b504f3e65520b1e2d51a74060d3b89342": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "70912d0dfbf6b3f79b3ccdec5e8d2a35369490cc": {
 "model": "gemini-3.1-flash-lite",
@@ -2399,6 +2465,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu veya ekran yazısı bulunmamaktadır."
 },
+"7927e902041c013a8d2dcedacd99eaede458a6a6": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde Türkçe metinler (altyazı/başlık formatında) bulunmaktadır.",
+"strict": 2
+},
 "79942a3924980afddabf0a6b7561931725765d3e": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -2502,6 +2574,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"7f1023f3302c97e08778b4c52a47061d0b0a958b": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Türk bayrağı, T.C. Ulaştırma ve Altyapı Bakanlığı logosu, KGM logosu, çift başlı kartal figürü ve 'ALACABEL TÜN",
 "strict": 2
 },
 "7f648f43aa7e4641e207924b4d467836cf64a71a": {
@@ -2842,6 +2920,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Ekranda görünen kurum logoları haber "
+},
+"8c16e5f7b173b0196e4f5873e4a6f3d192d7627d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde '2027 DÜNYA GÜNDEMİ TAKVİMİ' yazısı ve büyük '2027' rakamları bulunmaktadır.",
+"strict": 2
 },
 "8c629ce6ec5573cd234b546e173b61908b14d042": {
 "model": "gemini-3.1-flash-lite",
@@ -3646,6 +3730,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Telefon ekranında sosyal medya arayüzüne benzeyen, okunabilir metin ve görsel içerik bulunmaktadır.",
+"strict": 2
+},
+"b3a6d24dbc49192d2753f321ccf822235d0d3bce": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
 "b3be827e4a129d744da5167505896e848bd371e5": {
@@ -5001,6 +5091,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, filigran, alt bant veya metin bulunmamaktadır."
+},
+"ed18480157ccc314322ad4a1d82f7348b2aa28a4": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ tarafında bulunan beyaz bayrağın üzerinde Türkiye Cumhuriyeti kurumlarına ait resmi mühür/logo ve yazı bulu",
+"strict": 2
 },
 "ed1fd1515a60768d2899e758ec2ded6901804df5": {
 "model": "gemini-3.5-flash-lite",
