@@ -2360,7 +2360,7 @@ def render_article_page(aid, it, cat_id, entries):
 <script>{SHARE_JS}</script>
 <script>{beacon}</script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js" defer></script>
-<script src="/yorumlar.js?v=32" defer></script>
+<script src="/yorumlar.js?v=33" defer></script>
 </body>
 </html>
 """
@@ -3458,6 +3458,12 @@ def breaking_image(row):
     else:
         sem = _TOPIC.sem_choice(slug, title, summary, category, kind='sd') if _TOPIC else None
         result = ''
+        selected = str((sem or {}).get('image') or '')
+        if selected.startswith('/img/kaynak/sd/') and '..' not in selected:
+            selected_slug = selected.rsplit('/', 1)[-1].replace('.webp', '')
+            if selected_slug and _kaynak_load('approved').get('sd/' + selected_slug) is True and os.path.isfile(os.path.join(ROOT, selected.lstrip('/'))):
+                _SD_EDITORIAL_CACHE[key] = SITE + selected
+                return SITE + selected
         if sem:
             own_choice = owned_image_path(ROOT, slug, title, summary, category)
             # Kütüphanede karşılığı olmayan genel haberlerde başlığa özel temsili grafik.

@@ -15,9 +15,9 @@ VARIANTS = {
     'tenis': ['tenis-1', 'tenis-2'],
     'atletizm': ['atletizm-1'],
     'kaza': ['kaza', 'ambulans-1', 'ambulans-2'],
-    'trafik': ['trafik', 'trafik-2', 'otoyol-1', 'tramvay-1'],
+    'trafik': ['trafik', 'trafik-2', 'otoyol-1'],
     'otomobil': ['trafik'],
-    'toplu_tasima': ['tramvay-1'],
+    'toplu_tasima': ['trafik-2'],
     'kar': ['kar', 'kar-2', 'kar-3', 'kar-4'],
     'sel': ['sel-1', 'sel-2', 'hava'],
     'firtina': ['firtina'],
@@ -577,9 +577,45 @@ def sem_enforce(cat,title,summary='',category='',politics=False):
   return sport_pick(scores(title,summary)) if sport else 'gundem'
  return cat if cat in VARIANTS else CAT_NEUTRAL.get(cat_key(category),'gundem')
 
+# Tekrarlayan yanlış sınıflandırmalar: başlıktaki asıl konuya göre temsilî görsel.
+VARIANTS['gundem_istanbul'] = ['gundem-2', 'gundem']
+SEM_DESCRIPTIONS['gundem_istanbul'] = 'İstanbul şehir manzarası; İstanbul genel gündem haberleri'
+
+def thematic_image(key, title):
+ t=lower(title or '')
+ if 'galata köprüsü' in t and re.search(r'gazze|filistin',t):
+  if 'namaz' in t:
+   return ('din','/img/sd/cami-2.webp')
+  if 'spor dünyası' in t:
+   return ('din','/img/sd/cami-1.webp')
+  v=VARIANTS['gundem_istanbul']
+  return ('gundem_istanbul','/img/sd/'+v[fnv1a(str(key or title))%len(v)]+'.webp')
+ if re.search(r'zabıta|hijyen',t) and re.search(r'denetim|gıda|restoran|iş yerinde',t):
+  return ('market','/img/sd/ekonomi-3.webp')
+ if re.search(r'evde(?:ki)? |ev yangın|apartman(?:da|daki)? yangın|evde çıkan yangın',t+' ') and 'yangın' in t:
+  return ('yangin','/img/sd/yangin.webp')
+ if 'toplu taşıma' in t:
+  return ('toplu_tasima','/img/sd/trafik-2.webp')
+ if 'emekli maaş' in t:
+  return ('ekonomi','/img/sd/ekonomi-2.webp')
+ if 'motivasyon' in t and 'hedef' in t:
+  return ('kitap','/img/sd/kutuphane-1.webp')
+ if re.search(r'akşamdan kalma',t):
+  return ('saglik','/img/sd/saglik-2.webp')
+ return None
+
 def sem_choice(key,title,summary='',category='',kind=None):
  c=sem_get(str(key or ''),title,kind)
- if not c or c.get('confidence',0)<SEM_MIN_CONFIDENCE:return None
+ themed=thematic_image(key,title)
+ if not c or c.get('confidence',0)<SEM_MIN_CONFIDENCE:
+  if themed:
+   return {'category':themed[0],'image':themed[1],'slug':None,'person_or_null':None,'confidence':1,'politics':False}
+  return None
  out=dict(c)
  out['category']=sem_enforce(c.get('category'),title,summary,category,c.get('politics') is True)
+ if themed and not out.get('image'):
+  out['category']=themed[0]
+  out['image']=themed[1]
+  out['slug']=None
+  out['person_or_null']=None
  return out

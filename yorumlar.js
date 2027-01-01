@@ -126,6 +126,7 @@
 
   /* ---------- Yorum listesi ---------- */
   function renderList() {
+    if (!ui.list || !ui.count) return;
     ui.list.textContent = '';
     ui.count.textContent = '(' + comments.length + ')';
     comments.forEach(function (c) {
@@ -188,6 +189,7 @@
 
   var formMode = null;
   function renderForm(force) {
+    if (!ui.form) return;
     var mode = !authReady ? 'bekle' : (user ? 'uye:' + user.id + ':' + (currentId || '') : 'misafir');
     if (!force && mode === formMode) return;
     formMode = mode;

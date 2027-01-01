@@ -68,8 +68,22 @@ jobs:
             echo "changed=false" >> "$GITHUB_OUTPUT"; echo "Değişiklik yok."
           else
             git commit -m "Haberler, piyasa, astroloji ve hava durumu güncellendi $(date -u +'%Y-%m-%d %H:%M') UTC"
-            git pull --rebase -q origin main || true
-            git push
+            push_ok=false
+            for attempt in 1 2 3; do
+              if ! git pull --rebase --autostash -q origin main; then
+                if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
+                  git rebase --abort
+                fi
+                echo "origin/main ile eşitleme başarısız." >&2
+                exit 1
+              fi
+              if git push; then
+                push_ok=true
+                break
+              fi
+              if [ "$attempt" -lt 3 ]; then sleep 3; fi
+            done
+            if [ "$push_ok" != true ]; then exit 1; fi
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
