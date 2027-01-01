@@ -134,6 +134,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
 },
+"067eff370288cb67dfab427fb571cf6fd4f47308": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
 "07000cc4b1656a8794c18d54c948ad751491df0e": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -720,6 +726,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
 "strict": 2
 },
+"2624ffe5bbc1808167a74fb1a0ed2c64ffb8c7f4": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol üst köşesinde ve sondaj gemisinin üzerinde Türk bayrağı amblemi bulunmaktadır.",
+"strict": 2
+},
 "262d3e1a9628308c1ee9aba63cbee2e219f5b58d": {
 "model": "gemini-3.5-flash-lite",
 "ok": false,
@@ -911,6 +923,12 @@
 "reason": "Görseldeki Türk Lirası banknotlarının üzerinde '200' rakamları, 'TÜRKİYE CUMHURİYET MERKEZ BANKASI' yazısı ve banknotun ",
 "strict": 2
 },
+"2de2f99385a5e810b277038943bcd338dc4ffbfa": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
 "2e48934425922f666fe1d068788a1af48cfe8be8": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1035,6 +1053,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": false,
 "reason": "Görsel üzerinde haber başlığı, ekran yazısı ve resmi kurum amblemi (T.C. Hazine ve Maliye Bakanlığı) yer almaktadır."
+},
+"36443c719f88143bb4f98f3ee11c2059b5ec62cd": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Türk Lirası banknotları üzerinde 'Türkiye Cumhuriyet Merkez Bankası', '200', 'İki Yüz Türk Lirası' gibi yazılar",
+"strict": 2
 },
 "3651d14e55cc13cf3144aae5c91e8bf66b648131": {
 "model": "gemini-3.1-flash-lite",
@@ -2554,6 +2578,12 @@
 "ok": false,
 "reason": "Ekran üzerinde büyük Gemini marka logosu ve yazısı yer almaktadır."
 },
+"7d9114ff9b6b140528fd02273edfdf53f148a99a": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Belge üzerinde 'CONTRACT' yazısı ve imza alanı için 'Signature' ibaresi açıkça görülmektedir.",
+"strict": 2
+},
 "7d9f866aeae137cf3f9667f8b9c16f0302bf8822": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2776,6 +2806,12 @@
 "ok": false,
 "reason": "Sol üst köşede büyük 'MARKALAR DERNEĞİ' yazısı ve logosu yer almaktadır."
 },
+"8667218b3859b4713b1c3b800cf898e759dc9c9d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel sadece gece gökyüzünde patlayan havai fişekleri içermektedir; herhangi bir yazı, logo veya marka işareti bulunmam",
+"strict": 2
+},
 "8696ff88d63b82005c89f2b5b994cdcb7f5f1591": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -2872,6 +2908,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel, çeşitli olayları ve temaları (doğa, uzay, spor, bilim) temsil eden sanatsal bir kolajdır. İncelemeler sonucunda ",
+"strict": 2
+},
+"892b8da2a7e220b90641197cbc5bb8fa0abeae5c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
 "strict": 2
 },
 "897d713866efcab0175e64a5667b1a3d0529a8e4": {
@@ -3472,6 +3514,18 @@
 "reason": "Forma üzerinde 'AIA' yazısı, kol kısmında 'Cinch' logosu ve metni ile forma üreticisi logosu bulunmaktadır.",
 "strict": 2
 },
+"a682546a834840c960fe617d713bc5ae6b1d5909": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
+"a6f8be16a83b72fade1f0a6f124bffcb438d8ff2": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Belge üzerinde 'CONTRACT' yazısı ve imza alanı için 'Signature' ibaresi açıkça görülmektedir.",
+"strict": 2
+},
 "a7905019dd86dc13d4730b55a5ef38c31110d67d": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -3794,6 +3848,12 @@
 "ok": false,
 "reason": "Görselin sağ alt köşesinde haber ajansına ait bir logo ve metin bulunmaktadır."
 },
+"b54d5021fdf174e42be03fd3951779cfa9cbee10": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel sadece gece gökyüzünde patlayan havai fişekleri içermektedir; herhangi bir yazı, logo veya marka işareti bulunmam",
+"strict": 2
+},
 "b5877dfc9bf7eb0a35f2a9af449903d59f41e876": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -4101,6 +4161,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde haber bülteni formatında çok sayıda yazı, isim etiketleri, 'SON DURUM' başlığı ve CNN TÜRK logosu bulunmaktadır",
+"strict": 2
+},
+"c354ecdcf50305c4357c97576647b20bc7323962": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde tünel girişinin üzerinde Türkiye Cumhuriyeti bayrağı ve yanında bir kurum amblemi/logosu bulunmaktadır.",
 "strict": 2
 },
 "c3faed148f0ad1af15d886ba13e4710bd056e1c8": {
@@ -4642,6 +4708,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
 },
+"d8f6ad330d1f22134ebab614a11d2330c7b6519f": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Türk Lirası banknotları üzerinde 'Türkiye Cumhuriyet Merkez Bankası', '200', 'İki Yüz Türk Lirası' gibi yazılar",
+"strict": 2
+},
 "d918a6e1ad1dc5f73cdb398ca2caebde81e18b57": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -4675,6 +4747,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde ekran üzerinde 'T.C. MALIYE BAKANLIĞI' ve 'GELIR IDARESI BAŞKANLIĞI' yazıları, Gelir İdaresi Başkanlığı logosu,",
+"strict": 2
+},
+"da9f98e7e34d7e2abe888b9996f7748e64717125": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol üst köşesinde ve sondaj gemisinin üzerinde Türk bayrağı amblemi bulunmaktadır.",
 "strict": 2
 },
 "daaad72af87f5c60224772bd4ffa27e184e613f7": {
@@ -5086,6 +5164,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı, filigran veya metin bulunmamaktadır."
+},
+"ecb2d4bfbbf006af3be98b18c0077947ca376ca3": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde tünel girişinin üzerinde Türkiye Cumhuriyeti bayrağı ve yanında bir kurum amblemi/logosu bulunmaktadır.",
+"strict": 2
 },
 "ecfa9876b97504d7e9dc48f56f4fa200d4df3f93": {
 "model": "gemini-3.1-flash-lite",
