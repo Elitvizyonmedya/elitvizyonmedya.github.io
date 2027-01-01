@@ -2,15 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://elitvizyon.net/</loc>
-    <lastmod>2027-01-01T00:15:26+00:00</lastmod>
+    <lastmod>2027-01-01T00:20:28+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/son-dakika/</loc>
-    <lastmod>2027-01-01T00:15:26+00:00</lastmod>
+    <lastmod>2027-01-01T00:20:28+00:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/vali-davut-gul-taksim-de-yilbasi-guvenlik-onlemlerini-yerinde-incele-f3b861/</loc>
+    <lastmod>2027-01-01T00:10:00+00:00</lastmod>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/son-dakika/erzurum-da-tur-otobusu-sarampole-yuvarlandi-23-olu-26-yarali-f2b6de/</loc>
@@ -308,43 +313,38 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://elitvizyon.net/son-dakika/erzurum-artvin-karayolunda-otobus-kazasi-cok-sayida-olu-ve-yarali-va-b3831e/</loc>
-    <lastmod>2026-12-31T07:51:41+00:00</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://elitvizyon.net/gundem/</loc>
-    <lastmod>2027-01-01T00:15:26+00:00</lastmod>
+    <lastmod>2027-01-01T00:20:28+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/dunya/</loc>
-    <lastmod>2027-01-01T00:15:26+00:00</lastmod>
+    <lastmod>2027-01-01T00:20:28+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/ekonomi/</loc>
-    <lastmod>2027-01-01T00:15:26+00:00</lastmod>
+    <lastmod>2027-01-01T00:20:28+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/spor/</loc>
-    <lastmod>2027-01-01T00:15:26+00:00</lastmod>
+    <lastmod>2027-01-01T00:20:28+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/teknoloji/</loc>
-    <lastmod>2027-01-01T00:15:26+00:00</lastmod>
+    <lastmod>2027-01-01T00:20:28+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/magazin/</loc>
-    <lastmod>2027-01-01T00:15:26+00:00</lastmod>
+    <lastmod>2027-01-01T00:20:28+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -1245,85 +1245,85 @@
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/</loc>
-    <lastmod>2027-01-01T00:10:48+00:00</lastmod>
+    <lastmod>2027-01-01T00:15:55+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/koc/</loc>
-    <lastmod>2027-01-01T00:10:48+00:00</lastmod>
+    <lastmod>2027-01-01T00:15:55+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/boga/</loc>
-    <lastmod>2027-01-01T00:10:48+00:00</lastmod>
+    <lastmod>2027-01-01T00:15:55+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/ikizler/</loc>
-    <lastmod>2027-01-01T00:10:48+00:00</lastmod>
+    <lastmod>2027-01-01T00:15:55+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/yengec/</loc>
-    <lastmod>2027-01-01T00:10:48+00:00</lastmod>
+    <lastmod>2027-01-01T00:15:55+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/aslan/</loc>
-    <lastmod>2027-01-01T00:10:48+00:00</lastmod>
+    <lastmod>2027-01-01T00:15:55+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/basak/</loc>
-    <lastmod>2027-01-01T00:10:48+00:00</lastmod>
+    <lastmod>2027-01-01T00:15:55+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/terazi/</loc>
-    <lastmod>2027-01-01T00:10:48+00:00</lastmod>
+    <lastmod>2027-01-01T00:15:55+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/akrep/</loc>
-    <lastmod>2027-01-01T00:10:48+00:00</lastmod>
+    <lastmod>2027-01-01T00:15:55+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/yay/</loc>
-    <lastmod>2027-01-01T00:10:48+00:00</lastmod>
+    <lastmod>2027-01-01T00:15:55+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/oglak/</loc>
-    <lastmod>2027-01-01T00:10:48+00:00</lastmod>
+    <lastmod>2027-01-01T00:15:55+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/kova/</loc>
-    <lastmod>2027-01-01T00:10:48+00:00</lastmod>
+    <lastmod>2027-01-01T00:15:55+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/astroloji/balik/</loc>
-    <lastmod>2027-01-01T00:10:48+00:00</lastmod>
+    <lastmod>2027-01-01T00:15:55+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://elitvizyon.net/son-depremler/</loc>
-    <lastmod>2027-01-01T00:15:33+00:00</lastmod>
+    <lastmod>2027-01-01T00:20:38+00:00</lastmod>
     <changefreq>always</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1563,6 +1563,11 @@
   <url>
     <loc>https://elitvizyon.net/haber/3afa3f0b3c64285d/</loc>
     <lastmod>2026-12-31T08:18:06+00:00</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/son-dakika/erzurum-artvin-karayolunda-otobus-kazasi-cok-sayida-olu-ve-yarali-va-b3831e/</loc>
+    <lastmod>2026-12-31T07:51:41+00:00</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
