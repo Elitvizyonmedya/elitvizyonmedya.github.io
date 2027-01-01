@@ -148,6 +148,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır; sadece büyüteç altında iğnelenmiş çekirgele",
 "strict": 2
 },
+"09b3086ca91b6b5cd4a45d463f9d64fc975bbe48": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "09ef034982e8dd8b69ff94a3ac5ddf391e907954": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -440,6 +446,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant, tarih/saat veya benzeri bir logo/yazı bulunmamakt"
+},
+"1cac8bd0e5a48961680ea3fd9e551716fa2872cb": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "1cc41c7b36b94d616c05d4c5ed05a1ce875c81d2": {
 "model": "gemini-3.1-flash-lite",
@@ -838,6 +850,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"360665f9f02e2dfe5514234a5a1e70bb4eda68e1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "36384537f5fa77ffc1dae3eaf9832070a3b7fa5d": {
 "model": "gemini-3.5-flash-lite",
@@ -1282,6 +1300,12 @@
 "model": "gemini-flash-lite-latest",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"4f590965ace69ebced6e38a9b4a24a16948265d0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "4f8ced39bf87d48a1f3a9cc54d454fec0e0ed0b2": {
 "model": "gemini-3.1-flash-lite",
@@ -2334,6 +2358,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
 },
+"8ea7423fb83ad1d7b524b499434ced33520f82f1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "8f442ffe803b545d94f1de178e404689f2da9cc9": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -3104,6 +3134,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Erkeğin giydiği gri sweatshirt'ün göğüs kısmında, hastane yatağının metal korkuluğunun hemen üzerinde 'ESPA' yazısı kısm",
+"strict": 2
+},
+"bbffa1df5ca0a2219ec1792effdc1a8651e4649b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
 "bc04ebdea4a868dabce4782f91c13030f90db8a2": {

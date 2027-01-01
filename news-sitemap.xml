@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/79f2d1a6d54d565b/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T03:31:00+03:00</news:publication_date>
+      <news:title>Bakan Göktaş Darülaceze sakinlerini ziyaret etti</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/vali-davut-gul-taksim-de-yilbasi-guvenlik-onlemlerini-yerinde-incele-f3b861/</loc>
     <news:news>
       <news:publication>
@@ -244,6 +255,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://elitvizyon.net/haber/a158ee22ccbcd1a3/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T23:16:22+03:00</news:publication_date>
+      <news:title>Kahramanmaraş&#x27;ta Alışveriş Merkezinin Depolarında Yangın Çıktı</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/haber/7ec5bb4ffe25569a/</loc>
     <news:news>
       <news:publication>
@@ -263,6 +285,17 @@
       </news:publication>
       <news:publication_date>2026-12-31T23:13:00+03:00</news:publication_date>
       <news:title>Cumhurbaşkanı Erdoğan&#x27;ın 2026 yılındaki yoğun diplomasi ve çalışma temposu açıklandı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/1224793654f6361c/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T23:06:14+03:00</news:publication_date>
+      <news:title>Emel Sayın&#x27;dan Tarık Akan açıklaması</news:title>
     </news:news>
   </url>
   <url>
@@ -6665,17 +6698,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T06:28:00+03:00</news:publication_date>
       <news:title>Harry Potter dizisi izlenme rekorları kırıyor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/son-dakika/ingiltere-de-cocuklarin-ebeveynlerine-karsi-isledigi-suclar-5-kattan-61b53f/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T05:32:50+03:00</news:publication_date>
-      <news:title>İngiltere&#x27;de çocukların ebeveynlerine karşı işlediği suçlar 5 kattan fazla arttı</news:title>
     </news:news>
   </url>
 </urlset>
