@@ -236,6 +236,12 @@
 "reason": "Kişinin ceket yakasında Türkiye Cumhuriyeti bayrağı rozeti bulunmaktadır.",
 "strict": 2
 },
+"0a6a5fec631196504e70969f9ed908ae6387fcc8": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "0af7a2081c73992d95c637d24282aa8b269fb35c": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -3455,6 +3461,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya metin bulunmamaktadır."
+},
+"9f3c0157610b388204164c9cdf5c30bf25ffa68b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "9fd99f2025e3edf389527de7e76134c85ff139ed": {
 "model": "gemini-3.5-flash-lite",
