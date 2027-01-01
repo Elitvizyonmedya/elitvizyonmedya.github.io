@@ -20,6 +20,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, filigran, haber bandı veya büyük bir marka amblemi bulunmamaktadır."
 },
+"00de6aa542c23340f65f26e4c781c73d330bbc9c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "01093494389585b5a8c553ac390f7ee12173767b": {
 "model": "gemini-flash-lite-latest",
 "ok": true,
@@ -146,6 +152,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır; sadece büyüteç altında iğnelenmiş çekirgele",
+"strict": 2
+},
+"09b12927edcfde35e427a9eb38759791e804cb96": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde haber bülteni formatında çok sayıda yazı, isim etiketleri, 'SON DURUM' başlığı ve CNN TÜRK logosu bulunmaktadır",
 "strict": 2
 },
 "09b3086ca91b6b5cd4a45d463f9d64fc975bbe48": {
@@ -858,6 +870,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
 },
+"32ae519a303a859f1890730935f6d50c48edb7fd": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin arka planında büyük puntolarla yazılmış metinler ve mikrofon üzerinde CNN TÜRK logosu bulunmaktadır.",
+"strict": 2
+},
 "32f48fc6abcfbc10f178c6f5a911bfcba045b8d7": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -888,6 +906,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin sağ tarafında arka planda bir belediye logosu ve üzerinde yazı bulunmaktadır.",
+"strict": 2
+},
+"348bede50a76b6f6de7a6802647418c60b6fb22a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
 "34bf06ac209895f389a684dfe46c8ebe896ff2ab": {
@@ -1000,6 +1024,12 @@
 "reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
 "strict": 2
 },
+"3a7e7ca5293a8ffd806faea29e863a6f88ea82a7": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
 "3a8fc93e635907784869df50645f65cafecabdc6": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1073,6 +1103,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Televizyon ekranında maç yayınına ait skor tabelası ve grafikler yer almaktadır."
+},
+"3f0775b585d995d9347ba9841227ea762ebc4480": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Emmanuel Macron'un ceketinin yakasında Fransa'nın resmi nişanı olan Légion d'honneur rozeti bulunmaktadır.",
+"strict": 2
 },
 "3f6200bb78fea2063935ff42e0b33d38b6ac0c0e": {
 "model": "gemini-3.1-flash-lite",
@@ -1292,6 +1328,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde klavye tuşları üzerindeki harfler, 'Gemini' yazısı ve Gemini logosu bulunmaktadır.",
+"strict": 2
+},
+"4a45d3daa744952860ecbbe1693fc7a4b8eb1f07": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Galatasaray futbol kulübünün logosu ve Türk bayrağı amblemi bulunmaktadır.",
 "strict": 2
 },
 "4a64a9b2cbb62fd5940441d8fcbc29cf3fbff1b9": {
@@ -1640,6 +1682,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran veya haber bandı bulunmamaktadır. Ekipman üzerinde"
+},
+"5ddfc659ad910b04a55f64c637805d7458672dd4": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Emmanuel Macron'un ceketinin yakasında Fransa'nın resmi nişanı olan Légion d'honneur rozeti bulunmaktadır.",
+"strict": 2
 },
 "5eb2c5f3e71e833959319218e6b10b7d799dd355": {
 "model": "gemini-3.5-flash-lite",
@@ -2782,6 +2830,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmuyor."
 },
+"99721bd578244f0311df9ab8903850528eba533a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
 "998713f23debb25d42e758433c209bc672ec088a": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2791,6 +2845,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"99c4dd6f857cdb2c4215570565ac11ce8b804d91": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin arka planında büyük puntolarla yazılmış metinler ve mikrofon üzerinde CNN TÜRK logosu bulunmaktadır.",
+"strict": 2
 },
 "9a3f269f99a234321e0f8adf006c2b4b3f8bbf6f": {
 "model": "gemini-flash-lite-latest",
@@ -2962,6 +3022,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı, haber ajansı logosu, filigran veya haber bandı bulunmamaktadır. Kişinin üzerindeki kıya"
 },
+"a23be7d25ef01da3dfc1a4a6c016ca3b2af2c5f6": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Forma üzerinde 'AIA' yazısı, kol kısmında 'Cinch' logosu ve metni ile forma üreticisi logosu bulunmaktadır.",
+"strict": 2
+},
 "a2c8e1f47fbd2d47ec986e32fcb81359ed013a3e": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3021,6 +3087,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, filigran, alt bant veya metin bulunmamaktadır."
+},
+"a612d0202dbbd65d2044ceae083059aa713e9314": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Forma üzerinde 'AIA' yazısı, kol kısmında 'Cinch' logosu ve metni ile forma üreticisi logosu bulunmaktadır.",
+"strict": 2
 },
 "a7905019dd86dc13d4730b55a5ef38c31110d67d": {
 "model": "gemini-3.1-flash-lite",
@@ -3229,6 +3301,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"b10d857e18d98df443a3955d6488c45a9036d721": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Galatasaray futbol kulübünün logosu ve Türk bayrağı amblemi bulunmaktadır.",
+"strict": 2
 },
 "b11af8933a2c391eabb8171129f6334e60a2fbb8": {
 "model": "gemini-3.1-flash-lite",
@@ -3568,6 +3646,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"c3307f5a27e600d6696ea766a0ebb178299abf35": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde haber bülteni formatında çok sayıda yazı, isim etiketleri, 'SON DURUM' başlığı ve CNN TÜRK logosu bulunmaktadır",
+"strict": 2
 },
 "c3faed148f0ad1af15d886ba13e4710bd056e1c8": {
 "model": "gemini-3.1-flash-lite",
@@ -3974,6 +4058,12 @@
 "reason": "Otobüsün ön camında güzergah yazısı, gövdesinde İETT ve İstanbul Büyükşehir Belediyesi logoları, ayrıca plaka bilgisi bu",
 "strict": 2
 },
+"d6dd54b81a957d17b111fb072b0128345bba3b1e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ alt kısmında 'PROF. DR. HALUK GÖRGÜ' şeklinde bir isim yazısı bulunmaktadır.",
+"strict": 2
+},
 "d6f6b77028898450ff4a334ba3ca2b61ea843918": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -4130,6 +4220,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"dd33bdc749285e343cba0b7539c041812c3a78f0": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ alt kısmında 'PROF. DR. HALUK GÖRGÜ' şeklinde bir isim yazısı bulunmaktadır.",
+"strict": 2
 },
 "dd74a93b0069d45d554decc9e1e73d93458faca3": {
 "model": "gemini-3.1-flash-lite",
