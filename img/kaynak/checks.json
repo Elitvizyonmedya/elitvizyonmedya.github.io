@@ -3704,6 +3704,12 @@
 "reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Dizüstü bilgisayar ekranında belirsiz bir ışık yansıması olsa da, ",
 "strict": 2
 },
+"b11e7d255dc355a4a8c8ef44d50a25e3b3f7dbf7": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır; sadece bir sismograf cihazı ve kağıt üzerin",
+"strict": 2
+},
 "b1514a72fd27a19e8d4800df960c38688ff11743": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -5272,6 +5278,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde TV kanalı veya ajans logosu, alt bant veya filigran bulunmamaktadır. Sağ taraftaki dev ekran üzerindeki 'Borsa "
+},
+"f5bdaa590c91cb1f2e36a67304261965d3630bef": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır; sadece bir sismograf cihazı ve kağıt üzerin",
+"strict": 2
 },
 "f5bf0973446130283f63a9b75246902188c1b87b": {
 "model": "gemini-3.5-flash-lite",

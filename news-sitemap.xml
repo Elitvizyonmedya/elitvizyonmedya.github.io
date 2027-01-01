@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/son-dakika/uludag-da-yeni-yil-yogunlugu-yasaniyor-a9ad51/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T15:02:41+03:00</news:publication_date>
+      <news:title>Uludağ&#x27;da yeni yıl yoğunluğu yaşanıyor</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/afad-2026-yili-calismalarini-duyurdu-11-yeni-istasyon-kuruldu-be81f6/</loc>
     <news:news>
       <news:publication>
@@ -4949,28 +4960,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T15:12:00+03:00</news:publication_date>
       <news:title>İsrail&#x27;den Suriye&#x27;den kısmi çekilme iddialarına yalanlama</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/64fecb74b16c1777/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T15:08:18+03:00</news:publication_date>
-      <news:title>Kuzey Kore lideri Kim&#x27;den ABD açıklaması ve Küba tepkisi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/118ca539704a9d99/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T15:03:39+03:00</news:publication_date>
-      <news:title>Romelu Lukaku Celta Vigo ile anlaştı</news:title>
     </news:news>
   </url>
 </urlset>
