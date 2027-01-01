@@ -565,6 +565,12 @@
 "reason": "Görselin sol tarafında bulunan beyaz hediye çantasının üzerinde kısmen görünen bir marka logosu ve harf bulunmaktadır.",
 "strict": 2
 },
+"19f1f7d79a3cab7a9f67e9e30661e7b1f5a24516": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Ediz Gürel'in boynundaki yaka kartı askısında ve arka plandaki yeşil panoda satranç turnuvalarına ait logolar v",
+"strict": 2
+},
 "1a05dea35be73f233f2a29d9fdf65758ae9d7db6": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2881,6 +2887,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin üzerinde 'TÜRKİYE CUMHURİYETİ CUMHURBAŞKANLIĞI İLETİŞİM BAŞKANLIĞI' yazısı ve kurumsal amblemi yer almaktadır."
+},
+"81328cee6779aa103b5078c45fe6deeade94e918": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Ediz Gürel'in boynundaki yaka kartı askısında ve arka plandaki yeşil panoda satranç turnuvalarına ait logolar v",
+"strict": 2
 },
 "81799bccc370a3ab3ef814cdab1b3f686b06a721": {
 "model": "gemini-3.1-flash-lite",
@@ -6099,6 +6111,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel, Avro Bölgesi'ni temsil eden Avrupa Birliği bayrağını göstermektedir."
+},
+"uyum-0d01c4b1020b880e290424176a6bfcd0048864ca": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde Ediz Gürel'in boynundaki yaka kartı askısında ve arka plandaki yeşil panoda satranç turnuvalarına ait logolar v"
 },
 "uyum-174223df111402466efe5e92fc3a722b66efee33": {
 "model": "gemini-3.1-flash-lite",
