@@ -2418,6 +2418,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
 },
+"7cfcb5045e73d7896d10b90222dcc59acde0be8f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
 "7d360e6061a35318d3aa20002396231bc351e53e": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -5268,6 +5274,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"fd2065c6e988aef9d9cf5177facb2cd993a81627": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
 "strict": 2
 },
 "fd4607c813266c5a5a2f2cc05d94241ae9285c7d": {
