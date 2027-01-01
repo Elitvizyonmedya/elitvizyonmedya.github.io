@@ -2408,8 +2408,6 @@ def _cat_nav(active=None):
             links.append('<a href="/kose-yazilari/"' + (' class="on" aria-current="page"' if active == 'kose-yazilari' else '') + '>Köşe Yazıları</a>')
     links.append(f'<a href="{ROPORTAJ_URL}">Röportajlar</a>')
     links.append('<a href="/astroloji/"' + (' class="on" aria-current="page"' if active == 'astroloji' else '') + '>Astroloji</a>')
-    links.append('<a href="/son-depremler/"' + (' class="on" aria-current="page"' if active == 'son-depremler' else '') + '>Son Depremler</a>')
-    links.append('<a href="/canli-kameralar/"' + (' class="on" aria-current="page"' if active == 'canli-kameralar' else '') + '>Canlı Kameralar</a>')
     return '<nav class="cat-nav" aria-label="Kategoriler"><div class="wrap cat-nav-in">' + ''.join(links) + '</div></nav>'
 
 def _ozel_strip():
