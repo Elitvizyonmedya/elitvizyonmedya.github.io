@@ -1,4 +1,10 @@
 {
+"000b21e95d26249c856b682ef8439ccc77f6a33e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Dalgıcın kıyafetinin göğüs kısmında 'SEE-SUB' yazısı ve logosu bulunmaktadır.",
+"strict": 2
+},
 "000dd2f37f349e09be10640e00030453a35d00a7": {
 "model": "gemini-3-flash-preview",
 "ok": true,
@@ -52,10 +58,22 @@
 "ok": false,
 "reason": "Sol üst köşede büyük resmi kurum amblemi (filigran/logo) yer alıyor."
 },
+"029099d4407bdd4294f4a8c8237f5315ce3cc45b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "029c366471009d943f06c7313fc9756936874beb": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"03176e97a9b7ff5147035fc37536d7082775d148": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin ceket yakasında Türk bayrağı rozeti bulunmaktadır.",
+"strict": 2
 },
 "040c22c27f278813f4a291d5c6aba92c45f35be5": {
 "model": "gemini-3.1-flash-lite",
@@ -152,6 +170,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır; sadece büyüteç altında iğnelenmiş çekirgele",
+"strict": 2
+},
+"099690f50c81cabb8f9f0e1ed9d3507431e840af": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde mikrofon süngerleri üzerinde TRT, Haber Global ve diğer medya kuruluşlarına ait logo ve yazılar bulunmaktadır.",
 "strict": 2
 },
 "09b12927edcfde35e427a9eb38759791e804cb96": {
@@ -485,6 +509,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"1b808121f156656b61898f0fe0eb3125ef77a0f7": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "1c03ec95abe245865fc63406a77a1116acb18584": {
 "model": "gemini-3.1-flash-lite",
@@ -999,6 +1029,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya büyük marka logosu bulunmamaktadır."
 },
+"3740978153ff2af41616a75de8d54d223a3f52e9": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde futbolcuların formalarında marka logoları (Umbro, Euroil), stadyum çevresindeki reklam panolarında yazılar (Zir",
+"strict": 2
+},
 "3758f6246e23f5e8402d491539018b2de96c527c": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -1065,6 +1101,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin merkezinde büyük bir marka logosu ve ismi yer almaktadır."
+},
+"399f9649bb7720e9e6159ffb119ce48d7347c224": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır.",
+"strict": 2
 },
 "39cd2643a58d6226e589cacaaf7b5c77bc859737": {
 "model": "gemini-3.1-flash-lite",
@@ -1260,6 +1302,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Görevlilerin üzerindeki ünifor"
+},
+"4462aa6898326751f525f38fb4a065e7d5c6fca7": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde trenin ön kısmında 'YHT' yazısı ve TCDD Taşımacılık logosu ile yazısı bulunmaktadır.",
+"strict": 2
 },
 "4496ea30e2b7cf6478cdaa9570c907287a0d3514": {
 "model": "gemini-3.1-flash-lite",
@@ -2533,6 +2581,12 @@
 "reason": "Görselin alt kısmındaki platform üzerinde 'FİLİSTİN ÖZGÜR OLANA KADAR' yazısı açıkça okunmaktadır.",
 "strict": 2
 },
+"81ee75ab7b939ef5c81bbf2b61e121e3676da405": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ orta kısmında, ağaçların arkasındaki binanın üzerinde beyaz renkli, okunabilir harfler ve grafiksel semboll",
+"strict": 2
+},
 "820f627ec4ad3543128c7a2a663a7e024aaf8109": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -3039,6 +3093,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmuyor."
+},
+"993b7aeebcfa9c9d986bd67cd682866653f87da2": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin ceket yakasında Türk bayrağı rozeti bulunmaktadır.",
+"strict": 2
 },
 "99721bd578244f0311df9ab8903850528eba533a": {
 "model": "gemini-3.1-flash-lite",
@@ -3766,6 +3826,12 @@
 "ok": false,
 "reason": "Görselin merkezinde büyük bir Google marka logosu bulunmaktadır."
 },
+"bb814a5f6744bff7a0e10c053c38a8745996b423": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Dalgıcın kıyafetinin göğüs kısmında 'SEE-SUB' yazısı ve logosu bulunmaktadır.",
+"strict": 2
+},
 "bbcb398f03ff9a5539b29877391e6d33f21e2ad9": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3950,6 +4016,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde kürsü üzerinde T.C. İçişleri Bakanlığı logosu ve yazısı, ayrıca arka planda jandarma araçları üzerinde jandarma",
+"strict": 2
+},
+"c454cc10447389920827179d8174c6508a0e3a82": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ orta kısmında, ağaçların arkasındaki binanın üzerinde beyaz renkli, okunabilir harfler ve grafiksel semboll",
 "strict": 2
 },
 "c4b5fcbd3cf50063f2752dd51e04dc32a3a5aee5": {
@@ -4256,6 +4328,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde BDDK logosu ve 'BANKACILIK DÜZENLEME VE DENETLEME KURUMU' yazısı açıkça yer almaktadır.",
+"strict": 2
+},
+"d270699413cd9ec6409c743cd8d72f2955d02100": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde mikrofon süngerleri üzerinde TRT, Haber Global ve diğer medya kuruluşlarına ait logo ve yazılar bulunmaktadır.",
 "strict": 2
 },
 "d275af49247a62a5b05fedc559fd5633659c7eb0": {
@@ -4637,6 +4715,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
 },
+"e0e6d3fe3427508dd0970395e1952e98775c3f1b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır.",
+"strict": 2
+},
 "e152ec76805fc71ce893609bbd00257595ff4ea3": {
 "model": "gemini-3-flash-preview",
 "ok": false,
@@ -4680,6 +4764,18 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin arka planındaki ekranlarda Corendon ve Alanyaspor logoları ile çeşitli sponsor logoları yer almaktadır."
+},
+"e3037160ee4bfaeaee9cc91bcf21a16c992b4494": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde trenin ön kısmında 'YHT' yazısı ve TCDD Taşımacılık logosu ile yazısı bulunmaktadır.",
+"strict": 2
+},
+"e3a691458f9445ab4d27b121d4c64bab6f34fb83": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde futbolcuların formalarında marka logoları (Umbro, Euroil), stadyum çevresindeki reklam panolarında yazılar (Zir",
+"strict": 2
 },
 "e3bdff9478938dd40477d68101c08e2460fb3b7f": {
 "model": "gemini-3.1-flash-lite",
