@@ -2325,7 +2325,7 @@ def render_article_page(aid, it, cat_id, entries):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=40">
+<link rel="stylesheet" href="/style.css?v=43">
 <style>{SEO_CSS}{SHARE_CSS}{CAT_CSS}</style>
 <script type="application/ld+json">{_jsonld(ld)}</script>
 <script type="application/ld+json">{_jsonld(bc)}</script>
@@ -2404,11 +2404,12 @@ def _cat_nav(active=None):
     for slug, name, _ in CAT_HUBS:
         cur = ' class="on" aria-current="page"' if slug == active else ''
         links.append(f'<a href="/{slug}/"{cur}>{_e(name)}</a>')
+        if slug == 'gundem':
+            links.append('<a href="/kose-yazilari/"' + (' class="on" aria-current="page"' if active == 'kose-yazilari' else '') + '>Köşe Yazıları</a>')
     links.append(f'<a href="{ROPORTAJ_URL}">Röportajlar</a>')
     links.append('<a href="/astroloji/"' + (' class="on" aria-current="page"' if active == 'astroloji' else '') + '>Astroloji</a>')
     links.append('<a href="/son-depremler/"' + (' class="on" aria-current="page"' if active == 'son-depremler' else '') + '>Son Depremler</a>')
     links.append('<a href="/canli-kameralar/"' + (' class="on" aria-current="page"' if active == 'canli-kameralar' else '') + '>Canlı Kameralar</a>')
-    links.append(f'<a href="{KOSE_URL}">Köşe Yazıları</a>')
     return '<nav class="cat-nav" aria-label="Kategoriler"><div class="wrap cat-nav-in">' + ''.join(links) + '</div></nav>'
 
 def _ozel_strip():
@@ -2671,7 +2672,7 @@ def render_category_page(slug, news, entries):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=43">
 <style>{SEO_CSS}{CAT_CSS}</style>
 <script type="application/ld+json">{_jsonld(coll)}</script>
 <script type="application/ld+json">{_jsonld(bc)}</script>
@@ -2696,7 +2697,7 @@ def render_category_page(slug, news, entries):
   </div>
   {_ozel_strip()}
 </main>
-<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/canli-kameralar/">Canlı Kameralar</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a><a href="{KOSE_URL}">Köşe Yazıları</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
+<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/canli-kameralar/">Canlı Kameralar</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a><a href="/kose-yazilari/">Köşe Yazıları</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
 <script>{beacon}</script>
 </body>
 </html>
@@ -3783,7 +3784,7 @@ def render_breaking_article_page(row, all_rows):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=40">
+<link rel="stylesheet" href="/style.css?v=43">
 <style>{SEO_CSS}{CAT_CSS}{BREAKING_CSS}</style>
 <script type="application/ld+json">{_jsonld(ld)}</script>
 <script type="application/ld+json">{_jsonld(bc)}</script>
@@ -3820,7 +3821,7 @@ def render_breaking_article_page(row, all_rows):
   </div>
   {_ozel_strip()}
 </main>
-<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/canli-kameralar/">Canlı Kameralar</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a><a href="{KOSE_URL}">Köşe Yazıları</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
+<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/canli-kameralar/">Canlı Kameralar</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a><a href="/kose-yazilari/">Köşe Yazıları</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
 <script>{beacon}</script>
 </body>
 </html>
@@ -4184,7 +4185,7 @@ def render_breaking_hub_page(rows):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=40">
+<link rel="stylesheet" href="/style.css?v=43">
 <style>{SEO_CSS}{CAT_CSS}{BREAKING_CSS}</style>
 <script type="application/ld+json">{_jsonld(coll)}</script>
 <script type="application/ld+json">{_jsonld(bc)}</script>
@@ -4224,7 +4225,7 @@ def render_breaking_hub_page(rows):
   </div>
   {_ozel_strip()}
 </main>
-<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/canli-kameralar/">Canlı Kameralar</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a><a href="{KOSE_URL}">Köşe Yazıları</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
+<footer class="sh-foot"><div class="wrap"><nav class="sh-foot-links" aria-label="Kurumsal"><a href="/canli-kameralar/">Canlı Kameralar</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a><a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a><a href="/roportaj/">Röportajlar</a><a href="/kose-yazilari/">Köşe Yazıları</a></nav><div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>
 <script>{live_js}</script>
 <script>{beacon}</script>
 </body>
@@ -4661,6 +4662,7 @@ def render_home_crawl_links(root):
         _write_if_changed(path, new)
     # Köşe yazıları: ana sayfadaki Köşe Yazıları bölümüne gerçek sayfa bağlantıları (JS gelene kadar görünür olsun)
     render_home_kose_links(root)
+    render_home_column_block(root)
     # Röportajlar: ana sayfadaki RÖPORTAJLAR bandı (Yazarlar bandının altında) roportajlar.json'dan yenilenir
     try:
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -4680,6 +4682,32 @@ def render_home_crawl_links(root):
     n_sd = sum(1 for x in items if x['sd'])
     print(f'Ana sayfa bağlantıları: {len(items)} haber ({n_sd} son dakika) index.html içine yazıldı{" (güncellendi)" if new != doc else ""}.')
     return True
+
+def _home_column_cards(items):
+    cards = []
+    for x in items[:3]:
+        src = x.get('image') or ''
+        img = (f'<img src="{html.escape(src, quote=True)}" alt="" width="640" height="400" loading="lazy" decoding="async">'
+               if src else '')
+        meta = x['yazar'] + (' · ' + _home_kose_date(x['tarih']) if x.get('tarih') else '')
+        cards.append(
+            f'<a class="card-n" href="{html.escape(x["href"], quote=True)}"><span class="im">{img}</span>'
+            f'<span class="tx"><h3>{html.escape(x["title"], quote=False)}</h3>'
+            f'<span class="tag">{html.escape(meta, quote=False)}</span>'
+            f'<p class="sum">{html.escape(x.get("ozet") or "", quote=False)}</p></span></a>')
+    return ''.join(cards)
+
+def render_home_column_block(root):
+    items = _home_kose_items(root)
+    if not items:
+        return
+    path = os.path.join(root, 'index.html')
+    with open(path, encoding='utf-8') as f:
+        doc = f.read()
+    new = re.sub(r'(<div class="grid g3" id="homeKoseYazilariList">).*?(</div>)',
+                 lambda m: m.group(1) + _home_column_cards(items) + m.group(2), doc, count=1, flags=re.S)
+    if new != doc:
+        _write_if_changed(path, new)
 
 def render_home_kose_links(root):
     """Ana sayfadaki Yazarlar bandına (#koseYazilari, SICAK GÜNDEM'in altında) her yazarın en yeni yazısının kartını yazar."""
@@ -5448,7 +5476,7 @@ def _site_footer():
             f'<a href="/son-dakika/">Son Dakika</a><a href="/astroloji/">Astroloji</a><a href="/son-depremler/">Son Depremler</a>'
             f'<a href="/canli-kameralar/">Canlı Kameralar</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik Politikası</a>'
             f'<a href="/cerez-politikasi/">Çerez Politikası</a><a href="/kullanim-kosullari/">Kullanım Koşulları</a>'
-            f'<a href="/roportaj/">Röportajlar</a><a href="{KOSE_URL}">Köşe Yazıları</a></nav>'
+            f'<a href="/roportaj/">Röportajlar</a><a href="/kose-yazilari/">Köşe Yazıları</a></nav>'
             f'<div>© {datetime.now(IST).year} <a href="/">Elit Vizyon Medya</a> · İstanbul, Beşiktaş</div></div></footer>')
 
 
@@ -5499,7 +5527,7 @@ def _head_common(title, desc, url, og_type='website', extra_ld=()):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=43">
 {ld}"""
 
 

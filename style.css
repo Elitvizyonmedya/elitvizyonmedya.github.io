@@ -871,3 +871,14 @@ html.splash-on{overflow:hidden}
  .slider > .arr{top:48px;width:36px;height:36px}
  .slider > .arr.l{left:auto;right:52px}
 }
+
+#homeKoseYazilari .card-n .im img{object-position:center 30%}
+#homeKoseYazilari .card-n:hover .im img{transform:none}
+
+@media (max-width:699px){
+ nav.cats .cats-in,nav.cat-nav .cat-nav-in{gap:0}
+ nav.cats .cats-in a,nav.cat-nav .cat-nav-in a{font-size:.95rem;letter-spacing:0;padding-left:6px;padding-right:6px}
+}
+@media (max-width:374px){
+ nav.cats .cats-in a,nav.cat-nav .cat-nav-in a{font-size:.84rem;padding-left:4px;padding-right:4px}
+}

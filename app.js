@@ -398,6 +398,21 @@
         if (home._yzUpd) home._yzUpd();
       }
     }
+    var columnBlock = $('homeKoseYazilariList');
+    if (columnBlock && YAZI.length) {
+      var columnCards = YAZI.filter(function (y) {
+        return /^[a-z0-9-]+$/.test(String(y.yazarSlug || '')) && /^[a-z0-9-]+$/.test(String(y.slug || ''));
+      }).slice(0, 3).map(function (y) {
+        var src = imgSrc(y.kapak);
+        if (src && !/^https:/i.test(src)) src = '/' + src.replace(/^\/+/, '');
+        var meta = [y.yazar, yaziDate(y.tarih)].filter(Boolean).join(' · ');
+        return '<a class="card-n" href="/kose-yazilari/' + esc(y.yazarSlug) + '/' + esc(y.slug) + '/"><span class="im">' +
+          (src ? '<img src="' + esc(src) + '" alt="" width="640" height="400" loading="lazy" decoding="async">' : '') +
+          '</span><span class="tx"><h3>' + esc(y.baslik || '') + '</h3><span class="tag">' + esc(meta) + '</span>' +
+          '<p class="sum">' + esc(y.ozet || '') + '</p></span></a>';
+      });
+      if (columnCards.length) columnBlock.innerHTML = columnCards.join('');
+    }
   }
   yazarNav();
   function showKose() {
