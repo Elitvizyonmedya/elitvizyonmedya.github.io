@@ -162,6 +162,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
 },
+"07b7db3b682384d19b24b9ef277314c5298c159a": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görseldeki Türk Lirası banknotlarının üzerinde '200', '100', 'TÜRKİYE CUMHURİYET MERKEZ BANKASI' gibi yazılar ve banknot",
+"strict": 2
+},
 "07d744e346e298727b2ba0e00c4bb48aa557964e": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -300,6 +306,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant, tarih/saat damgası veya filigran bulunmama"
+},
+"0e09381e573b75f807c5eca6340894c3d7aed918": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görseldeki Türk Lirası banknotlarının üzerinde '200', '100', 'TÜRKİYE CUMHURİYET MERKEZ BANKASI' gibi yazılar ve banknot",
+"strict": 2
 },
 "0e5167209d2823b5d20634d12636f4b30c07c7f5": {
 "model": "gemini-3.1-flash-lite",
@@ -1335,6 +1347,12 @@
 "ok": false,
 "reason": "Sol üst köşede TV kanalı logosu ve alt kısımda bulanıklaştırılmış haber bandı/alt bant bulunmaktadır."
 },
+"3fad7e9fb76d4a53e164e5dfb1a52cd2cfd3506c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
 "403147337e22f15bc523a24e993b2baa2467d26e": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1940,6 +1958,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı, haber ajansı logosu veya haber bandı bulunmamaktadır; görünen simgeler stok görsel efek"
+},
+"5bc0858cce9c68da1f5305c65e6c17956e6ca352": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
 },
 "5be6241d4b22cb0fe5ac8c02460b3e432b9f95a5": {
 "model": "gemini-3.1-flash-lite",
@@ -2882,6 +2906,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
 },
+"8357710a206d17fcec907e53db3ef00e1e207cc4": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde pankart üzerinde İngilizce ve Arapça yazılar bulunmaktadır.",
+"strict": 2
+},
 "83d867f8f1786a61ea77a0366e582135471e5437": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3371,6 +3401,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
 },
+"98cd7ee8b71ea3fc9f0e293ee7f173126a3cac91": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ üst köşesinde Anadolu Ajansı'nın (AA) logosu ve mikrofonun üzerinde yine aynı ajansın logosu bulunmaktadır.",
+"strict": 2
+},
 "990e9d0911baa2ea2bbd81f6f9319e6bdd73fc5a": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3835,6 +3871,12 @@
 "reason": "Kişinin ceket yakasında Türkiye Cumhuriyeti devlet arması (ay-yıldız rozeti) bulunmaktadır.",
 "strict": 2
 },
+"ac93a11fac1103d9a32f483312263a71922cb511": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde pankart üzerinde İngilizce ve Arapça yazılar bulunmaktadır.",
+"strict": 2
+},
 "acd7305a6331ab88fb7cc6bc8a94d675366ee047": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -3844,6 +3886,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"ad607d9ff13f1466a42afa575082ddf2003dd3bd": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
 },
 "ad6afc533dab48e445758c2a459c91851d44ffd9": {
 "model": "gemini-3.1-flash-lite",
@@ -4372,6 +4420,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde dalış saati arayüzüne ait çeşitli metinler, rakamlar ve ölçü birimleri (DEPTH, DTIME, TTS, DECO STOP, AVG, MAX,",
+"strict": 2
+},
+"c2cfb73e8260b2b88caa2cd53b130f9f853d86c5": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ üst köşesinde Anadolu Ajansı'nın (AA) logosu ve mikrofonun üzerinde yine aynı ajansın logosu bulunmaktadır.",
 "strict": 2
 },
 "c32bd9387065cedd19af6a1b4d89395462f29361": {
@@ -5086,6 +5140,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"de5b0153877b0e85676ba42c153bb09ae7653786": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
 },
 "de7ccbff1a3c29c6fc4a88d4ae8c25075ddb048c": {
 "model": "gemini-3.1-flash-lite",
@@ -5966,6 +6026,11 @@
 "ok": true,
 "reason": "Görsel, haberde bahsedilen RAMS Park'ın yeni zeminini havadan göstermektedir."
 },
+"uyum-1b82992a77cced1c7a0fd38de4af96615e731c7b": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde pankart üzerinde İngilizce ve Arapça yazılar bulunmaktadır."
+},
 "uyum-1dbcd96da87d325a7d77b674fe3a52649aa9772a": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -6180,6 +6245,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görseldeki kişi haberde bahsedilen futbolcu Efecan Karaca'dır."
+},
+"uyum-d3d06f5eaedaf570f27639291b765f89946f0ad3": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır."
 },
 "uyum-e055b9a99771b8d0e299b35e80a5122316a89156": {
 "model": "gemini-3.1-flash-lite",
