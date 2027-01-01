@@ -5828,6 +5828,11 @@
 "ok": true,
 "reason": "Görseldeki kişi haberin öznesi olan Nilperi Şahinkaya'dır ve duygusal ifadesi haberin içeriğiyle uyumludur."
 },
+"uyum-4971f9d3c20959670d6d41c9b4a497b8a0c71b8b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde haberde adı geçen Hatice Aslan (soldaki kişi) yer almaktadır."
+},
 "uyum-5a78ecce6e90ea336ff9f414470ca7dc056c68e3": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -5872,6 +5877,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel, Kilauea Yanardağı'ndaki patlamayı göstermektedir, haberle uyumludur."
+},
+"uyum-805807d8b12ca5c559000e1432cc50798dc20f8b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görseldeki kişi haberde adı geçen ünlü modacı Cemil İpekçi'dir."
 },
 "uyum-80bf4927729c365aa59ce32c8f6bb510a751f821": {
 "model": "gemini-3.1-flash-lite",
@@ -6027,6 +6037,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde haberde adı geçen Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş yer almaktadır."
+},
+"uyum-fc86d72521972b5d8a3cd5eabc261d16a80ec967": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, haberde bahsedilen 1 Ocak Galata Köprüsü'ndeki Filistin'e destek yürüyüşünü ve bu yürüyüşe çağrı yapan ünlü isimleri içermektedir."
 },
 "uyum-ff562bb2df4491ff249c6ef1d2aea0297f6d5d09": {
 "model": "gemini-3.1-flash-lite",
