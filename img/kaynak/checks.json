@@ -1491,6 +1491,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya filigran bulunmamaktadır."
 },
+"587f71e705f2b3b3b3f66c6a45165967fb6d129e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Arka planda silik bir şekilde metinler ve Donald Trump'ın ceket yakasında Amerikan bayrağı rozeti bulunmaktadır.",
+"strict": 2
+},
 "59651f2ef175bd4e72e3159955ecb17c377112aa": {
 "model": "gemini-3.5-flash-lite",
 "ok": false,
@@ -2169,6 +2175,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde futbolcunun formasında 'beko' yazısı, kulüp arması, üretici logosu ve arka planda reklam panosunda 'MEDICANA' y",
+"strict": 2
+},
+"80f6a302053be6887ef5bd86602c715bcdcd15e2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
 "810fc3df9ea3c3a2dcc6f8b5c675c5b730527891": {
@@ -3588,6 +3600,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır; sadece bir şehir manzarasıdır.",
 "strict": 2
 },
+"ccd6a09560c9ea2fcc7191781fd49b3811678d1e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Arka planda silik bir şekilde metinler ve Donald Trump'ın ceket yakasında Amerikan bayrağı rozeti bulunmaktadır.",
+"strict": 2
+},
 "cd0ab7047f0186f581638b88cf906661477ab319": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3618,6 +3636,12 @@
 "model": "gemini-3-flash-preview",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, filigran, haber bandı veya sonradan eklenmiş metin bulunmamaktadır."
+},
+"ce4fbde51eb9efa2273f0ba0741b00f2432db661": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "ce588ae85b08e7045d15ab3cc65b325ae94d2ec4": {
 "model": "gemini-3.1-flash-lite",
@@ -4323,6 +4347,12 @@
 "ok": false,
 "reason": "Görselin sağ alt köşesinde haber ajansı (AA) logosu bulunmaktadır."
 },
+"f171a34a92498263a59fedafb7aa30344707aaaa": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "f317d17491e083aa27089fb273ae76810828bc3b": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -4537,6 +4567,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri bir yazı/logo bulunmamaktad"
+},
+"fd11f0cd9ba40c86f7d44dd8393a485fbb0e3945": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "fd4607c813266c5a5a2f2cc05d94241ae9285c7d": {
 "model": "gemini-3.1-flash-lite",
