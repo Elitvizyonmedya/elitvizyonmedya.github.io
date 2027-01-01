@@ -868,6 +868,6 @@ html.splash-on{overflow:hidden}
 
 /* Mobil kaydırıcı: oklar haber başlığının üzerini kapatmasın. */
 @media (max-width: 700px){
- .slider > .arr{top:14px;width:36px;height:36px}
+ .slider > .arr{top:48px;width:36px;height:36px}
  .slider > .arr.l{left:auto;right:52px}
 }
