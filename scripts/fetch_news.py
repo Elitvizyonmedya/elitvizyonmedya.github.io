@@ -2872,8 +2872,8 @@ OWNED_TOPIC_VARIANTS = {
     'ucak': ['dunya-3', 'dunya'],
     'deniz': ['deniz'],
     'tarim': ['tarim'],
-    'dizi': ['dizi', 'magazin-3'],
-    'magazin': ['magazin-notr', 'magazin-3', 'dizi'],
+    'dizi': ['sinema-notr', 'magazin-3'],
+    'magazin': ['magazin-notr', 'magazin-3', 'sinema-notr'],
     'gundem': ['gundem', 'gundem-2', 'gundem-3', 'gundem-4'],
 }
 # (konu, [anahtar sözcükler]) — sıra önemli. Eşleşme sözcük başında olur, Türkçe ekler kabul edilir.
@@ -4018,7 +4018,7 @@ def render_breaking_hub_page(rows):
     if(entry && entry[0] === String(r.title || '')) return entry[1];
     // Canlı akışa yeni düşen haber: servisin Gemini ile seçtiği, sitemize ait görsel.
     var liveOwn = u.indexOf('https://elitvizyon.net/') === 0 ? u.slice('https://elitvizyon.net'.length) : u;
-    var retiredPeople = {"/img/sd/konser-1.webp":"/img/sd/sahne-notr.webp","/img/sd/konser-2.webp":"/img/sd/sahne-notr.webp","/img/sd/magazin.webp":"/img/sd/magazin-notr.webp","/img/sd/magazin-2.webp":"/img/sd/magazin-notr.webp","/img/sd/toren-1.webp":"/img/sd/dunya-2.webp"};
+    var retiredPeople = {"/img/sd/konser-1.webp":"/img/sd/sahne-notr.webp","/img/sd/konser-2.webp":"/img/sd/sahne-notr.webp","/img/sd/magazin.webp":"/img/sd/magazin-notr.webp","/img/sd/magazin-2.webp":"/img/sd/magazin-notr.webp","/img/sd/toren-1.webp":"/img/sd/dunya-2.webp","/img/sd/dizi.webp":"/img/sd/sinema-notr.webp"};
     if(Object.prototype.hasOwnProperty.call(retiredPeople, liveOwn)) return retiredPeople[liveOwn];
     if((new RegExp('^/img/(sd|kisi)/[a-z0-9._-]+[.]webp$')).test(liveOwn) && liveOwn !== '/img/sd/editorial-safe.webp') return liveOwn;
     return '/img/sd/' + 'editorial-safe.webp';
