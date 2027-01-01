@@ -21,6 +21,12 @@
 "ok": false,
 "reason": "Görselde mikrofonların üzerinde basın kuruluşlarına ait AA, A Spor, IHA, beIN Sports gibi logo ve yazılar açıkça görülme"
 },
+"00d4bcb55563950f8d33833cbbc9bec97fe19f5c": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde takvim rakamları, gün isimleri ve alt kısımda haber başlığı metni bulunmaktadır.",
+"strict": 2
+},
 "00dbc9bfc076fb5a6ad82f910d232fd0b20b4c82": {
 "model": "gemini-3-flash-preview",
 "ok": true,
@@ -46,6 +52,12 @@
 "model": "gemini-flash-lite-latest",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"016ba3adb4fdb584e5ac7890aa5fac546304ee5f": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Donald Trump'ın ceketinin yakasında Amerikan bayrağı rozeti (logo) bulunmaktadır.",
+"strict": 2
 },
 "020db429f01b762f9bd14c353c7d7c928a1e172d": {
 "model": "gemini-3.1-flash-lite",
@@ -1003,6 +1015,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": false,
 "reason": "Görselin sağ üst köşesinde ve kürsünün önünde Anadolu Ajansı (AA) logosu bulunmaktadır."
+},
+"2c585de6a555973a0842f9622355b7073c3cf93c": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde takvim rakamları, gün isimleri ve alt kısımda haber başlığı metni bulunmaktadır.",
+"strict": 2
 },
 "2c864b7ecc470e4793015e6d630861173a9ddbdf": {
 "model": "gemini-3.1-flash-lite",
@@ -2319,6 +2337,12 @@
 "reason": "Görselde Beşiktaş kulüp logosu, futbolcuların formalarında çeşitli sponsor logoları (Auchan, Nexans, vb.) ve forma üzeri",
 "strict": 2
 },
+"66a346f99d9ee10f88b947d31815dba1339c7aff": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde 'aselsan', 'OED', 'HEARTLINE', 'TÜRKİYE CUMHURİYETİ SAĞLIK BAKANLIĞI' gibi birçok yazı ve çeşitli kurum logolar",
+"strict": 2
+},
 "66c807b77ab73f6e08cf76c318a223eb8213b76d": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2401,6 +2425,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"6a8c3ea61e5e946007704bd7bed37d59651db8cd": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Donald Trump'ın ceketinin yakasında Amerikan bayrağı rozeti (logo) bulunmaktadır.",
+"strict": 2
 },
 "6abecd4572849f45d4fce0c0012ac0b617974680": {
 "model": "gemini-3.5-flash-lite",
@@ -2686,6 +2716,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin sol tarafında 'EXIT' yazısı ve bir acil çıkış ikonu bulunmaktadır. Ayrıca futbolcunun formasında Joma marka log",
+"strict": 2
+},
+"75b7b84ac0e6edf36d5e2b9c41699d5a7d1301d4": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde 'aselsan', 'OED', 'HEARTLINE', 'TÜRKİYE CUMHURİYETİ SAĞLIK BAKANLIĞI' gibi birçok yazı ve çeşitli kurum logolar",
 "strict": 2
 },
 "76837eccb423728b9cf95570577c0e592d7eead4": {
@@ -6477,6 +6513,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde haberde adı geçen Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum yer almaktadır."
+},
+"uyum-b605825759b3a2852c670a6257542f33ab45a5ae": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde takvim rakamları, gün isimleri ve alt kısımda haber başlığı metni bulunmaktadır."
 },
 "uyum-b63b40fcade154aeb7fdcff7ad85d1a146420bdb": {
 "model": "gemini-3.1-flash-lite",
