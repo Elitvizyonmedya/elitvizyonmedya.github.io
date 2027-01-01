@@ -236,6 +236,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
 },
+"0db8e901bdcfb517ee79e8b940d4cbab7ea5364e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde forma üzerinde Trabzonspor kulüp logosu, Joma marka logosu, Trendyol Süper Lig yaması ve sponsor yazıları bulun",
+"strict": 2
+},
 "0ddb5fab8f151955a6d61d57f7ff2bd6a3847755": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -654,6 +660,12 @@
 "ok": false,
 "reason": "Görselin arka planında büyük bir siyasi parti logosu ve amblemi yer almaktadır."
 },
+"25e30099c73a2aa75835f377bbba001ab3d2e25d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
 "262d3e1a9628308c1ee9aba63cbee2e219f5b58d": {
 "model": "gemini-3.5-flash-lite",
 "ok": false,
@@ -854,6 +866,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": false,
 "reason": "Arka planda büyük harflerle 'cemil ipekçi' yazısı yer almaktadır."
+},
+"2ff6ef3a054f841787868e20b2c10ee2680c0ef0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "30a5ee98c2865c5fd5a0f5bcd80b3401647c4191": {
 "model": "gemini-3.5-flash-lite",
@@ -1160,6 +1178,12 @@
 "reason": "Görselde dijital arayüzü temsil eden soyut ikonlar ve grafiksel öğeler bulunmaktadır ancak herhangi bir metin, marka log",
 "strict": 2
 },
+"40f74289a8d53f49633faa12ce57b808e97c70a8": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Futbolcuların formalarında 'KG KAYALAR' yazısı ve Hummel marka logoları bulunmaktadır.",
+"strict": 2
+},
 "40fd23b2826eca1a26abe9b08b4e16fd6dffca7f": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -1208,6 +1232,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"440b73b6db01068522d30f18a36bb2e710b9fb21": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Alışveriş sepetinin içindeki ürün ambalajlarının üzerinde çeşitli yazılar, marka logoları ve grafiksel tasarımlar bulunm",
+"strict": 2
 },
 "442664ee2ac2f6cf9424b874bf0a5e859e10e602": {
 "model": "gemini-3.1-flash-lite",
@@ -1273,6 +1303,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, ajans logosu, alt bant veya filigran bulunmamaktadır."
 },
+"4649dc3bf65eb2f2eb346f3d3e0eed268590b022": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır; sadece Avrupa Birliği bayrağı yer almaktadır.",
+"strict": 2
+},
 "464fb93787acf6709a68a013614b132e5e7ec45e": {
 "model": "gemini-3.5-flash-lite",
 "ok": false,
@@ -1305,6 +1341,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin üst kısmında kamera arayüzüne ait 'Full HD' yazısı ve çeşitli ikonlar bulunmaktadır."
+},
+"483abbebdb7c1578999ab5339e0b3274fa235488": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır; sadece Avrupa Birliği bayrağı yer almaktadır.",
+"strict": 2
 },
 "4853d1c6cdf560cadfffaa9254d27a87739e4aec": {
 "model": "gemini-3.1-flash-lite",
@@ -1796,6 +1838,12 @@
 "ok": true,
 "reason": "Görsel üzerinde TV kanalı, haber ajansı, filigran, alt bant veya büyük marka logosu gibi istenmeyen unsurlar bulunmamakt"
 },
+"62da7502718531bd1ecb4d253cd6a1885a8c3097": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
 "6314fca19fae7192e22c9a241b377e831cdd129b": {
 "model": "gemini-3.5-flash-lite",
 "ok": false,
@@ -1953,6 +2001,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin zemininde 'TEŞEKKÜRLER TÜRKİYE' ve Arapça yazılar ile sol alt köşede 'Deniz' logolu bir imza bulunmaktadır.",
+"strict": 2
+},
+"6d17a487d565203d7c6b3f29546e37947583f28c": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde forma üzerinde Trabzonspor kulüp logosu, Joma marka logosu, Trendyol Süper Lig yaması ve sponsor yazıları bulun",
 "strict": 2
 },
 "6d4fb40d1bb340c41c19bd352f2cd34546b9747c": {
@@ -2473,6 +2527,12 @@
 "reason": "Görselin sol alt kısmında 'PROF. DR. ERHAN AFYONCU' yazısı bulunmaktadır.",
 "strict": 2
 },
+"8535ea780a8b3fd2e1f6f07380fea62c6ab96198": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Futbolcuların formalarında 'KG KAYALAR' yazısı ve Hummel marka logoları bulunmaktadır.",
+"strict": 2
+},
 "8578a26ca841960a42476428f4c565542a6c9f22": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2861,6 +2921,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"97df4ec028a36c6215906e4c344b41e7d17d0a9a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "97ed58dcca638da46eba53df7be0a019fe298f09": {
 "model": "gemini-3.1-flash-lite",
@@ -3621,6 +3687,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
 },
+"bdf82b2af10aab5403c0c9057eeea8af91c08fb0": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde forma üzerinde 'NB' yazısı, 'Trendyol Süper Lig' logosu, Trabzonspor kulüp arması ve Joma marka logosu bulunmak",
+"strict": 2
+},
 "bec92fb66b9036d99e70ceeeb431822961e10d39": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -4092,6 +4164,12 @@
 "reason": "Görselde CIA ve Mossad'a ait logolar, bu logoların üzerindeki yazılar ve İran bayrağı üzerindeki amblem bulunmaktadır.",
 "strict": 2
 },
+"d4b0473bbd4bb28a5b13b73566619fa984a8bdb5": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Forma üzerinde 'beko' yazısı, Beşiktaş kulüp arması ve Nike logosu bulunmaktadır.",
+"strict": 2
+},
 "d5ed8456b87c82e4d84252960113299e35a8974e": {
 "model": "gemini-3.5-flash-lite",
 "ok": false,
@@ -4561,6 +4639,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
 },
+"e9b06822fb1e9505a70d32d197b74cf3a23259b0": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde forma üzerinde 'NB' yazısı, 'Trendyol Süper Lig' logosu, Trabzonspor kulüp arması ve Joma marka logosu bulunmak",
+"strict": 2
+},
 "e9db4f3337b6b50c62b77468f652f951bd239992": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -4823,6 +4907,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
 },
+"f62488d5aa3565910f491be48b2dd572f443a6a5": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Forma üzerinde 'beko' yazısı, Beşiktaş kulüp arması ve Nike logosu bulunmaktadır.",
+"strict": 2
+},
 "f627c919935f21602f25553f2201352c79967f5e": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -4969,6 +5059,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri bir yazı/logo bulunmamaktad"
+},
+"fc4a2f2007e84dc48d96e5f87a9757787989c945": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Alışveriş sepetinin içindeki ürün ambalajlarının üzerinde çeşitli yazılar, marka logoları ve grafiksel tasarımlar bulunm",
+"strict": 2
 },
 "fd11f0cd9ba40c86f7d44dd8393a485fbb0e3945": {
 "model": "gemini-3.1-flash-lite",
