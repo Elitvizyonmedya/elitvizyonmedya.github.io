@@ -1804,8 +1804,10 @@ def seo_fetch_images(root, entries):
         title, summary, category = it.get('title'), it.get('summary'), it.get('tag') or cid
         rel = own_by_id.get(aid) or owned_image_path(root, aid, title, summary, category)
         sem = _TOPIC.sem_choice(aid, title, summary, category) if _TOPIC else None
-        if own_by_id.get(aid) or sem:
+        if own_by_id.get(aid) or (sem and sem.get('image')):
             spec = None
+        elif sem:
+            spec = ('genel', 'HABER GRAFİĞİ', title) if sem.get('category') == 'gundem' and not sem.get('slug') else None
         else:
             spec = _EDITORIAL.plan(aid, title, summary, category, _TOPIC, portrait='/img/kisi/' in rel)
         if spec:
@@ -3118,6 +3120,13 @@ def owned_image_name(key, title, summary='', category='', avoid=None):
 def owned_image_path(root, key, title, summary='', category=''):
     """Site içi yol: kişi portresi (/img/kisi/) ya da /img/sd/<ad>.webp (dosya yoksa gundem.webp)."""
     sem = _TOPIC.sem_choice(key, title, summary, category) if _TOPIC else None
+    if sem and sem.get('image'):
+        selected = str(sem['image'])
+        if selected.startswith(('/img/sd/', '/img/kisi/')) and os.path.isfile(os.path.join(root, selected.lstrip('/'))):
+            recent = selected.rsplit('/', 1)[-1].replace('.webp', '')
+            _RECENT_IMGS.append(recent)
+            del _RECENT_IMGS[:-2]
+            return selected
     if sem:
         pr = None
         if sem.get('slug'):
@@ -3380,15 +3389,55 @@ def _reusable_breaking_image(row):
         return False
     if name in _TOPIC.VARIANTS.get('siyaset', []) and _TOPIC.classify(title, summary, cat) != 'siyaset':
         return False
-    if name in ('spor', 'futbol-1', 'futbol-4', 'futbol-5', 'futbol-6', 'dunya', 'ekonomi', 'ekonomi-3'):
+    if name in ('spor', 'futbol-1', 'futbol-4', 'futbol-5', 'futbol-6', 'dunya', 'ekonomi', 'ekonomi-3', 'editorial-safe', 'toren-1', 'gundem'):
         return False
     return True
 
 
 _SD_EDITORIAL_CACHE = {}
 
+def _breaking_own_image(row):
+    """Yalnızca sıkı logo kontrolünden geçen kendi fotoğrafını kullan."""
+    slug = str(row.get('slug') or '')
+    u = str(row.get('image_url') or '').strip()
+    ak = 'sd/' + slug
+    approved = _kaynak_load('approved')
+    if approved.get(ak) is False:
+        return None
+    if approved.get(ak):
+        return kaynak_image(slug, 'sd')
+    if u.startswith(BREAKING_STORAGE_PREFIX + 'ok/'):
+        name = u[len(BREAKING_STORAGE_PREFIX + 'ok/'):]
+        if not re.fullmatch(r'[A-Za-z0-9._-]+', name) or '..' in name:
+            return None
+        if not _LOGO or not _LOGO.budget_available() or _KAYNAK_STATE['checked'] >= KAYNAK_MAX_CHECKS:
+            return None
+        data = _kaynak_download(u)
+        return kaynak_image(slug, 'sd', data=data) if data else None
+    return kaynak_image(slug, 'sd')
+
+
+def _breaking_title_graphic(slug, title, topic=''):
+    rel = f'/son-dakika/{slug}/editorial.webp'
+    try:
+        import editorial_cover
+        kinds = {
+            'spor': ('spor', 'SPOR'), 'futbol': ('spor', 'SPOR'),
+            'ekonomi': ('ticaret', 'EKONOMİ'), 'dunya': ('dunya', 'DÜNYA'),
+            'diplomasi': ('dunya', 'DÜNYA'), 'yargi': ('adli', 'ADALET'),
+            'polis': ('adli', 'ASAYİŞ'), 'savunma': ('savunma', 'SAVUNMA'),
+        }
+        kind, label = kinds.get(topic, ('genel', 'HABER GRAFİĞİ'))
+        editorial_cover.render(os.path.join(ROOT, rel.lstrip('/')), (kind, label, title))
+        return SITE + rel
+    except Exception as exc:
+        print('UYARI: Son Dakika temsili grafik', slug, type(exc).__name__)
+        return BREAKING_FALLBACK_IMG
+
+
 def breaking_image(row):
-    """Only editorially protected covers or own explicitly labelled title graphics."""
+    """Son Dakika: doğrulanmış kendi fotoğrafı, kişi portresi, Gemini'nin seçtiği konu görseli.
+    Doğrulanmamış dış fotoğraflar hiçbir zaman gösterilmez."""
     row = row or {}
     slug = str(row.get('slug') or '')
     u = str(row.get('image_url') or '').strip()
@@ -3399,18 +3448,33 @@ def breaking_image(row):
     title = str(row.get('title') or '').strip()
     if not re.fullmatch(r'[a-z0-9-]+', slug) or not title:
         return BREAKING_FALLBACK_IMG
-    key = (slug, title)
+    summary, category = row.get('summary'), row.get('category')
+    key = (slug, title, summary, category, u)
     if key in _SD_EDITORIAL_CACHE:
         return _SD_EDITORIAL_CACHE[key]
-    rel = f'/son-dakika/{slug}/editorial.webp'
-    try:
-        import editorial_cover
-        category = str(row.get('category') or 'Gündem').upper().replace('I', 'İ')
-        editorial_cover.render(os.path.join(ROOT, rel.lstrip('/')), ('genel', category, title))
-        result = SITE + rel
-    except Exception as exc:
-        print('UYARI: Son Dakika temsili grafik', slug, type(exc).__name__)
-        result = BREAKING_FALLBACK_IMG
+    own = _breaking_own_image(row)
+    if own:
+        result = SITE + own
+    else:
+        sem = _TOPIC.sem_choice(slug, title, summary, category, kind='sd') if _TOPIC else None
+        result = ''
+        if sem:
+            own_choice = owned_image_path(ROOT, slug, title, summary, category)
+            # Kütüphanede karşılığı olmayan genel haberlerde başlığa özel temsili grafik.
+            if sem.get('category') == 'gundem' and not sem.get('slug') and not sem.get('image'):
+                result = _breaking_title_graphic(slug, title)
+            else:
+                result = SITE + own_choice
+        elif _reusable_breaking_image(row):
+            result = u
+            name = u.rsplit('/', 1)[-1].replace('.webp', '')
+            if name not in _RECENT_IMGS:
+                _RECENT_IMGS.append(name)
+                del _RECENT_IMGS[:-2]
+        elif _TOPIC:
+            result = SITE + owned_image_path(ROOT, slug, title, summary, category)
+        else:
+            result = _breaking_title_graphic(slug, title)
     _SD_EDITORIAL_CACHE[key] = result
     return result
 
@@ -3862,7 +3926,10 @@ def render_breaking_hub_page(rows):
     if(r.slug && OWNED_VIDEO_SD[r.slug] && /^https:[/][/]/.test(u) && (u.indexOf('https://elitvizyon.net/') === 0 || u.indexOf(SB_STORE) === 0)) return u;
     var entry = Object.prototype.hasOwnProperty.call(VERIFIED_COVERS, r.slug) && VERIFIED_COVERS[r.slug];
     if(entry && entry[0] === String(r.title || '')) return entry[1];
-    return '/img/sd/editorial-safe.webp';
+    // Canlı akışa yeni düşen haber: servisin Gemini ile seçtiği, sitemize ait görsel.
+    var liveOwn = u.indexOf('https://elitvizyon.net/') === 0 ? u.slice('https://elitvizyon.net'.length) : u;
+    if((new RegExp('^/img/(sd|kisi)/[a-z0-9._-]+[.]webp$')).test(liveOwn) && liveOwn !== '/img/sd/editorial-safe.webp') return liveOwn;
+    return '/img/sd/' + 'editorial-safe.webp';
   }
   var SD_VIDEOS = """ + json.dumps({s_: 1 for s_ in _sd_video_slugs()}) + """;
   function thumbHtml(r, href){
@@ -4204,7 +4271,16 @@ def generate_breaking_news(root):
     os.makedirs(sd_dir, exist_ok=True)
     if rows is None:
         return []
-    # Live covers no longer use unverified stock/AI topic image selection.
+    if _TOPIC:
+        try:
+            approved_sd = _kaynak_load('approved')
+            _TOPIC.sem_prefetch([{'key': r.get('slug'), 'title': r.get('title'), 'summary': r.get('summary'), 'category': r.get('category')}
+                                 for r in rows if not is_hidden_sd(r['slug'])
+                                 and not (approved_sd.get('sd/' + str(r.get('slug') or ''))
+                                          and os.path.exists(os.path.join(ROOT, 'img', 'kaynak', 'sd', str(r.get('slug')) + '.webp')))
+                                 and r.get('slug') not in BREAKING_KEEP_SLUGS], 'sd')
+        except Exception as e:
+            print('UYARI: son dakika görsel seçimi', type(e).__name__)
     changed = 0
     hub_rows = [r for r in rows if not is_hidden_sd(r['slug'])]
     if _write_if_changed(os.path.join(sd_dir, 'index.html'), render_breaking_hub_page(hub_rows)):

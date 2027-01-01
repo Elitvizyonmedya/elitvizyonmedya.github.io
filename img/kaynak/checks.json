@@ -154,6 +154,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
+"09e87eb1371a3a9d79b9b15ac0c5555a6c6e9a82": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, marka logosu veya ticari işaret bulunmamaktadır; sadece dijital bir ünlem işareti ikonu yer ",
+"strict": 2
+},
 "09ef034982e8dd8b69ff94a3ac5ddf391e907954": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -534,6 +540,12 @@
 "ok": false,
 "reason": "Görselin üzerinde CİMER ve İletişim Başkanlığı logoları ile kurumsal metinler yer almaktadır."
 },
+"22562a1d09c61eb8cb8623f9649df579ceea9ccc": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "22710eb795649da0263331a31605d7ae000fc8f9": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -575,6 +587,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": false,
 "reason": "Görsel üzerinde CNN TÜRK kanal logosu ve 'SON DAKİKA' yazısı yer almaktadır."
+},
+"2457f96779300dfde9a3327b3a2f61a2617aeaf6": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, çeşitli olayları ve temaları (doğa, uzay, spor, bilim) temsil eden sanatsal bir kolajdır. İncelemeler sonucunda ",
+"strict": 2
 },
 "24d3b87b09b9a1bc49d9b072731e2b1575216d3d": {
 "model": "gemini-3.1-flash-lite",
@@ -756,6 +774,12 @@
 "ok": false,
 "reason": "Görselin sağ alt köşesinde CNN TÜRK logosu ve alt bant bulunmaktadır."
 },
+"2d29d8c9ce5cce5024015ad7fc1027bd2166f1f7": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, marka logosu veya ticari işaret bulunmamaktadır; sadece dijital bir ünlem işareti ikonu yer ",
+"strict": 2
+},
 "2d48bde18ad4435c5084c548728113be595facb9": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -809,6 +833,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"32f48fc6abcfbc10f178c6f5a911bfcba045b8d7": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "330800d670e2dfee0836e00ab32d1ad452cf72eb": {
 "model": "gemini-3.5-flash-lite",
@@ -950,6 +980,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"3b0bbe7cf059de4ece8bb0ad4b775c09fe462b71": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
 },
 "3b3cf9cd339c224ce9e9857031152dfdadccfbfb": {
 "model": "gemini-3.1-flash-lite",
@@ -1126,6 +1162,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu veya ekran yazısı bulunmamaktadır. Arka plandaki metinler tö"
 },
+"4551df40289189d7a5fa46cab906cb90564f8764": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "457e61309ca8a4aec311d45260891fe5772f6f80": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1244,6 +1286,12 @@
 "reason": "Görselde klavye tuşları üzerinde harfler, rakamlar ve semboller bulunmaktadır. Ayrıca ekran kısmında dijital kodları tem",
 "strict": 2
 },
+"4cf15422a9a4357734f9fc3510e98f7756c558f9": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
 "4cf372d953b588ad27f6dbc006843638ff7c2169": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1354,6 +1402,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Fotoğrafta TV kanalı logosu, haber ajansı logosu, filigran, ekran yazısı, alt bant, son dakika bandı veya tarih/saat dam"
+},
+"5409cecc86ddc6e404ebc26976d4d7cbc572a8d3": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "544bb793e927f16e77407facea24a920b1834868": {
 "model": "gemini-3.1-flash-lite",
@@ -1479,6 +1533,12 @@
 "reason": "Görselde futbolcunun formasında Nike logosu, Atletico Madrid kulüp arması ve forma sponsoru olan 'Riyadh Air' yazısı ve ",
 "strict": 2
 },
+"5c09e0ad85b3161ff284e290393832419752469a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "5c7cc2ae25715a91382ba781dcbbd720000f65ea": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1493,6 +1553,12 @@
 "model": "gemini-flash-lite-latest",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri bir unsur bulunmamaktadır."
+},
+"5d1c35d2da922cd30da445df4d0175d1003e6288": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır; sadece ABD ve Küba bayraklarını temsil eden grafiksel unsurlar yer",
+"strict": 2
 },
 "5d2af60f43c3fe4939b515618e4ed0c09310355c": {
 "model": "gemini-3.1-flash-lite",
@@ -1587,6 +1653,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu veya metin/alt bant bulunmamaktadır."
+},
+"652e18d569cf527467797f167af4645f9d97e994": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "65374aa85f828b29b996a1b570ca342d905ba3fa": {
 "model": "gemini-3.1-flash-lite",
@@ -1686,6 +1758,12 @@
 "ok": true,
 "reason": "Görsel üzerinde kanal logosu, alt bant, son dakika yazısı veya filigran bulunmamaktadır."
 },
+"6b5f3b25d015fe2938f61a51e30001d2a290c302": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel sadece havai fişek patlamalarını içermektedir, herhangi bir yazı veya logo bulunmamaktadır.",
+"strict": 2
+},
 "6bf68f68175499117aba84f59b936ac9eca7d424": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1724,6 +1802,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görseldeki 100 TL banknot üzerinde 'Türkiye Cumhuriyet Merkez Bankası' yazısı, banknotun değeri ve Atatürk portresi bulu",
+"strict": 2
+},
+"6e3c8a70bce8a8b4811e88abdb55aa4fe83d8f23": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
 "6eb46bce2e613cf80ebb83a6a172ef8be1f72ac6": {
@@ -2286,6 +2370,12 @@
 "reason": "Görsel sadece bir kişinin vesikalık tarzı portre fotoğrafıdır; herhangi bir yazı, logo veya marka işareti içermemektedir",
 "strict": 2
 },
+"88999a871279eb77235c18c268e1d3e602f0c79a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, çeşitli olayları ve temaları (doğa, uzay, spor, bilim) temsil eden sanatsal bir kolajdır. İncelemeler sonucunda ",
+"strict": 2
+},
 "897d713866efcab0175e64a5667b1a3d0529a8e4": {
 "model": "gemini-flash-lite-latest",
 "ok": true,
@@ -2686,6 +2776,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant, filigran veya metin bulunmamaktadır."
 },
+"9e0111629cf512eb09bf29dd3fd8af6179669198": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "9e5329a86120337070b3ac66d4df40c6a7fc350b": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -2790,6 +2886,12 @@
 "model": "gemini-flash-lite-latest",
 "ok": true,
 "reason": "Görsel üzerinde TV kanalı logosu, alt bant, filigran veya haber unsuru bulunmamaktadır."
+},
+"a867f15cd3cddd35aa3e4503fa2cb00247242469": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel sadece havai fişek patlamalarını içermektedir, herhangi bir yazı veya logo bulunmamaktadır.",
+"strict": 2
 },
 "a8a4687512c9a5314848b17aae327db1b3ded5ae": {
 "model": "gemini-3.1-flash-lite",
@@ -2927,6 +3029,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır. Sadece gün batımında Kız Kulesi ve insanlar",
 "strict": 2
 },
+"af8937d90019e095b9328c00bc1c39075d78393a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır; sadece gökyüzünde hareket eden bir nesne ve duman i",
+"strict": 2
+},
 "afb5cfd8135a5216a9027a63438ca4b0e9038c19": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -2997,6 +3105,12 @@
 "model": "gemini-3-flash-preview",
 "ok": true,
 "reason": "Görselde herhangi bir logo, filigran veya haber bandı bulunmamaktadır."
+},
+"b50cb56ced63bc0292dfbd1cf8676302b73b97b4": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır; sadece gökyüzünde hareket eden bir nesne ve duman i",
+"strict": 2
 },
 "b5320f0c3e2531485287befca342e3843464a87a": {
 "model": "gemini-3.1-flash-lite",
@@ -3284,6 +3398,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmuyor."
 },
+"c4e34109c2ef06e12d2a61e88ce76b22d7f61ad2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, dijital bir illüstrasyondan ibarettir; herhangi bir yazı, logo, marka veya metin içermemektedir.",
+"strict": 2
+},
 "c544e8341ee74eab09a8521e2cb0ccc9ba4fe6b0": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -3527,6 +3647,12 @@
 "ok": false,
 "reason": "Görselde CNN Türk kanal logosu, isim bantları ve haber ekranı arayüzü bulunmaktadır."
 },
+"d1082d5d6c8bddd115b88006db957e2fe6c7ad51": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Ceket yakasında küçük bir rozet/logo bulunmaktadır.",
+"strict": 2
+},
 "d11eeb57e73b30e4f6da89abd18b93ee16cdbd6d": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -3713,6 +3839,12 @@
 "reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır; sadece üç adet akıllı telefonun arka yüzü yer almak",
 "strict": 2
 },
+"d8af44cf06b05f2c28644ad6f53613afde52f804": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, dijital bir illüstrasyondan ibarettir; herhangi bir yazı, logo, marka veya metin içermemektedir.",
+"strict": 2
+},
 "d8c783365cae0a1268d5f37f80169e8a2f864898": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3794,6 +3926,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"dd74a93b0069d45d554decc9e1e73d93458faca3": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır; sadece ABD ve Küba bayraklarını temsil eden grafiksel unsurlar yer",
+"strict": 2
 },
 "dd7ac40d0ad6284c73b02ee07333e21ef66c7714": {
 "model": "gemini-3.1-flash-lite",
@@ -4142,6 +4280,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"ef9fa94ebf0fb68e4e58db09c3efd9dd00266901": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Ceket yakasında küçük bir rozet/logo bulunmaktadır.",
+"strict": 2
 },
 "eff476d4f444f91bb90b1ad1b94aae74740d1ed5": {
 "model": "gemini-3-flash-preview",

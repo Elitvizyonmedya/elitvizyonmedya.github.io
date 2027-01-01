@@ -16,6 +16,8 @@ VARIANTS = {
     'atletizm': ['atletizm-1'],
     'kaza': ['kaza', 'ambulans-1', 'ambulans-2'],
     'trafik': ['trafik', 'trafik-2', 'otoyol-1', 'tramvay-1'],
+    'otomobil': ['trafik', 'trafik-2'],
+    'toplu_tasima': ['tramvay-1'],
     'kar': ['kar', 'kar-2', 'kar-3', 'kar-4'],
     'sel': ['sel-1', 'sel-2', 'hava'],
     'firtina': ['firtina'],
@@ -27,7 +29,7 @@ VARIANTS = {
     'egitim': ['egitim', 'egitim-2', 'okul-1', 'okul-2', 'universite-1'],
     'borsa': ['borsa', 'bilgisayar-1'],
     'altin': ['altin'],
-    'ekonomi': ['ekonomi-2', 'borsa'],
+    'ekonomi': ['ekonomi-2'],
     'market': ['market-1'],
     'konut': ['konut', 'insaat-1'],
     'enerji': ['enerji-hat-1', 'enerji-hat-2', 'enerji-hat-3', 'enerji-hat-4'],
@@ -47,11 +49,11 @@ VARIANTS = {
     'polis': ['polis'],
     'savunma': ['savunma-jet-1', 'savunma-jet-2', 'savunma-jet-3', 'savunma-drone-1', 'savunma-drone-2'],
     'savas': ['savas-1', 'savas-2'],
-    'siyaset': ['meclis', 'siyaset', 'gundem-3', 'toren-1'],
-    'diplomasi': ['dunya-2', 'dunya-3'],
-    'dunya': ['dunya-2', 'dunya-3'],
+    'siyaset': ['meclis', 'siyaset', 'siyaset-2'],
+    'diplomasi': ['dunya-2'],
+    'dunya': ['dunya-2'],
     'belediye': ['belediye', 'belediye-ofis'],
-    'magazin': ['magazin', 'magazin-2'],
+    'magazin': ['magazin-2', 'konser-2'],
     'dizi': ['dizi', 'magazin-3'],
     'konser': ['konser-1', 'konser-2', 'magazin-3'],
     'kedi': ['kedi-1', 'kedi-2'],
@@ -61,7 +63,12 @@ VARIANTS = {
     'cocuk': ['park-1'],
     'deniz_tatil': ['plaj-1', 'plaj-2'],
     'kahve': ['kahve-1', 'gundem-4'],
-    'gundem': ['gundem'],
+    'yenidogan': ['konu-yenidogan'],
+    'kutlama': ['konu-kutlama'],
+    'calisma': ['konu-calisma'],
+    'piyango': ['konu-piyango'],
+    'uyku': ['konu-uyku'],
+    'gundem': ['gundem', 'gundem-2'],
 }
 
 # (konu, puan, [anahtarlar]) — anahtar sözcük başından eşleşir, Türkçe ekler kabul edilir.
@@ -422,7 +429,14 @@ SEM_DESCRIPTIONS = {
  'trafik':'trafik, toplu taşıma, otomobil','savunma':'yalnızca gerçek savunma sanayi ve askeri haberler',
  'savas':'yalnızca gerçek savaş ve silahlı çatışma','siyaset':'yalnızca siyaset; meclis ve Türk bayrağı içerir',
  'diplomasi':'uluslararası ilişkiler','dunya':'dünya, nötr','gundem':'nötr şehir manzarası; uygun kategori yoksa',
- 'ucak':'sivil uçak ve havalimanı','ekonomi':'ekonomi, para, banka','cocuk':'çocuk parkı',
+ 'otomobil':'otomobil, elektrikli araç, araba satışı ve karayolu araçları',
+ 'toplu_tasima':'otobüs, tramvay, metro ve şehir içi toplu taşıma',
+ 'yenidogan':'yeni doğan bebekler ve doğum','kutlama':'yeni yıl, bayram ve genel kutlamalar',
+ 'calisma':'çalışma hayatı, mesai, istihdam ve işçi hakları','piyango':'piyango ve çekiliş',
+ 'uyku':'uyku ve jet lag',
+ 'fabrika':'sanayi, üretim ve fabrika','magazin':'ünlüler ve magazin','konser':'konser, müzik grubu ve şarkı yarışması',
+ 'borsa':'yalnızca borsa ve hisse senedi','liman':'liman, kargo, deniz ticareti ve tanker',
+ 'ucak':'yalnızca sivil uçak ve havalimanı; askeri uçaklar savunma','ekonomi':'ekonomi, para, banka','cocuk':'çocuk parkı',
  'deniz_tatil':'plaj ve tatil','cicek':'çiçekler','yargi':'mahkeme ve adalet','saglik':'sağlık'
 }
 
@@ -554,6 +568,9 @@ def sem_prefetch(stories,kind='h'):
 
 def sem_enforce(cat,title,summary='',category='',politics=False):
  sport=sports_context(title,summary,category)
+ tl=lower(title or '')
+ if not sport and re.search(r'(muharip uçak|savaş uçağı|milli muharip|siper 1|kaan p1|kaan yılın)',tl):
+  cat='savunma'
  if cat in ('savunma','savas') and sport:return sport_pick(scores(title,summary))
  if cat=='siyaset' and (not politics or sport):
   return sport_pick(scores(title,summary)) if sport else 'gundem'
