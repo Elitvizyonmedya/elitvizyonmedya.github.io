@@ -872,7 +872,8 @@ html.splash-on{overflow:hidden}
  .slider > .arr.l{left:auto;right:52px}
 }
 
-#homeKoseYazilari .card-n .im img{object-position:center 30%}
+#homeKoseYazilari .card-n .im{aspect-ratio:1/1;background:#111}
+#homeKoseYazilari .card-n .im img{object-fit:contain;object-position:center}
 #homeKoseYazilari .card-n:hover .im img{transform:none}
 
 @media (max-width:699px){
