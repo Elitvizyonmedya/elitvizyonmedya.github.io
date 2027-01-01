@@ -1395,6 +1395,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Binanın üzerindeki tabela, binanın ke"
 },
+"4599c64ef95d137da29d8434cfb1f371f5a97adc": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "45b7b6f352d9f666947b90a71acb483a690b8fac": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1815,6 +1821,12 @@
 "reason": "Görselin sağ alt köşesinde Birleşmiş Milletler'in resmi amblemi (logosu) bulunmaktadır.",
 "strict": 2
 },
+"5939915c93a8b17d79f75e8093fcabf9fb2fe880": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Arka planda el yazısı şeklinde metinler ve ceket yakasında küçük bir rozet/logo bulunmaktadır.",
+"strict": 2
+},
 "59651f2ef175bd4e72e3159955ecb17c377112aa": {
 "model": "gemini-3.5-flash-lite",
 "ok": false,
@@ -1977,6 +1989,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin üzerinde 'SON DAKİKA' ibaresi ve arka planda tekrarlanan 'TRT HABER' filigranları bulunmaktadır."
+},
+"60e5f33b8759ad5048cfd9c74f996eb2c69b2384": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "The bell features a prominent metal logo/emblem at the top.",
+"strict": 2
 },
 "619138392d13fd2418c3efa5cc78558545c75f67": {
 "model": "gemini-3.5-flash-lite",
@@ -2361,6 +2379,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant veya filigran bulunmamaktadır."
 },
+"73d401dfe99c5e7734292b02ad63e3a00f189d85": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
 "73e6d45481250f5b81b7b9d918436f809757d68f": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2507,6 +2531,12 @@
 "reason": "Görselde konteynerlerin üzerinde çeşitli nakliye firmalarına ait yazılar, logolar ve vinçlerin üzerinde 'MIP' ibaresi bu",
 "strict": 2
 },
+"7a373561b6119f69ace13ea7d81391b36df1463a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "7a3ac9108d172b80a14ea4f1efacaf2dde04c9bd": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -2584,10 +2614,22 @@
 "reason": "Belge üzerinde 'CONTRACT' yazısı ve imza alanı için 'Signature' ibaresi açıkça görülmektedir.",
 "strict": 2
 },
+"7d967c9e541f375d896ef152730f8cffb8f9d2f8": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "7d9f866aeae137cf3f9667f8b9c16f0302bf8822": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir haber kanalı logosu, filigran veya alt bant bulunmamaktadır."
+},
+"7dbc28e56bfd55a6708fbbd783717494b67a4dfe": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin ceket yakasında Türkiye Cumhuriyeti devlet arması (ay-yıldız rozeti) bulunmaktadır.",
+"strict": 2
 },
 "7dfd7203be017c3dfa9c99f711e40598c12f2aca": {
 "model": "gemini-3.1-flash-lite",
@@ -3611,6 +3653,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
 },
+"ab32b35dfafd96dedee30e9a71cf1dcfc552589b": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde 'SAMSUNG' yazısı ve 'SG' ibaresini içeren bir logo bulunmaktadır.",
+"strict": 2
+},
 "ab52565404c51e5757c2c90ecbd784e4c489a94e": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3647,6 +3695,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
+"ac78391909f13d6d32368ebedabbee64ff73f3aa": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin ceket yakasında Türkiye Cumhuriyeti devlet arması (ay-yıldız rozeti) bulunmaktadır.",
 "strict": 2
 },
 "acd7305a6331ab88fb7cc6bc8a94d675366ee047": {
@@ -3785,6 +3839,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran veya haber bandı bulunmamaktadır."
+},
+"b2a49ddb716a9971851163f15f3bf2dcafd658b5": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "b34a62cc1371afda291c200ffe31ad30d3e58652": {
 "model": "gemini-3.1-flash-lite",
@@ -3982,6 +4042,12 @@
 "ok": false,
 "reason": "Görselin merkezinde büyük bir Google marka logosu bulunmaktadır."
 },
+"bb3eaf01a6064938df9a8002967c242aa197a11e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde 'SAMSUNG' yazısı ve 'SG' ibaresini içeren bir logo bulunmaktadır.",
+"strict": 2
+},
 "bb814a5f6744bff7a0e10c053c38a8745996b423": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -3992,6 +4058,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
+"bbdd16f0ed547146508f89626d1f16b635c29154": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "The bell features a prominent metal logo/emblem at the top.",
 "strict": 2
 },
 "bbe0121541ff269e0ea2e96e6d0195fdb58f67fe": {
@@ -4146,6 +4218,12 @@
 "ok": false,
 "reason": "Görselin sol üst kısmında büyük bir TÜBİTAK logosu ve yazısı bulunmaktadır."
 },
+"c26d935d58a946af93624fffab9f406e5cde16a8": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde dalış saati arayüzüne ait çeşitli metinler, rakamlar ve ölçü birimleri (DEPTH, DTIME, TTS, DECO STOP, AVG, MAX,",
+"strict": 2
+},
 "c32bd9387065cedd19af6a1b4d89395462f29361": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -4290,6 +4368,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": false,
 "reason": "Sol altta Ahmet Hakan'a ait köşe yazarı/haber künyesi görseli ve ismi yer almaktadır."
+},
+"c7f928e07814c2a423c0174db15ba888634a24f7": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Arka planda el yazısı şeklinde metinler ve ceket yakasında küçük bir rozet/logo bulunmaktadır.",
+"strict": 2
 },
 "c83a074f155c4201e4e59d5db86699f1cee907d3": {
 "model": "gemini-3.1-flash-lite",
@@ -4576,6 +4660,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Forma üzerinde 'beko' yazısı, Beşiktaş kulüp arması ve Nike logosu bulunmaktadır.",
+"strict": 2
+},
+"d566485dfb6332a4fee046dbfc84dcb108611d47": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
 "strict": 2
 },
 "d5ed8456b87c82e4d84252960113299e35a8974e": {
@@ -5656,6 +5746,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Araç üzerindeki polis amblemleri ve y"
+},
+"ff70edd28a994b396d5ee0de2d561749c04ae5cb": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde dalış saati arayüzüne ait çeşitli metinler, rakamlar ve ölçü birimleri (DEPTH, DTIME, TTS, DECO STOP, AVG, MAX,",
+"strict": 2
 },
 "ffb830cf9a21cae99fe0cc8b2d949a5b0b33a749": {
 "model": "gemini-3.1-flash-lite",
