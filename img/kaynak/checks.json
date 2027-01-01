@@ -555,6 +555,12 @@
 "ok": false,
 "reason": "Görselin alt orta kısmında 'TEMMUZ' yazısı bulunmaktadır."
 },
+"18bf88e55215d88d8998809500cf280133e7af5d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ tarafındaki tankın üzerinde Alman ordusuna ait 'Balkenkreuz' (demir haç) amblemi bulunmaktadır.",
+"strict": 2
+},
 "18c92700c5622022a7d246a9cbbf25110e9e3848": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -784,6 +790,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel, çeşitli olayları ve temaları (doğa, uzay, spor, bilim) temsil eden sanatsal bir kolajdır. İncelemeler sonucunda ",
+"strict": 2
+},
+"24ce7badaa2428f33e301b007e679d856c1f872f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görsel, fırtınalı bir havada dalgaların kıyıya vurduğu bir deniz f",
 "strict": 2
 },
 "24d3b87b09b9a1bc49d9b072731e2b1575216d3d": {
@@ -1334,6 +1346,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
+"3bce8453549645ef65d347d03e5c9063caba40e4": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde İsrail, İran ve ABD bayrakları ile bu ülkelere ait resmi semboller/amblemler yer almaktadır.",
+"strict": 2
+},
 "3c1d971cf2114529a48f8a2bf0e8e110e59c73bf": {
 "model": "gemini-3-flash-preview",
 "ok": false,
@@ -1405,6 +1423,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
+"401df6bfd3b3049c61d211dabeb786680aa03d54": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görsel, fırtınalı bir havada dalgaların kıyıya vurduğu bir deniz f",
 "strict": 2
 },
 "403147337e22f15bc523a24e993b2baa2467d26e": {
@@ -1942,6 +1966,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde hem arka planda hem de telefon ekranında Meta logosu ve yazısı bulunmaktadır.",
+"strict": 2
+},
+"56fe06c124cbd2c1da946e5cfbea550c098ca1d6": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde İsrail, İran ve ABD bayrakları ile bu ülkelere ait resmi semboller/amblemler yer almaktadır.",
 "strict": 2
 },
 "5709139fd7ba9cfbb3a4d024dd692c7c5447f3a3": {
@@ -5507,6 +5537,12 @@
 "reason": "Görselde hesap makinesi tuşları üzerinde rakamlar ve matematiksel semboller, ayrıca arka plandaki kağıt üzerinde sayısal",
 "strict": 2
 },
+"e5a9e8d8474df426c744cb7525a3df6413794ffc": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ tarafındaki tankın üzerinde Alman ordusuna ait 'Balkenkreuz' (demir haç) amblemi bulunmaktadır.",
+"strict": 2
+},
 "e5ec46ee9e64fd21bf2884cfc67df2964ad5bbf9": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -6292,6 +6328,11 @@
 "ok": true,
 "reason": "Görseldeki kişi haberin öznesi olan Nilperi Şahinkaya'dır ve duygusal ifadesi haberin içeriğiyle uyumludur."
 },
+"uyum-47df3b151e4a2582557507ac4f2ec64a2c654a40": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görsel, fırtınalı bir havada dalgaların kıyıya vurduğu bir deniz f"
+},
 "uyum-4971f9d3c20959670d6d41c9b4a497b8a0c71b8b": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -6336,6 +6377,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde haberde adı geçen Emel Sayın ve Tarık Akan birlikte yer almaktadır."
+},
+"uyum-77317f71a2c4ab1f261a59faafaba203368dc743": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselin sağ tarafındaki tankın üzerinde Alman ordusuna ait 'Balkenkreuz' (demir haç) amblemi bulunmaktadır."
 },
 "uyum-777a767e7b8bb12bb9ca9d7408d511ed2173d36d": {
 "model": "gemini-3.1-flash-lite",
