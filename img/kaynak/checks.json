@@ -69,6 +69,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
 },
+"03073d22bde06c489b3f3d9283119f1c07dd750a": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ üst köşesinde Anadolu Ajansı'na (AA) ait logo bulunmaktadır.",
+"strict": 2
+},
 "03176e97a9b7ff5147035fc37536d7082775d148": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -430,6 +436,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
 },
+"142bd2b56986e142837a4852de5f37d0ae7bf6f0": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görsel üzerinde 'Military-style truck' ve 'Unmanned underwater vehicle' şeklinde açıklayıcı metinler bulunmaktadır.",
+"strict": 2
+},
 "142da0434ebd25adb727d5d7e944fde216055152": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -577,6 +589,12 @@
 "reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Telefon ekranındaki görüntü çok düşük çözünürlüklü ",
 "strict": 2
 },
+"1a26b5b85ee28703b7f2ddd0ee49a5947a84cab5": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin alt kısmında büyük harflerle 'ROKETSAN' yazısı ve sol tarafta bir hashtag işareti bulunmaktadır.",
+"strict": 2
+},
 "1ab052cf0a9c255a1d4ce3d9e6bc5dbe31e9158f": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -648,6 +666,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu veya alt bant bulunmamaktadır."
 },
+"1e73dde99a6903884bebf75935c3394f54a1fe1d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görsel üzerinde 'Military-style truck' ve 'Unmanned underwater vehicle' şeklinde açıklayıcı metinler bulunmaktadır.",
+"strict": 2
+},
 "1e844bc5134939454bdb02724328eb7c0ae80b15": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -684,6 +708,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin arka planında T.C. İçişleri Bakanlığı ve Jandarma Genel Komutanlığı'na ait resmi kurum logoları ve yazıları bul"
+},
+"21252b30da23079197f9c4fdd8aae8a985d8be07": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Arka planda ABD ve İsrail bayrakları yer almaktadır",
+"strict": 2
 },
 "21d12d1479f928639184d54e7ffbf0870ea1d4ea": {
 "model": "gemini-3.1-flash-lite",
@@ -1252,6 +1282,12 @@
 "reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
 "strict": 2
 },
+"3a563cfc4c34ed254818ff949936eef76ab3d7b1": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin orta kısmında, masanın üzerinde bulunan bir mikrofonun üzerinde bir haber ajansı veya medya kuruluşuna ait oldu",
+"strict": 2
+},
 "3a7e7ca5293a8ffd806faea29e863a6f88ea82a7": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1559,6 +1595,12 @@
 "reason": "Maskenin üzerinde üreticiye ait olduğu anlaşılan silik bir yazı ve logo bulunmaktadır.",
 "strict": 2
 },
+"47e730dce3833a7d39d49e615e3f954f934920d1": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin orta kısmında, masanın üzerinde bulunan bir mikrofonun üzerinde bir haber ajansı veya medya kuruluşuna ait oldu",
+"strict": 2
+},
 "481998ea5944a39e293dafabcd725642ed8cb9d5": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -1645,6 +1687,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin sol tarafındaki dükkanın camında belirgin bir logo ve yazı bulunmaktadır.",
+"strict": 2
+},
+"4c164678bd71fd5e7715172a33d703d3dcc13376": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "İran bayrağının üzerinde yer alan ve Allah lafzını temsil eden amblem bir logo/sembol niteliğindedir ve bayrağın üst ve ",
 "strict": 2
 },
 "4c9e1d6caa2df122b978be6340c9a030ae065f7a": {
@@ -1798,6 +1846,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Fotoğrafta TV kanalı logosu, haber ajansı logosu, filigran, ekran yazısı, alt bant, son dakika bandı veya tarih/saat dam"
+},
+"52b6a545ed1c95955bb49a88f495fca485967f20": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Arka planda ABD ve İsrail bayrakları yer almaktadır",
+"strict": 2
 },
 "532bd73951ae1c8d6d518136fa6579e4f9e7fd87": {
 "model": "gemini-3.1-flash-lite",
@@ -2374,6 +2428,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant veya filigran bulunmamaktadır."
 },
+"6e21f59c8a3dd9d80f82ba9693f97340438f8862": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ üst köşesinde Anadolu Ajansı'na (AA) ait logo bulunmaktadır.",
+"strict": 2
+},
 "6e30e02d99d9982cdae3b577b542e51d7be9d90f": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -2702,6 +2762,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"7b31b7ee2cfa4e54084e6fcc2342c4be59cf5888": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
 },
 "7b497d0a6d30faf5590c5aeca3935342667b59cc": {
 "model": "gemini-3.1-flash-lite",
@@ -3217,6 +3283,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde çok sayıda konteyner üzerinde 'MAERSK', 'HAMBURG SÜD' gibi marka isimleri ve logoları açıkça okunabilmektedir.",
+"strict": 2
+},
+"8de4d77ee0d2c93a562d8c7d1d02745dad7bd661": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "İran bayrağının üzerinde yer alan ve Allah lafzını temsil eden amblem bir logo/sembol niteliğindedir ve bayrağın üst ve ",
 "strict": 2
 },
 "8e13655805275ea7d5f65b5c6e5635f9efa764e1": {
@@ -3772,6 +3844,12 @@
 "reason": "Belge üzerinde 'CONTRACT' yazısı ve imza alanı için 'Signature' ibaresi açıkça görülmektedir.",
 "strict": 2
 },
+"a741a18430b43a9a4370a279db492f5c2cfa338c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır.",
+"strict": 2
+},
 "a7905019dd86dc13d4730b55a5ef38c31110d67d": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -4156,6 +4234,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya metin bulunmuyor."
+},
+"b59c22ec14c1fbe5f6c754483b9b9e6893a9df6c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır.",
+"strict": 2
 },
 "b5a7202de029dcd84682c3b01b87a418c1d2d238": {
 "model": "gemini-3.1-flash-lite",
@@ -4766,6 +4850,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin sağ üst köşesindeki küçük pencerede 'aselsan' logosu ve 'SİPER' yazısı açıkça görülmektedir.",
+"strict": 2
+},
+"cd9bde66caedc02da46263b1a573cffc55850681": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin alt kısmında büyük harflerle 'ROKETSAN' yazısı ve sol tarafta bir hashtag işareti bulunmaktadır.",
 "strict": 2
 },
 "cdf65097307ed59767e7e5a156f699cefb1b905f": {
@@ -5537,6 +5627,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran veya haber bandı bulunmamaktadır."
 },
+"ea3fcb7c4c9ffabeba5946063602437ad09479c2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
 "ea4054ee31d8eff0c62da97590e2ceba5a41bcae": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -6296,6 +6392,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde Ata Demirer'in kimliği açıkça seçilememektedir, sadece bir kişinin bacak ve kol kısmı görünmektedir."
+},
+"uyum-ad663183c2e1fb853f5d01895d786b3081218126": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır."
 },
 "uyum-aea265bda47e58cbce1db593237aa5a40dc08c65": {
 "model": "gemini-3.1-flash-lite",

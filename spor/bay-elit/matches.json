@@ -1,59 +1,59 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T23:00:55+03:00",
-  "date": "2027-01-01",
-  "statsDate": "2027-01-01",
+  "updated": "2027-01-02T00:01:30+03:00",
+  "date": "2027-01-02",
+  "statsDate": "2027-01-02",
   "autoUpdated": true,
   "leagues": [
     {
       "id": "tur.1",
       "name": "Trendyol Süper Lig",
-      "updated": "2027-01-01T23:00:55+03:00"
+      "updated": "2027-01-02T00:01:30+03:00"
     },
     {
       "id": "uefa.champions",
       "name": "UEFA Şampiyonlar Ligi",
-      "updated": "2027-01-01T23:00:55+03:00"
+      "updated": "2027-01-02T00:01:30+03:00"
     },
     {
       "id": "uefa.europa",
       "name": "UEFA Avrupa Ligi",
-      "updated": "2027-01-01T23:00:55+03:00"
+      "updated": "2027-01-02T00:01:30+03:00"
     },
     {
       "id": "eng.1",
       "name": "Premier Lig",
-      "updated": "2027-01-01T23:00:55+03:00"
+      "updated": "2027-01-02T00:01:30+03:00"
     },
     {
       "id": "esp.1",
       "name": "La Liga",
-      "updated": "2027-01-01T23:00:55+03:00"
+      "updated": "2027-01-02T00:01:30+03:00"
     },
     {
       "id": "ita.1",
       "name": "Serie A",
-      "updated": "2027-01-01T23:00:55+03:00"
+      "updated": "2027-01-02T00:01:30+03:00"
     },
     {
       "id": "ger.1",
       "name": "Bundesliga",
-      "updated": "2027-01-01T23:00:55+03:00"
+      "updated": "2027-01-02T00:01:30+03:00"
     },
     {
       "id": "fra.1",
       "name": "Ligue 1",
-      "updated": "2027-01-01T23:00:55+03:00"
+      "updated": "2027-01-02T00:01:30+03:00"
     },
     {
       "id": "ned.1",
       "name": "Eredivisie",
-      "updated": "2027-01-01T23:00:55+03:00"
+      "updated": "2027-01-02T00:01:30+03:00"
     },
     {
       "id": "por.1",
       "name": "Primeira Liga",
-      "updated": "2027-01-01T23:00:55+03:00"
+      "updated": "2027-01-02T00:01:30+03:00"
     }
   ],
   "sources": [
@@ -99,27 +99,6 @@
     }
   ],
   "matches": [
-    {
-      "id": "espn-401879182",
-      "espnId": "401879182",
-      "league": "Premier Lig",
-      "kickoff": "2027-01-01T23:00:00+03:00",
-      "home": "Leeds United",
-      "away": "Everton",
-      "homeStats": {
-        "played": 18,
-        "gf": 27,
-        "ga": 14,
-        "points": 30
-      },
-      "awayStats": {
-        "played": 18,
-        "gf": 18,
-        "ga": 25,
-        "points": 19
-      },
-      "status": "scheduled"
-    },
     {
       "id": "espn-401875057",
       "espnId": "401875057",
@@ -5012,9 +4991,576 @@
         "points": 23
       },
       "status": "scheduled"
+    },
+    {
+      "id": "espn-401888205",
+      "espnId": "401888205",
+      "league": "Trendyol Süper Lig",
+      "kickoff": "2027-01-23T13:30:00+03:00",
+      "home": "Kocaelispor",
+      "away": "Istanbul Basaksehir",
+      "homeStats": {
+        "played": 16,
+        "gf": 21,
+        "ga": 14,
+        "points": 30
+      },
+      "awayStats": {
+        "played": 16,
+        "gf": 31,
+        "ga": 25,
+        "points": 25
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401888358",
+      "espnId": "401888358",
+      "league": "Trendyol Süper Lig",
+      "kickoff": "2027-01-23T16:00:00+03:00",
+      "home": "Çorum FK",
+      "away": "Galatasaray",
+      "homeStats": {
+        "played": 16,
+        "gf": 24,
+        "ga": 35,
+        "points": 16
+      },
+      "awayStats": {
+        "played": 16,
+        "gf": 38,
+        "ga": 20,
+        "points": 39
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401875022",
+      "espnId": "401875022",
+      "league": "Serie A",
+      "kickoff": "2027-01-23T17:00:00+03:00",
+      "home": "Fiorentina",
+      "away": "Sassuolo",
+      "homeStats": {
+        "played": 16,
+        "gf": 21,
+        "ga": 34,
+        "points": 12
+      },
+      "awayStats": {
+        "played": 16,
+        "gf": 22,
+        "ga": 34,
+        "points": 15
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401874790",
+      "espnId": "401874790",
+      "league": "Serie A",
+      "kickoff": "2027-01-23T17:00:00+03:00",
+      "home": "Lecce",
+      "away": "Torino",
+      "homeStats": {
+        "played": 16,
+        "gf": 15,
+        "ga": 33,
+        "points": 13
+      },
+      "awayStats": {
+        "played": 16,
+        "gf": 22,
+        "ga": 25,
+        "points": 19
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401884660",
+      "espnId": "401884660",
+      "league": "Bundesliga",
+      "kickoff": "2027-01-23T17:30:00+03:00",
+      "home": "Borussia Mönchengladbach",
+      "away": "RB Leipzig",
+      "homeStats": {
+        "played": 14,
+        "gf": 19,
+        "ga": 36,
+        "points": 6
+      },
+      "awayStats": {
+        "played": 14,
+        "gf": 38,
+        "ga": 23,
+        "points": 25
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401884656",
+      "espnId": "401884656",
+      "league": "Bundesliga",
+      "kickoff": "2027-01-23T17:30:00+03:00",
+      "home": "SC Paderborn 07",
+      "away": "Mainz",
+      "homeStats": {
+        "played": 14,
+        "gf": 19,
+        "ga": 24,
+        "points": 13
+      },
+      "awayStats": {
+        "played": 14,
+        "gf": 27,
+        "ga": 30,
+        "points": 17
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401884657",
+      "espnId": "401884657",
+      "league": "Bundesliga",
+      "kickoff": "2027-01-23T17:30:00+03:00",
+      "home": "Schalke 04",
+      "away": "FC Augsburg",
+      "homeStats": {
+        "played": 14,
+        "gf": 11,
+        "ga": 22,
+        "points": 13
+      },
+      "awayStats": {
+        "played": 14,
+        "gf": 34,
+        "ga": 27,
+        "points": 21
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401884664",
+      "espnId": "401884664",
+      "league": "Bundesliga",
+      "kickoff": "2027-01-23T17:30:00+03:00",
+      "home": "VfB Stuttgart",
+      "away": "Bayern Munich",
+      "homeStats": {
+        "played": 14,
+        "gf": 22,
+        "ga": 25,
+        "points": 17
+      },
+      "awayStats": {
+        "played": 14,
+        "gf": 34,
+        "ga": 13,
+        "points": 29
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401878719",
+      "espnId": "401878719",
+      "league": "Premier Lig",
+      "kickoff": "2027-01-23T18:00:00+03:00",
+      "home": "Fulham",
+      "away": "Aston Villa",
+      "homeStats": {
+        "played": 18,
+        "gf": 16,
+        "ga": 29,
+        "points": 13
+      },
+      "awayStats": {
+        "played": 18,
+        "gf": 33,
+        "ga": 28,
+        "points": 28
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401879161",
+      "espnId": "401879161",
+      "league": "Premier Lig",
+      "kickoff": "2027-01-23T18:00:00+03:00",
+      "home": "Ipswich Town",
+      "away": "Hull City",
+      "homeStats": {
+        "played": 18,
+        "gf": 18,
+        "ga": 39,
+        "points": 13
+      },
+      "awayStats": {
+        "played": 18,
+        "gf": 23,
+        "ga": 22,
+        "points": 25
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401875675",
+      "espnId": "401875675",
+      "league": "Eredivisie",
+      "kickoff": "2027-01-23T18:30:00+03:00",
+      "home": "Ajax Amsterdam",
+      "away": "Telstar",
+      "homeStats": {
+        "played": 17,
+        "gf": 42,
+        "ga": 17,
+        "points": 36
+      },
+      "awayStats": {
+        "played": 17,
+        "gf": 23,
+        "ga": 34,
+        "points": 14
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401885330",
+      "espnId": "401885330",
+      "league": "Primeira Liga",
+      "kickoff": "2027-01-23T18:30:00+03:00",
+      "home": "Santa Clara",
+      "away": "Académico de Viseu",
+      "homeStats": {
+        "played": 16,
+        "gf": 25,
+        "ga": 13,
+        "points": 29
+      },
+      "awayStats": {
+        "played": 15,
+        "gf": 20,
+        "ga": 22,
+        "points": 21
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401888204",
+      "espnId": "401888204",
+      "league": "Trendyol Süper Lig",
+      "kickoff": "2027-01-23T19:00:00+03:00",
+      "home": "Fenerbahce",
+      "away": "Genclerbirligi",
+      "homeStats": {
+        "played": 16,
+        "gf": 39,
+        "ga": 15,
+        "points": 28
+      },
+      "awayStats": {
+        "played": 16,
+        "gf": 17,
+        "ga": 27,
+        "points": 18
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401876346",
+      "espnId": "401876346",
+      "league": "Ligue 1",
+      "kickoff": "2027-01-23T19:15:00+03:00",
+      "home": "Lille",
+      "away": "Paris FC",
+      "homeStats": {
+        "played": 14,
+        "gf": 16,
+        "ga": 13,
+        "points": 22
+      },
+      "awayStats": {
+        "played": 14,
+        "gf": 21,
+        "ga": 13,
+        "points": 24
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401874856",
+      "espnId": "401874856",
+      "league": "Serie A",
+      "kickoff": "2027-01-23T20:00:00+03:00",
+      "home": "Internazionale",
+      "away": "Venezia",
+      "homeStats": {
+        "played": 16,
+        "gf": 48,
+        "ga": 25,
+        "points": 37
+      },
+      "awayStats": {
+        "played": 16,
+        "gf": 11,
+        "ga": 28,
+        "points": 11
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401878720",
+      "espnId": "401878720",
+      "league": "Premier Lig",
+      "kickoff": "2027-01-23T20:30:00+03:00",
+      "home": "Arsenal",
+      "away": "Newcastle United",
+      "homeStats": {
+        "played": 18,
+        "gf": 31,
+        "ga": 16,
+        "points": 41
+      },
+      "awayStats": {
+        "played": 18,
+        "gf": 28,
+        "ga": 25,
+        "points": 26
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401884659",
+      "espnId": "401884659",
+      "league": "Bundesliga",
+      "kickoff": "2027-01-23T20:30:00+03:00",
+      "home": "Hamburg SV",
+      "away": "Borussia Dortmund",
+      "homeStats": {
+        "played": 14,
+        "gf": 14,
+        "ga": 29,
+        "points": 17
+      },
+      "awayStats": {
+        "played": 14,
+        "gf": 23,
+        "ga": 13,
+        "points": 30
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401885327",
+      "espnId": "401885327",
+      "league": "Primeira Liga",
+      "kickoff": "2027-01-23T21:00:00+03:00",
+      "home": "Gil Vicente",
+      "away": "Braga",
+      "homeStats": {
+        "played": 16,
+        "gf": 16,
+        "ga": 15,
+        "points": 25
+      },
+      "awayStats": {
+        "played": 16,
+        "gf": 24,
+        "ga": 19,
+        "points": 27
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401875672",
+      "espnId": "401875672",
+      "league": "Eredivisie",
+      "kickoff": "2027-01-23T22:00:00+03:00",
+      "home": "FC Twente",
+      "away": "Heerenveen",
+      "homeStats": {
+        "played": 16,
+        "gf": 39,
+        "ga": 17,
+        "points": 33
+      },
+      "awayStats": {
+        "played": 17,
+        "gf": 34,
+        "ga": 19,
+        "points": 34
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401874824",
+      "espnId": "401874824",
+      "league": "Serie A",
+      "kickoff": "2027-01-23T22:45:00+03:00",
+      "home": "AS Roma",
+      "away": "Udinese",
+      "homeStats": {
+        "played": 16,
+        "gf": 41,
+        "ga": 17,
+        "points": 33
+      },
+      "awayStats": {
+        "played": 16,
+        "gf": 18,
+        "ga": 33,
+        "points": 12
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401876348",
+      "espnId": "401876348",
+      "league": "Ligue 1",
+      "kickoff": "2027-01-23T22:45:00+03:00",
+      "home": "Le Mans",
+      "away": "Angers",
+      "homeStats": {
+        "played": 14,
+        "gf": 17,
+        "ga": 24,
+        "points": 15
+      },
+      "awayStats": {
+        "played": 14,
+        "gf": 13,
+        "ga": 30,
+        "points": 11
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401876347",
+      "espnId": "401876347",
+      "league": "Ligue 1",
+      "kickoff": "2027-01-23T22:45:00+03:00",
+      "home": "Lens",
+      "away": "Brest",
+      "homeStats": {
+        "played": 14,
+        "gf": 25,
+        "ga": 20,
+        "points": 20
+      },
+      "awayStats": {
+        "played": 14,
+        "gf": 23,
+        "ga": 17,
+        "points": 21
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401876344",
+      "espnId": "401876344",
+      "league": "Ligue 1",
+      "kickoff": "2027-01-23T22:45:00+03:00",
+      "home": "Paris Saint-Germain",
+      "away": "AJ Auxerre",
+      "homeStats": {
+        "played": 14,
+        "gf": 31,
+        "ga": 12,
+        "points": 35
+      },
+      "awayStats": {
+        "played": 14,
+        "gf": 16,
+        "ga": 29,
+        "points": 13
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401876342",
+      "espnId": "401876342",
+      "league": "Ligue 1",
+      "kickoff": "2027-01-23T22:45:00+03:00",
+      "home": "Toulouse",
+      "away": "Nice",
+      "homeStats": {
+        "played": 14,
+        "gf": 20,
+        "ga": 20,
+        "points": 18
+      },
+      "awayStats": {
+        "played": 14,
+        "gf": 22,
+        "ga": 19,
+        "points": 20
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401879164",
+      "espnId": "401879164",
+      "league": "Premier Lig",
+      "kickoff": "2027-01-23T23:00:00+03:00",
+      "home": "Brighton & Hove Albion",
+      "away": "Manchester City",
+      "homeStats": {
+        "played": 18,
+        "gf": 37,
+        "ga": 12,
+        "points": 34
+      },
+      "awayStats": {
+        "played": 18,
+        "gf": 34,
+        "ga": 22,
+        "points": 35
+      },
+      "status": "scheduled"
+    },
+    {
+      "id": "espn-401885323",
+      "espnId": "401885323",
+      "league": "Primeira Liga",
+      "kickoff": "2027-01-23T23:30:00+03:00",
+      "home": "FC Porto",
+      "away": "Rio Ave",
+      "homeStats": {
+        "played": 16,
+        "gf": 41,
+        "ga": 13,
+        "points": 46
+      },
+      "awayStats": {
+        "played": 15,
+        "gf": 15,
+        "ga": 32,
+        "points": 12
+      },
+      "status": "scheduled"
     }
   ],
   "archive": [
+    {
+      "id": "espn-401879182",
+      "espnId": "401879182",
+      "league": "Premier Lig",
+      "kickoff": "2027-01-01T23:00:00+03:00",
+      "home": "Leeds United",
+      "away": "Everton",
+      "homeStats": {
+        "played": 18,
+        "gf": 27,
+        "ga": 14,
+        "points": 30
+      },
+      "awayStats": {
+        "played": 18,
+        "gf": 18,
+        "ga": 25,
+        "points": 19
+      },
+      "status": "live"
+    },
     {
       "id": "72221536",
       "espnId": "401879194",
