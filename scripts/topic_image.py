@@ -53,7 +53,7 @@ VARIANTS = {
     'diplomasi': ['dunya-2'],
     'dunya': ['dunya-2'],
     'belediye': ['belediye', 'belediye-ofis'],
-    'magazin': ['magazin-notr'],
+    'magazin': ['magazin-notr', 'sinema-notr'],
     'dizi': ['dizi', 'magazin-3'],
     'konser': ['sahne-notr', 'magazin-3'],
     'kedi': ['kedi-1', 'kedi-2'],
@@ -607,7 +607,7 @@ def thematic_image(key, title):
 # Eğlence haberlerinde başka kişilerin yüzlerini gösteren eski kütüphane fotoğrafları kullanılmaz.
 RETIRED_PEOPLE_IMAGES = {
  'konser-1':'sahne-notr', 'konser-2':'sahne-notr',
- 'magazin':'magazin-notr', 'magazin-2':'magazin-notr',
+ 'magazin':'magazin-notr', 'magazin-2':'magazin-notr', 'toren-1':'dunya-2',
 }
 def safe_library_name(name):
  return RETIRED_PEOPLE_IMAGES.get(name,name)

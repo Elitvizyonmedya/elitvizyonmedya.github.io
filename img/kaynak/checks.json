@@ -5783,25 +5783,100 @@
 "reason": "Görsel Avrupa Birliği bayrağının yakın çekim bir detayından oluşmaktadır. Herhangi bir yazı, logo veya marka işareti bul",
 "strict": 2
 },
+"uyum-0279909296f4f43feff15e27ee51a15675e0e223": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, Avro Bölgesi'ni temsil eden Avrupa Birliği bayrağını göstermektedir."
+},
 "uyum-174223df111402466efe5e92fc3a722b66efee33": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde haberde adı geçen Meryem Uzerli ve Halit Ergenç birlikte yer almaktadır."
+},
+"uyum-1911a0f8177310ecaa4b98309fe72569895fc792": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, haberde bahsedilen RAMS Park'ın yeni zeminini havadan göstermektedir."
+},
+"uyum-1dbcd96da87d325a7d77b674fe3a52649aa9772a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, taşınmaz satışını temsil eden genel bir sahnedir, haberle uyumludur."
+},
+"uyum-361b0c0a02ebac6c48bd192e8f84d3f8feeea6af": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, haberde bahsedilen iPhone modelini temsil eden bir akıllı telefonu göstermektedir."
+},
+"uyum-3b0705e91ea8ed56b45d3422308a76cedfc159f9": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde haberde adı geçen Cristiano Ronaldo ve Kylian Mbappé yer almaktadır."
+},
+"uyum-3bf2f3bc4aa987211a9172258a6e9bb2bdd6fed5": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, Avrupa Birliği Konseyi ile ilgili haberle uyumlu Avrupa Birliği bayrağını göstermektedir."
+},
+"uyum-3e4d7092e306ae2fa40455da8e5cde35c34037f2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görseldeki kişi haberde bahsedilen futbolcu Alvyn Sanches'tir."
 },
 "uyum-429436501d81cd25b57cd5bb4ed8e3a3a42d8a8a": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görseldeki kişi haberin öznesi olan Nilperi Şahinkaya'dır ve duygusal ifadesi haberin içeriğiyle uyumludur."
 },
+"uyum-5a78ecce6e90ea336ff9f414470ca7dc056c68e3": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde haberde adı geçen Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır yer almaktadır."
+},
+"uyum-5ac6ca1d9e0458dc5a2c0cd41f5a929547b9fff1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görseldeki kişiler haberde bahsedilen Türkan Şoray ve Ediz Hun'dur."
+},
 "uyum-64293ac8b6e2e46140f94b8ffc589a955ec7d47f": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görseldeki kişi Serap Paköz'dür ve haberin konusu olan sağlık süreciyle uyumlu bir hastane ortamında görüntülenmiştir."
 },
+"uyum-6485dafcfc99de7cb2eae19c0f5dd5255f95f5c2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, haberin içeriğiyle uyumlu bir belediye başkanlığı makam odası sahnesidir."
+},
+"uyum-65b625bd8a4e432818e096fb556d62586b879a6a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, ABD ve Küba bayrakları ile askeri unsurları içeren, haberin içeriğiyle uyumlu sembolik bir sahnedir."
+},
+"uyum-72ec74a9e54f7d66c19e5668238315789f51b934": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde haberde adı geçen ünlü sunucu Kadir Ezildi yer almaktadır."
+},
 "uyum-77178967ef866c02a9cd23c0b08741806a2c1f0f": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde haberde adı geçen Emel Sayın ve Tarık Akan birlikte yer almaktadır."
+},
+"uyum-777a767e7b8bb12bb9ca9d7408d511ed2173d36d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, kelepçeli bir kişi ve uçak merdiveni ile haberdeki firari sanıkların getirilmesi konusunu temsil etmektedir."
+},
+"uyum-7b9e270b196ea006e1ff6ae79a223c58d6864e4f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, Kilauea Yanardağı'ndaki patlamayı göstermektedir, haberle uyumludur."
+},
+"uyum-80bf4927729c365aa59ce32c8f6bb510a751f821": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde haberde adı geçen Ukrayna Devlet Başkanı Volodimir Zelenski yer almaktadır."
 },
 "uyum-897212bb6a88f819e414a2d0be248461c6fef7f2": {
 "model": "gemini-3.1-flash-lite",
@@ -5813,6 +5888,26 @@
 "ok": false,
 "reason": "Görseldeki kişi Peter Walker değil, aktör Darrell Larson'dır."
 },
+"uyum-8b0c43805873f63940844a78c7a77789bfe41548": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, Kilauea Yanardağı'ndaki patlamayı göstermektedir, haberle uyumludur."
+},
+"uyum-9d3027ba2609b8c64fe6e636f3c3ce2af7b89d37": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görseldeki kişi haberde bahsedilen Kıvanç Tatlıtuğ'dur."
+},
+"uyum-a2363b58f9abf7724ed10e0f2ce596e2eab6a2d1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde Donald Trump yer almaktadır ve haber onun açıklamasıyla ilgilidir."
+},
+"uyum-a27bc68d8481c5ed51d8a8a7ca076d029245306b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görseldeki kişi haberde bahsedilen Bakan Murat Kurum'dur."
+},
 "uyum-a976d00dc6d932d935453000b7fa7a69ba671722": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -5823,15 +5918,70 @@
 "ok": true,
 "reason": "Görselde Sandra Bullock ve oğlu Louis'nin geçmiş yıllara ait olduğu belirtilen fotoğrafı yer almaktadır."
 },
+"uyum-b1b5b86f527ad558d9ca9e89c52e7c03d29b1b21": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde haberde adı geçen Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum yer almaktadır."
+},
+"uyum-b63b40fcade154aeb7fdcff7ad85d1a146420bdb": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, petrol üretimiyle ilgili haberle uyumlu bir petrol kuyusu görselidir."
+},
+"uyum-b850f6665085eee846cbe2fde7ea8c70838f61c4": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, Gazze'deki insani durumu yansıtan genel bir sahnedir, haberle uyumludur."
+},
+"uyum-bb460d5c371ea75e34a5c622dfd0976a600554bc": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde haberde adı geçen MHP Genel Başkanı Devlet Bahçeli yer almaktadır."
+},
 "uyum-bbcb0f4651a259972a1c8a9a2ef97ee4ba528d7d": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görseldeki kişi Alicia Keys'tir ve haberin konusuyla uyumludur."
 },
+"uyum-bc2c4e624563fc54d8f8ac80d54b3f2277cfbbe4": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, Gazze'deki insani krizle ilgili haberle uyumlu bir sahneyi göstermektedir."
+},
 "uyum-bea58f87900d91ed7481cb507289e6316cd00e81": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel, O Ses Türkiye yılbaşı özel programının jüri üyelerini ve programın atmosferini yansıtmaktadır."
+},
+"uyum-bfee3013ffe59e9fb44a972d689fc606b40ff6a8": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görseldeki kişi haberde bahsedilen Donald Trump'tır."
+},
+"uyum-c1a4e82bb147ca715eddb00c3a7d24e38ea442cc": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, haberde bahsedilen hastalık durumuyla uyumlu bir sahneyi göstermektedir."
+},
+"uyum-cd41cf09c56195d84aab28b9b3f0db672d55d90c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, yılbaşı gecesi atmosferini yansıtan genel bir şehir silüeti sahnesidir."
+},
+"uyum-cda198cb3aa16f9459fc66d9f3671857cbf2ede4": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görseldeki kişi haberde bahsedilen Prof. Dr. M. Gazi Yaşargil'dir."
+},
+"uyum-d05eb002d7432cbce10fa26cdb747a225cf28cb1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görseldeki kişi haberde bahsedilen futbolcu Efecan Karaca'dır."
+},
+"uyum-e055b9a99771b8d0e299b35e80a5122316a89156": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görseldeki kişi haberde bahsedilen Budist lider A. Altannar'dır."
 },
 "uyum-e1b64811c73460665938b7b2cdbf489b17979a4f": {
 "model": "gemini-3.1-flash-lite",
@@ -5843,10 +5993,45 @@
 "ok": true,
 "reason": "Görselde Prens William ve çocukları yer almaktadır, haber Prens William'ın geliri ile ilgilidir."
 },
+"uyum-e9f706d55b3da4ca45300d123a5087dc70907ddc": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, Gabar'daki petrol sahasını ve sondaj kulesini göstermektedir, haberle uyumludur."
+},
+"uyum-ef3fab61cd69f95ced1c29598565d21aa1b3011d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, O Ses Türkiye programından bir sahnedir, haberle uyumludur."
+},
+"uyum-efebf009c1aa42dc527f225d148f538b8fefd4e0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, haberde bahsedilen Nitro Lite dizüstü bilgisayarı göstermektedir."
+},
+"uyum-f146bec1cc2dd353424880882091be4c6e430648": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, Gazze'deki zorlu yaşam koşullarını yansıtan genel bir sahnedir, haberle uyumludur."
+},
+"uyum-f23fbb1a9db0dc00b3a5f6d114c15b4950bcf843": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, sağlık çalışanını ve pandemi temasını yansıtan genel bir sahnedir."
+},
 "uyum-f3ab9ebad644a1630e8d701dcc76fc5cdfe985aa": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel, televizyon izleme eylemini temsil eden genel bir stok görseldir ve reyting sonuçları haberiyle uyumludur."
+},
+"uyum-f7fb369a0b3cccef3a6d2009676b0327dd56beb3": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde haberde adı geçen Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş yer almaktadır."
+},
+"uyum-ff562bb2df4491ff249c6ef1d2aea0297f6d5d09": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, bir yangın olayını göstermektedir, haberle uyumludur."
 },
 "uyum-ffffe12807561258e73616c95988b674a5ffb95b": {
 "model": "gemini-3.1-flash-lite",
