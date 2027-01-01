@@ -385,6 +385,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır. Masadaki belgeler üzerinde sadece grafiksel",
 "strict": 2
 },
+"136832a587e4aaa543dfbfa6d9f45fd1eed468fc": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde polis yeleklerinde 'POLİS' yazısı, kurtarma ekiplerinin kıyafetlerinde 'NEZİR' ve 'HAK' gibi ibareler ve logola",
+"strict": 2
+},
 "136ae01756a8c73c65a2d9d45f2aed2902e81172": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -448,6 +454,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin alt kısmında 'BİGG' ve 'BİREYSEL GENÇ GİRİŞİM' yazıları açıkça yer almaktadır.",
+"strict": 2
+},
+"1515a5a9a542556c98b450d563cc67ece1845bdf": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde basketbolcuların formalarında takım isimleri, oyuncu isimleri, numaralar ve sponsor logoları (örneğin Puma logo",
 "strict": 2
 },
 "156952e93dfc6ea3bcf7307a39700b4d63e6effb": {
@@ -582,6 +594,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
+"1d0937bbde8eac32e6f9f600e8fb13d51acef51d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde basketbolcuların formalarında takım isimleri, oyuncu isimleri, numaralar ve sponsor logoları (örneğin Puma logo",
 "strict": 2
 },
 "1dae07def14b6330e35560aa7472275309a9fd12": {
@@ -792,6 +810,12 @@
 "ok": true,
 "reason": "Görsel üzerinde TV kanalı logosu, haber ajansı logosu, filigran, ekran yazısı veya alt bant gibi unsurlar bulunmamaktadı"
 },
+"27c16749cef1a482426075025f379f27a5a81c6d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde trafik tabelaları, polis üniformaları üzerindeki 'POLİS' yazıları ve emniyet armaları bulunmaktadır.",
+"strict": 2
+},
 "2801493d52eadb73d2717c744f9c98130e69ac70": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -825,6 +849,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"297f836816561f48ac50579e6e1c05c904b73204": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Emine Erdoğan'ın Rize'deki bir atölye ziyaretini yansıtan, haberle",
+"strict": 2
 },
 "299bbaff6d86f97ff6938c8e00a35f9acc3a3f4d": {
 "model": "gemini-3.1-flash-lite",
@@ -1012,6 +1042,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"3307742360f96448e50a08b662a5d6b5f7313e37": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol tarafında 'EXIT' yazısı ve bir acil çıkış ikonu bulunmaktadır. Ayrıca futbolcunun formasında Joma marka log",
 "strict": 2
 },
 "330800d670e2dfee0836e00ab32d1ad452cf72eb": {
@@ -1342,6 +1378,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır. Kıyafet üzerindeki küçük kulüp arması"
+},
+"42c500cc8c8065ef749f49706c44f799daa59f0b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "432047534e057663e7ca9aa83497b99141fb92a7": {
 "model": "gemini-flash-lite-latest",
@@ -2478,6 +2520,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı, filigran veya metin bulunmamaktadır."
 },
+"75a67a8aebe175ab3519a8bf4ceb1214d2967e46": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol tarafında 'EXIT' yazısı ve bir acil çıkış ikonu bulunmaktadır. Ayrıca futbolcunun formasında Joma marka log",
+"strict": 2
+},
 "76837eccb423728b9cf95570577c0e592d7eead4": {
 "model": "gemini-3-flash-preview",
 "ok": false,
@@ -2589,6 +2637,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, filigran, alt bant veya metin bulunmamaktadır."
+},
+"7a48a14aca7ab5945cff1345e230898d03a58645": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
 },
 "7b0c1e1173e31b0723c3139544b042ffc1c15116": {
 "model": "gemini-3.1-flash-lite",
@@ -2751,6 +2805,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde futbolcunun formasında 'beko' yazısı, kulüp arması, üretici logosu ve arka planda reklam panosunda 'MEDICANA' y",
+"strict": 2
+},
+"80e7a5dc0b287ee7789218e476b0de71059cc481": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
 "80f6a302053be6887ef5bd86602c715bcdcd15e2": {
@@ -3544,6 +3604,12 @@
 "reason": "Forma üzerinde 'AIA' yazısı, kol kısmında 'Cinch' logosu ve metni ile forma üreticisi logosu bulunmaktadır.",
 "strict": 2
 },
+"a279f632106b87aafc9174c813dbdb739ba42d4e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde trafik tabelaları, polis üniformaları üzerindeki 'POLİS' yazıları ve emniyet armaları bulunmaktadır.",
+"strict": 2
+},
 "a2c8e1f47fbd2d47ec986e32fcb81359ed013a3e": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3638,6 +3704,12 @@
 "model": "gemini-flash-lite-latest",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı, filigran veya metin bulunmamaktadır."
+},
+"a7c5ec81ae7d88a2808d4fb6d0d14b8f178b3f49": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde polis yeleklerinde 'POLİS' yazısı, kurtarma ekiplerinin kıyafetlerinde 'NEZİR' ve 'HAK' gibi ibareler ve logola",
+"strict": 2
 },
 "a8020cfef93efb88d8d47c75edddcea43d1056e2": {
 "model": "gemini-flash-lite-latest",
@@ -3782,6 +3854,12 @@
 "model": "gemini-flash-lite-latest",
 "ok": true,
 "reason": "Görselde TV kanalı, ajans logosu, filigran, alt bant veya haber yazısı bulunmamaktadır. Polis üniformasındaki armalar ku"
+},
+"ad82fae13dde6a775675a4176d7cdea2382075c2": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ tarafında, arka planda bir cam bölme üzerinde Avrupa Birliği bayrağına benzer bir logo ve 'INTERPREN' şekli",
+"strict": 2
 },
 "ad8464e0950e29b7b8e2127d2a175d39bb974edc": {
 "model": "gemini-3.1-flash-lite",
@@ -5009,6 +5087,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
 },
+"de7ccbff1a3c29c6fc4a88d4ae8c25075ddb048c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
 "dea0a103298d15681ae35e7c6ca377a66fb64ce1": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -5024,6 +5108,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde Türk bayrağı sembolü, Suudi Arabistan bayrağı ve bayrak üzerindeki yazı/amblem bulunmaktadır.",
+"strict": 2
+},
+"df55becff541389807f87ae7cce359b11ddab9a4": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Emine Erdoğan'ın Rize'deki bir atölye ziyaretini yansıtan, haberle",
 "strict": 2
 },
 "df6ae16e4e95a1e88963fea280c4932d7400acd6": {
@@ -5162,6 +5252,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"e64c312e8ed4e0acf833ef5fa0da4f85303d03a7": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ tarafında, arka planda bir cam bölme üzerinde Avrupa Birliği bayrağına benzer bir logo ve 'INTERPREN' şekli",
+"strict": 2
 },
 "e64c3f6eb669c3964f4dd5d8f41a9e3c73e7847c": {
 "model": "gemini-3.1-flash-lite",
@@ -5980,6 +6076,16 @@
 "ok": true,
 "reason": "Görsel, Kilauea Yanardağı'ndaki patlamayı göstermektedir, haberle uyumludur."
 },
+"uyum-8f74249802f49284f72e2bd1d3592db97dcfb984": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Emine Erdoğan'ın Rize'deki bir atölye ziyaretini yansıtan, haberle"
+},
+"uyum-92e48e0da70d552d20eb41184589418c14e37c5d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde polis yeleklerinde 'POLİS' yazısı, kurtarma ekiplerinin kıyafetlerinde 'NEZİR' ve 'HAK' gibi ibareler ve logola"
+},
 "uyum-9d3027ba2609b8c64fe6e636f3c3ce2af7b89d37": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -6060,6 +6166,11 @@
 "ok": true,
 "reason": "Görsel, yılbaşı gecesi atmosferini yansıtan genel bir şehir silüeti sahnesidir."
 },
+"uyum-cd8708ac1f88bdc7c98ac4d1c553591a3f3c2e3c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselin sağ tarafında, arka planda bir cam bölme üzerinde Avrupa Birliği bayrağına benzer bir logo ve 'INTERPREN' şekli"
+},
 "uyum-cda198cb3aa16f9459fc66d9f3671857cbf2ede4": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -6129,6 +6240,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel, haberde bahsedilen 1 Ocak Galata Köprüsü'ndeki Filistin'e destek yürüyüşünü ve bu yürüyüşe çağrı yapan ünlü isimleri içermektedir."
+},
+"uyum-fe941c3d89e9591e367b09b1f7c4c8dbfe0e9180": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde trafik tabelaları, polis üniformaları üzerindeki 'POLİS' yazıları ve emniyet armaları bulunmaktadır."
 },
 "uyum-ff562bb2df4491ff249c6ef1d2aea0297f6d5d09": {
 "model": "gemini-3.1-flash-lite",
