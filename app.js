@@ -984,6 +984,11 @@
   }
 
   function fetchJson(url, ms, opt) {
+    return fetchJsonOnce(url, Math.max(ms, 20000), opt).catch(function () {
+      return fetchJsonOnce(url.split('?')[0] + '?r=' + Date.now(), 25000, opt);
+    });
+  }
+  function fetchJsonOnce(url, ms, opt) {
     return new Promise(function (res, rej) {
       var ctl = window.AbortController ? new AbortController() : null;
       var t = setTimeout(function () { if (ctl) ctl.abort(); rej(new Error('timeout')); }, ms);
