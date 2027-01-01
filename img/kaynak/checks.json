@@ -3350,6 +3350,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı, filigran veya ekran yazısı bulunmamaktadır."
 },
+"a9ee9895045913a2e2ee5fd97e99c9cb88e2ae4c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "aaece76de688714369d758d0d28ed88745e3b5ec": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -4804,6 +4810,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı, filigran veya metin bulunmamaktadır."
+},
+"ecfa9876b97504d7e9dc48f56f4fa200d4df3f93": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "ed0be5eaf31b5fa6d6b645025d20873e3ebe3779": {
 "model": "gemini-3.5-flash-lite",
