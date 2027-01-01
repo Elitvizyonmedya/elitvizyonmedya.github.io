@@ -325,6 +325,12 @@
 "reason": "Görseldeki Türk Lirası banknotlarının üzerinde '200', '100', 'TÜRKİYE CUMHURİYET MERKEZ BANKASI' gibi yazılar ve banknot",
 "strict": 2
 },
+"0e3779ad69e2df797d19ac1875f570d780770654": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "0e5167209d2823b5d20634d12636f4b30c07c7f5": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -2220,6 +2226,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": false,
 "reason": "Arka plandaki büyük ekranda TÜBİTAK, TÜBA ve bakanlık logoları ile etkinlik yazısı yer almaktadır."
+},
+"63ca3c18bb774bc25382b47f28c992d3fecd9309": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "63d71e184c77eca8f4be20bc3a3cb9bd6ec1f2c4": {
 "model": "gemini-3.5-flash-lite",
