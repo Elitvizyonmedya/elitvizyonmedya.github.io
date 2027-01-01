@@ -469,6 +469,12 @@
 "reason": "Görselin sol tarafında bulunan beyaz hediye çantasının üzerinde kısmen görünen bir marka logosu ve harf bulunmaktadır.",
 "strict": 2
 },
+"1a05dea35be73f233f2a29d9fdf65758ae9d7db6": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Telefon ekranındaki görüntü çok düşük çözünürlüklü ",
+"strict": 2
+},
 "1ab052cf0a9c255a1d4ce3d9e6bc5dbe31e9158f": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1744,6 +1750,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
+},
+"5d3ff7173e704fd20d9d7dbac6a9bfb0dfa0fa05": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Telefon ekranındaki görüntü çok düşük çözünürlüklü ",
+"strict": 2
 },
 "5d88252f1c3ee81f5386391b37a013c79fd97522": {
 "model": "gemini-3-flash-preview",
