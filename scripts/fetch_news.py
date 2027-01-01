@@ -2801,8 +2801,8 @@ BREAKING_OG_IMG = SITE + '/img/logo-512.webp'
 BREAKING_MAX_STATIC = 60
 BREAKING_STORAGE_PREFIX = BREAKING_SB_URL + '/storage/v1/object/public/sd-gorsel/'
 BREAKING_TOPIC_PREFIX = SITE + '/img/sd/'
-BREAKING_FALLBACK_IMG = SITE + '/img/sd/gundem.webp'
-BREAKING_IMG_ONERROR = 'onerror="this.onerror=null;this.src=&#39;/img/sd/gundem.webp&#39;"'
+BREAKING_FALLBACK_IMG = SITE + '/img/sd/editorial-safe.webp'
+BREAKING_IMG_ONERROR = 'onerror="this.onerror=null;this.src=&#39;/img/sd/editorial-safe.webp&#39;"'
 
 _BREAKING_TOPIC_RULES = [
     (r'deprem|sarsıntı|artçı|fay hatt|afad', 'deprem'),
@@ -3385,33 +3385,34 @@ def _reusable_breaking_image(row):
     return True
 
 
+_SD_EDITORIAL_CACHE = {}
+
 def breaking_image(row):
-    """Son Dakika görseli: yalnızca sitemize ait özgün konu kütüphanesi (img/sd/) kullanılır.
-    Kaynak kuruluş fotoğraflarının kopyalandığı sd-gorsel deposu artık gösterilmez.
-    Korunan (elle eklenen) Son Dakika sayfasının kendi görseli korunur."""
+    """Only editorially protected covers or own explicitly labelled title graphics."""
     row = row or {}
     slug = str(row.get('slug') or '')
     u = str(row.get('image_url') or '').strip()
     if slug and slug in BREAKING_KEEP_SLUGS and u.startswith(SITE + '/img/'):
         return u
-    # Videosu bağlı Son Dakika haberinin mevcut görseli (video kapağı) korunur
     if slug and ('son-dakika/' + slug) in load_video_map() and u.startswith('https://') and (u.startswith(SITE + '/') or u.startswith(BREAKING_STORAGE_PREFIX)):
         return u
-    key = slug or str(row.get('id') or '') or str(row.get('title') or '')
-    if u.startswith(BREAKING_STORAGE_PREFIX + 'ok/'):
-        return u
-    own = kaynak_image(slug, 'sd') if slug else None
-    if own:
-        return SITE + own
-    sem = _TOPIC.sem_choice(key, row.get('title'), row.get('summary'), row.get('category')) if _TOPIC else None
-    # Servisin veritabanına yazdığı görseli koru; aynı haber için ek Gemini isteği yapma.
-    if not sem and _reusable_breaking_image(row):
-        name = u.rsplit('/', 1)[-1].replace('.webp', '')
-        if name not in _RECENT_IMGS:
-            _RECENT_IMGS.append(name)
-            del _RECENT_IMGS[:-2]
-            return u
-    return SITE + owned_image_path(ROOT, key, row.get('title'), row.get('summary'), row.get('category'))
+    title = str(row.get('title') or '').strip()
+    if not re.fullmatch(r'[a-z0-9-]+', slug) or not title:
+        return BREAKING_FALLBACK_IMG
+    key = (slug, title)
+    if key in _SD_EDITORIAL_CACHE:
+        return _SD_EDITORIAL_CACHE[key]
+    rel = f'/son-dakika/{slug}/editorial.webp'
+    try:
+        import editorial_cover
+        category = str(row.get('category') or 'Gündem').upper().replace('I', 'İ')
+        editorial_cover.render(os.path.join(ROOT, rel.lstrip('/')), ('genel', category, title))
+        result = SITE + rel
+    except Exception as exc:
+        print('UYARI: Son Dakika temsili grafik', slug, type(exc).__name__)
+        result = BREAKING_FALLBACK_IMG
+    _SD_EDITORIAL_CACHE[key] = result
+    return result
 
 
 def _breaking_thumb_html(row, href, cls='sd-thumb', video=False):
@@ -3853,21 +3854,20 @@ def render_breaking_hub_page(rows):
     }
     return OWNED_NEUTRAL[cat] || 'gundem';
   }
+  var VERIFIED_COVERS = """ + json.dumps({r['slug']: [r['title'], breaking_image(r)] for r in rows[:BREAKING_MAX_STATIC]}, ensure_ascii=True).replace('<', '\\u003c') + """;
   function imgOf(r){
     r = r || {};
     var u = String(r.image_url || '').trim();
     if(r.slug && OWNED_KEEP.indexOf(r.slug) !== -1 && u.indexOf('https://elitvizyon.net/img/') === 0) return u;
     if(r.slug && OWNED_VIDEO_SD[r.slug] && /^https:[/][/]/.test(u) && (u.indexOf('https://elitvizyon.net/') === 0 || u.indexOf(SB_STORE) === 0)) return u;
-    var own = u.indexOf('https://elitvizyon.net/') === 0 ? u.slice('https://elitvizyon.net'.length) : u;
-    if((new RegExp('^/img/(sd|kisi)/[a-z0-9._-]+[.]webp$')).test(own)) return own;
-    var v = OWNED_VARIANTS[ownedTopic(r)] || OWNED_VARIANTS['gundem'];
-    var key = r.slug || r.id || r.title || '';
-    return '/img/sd/' + v[fnv1a(key) % v.length] + '.webp';
+    var entry = Object.prototype.hasOwnProperty.call(VERIFIED_COVERS, r.slug) && VERIFIED_COVERS[r.slug];
+    if(entry && entry[0] === String(r.title || '')) return entry[1];
+    return '/img/sd/editorial-safe.webp';
   }
   var SD_VIDEOS = """ + json.dumps({s_: 1 for s_ in _sd_video_slugs()}) + """;
   function thumbHtml(r, href){
     var vid = !!(r && r.slug && SD_VIDEOS[r.slug]);
-    return '<a class="sd-thumb' + (vid ? ' ev-has-video' : '') + '" href="' + href + '" tabindex="-1" aria-hidden="true"><img src="' + esc(imgOf(r)) + '" alt="" width="640" height="360" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=\\'/img/sd/gundem.webp\\'">' + (vid ? '<span class="ev-vbadge">Video</span>' : '') + '</a>';
+    return '<a class="sd-thumb' + (vid ? ' ev-has-video' : '') + '" href="' + href + '" tabindex="-1" aria-hidden="true"><img src="' + esc(imgOf(r)) + '" alt="" width="640" height="360" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=\\'/img/sd/editorial-safe.webp\\'">' + (vid ? '<span class="ev-vbadge">Video</span>' : '') + '</a>';
   }
   function bodyHtml(text){
     return String(text||'').split(/\\n{2,}/).filter(function(p){return p.trim();}).map(function(p){return '<p>'+esc(p.trim())+'</p>';}).join('');
@@ -3895,7 +3895,7 @@ def render_breaking_hub_page(rows):
       '<span class="sd-cat">' + esc(row.category) + '</span>' +
       '<span style="font-size:.86rem;color:var(--mut);font-weight:600">' + esc(fmtDate(row.published_at)) + ' · ' + esc(fmtClock(row.published_at)) + ' TSİ</span></div>' +
       '<h1>' + esc(row.title) + '</h1>' +
-      '<figure class="sd-cover"><img src="' + esc(imgOf(row)) + '" alt="' + esc(row.title) + '" width="1200" height="675" decoding="async" onerror="this.onerror=null;this.src=\\'/img/sd/gundem.webp\\'"></figure>' +
+      '<figure class="sd-cover"><img src="' + esc(imgOf(row)) + '" alt="' + esc(row.title) + '" width="1200" height="675" decoding="async" onerror="this.onerror=null;this.src=\\'/img/sd/editorial-safe.webp\\'"></figure>' +
       '<p class="sd-lead">' + esc(row.summary) + '</p>' +
       '<div class="sd-art-body">' + bodyHtml(row.body) + '</div>' +
       '<div class="sd-share">' +
@@ -4204,14 +4204,7 @@ def generate_breaking_news(root):
     os.makedirs(sd_dir, exist_ok=True)
     if rows is None:
         return []
-    if _TOPIC:
-        try:
-            _TOPIC.sem_prefetch([{'key': r.get('slug'), 'title': r.get('title'), 'summary': r.get('summary'), 'category': r.get('category')}
-                                 for r in rows if not str(r.get('image_url') or '').startswith(BREAKING_STORAGE_PREFIX + 'ok/')
-                                 and not _reusable_breaking_image(r)
-                                 and not _kaynak_load('approved').get('sd/' + str(r.get('slug') or ''))], 'sd')
-        except Exception as e:
-            print('UYARI: son dakika görsel seçimi', type(e).__name__)
+    # Live covers no longer use unverified stock/AI topic image selection.
     changed = 0
     hub_rows = [r for r in rows if not is_hidden_sd(r['slug'])]
     if _write_if_changed(os.path.join(sd_dir, 'index.html'), render_breaking_hub_page(hub_rows)):
