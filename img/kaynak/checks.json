@@ -1559,6 +1559,12 @@
 "ok": true,
 "reason": "Fotoğrafta TV kanalı logosu, haber ajansı logosu, filigran, ekran yazısı, alt bant, son dakika bandı veya tarih/saat dam"
 },
+"533755e6a9f7ffb94ee5715f7b7d0ff6bdf92efb": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Google logosu ve 'Soru sorun' metni bulunmaktadır.",
+"strict": 2
+},
 "53830d7ed8c7ec89b960122bdd2613ef32697417": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -1883,6 +1889,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
 },
+"64b1d6fd318b82ac9bb42630d614171b02f88d9f": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin ön planındaki dizüstü bilgisayar ekranında belirgin bir şekilde 'HACKED' yazısı bulunmaktadır.",
+"strict": 2
+},
 "64fef3ccbf4738562c51b8d45b7409215aecd0a2": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -2015,6 +2027,12 @@
 "reason": "Görselin zemininde 'TEŞEKKÜRLER TÜRKİYE' ve Arapça yazılar ile sol alt köşede 'Deniz' logolu bir imza bulunmaktadır.",
 "strict": 2
 },
+"6c75ffd29420fc323cc76c0e124f4be05a0720fe": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin boynundaki şalda Kubbet-üs Sahra görseli içeren bir amblem/logo bulunmaktadır.",
+"strict": 2
+},
 "6d17a487d565203d7c6b3f29546e37947583f28c": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -2124,6 +2142,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir kanal logosu, alt bant veya filigran bulunmamaktadır."
 },
+"71ce9e38b200b8b35f0ce489b548e1bf5a4086c5": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "71cfd29f0e10a63cc38f3a38afab80758d11bfe4": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2191,6 +2215,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde haber kanalı logosu, alt bant veya filigran bulunmuyor; sadece bir otomobil markası logosu mevcut."
+},
+"74aede4e7e568c0dd5d57bb2fd99089d322cae80": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "74b3f1076db42c6d3ad0bc876275df80e668f9ef": {
 "model": "gemini-3.1-flash-lite",
@@ -2296,6 +2326,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu veya ekran yazısı bulunmamaktadır."
+},
+"7a3143a98a226598dd06294d7a3032b4a11a7c52": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde konteynerlerin üzerinde çeşitli nakliye firmalarına ait yazılar, logolar ve vinçlerin üzerinde 'MIP' ibaresi bu",
+"strict": 2
 },
 "7a3ac9108d172b80a14ea4f1efacaf2dde04c9bd": {
 "model": "gemini-3.5-flash-lite",
@@ -2669,6 +2705,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya marka amblemi bulunmamaktadır."
 },
+"89abf5534b3df7f0790345fb1fe07f0f2d23cf75": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin ön planındaki dizüstü bilgisayar ekranında belirgin bir şekilde 'HACKED' yazısı bulunmaktadır.",
+"strict": 2
+},
 "89b1d536b07a92ddda909328981b79d9b18629be": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2978,6 +3020,12 @@
 "reason": "Görselin arka planında büyük puntolarla yazılmış metinler ve mikrofon üzerinde CNN TÜRK logosu bulunmaktadır.",
 "strict": 2
 },
+"9a09c8112510c0575ab7bf726f670edafad9fc58": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin boynundaki şalda Kubbet-üs Sahra görseli içeren bir amblem/logo bulunmaktadır.",
+"strict": 2
+},
 "9a3f269f99a234321e0f8adf006c2b4b3f8bbf6f": {
 "model": "gemini-flash-lite-latest",
 "ok": true,
@@ -3037,6 +3085,12 @@
 "reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır; sadece üç adet akıllı telefonun arka yüzü yer almak",
 "strict": 2
 },
+"9c465c4002ffc390edf76c80b5732c7941df9611": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde konteynerlerin üzerinde çeşitli nakliye firmalarına ait yazılar, logolar ve vinçlerin üzerinde 'MIP' ibaresi bu",
+"strict": 2
+},
 "9c51149a7d166d3bebfb1ed49b5d7e81fea15ffb": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3046,6 +3100,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin üzerinde tarih damgaları ve meteorolojik bilgilendirme metinleri bulunmaktadır."
+},
+"9cb1cfa6750d1da9014245bda38a2b20be437a95": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Tarım makinesinin turuncu gövdesinin üzerinde dikey olarak yazılmış bir marka ismi ve logo bulunmaktadır.",
+"strict": 2
 },
 "9cdeddaad30871aa6351d53f3bb062f5d62655f8": {
 "model": "gemini-3.5-flash-lite",
@@ -3182,6 +3242,12 @@
 "reason": "Görselin sol alt kısmındaki sarı şerit üzerinde 'ALO 171 Sigara Bırakma Danışma' yazısı açıkça okunabilmektedir.",
 "strict": 2
 },
+"a36a7140c020d31dae144c92834f25f43615aa71": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Google logosu ve 'Soru sorun' metni bulunmaktadır.",
+"strict": 2
+},
 "a3de9b63022c95704d5a411f579d64e5f6fcfa24": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -3303,6 +3369,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, filigran veya metin bandı bulunmamaktadır."
+},
+"ab8cf93786c85ae2ef191f45478fb096abf6ea0a": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Telefon ekranında '18+' yazısı, kimlik kartı üzerinde metinler ve bir ayı figürü (logo/amblem) bulunmaktadır.",
+"strict": 2
 },
 "abc9f04e81da0ab6b75e5c32ce5fec41829034eb": {
 "model": "gemini-3.1-flash-lite",
@@ -3792,6 +3864,12 @@
 "ok": false,
 "reason": "Görselin sol üst kısmında büyük bir TÜBİTAK logosu ve yazısı bulunmaktadır."
 },
+"c32bd9387065cedd19af6a1b4d89395462f29361": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "c32cbb33f009df32dbc6b43bd1086ab1d8419894": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -4012,6 +4090,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır; sadece bir şehir manzarasıdır.",
+"strict": 2
+},
+"ccb7d11e69fa0040b812b18e1ce99334635b970d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Telefon ekranında '18+' yazısı, kimlik kartı üzerinde metinler ve bir ayı figürü (logo/amblem) bulunmaktadır.",
 "strict": 2
 },
 "ccd6a09560c9ea2fcc7191781fd49b3811678d1e": {
@@ -4253,6 +4337,12 @@
 "reason": "Kişinin giydiği tişörtün üzerinde kısmen görünen bir grafik/yazı bulunmaktadır.",
 "strict": 2
 },
+"d7eb5e7b89b2ae9159e06852c0b3eb3a87c16107": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Tarım makinesinin turuncu gövdesinin üzerinde dikey olarak yazılmış bir marka ismi ve logo bulunmaktadır.",
+"strict": 2
+},
 "d7fb952c1ebd58314aaa6075712f29f4a87dfd50": {
 "model": "gemini-3.5-flash-lite",
 "ok": false,
@@ -4382,6 +4472,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"dd0e3c05724ec082381db9ea7b0a04edf9de6a5f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "dd33bdc749285e343cba0b7539c041812c3a78f0": {
 "model": "gemini-3.1-flash-lite",
