@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://elitvizyon.net/haber/2e018083c1c87e65/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T02:55:11+03:00</news:publication_date>
+      <news:title>Akşamdan kalmalığa karşı yeniden alkol almak çözüm mü?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://elitvizyon.net/son-dakika/erzurum-da-tur-otobusu-sarampole-yuvarlandi-23-olu-26-yarali-f2b6de/</loc>
     <news:news>
       <news:publication>
@@ -32,6 +43,17 @@
       </news:publication>
       <news:publication_date>2027-01-01T00:26:02+03:00</news:publication_date>
       <news:title>Cumhurbaşkanı Erdoğan&#x27;ın 2026 yılındaki yoğun çalışma takvimi açıklandı</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/d2de8717a16baa85/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T00:14:17+03:00</news:publication_date>
+      <news:title>1 Ocak tarihinde İstanbul&#x27;da toplu taşıma ücretsiz olacak</news:title>
     </news:news>
   </url>
   <url>
@@ -109,6 +131,17 @@
       </news:publication>
       <news:publication_date>2027-01-01T00:00:00+03:00</news:publication_date>
       <news:title>Deprem uzmanlarından güncel değerlendirmeler: Son depremler yakından takip ediliyor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://elitvizyon.net/haber/05b224fbd14af169/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Elitvizyon Medya</news:name>
+        <news:language>tr</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T23:57:37+03:00</news:publication_date>
+      <news:title>Tunceli&#x27;de yılın son günü doğan bebek aileye yeni yıl sürprizi oldu</news:title>
     </news:news>
   </url>
   <url>
@@ -6643,17 +6676,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T05:19:05+03:00</news:publication_date>
       <news:title>Tekirdağ&#x27;da otomobille çarpışan motosikletin sürücüsü yaralandı</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://elitvizyon.net/haber/7111add229c36345/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Elitvizyon Medya</news:name>
-        <news:language>tr</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T05:19:05+03:00</news:publication_date>
-      <news:title>Adana&#x27;da depo görünümlü kaçak sigara imalathanesine operasyon</news:title>
     </news:news>
   </url>
 </urlset>

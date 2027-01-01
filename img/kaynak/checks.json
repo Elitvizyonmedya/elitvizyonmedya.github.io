@@ -3100,6 +3100,12 @@
 "ok": false,
 "reason": "Görselin merkezinde büyük bir Google marka logosu bulunmaktadır."
 },
+"bbe0121541ff269e0ea2e96e6d0195fdb58f67fe": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Erkeğin giydiği gri sweatshirt'ün göğüs kısmında, hastane yatağının metal korkuluğunun hemen üzerinde 'ESPA' yazısı kısm",
+"strict": 2
+},
 "bc04ebdea4a868dabce4782f91c13030f90db8a2": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3190,6 +3196,12 @@
 "reason": "Görselde arka planda 'ARALIK 2026' yazısı, kişilerin kıyafetlerinde AFAD logoları ve isimlikler, masada ise isim kartlar",
 "strict": 2
 },
+"c1c05d32a4dd921ad7b9a1517e7f7bd01c3efaf9": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Erkeğin giydiği gri sweatshirt'ün göğüs kısmında, hastane yatağının metal korkuluğunun hemen üzerinde 'ESPA' yazısı kısm",
+"strict": 2
+},
 "c1c11aea28fcd2c378489fb7de88f5d954163629": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3262,6 +3274,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı, haber ajansı logosu, alt bant veya filigran bulunmamaktadır. Görünen yazı ve amblem kur"
+},
+"c60f75bfb350c8bda45717d02ddd92c509bdb805": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Otobüsün ön camında güzergah yazısı, gövdesinde İETT ve İstanbul Büyükşehir Belediyesi logoları, ayrıca plaka bilgisi bu",
+"strict": 2
 },
 "c620af741afb95f7b0b126ed9273f683ea083a28": {
 "model": "gemini-3.1-flash-lite",
@@ -3583,6 +3601,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"d6d491f1b25236056c1ef4e8759fdf1f80f25a7b": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Otobüsün ön camında güzergah yazısı, gövdesinde İETT ve İstanbul Büyükşehir Belediyesi logoları, ayrıca plaka bilgisi bu",
+"strict": 2
 },
 "d6f6b77028898450ff4a334ba3ca2b61ea843918": {
 "model": "gemini-3.5-flash-lite",
