@@ -292,8 +292,19 @@
       .replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
   }
   function yaziHtml(ic) {
-    var blocks = Array.isArray(ic) ? ic.map(function (x) { return x && typeof x === 'object' && x.tur === 'gorsel' ? x : String(x == null ? '' : x); }) : String(ic || '').split(/\n\s*\n/);
+    var blocks = Array.isArray(ic) ? ic.map(function (x) { return x && typeof x === 'object' && (x.tur === 'gorsel' || x.tur === 'tablo') ? x : String(x == null ? '' : x); }) : String(ic || '').split(/\n\s*\n/);
     return blocks.map(function (b) {
+      if (b && typeof b === 'object' && b.tur === 'tablo') {
+        var rows = Array.isArray(b.satirlar) ? b.satirlar : [];
+        return '<div class="ky-table-wrap" style="width:100%;overflow-x:auto;margin:0 0 1.4em"><table style="width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.4">' +
+          rows.map(function (row, i) {
+            var tag = i === 0 ? 'th' : 'td';
+            var style = 'border:1px solid #ddd;padding:9px 10px;text-align:left;vertical-align:top;';
+            if (i === 0) style += 'background:#f5eeee;color:#222;font-weight:700';
+            else if (i % 2 === 0) style += 'background:#fafafa';
+            return '<tr>' + row.map(function (c) { return '<' + tag + (i === 0 ? ' scope="col"' : '') + ' style="' + style + '">' + esc(c) + '</' + tag + '>'; }).join('') + '</tr>';
+          }).join('') + '</table></div>';
+      }
       if (b && typeof b === 'object') {
         var imageSrc = imgSrc(b.src);
         if (!imageSrc) return '';
@@ -314,7 +325,7 @@
     }).join('');
   }
   function plainText(ic) {
-    var s = Array.isArray(ic) ? ic.filter(function (x) { return !(x && typeof x === 'object' && x.tur === 'gorsel'); }).join(' ') : String(ic || '');
+    var s = Array.isArray(ic) ? ic.filter(function (x) { return !(x && typeof x === 'object' && x.tur === 'gorsel'); }).map(function (x) { return x && typeof x === 'object' && x.tur === 'tablo' ? (x.satirlar || []).map(function (r) { return r.join(' '); }).join(' ') : x; }).join(' ') : String(ic || '');
     return s.replace(/[#*>]/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\s+/g, ' ').trim();
   }
   function koseCard(y) {
