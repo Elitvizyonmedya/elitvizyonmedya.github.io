@@ -267,6 +267,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya metin bulunmamaktadır."
 },
+"0cbd19347eb7c01c1df08bb3f6ae961860fd6469": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik bulunmamaktadır.",
+"strict": 2
+},
 "0cf3f25fb3ce339cad3492d16be018eca745c085": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -453,6 +459,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"1662fd2b8a0dffaac6027e71ccc8e299f49ea521": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Elektrik iletim hatlarını gösteren görsel, TEİAŞ'ın kapasite ödeme",
 "strict": 2
 },
 "16adb154128c6ad066c40a98f79ef48d55cbc65a": {
@@ -1043,6 +1055,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya metin bulunmamaktadır."
+},
+"34fe529af9bed03bda89205dd3c1f001493b933e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
 },
 "358d92c2dfc5bdfdb4e4d05302206bff1c0eeea3": {
 "model": "gemini-3.1-flash-lite",
@@ -1935,6 +1953,12 @@
 "reason": "Emmanuel Macron'un ceketinin yakasında Fransa'nın resmi nişanı olan Légion d'honneur rozeti bulunmaktadır.",
 "strict": 2
 },
+"5e1eecedca76d904967c8bfeb9564735e1314f21": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Elektrik iletim hatlarını gösteren görsel, TEİAŞ'ın kapasite ödeme",
+"strict": 2
+},
 "5eb2c5f3e71e833959319218e6b10b7d799dd355": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -2017,6 +2041,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde TV kanalı, haber ajansı, filigran, alt bant veya büyük marka logosu gibi istenmeyen unsurlar bulunmamakt"
+},
+"61f2ca37e21a03c2dfed473e95cd0d07aea1b8a7": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde forma üzerinde 'PASIFIK HOLDING' yazısı, Galatasaray kulüp arması, Puma logosu ve arkadaki oyuncunun formasında",
+"strict": 2
 },
 "62da7502718531bd1ecb4d253cd6a1885a8c3097": {
 "model": "gemini-3.1-flash-lite",
@@ -3946,6 +3976,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
 },
+"b5eb1e8dcccc290e55c1c01366a58ee177377dc4": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik bulunmamaktadır.",
+"strict": 2
+},
 "b64daca87f5411b41dc35a544b37964f1b60de41": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -4120,6 +4156,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin üst kısmında İHA (İhlas Haber Ajansı) logosu ve altında haber metni içeren bir bant bulunmaktadır."
+},
+"bd37b3965ddd1b26b080b0bccf6c761766208bff": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde forma üzerinde 'PASIFIK HOLDING' yazısı, Galatasaray kulüp arması, Puma logosu ve arkadaki oyuncunun formasında",
+"strict": 2
 },
 "bd6c6a8c1041305c0d54eef9031c8e8bae06c4b0": {
 "model": "gemini-3.1-flash-lite",
@@ -5193,6 +5235,12 @@
 "ok": true,
 "reason": "Uçak üzerindeki havayolu yazısı ve kuyruk deseni hariç herhangi bir haber kanalı logosu, filigran, alt bant veya harici "
 },
+"e921a0ecc0893c8b11418e85126f34a0d9f91f8c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
 "e9607c2461e708f374cc0658d0aaf665ff803f88": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -5918,6 +5966,11 @@
 "ok": true,
 "reason": "Görseldeki kişi haberde bahsedilen Bakan Murat Kurum'dur."
 },
+"uyum-a3132db2279bc1d0c6db3ef6d32a1dcddf2ebd53": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde forma üzerinde 'PASIFIK HOLDING' yazısı, Galatasaray kulüp arması, Puma logosu ve arkadaki oyuncunun formasında"
+},
 "uyum-a976d00dc6d932d935453000b7fa7a69ba671722": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -6007,6 +6060,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel, Gabar'daki petrol sahasını ve sondaj kulesini göstermektedir, haberle uyumludur."
+},
+"uyum-ec4b1c37839ad24f5fc73b3460e31e19a8c02c7a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Elektrik iletim hatlarını gösteren görsel, TEİAŞ'ın kapasite ödeme"
 },
 "uyum-ef3fab61cd69f95ced1c29598565d21aa1b3011d": {
 "model": "gemini-3.1-flash-lite",
