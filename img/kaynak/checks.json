@@ -401,6 +401,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
 },
+"159d42df1f0712a8b71853bb145771d6277f6b72": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "16adb154128c6ad066c40a98f79ef48d55cbc65a": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1320,6 +1326,12 @@
 "ok": false,
 "reason": "Görselin üst kısmındaki uydu fotoğraflarının sağ alt köşelerinde haber ajansı veya kaynak filigranı (planet logosu) yer "
 },
+"468cce6c5d8c16ce6558f0a5d8b2f6c7f949f948": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Arka planda çok sayıda marka logosu (Qatar Airways, FedEx, PlayStation, Hyundai, vb.) ve bunlara ait metinler bulunmakta",
+"strict": 2
+},
 "46ec7308de140e19037f32c9b7cb5c07ec0bc5a5": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -1424,6 +1436,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya metin bulunmamaktadır."
 },
+"4cb7c84ac76c6cb0f97b003f1c7a98c33e8d2f24": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Trendyol Süper Lig logoları, metinleri ve Adidas marka logosu açıkça görülmektedir.",
+"strict": 2
+},
 "4cba8cf3814649e1820008ca17b00ca18990e1f6": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -1525,6 +1543,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görseldeki kişinin giydiği kıyafetin üzerinde Fenerbahçe kulüp logosu ve kısmen görünen metinler bulunmaktadır.",
+"strict": 2
+},
+"50026ecd4ffd36eaab33e3337706c4b5bc894162": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
 "5030e56f2b02fedba18c6b29cc00418cacfb6917": {
@@ -2327,6 +2351,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu veya ekran yazısı bulunmamaktadır."
 },
+"79942a3924980afddabf0a6b7561931725765d3e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde motosikletlerin ön kısımlarında 'KUBA' marka yazıları, arka plandaki panolarda 'ZONTES' ve 'LS2' gibi marka log",
+"strict": 2
+},
 "7a3143a98a226598dd06294d7a3032b4a11a7c52": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -2651,6 +2681,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görseldeki Türk Lirası banknotlarının üzerinde 'Türkiye Cumhuriyet Merkez Bankası' ibaresi, banknot değerlerini belirten",
+"strict": 2
+},
+"87b46a3393837a72424c29cd5260c83500b14365": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde 'Galaxy S26 Ultra', 'SAMSUNG', 'Scan', '10', '5x', '3', '2', '1', '.6', 'MORE', 'VIDEO', 'PHOTO' gibi çok sayıd",
 "strict": 2
 },
 "87e1019ba373b8e5702755588a793a81da16fba2": {
@@ -3692,6 +3728,12 @@
 "ok": false,
 "reason": "İş makinesi üzerinde belirgin CAT marka logosu ve askerlerin üniformalarında amblemler bulunmaktadır."
 },
+"b9b1b0fcba304f896b065dec5162ca6893ec0396": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde 'Galaxy S26 Ultra', 'SAMSUNG', 'Scan', '10', '5x', '3', '2', '1', '.6', 'MORE', 'VIDEO', 'PHOTO' gibi çok sayıd",
+"strict": 2
+},
 "b9b9f336f8e3014324a8db55f6af4a86076d4d4a": {
 "model": "gemini-flash-lite-latest",
 "ok": true,
@@ -4014,6 +4056,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, yazı veya filigran bulunmamaktadır."
 },
+"c862828d7228fcf5e25a388a9b89f288a94b1e61": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Türkiye Cumhuriyeti Ticaret Bakanlığı'nın ismi ve resmi kurum logosu açıkça yer almaktadır.",
+"strict": 2
+},
 "c862c48e39890053e7f9738d32caac2ea462232e": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -4212,6 +4260,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, filigran, alt bant veya benzeri bir unsur bulunmamaktadır."
+},
+"d2c5aec3ccdf4cb84ae3ecd276e6b3d670980c8d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde motosikletlerin ön kısımlarında 'KUBA' marka yazıları, arka plandaki panolarda 'ZONTES' ve 'LS2' gibi marka log",
+"strict": 2
 },
 "d36681be7011fc7e1d160d25bce45f1a5011399c": {
 "model": "gemini-3.1-flash-lite",
@@ -4491,6 +4545,12 @@
 "reason": "Görselin sağ alt kısmında 'PROF. DR. HALUK GÖRGÜ' şeklinde bir isim yazısı bulunmaktadır.",
 "strict": 2
 },
+"dd6ed3a2c6d820cc0f02cda2b800b9ce96214904": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Arka planda çok sayıda marka logosu (Qatar Airways, FedEx, PlayStation, Hyundai, vb.) ve bunlara ait metinler bulunmakta",
+"strict": 2
+},
 "dd74a93b0069d45d554decc9e1e73d93458faca3": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -4752,6 +4812,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"e9859eec97816cfec331cabc3bb92c0e878d7970": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Trendyol Süper Lig logoları, metinleri ve Adidas marka logosu açıkça görülmektedir.",
+"strict": 2
 },
 "e9b06822fb1e9505a70d32d197b74cf3a23259b0": {
 "model": "gemini-3.1-flash-lite",
@@ -5283,6 +5349,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"ffbc8c61712bfa61cc697d72c73b16386e014e07": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Türkiye Cumhuriyeti Ticaret Bakanlığı'nın ismi ve resmi kurum logosu açıkça yer almaktadır.",
 "strict": 2
 },
 "fff4fc20504f8f33b6c340dfa14af8d703c39737": {
