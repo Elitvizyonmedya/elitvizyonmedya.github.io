@@ -842,6 +842,12 @@
 "reason": "Görselde forma üzerinde Puma logosu, UEFA Şampiyonlar Ligi yaması (yazılı), Galatasaray kulüp arması ve Türk bayrağı amb",
 "strict": 2
 },
+"320109689038a8ee52c6d29a5e96ddb64572a06f": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görseldeki piyango biletlerinin üzerinde çok sayıda yazı, rakam ve grafik bulunmaktadır. Ayrıca kişinin şapkasında da bi",
+"strict": 2
+},
 "3217c00f2ddc7331ca0803955ef41acc8a2921e8": {
 "model": "gemini-3-flash-preview",
 "ok": true,
@@ -1067,6 +1073,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Televizyon ekranında maç yayınına ait skor tabelası ve grafikler yer almaktadır."
+},
+"3f6200bb78fea2063935ff42e0b33d38b6ac0c0e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "3f63c234ef56c5ef4b2b21516dcd11c1a6f410a5": {
 "model": "gemini-3.5-flash-lite",
@@ -1587,6 +1599,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
+"5c5aed9c75fee91028365aab606b3f3768cb50a0": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde İsrail bayrakları üzerinde yer alan Davut Yıldızı sembolleri bulunmaktadır.",
+"strict": 2
+},
 "5c7cc2ae25715a91382ba781dcbbd720000f65ea": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1643,6 +1661,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde Galatasaray futbol forması üzerinde 'PASIFIK HOLDING' yazısı, Puma logosu, Galatasaray kulüp arması, Türk bayra",
+"strict": 2
+},
+"5f4ba6cfef375f0643e3d11357ccb9f84dd21f91": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Donald Trump'ın ceketinin yakasında Amerikan bayrağı şeklinde bir rozet (pin) bulunmaktadır.",
 "strict": 2
 },
 "5fc84029258aa4e3a7b321167ae3dbb9f773a5d2": {
@@ -1730,6 +1754,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır. Forma üzerindeki logolar kural gereği"
+},
+"6601ff79960bf8b4893f5fb288a3e3fc32242e5a": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Beşiktaş kulüp logosu, futbolcuların formalarında çeşitli sponsor logoları (Auchan, Nexans, vb.) ve forma üzeri",
+"strict": 2
 },
 "66c807b77ab73f6e08cf76c318a223eb8213b76d": {
 "model": "gemini-3.1-flash-lite",
@@ -1922,6 +1952,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, ajans logosu veya alt bant bulunmamaktadır."
+},
+"70912d0dfbf6b3f79b3ccdec5e8d2a35369490cc": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görseldeki piyango biletlerinin üzerinde çok sayıda yazı, rakam ve grafik bulunmaktadır. Ayrıca kişinin şapkasında da bi",
+"strict": 2
 },
 "70a0e9f1508e6a9b3eeed6190694deb88d02d5e2": {
 "model": "gemini-3.1-flash-lite",
@@ -2986,6 +3022,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, filigran, alt bant veya metin bulunmamaktadır."
 },
+"a7905019dd86dc13d4730b55a5ef38c31110d67d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Beşiktaş kulüp logosu, futbolcuların formalarında çeşitli sponsor logoları (Auchan, Nexans, vb.) ve forma üzeri",
+"strict": 2
+},
 "a7b5532d2537a07258cf5f8b86d279eede63c5be": {
 "model": "gemini-flash-lite-latest",
 "ok": true,
@@ -3138,6 +3180,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
 },
+"af06c20596f2c650fb4e1d3702a62ca06bac50c9": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde İsrail bayrakları üzerinde yer alan Davut Yıldızı sembolleri bulunmaktadır.",
+"strict": 2
+},
 "af1a42bf7b06dcc111f8afbd2fb07e95978343fb": {
 "model": "gemini-flash-lite-latest",
 "ok": true,
@@ -3242,6 +3290,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır; sadece gökyüzünde hareket eden bir nesne ve duman i",
+"strict": 2
+},
+"b519771aaab4dec867adb068d835ef54ae1fb97d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Donald Trump'ın ceketinin yakasında Amerikan bayrağı şeklinde bir rozet (pin) bulunmaktadır.",
 "strict": 2
 },
 "b5320f0c3e2531485287befca342e3843464a87a": {
@@ -4666,6 +4720,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant, filigran veya metin bulunmamaktadır."
+},
+"f94ef0662583589f1b7fa26e5be9832cbe32b1b1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "f9640ce6947309dcb5b7dfc7821f738461508c27": {
 "model": "gemini-3.1-flash-lite",
