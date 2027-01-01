@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 02:50:24 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:00:22 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Gazze'de binlerce çocuk tedavi için sınırın açılmasını bekliyor</title>
+      <link>https://elitvizyon.net/haber/43496f2dda80cecd/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/43496f2dda80cecd/</guid>
+      <description>İsrail'in Gazze Şeridi'ne uyguladığı ablukalar nedeniyle binlerce hasta çocuk yurt dışına çıkamazken, sağlık yetkilileri kısıtlamalar yüzünden yüzlerce hastanın yaşamını yitirdiğini açıkladı.</description>
+      <pubDate>Fri, 01 Jan 2027 01:57:00 +0000</pubDate>
+      <category>DÜNYA</category>
+      <media:content url="https://elitvizyon.net/haber/43496f2dda80cecd/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Mehmetçik türkiye-iran sınırında yeni yılı dondurucu soğukta karşıladı</title>
       <link>https://elitvizyon.net/haber/ddce567c164cb271/</link>
@@ -169,6 +178,15 @@
       <pubDate>Thu, 31 Dec 2026 19:07:40 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/0ce692fcc20ff299/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>O ses türkiye yılbaşı özel programında ünlü isimler sahne aldı</title>
+      <link>https://elitvizyon.net/haber/e137ba26460f1009/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/e137ba26460f1009/</guid>
+      <description>Yılbaşı gecesi ekrana gelen O Ses Türkiye Özel programında ünlü isimler sahneye çıkarak birbirinden farklı şarkıları seslendirdi.</description>
+      <pubDate>Thu, 31 Dec 2026 18:48:36 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/e137ba26460f1009/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>O Ses Türkiye yılbaşı özel programının konuğu Karma grubu oldu</title>
@@ -351,15 +369,6 @@
       <media:content url="https://elitvizyon.net/haber/0acbd1e92ba03e3f/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>İçişleri Bakanlığı envanterine 100 yeni araç katıldı</title>
-      <link>https://elitvizyon.net/haber/36e4705ecdd5b0e7/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/36e4705ecdd5b0e7/</guid>
-      <description>İçişleri Bakanı Mustafa Çiftçi, Jandarma ve Sahil Güvenlik Komutanlığı envanterine katılan 100 yeni aracın tanıtım töreninde güvenlik kapasitesini artırdıklarını belirtti.</description>
-      <pubDate>Thu, 31 Dec 2026 16:34:41 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/36e4705ecdd5b0e7/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>serap paköz'den yeni yıl mesajı: en zoru geride kaldı</title>
       <link>https://elitvizyon.net/haber/96aebc68f1039e49/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/96aebc68f1039e49/</guid>
@@ -448,15 +457,6 @@
       <pubDate>Thu, 31 Dec 2026 15:25:00 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/b9c099b141870c8d/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>O Ses Türkiye yılbaşı özel programı ile ilgili detaylar belli oldu</title>
-      <link>https://elitvizyon.net/haber/aebe89778bd79f6a/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/aebe89778bd79f6a/</guid>
-      <description>Yılbaşı gecesini ekran başında geçirmek isteyen izleyicilerin ilgiyle takip ettiği O Ses Türkiye özel programının yayın saati, jüri üyeleri ve sahne alacak ünlü isimler netleşti.</description>
-      <pubDate>Thu, 31 Dec 2026 15:15:57 +0000</pubDate>
-      <category>MAGAZİN</category>
-      <media:content url="https://elitvizyon.net/haber/aebe89778bd79f6a/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>

@@ -338,6 +338,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, ajans logosu, alt bant, yazı veya filigran bulunmamaktadır."
 },
+"14749012fc7f3293804b0ca9a57dcfe2f0ebf5bb": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin ceket yakasında küçük bir rozet (logo) ve cep mendilinde yıldız desenleri bulunmaktadır.",
+"strict": 2
+},
 "149e14e84ab8898e41f1e2866d7e1fa1003bb0f3": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -1286,6 +1292,12 @@
 "reason": "Görselde klavye tuşları üzerinde harfler, rakamlar ve semboller bulunmaktadır. Ayrıca ekran kısmında dijital kodları tem",
 "strict": 2
 },
+"4cd8b9cf57879567ae83a5c14cdaad0f89abc5ae": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, çeşitli doğa fotoğraflarından oluşan bir kolajdır ve herhangi bir yazı, logo veya marka işareti içermemektedir.",
+"strict": 2
+},
 "4cf15422a9a4357734f9fc3510e98f7756c558f9": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1360,6 +1372,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmamaktadır."
 },
+"4fae88b0708b904edb5f03c2e961891cd0ad2553": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
 "4fbd0112be27fa28345d5893c8f014ef74d8afc0": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1402,6 +1420,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Fotoğrafta TV kanalı logosu, haber ajansı logosu, filigran, ekran yazısı, alt bant, son dakika bandı veya tarih/saat dam"
+},
+"5386f236153b2841e8092b7c258d9261695a6082": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "5409cecc86ddc6e404ebc26976d4d7cbc572a8d3": {
 "model": "gemini-3.1-flash-lite",
@@ -1607,6 +1631,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"6035a30d3b8b330b6b6bd2f21d243331642ab52e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin ceket yakasında küçük bir rozet (logo) ve cep mendilinde yıldız desenleri bulunmaktadır.",
+"strict": 2
 },
 "6098cd588f6915083b2bcb42694c126156260d3e": {
 "model": "gemini-3.1-flash-lite",
@@ -2213,6 +2243,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır. Kıyafet üzerindeki AFAD logoları kuru"
 },
+"827f6a6e7ff9e23010b2687a160220106883604e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
 "8301cb66cb7ed170716c31de7edf55ab1ce45afe": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -2427,6 +2463,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin sol kenarında 'E' harfi görünmektedir.",
+"strict": 2
+},
+"8cf7ce1fec69f96d2a3ccd44b4d0a228beb389d3": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
 "8d3e085eecd43f5c926f2ca6b563d450739edad3": {
@@ -4033,6 +4075,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Arka plandaki yazı ve amblem kurumsal"
+},
+"e25195c1d2786b1de4234ab36fbd3ece8c0ad7c9": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, çeşitli doğa fotoğraflarından oluşan bir kolajdır ve herhangi bir yazı, logo veya marka işareti içermemektedir.",
+"strict": 2
 },
 "e2a82fd474c94f209eedc26944dca300ec9b0255": {
 "model": "gemini-3.1-flash-lite",
