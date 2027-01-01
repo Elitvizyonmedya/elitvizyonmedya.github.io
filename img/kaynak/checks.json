@@ -1101,6 +1101,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya büyük marka logosu bulunmamaktadır."
 },
+"37083ac4ea8e5e11256d191e0b963f52bd2d5f7d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Jandarma aracının üzerinde, önündeki tabelada ve arka plandaki binada çeşitli yazılar ve resmi kurum logoları b",
+"strict": 2
+},
 "3740978153ff2af41616a75de8d54d223a3f52e9": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -1737,6 +1743,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin üzerinde Türkçe metinler (altyazı/başlık formatında) bulunmaktadır.",
+"strict": 2
+},
+"5403b62adf6bbc98517af6d670ef6e1697510b88": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Türkiye Cumhuriyeti Cumhurbaşkanlığı forsu (amblem) bulunmaktadır. Haber metni doğum günü çiçeği ile ilgiliyken",
 "strict": 2
 },
 "5409cecc86ddc6e404ebc26976d4d7cbc572a8d3": {
@@ -2682,6 +2694,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"7f0a744cdaaa70420010fc6dc6e5ffdba661df13": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Türkiye Cumhuriyeti Cumhurbaşkanlığı forsu (amblem) bulunmaktadır. Haber metni doğum günü çiçeği ile ilgiliyken",
 "strict": 2
 },
 "7f1023f3302c97e08778b4c52a47061d0b0a958b": {
@@ -5310,6 +5328,12 @@
 "ok": true,
 "reason": "Görsel üzerinde TV kanalı logosu, ajans logosu veya ekran yazısı gibi herhangi bir dijital ekleme bulunmamaktadır."
 },
+"ebac97797974097889b51c5184642da2cb25f8a7": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Jandarma aracının üzerinde, önündeki tabelada ve arka plandaki binada çeşitli yazılar ve resmi kurum logoları b",
+"strict": 2
+},
 "ec0bce277fc6b49ec430a6300b6967bf06c8dc7a": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -5850,6 +5874,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel, taşınmaz satışını temsil eden genel bir sahnedir, haberle uyumludur."
+},
+"uyum-349627622e75a065defa5ad72cf01b0bf4b21517": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Türkiye Cumhuriyeti Cumhurbaşkanlığı forsu (amblem) bulunmaktadır. Haber metni doğum günü çiçeği ile ilgiliyken"
 },
 "uyum-361b0c0a02ebac6c48bd192e8f84d3f8feeea6af": {
 "model": "gemini-3.1-flash-lite",

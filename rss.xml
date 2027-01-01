@@ -6,8 +6,17 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 15:00:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:10:24 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
+    <item>
+      <title>Tuzla'daki depoya silah baskını: 103 tabanca ele geçirildi</title>
+      <link>https://elitvizyon.net/haber/680f0ee90d3c8890/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/680f0ee90d3c8890/</guid>
+      <description>İstanbul'un Tuzla ilçesinde bir sanayi sitesindeki depoya düzenlenen operasyonda 103 ruhsatsız tabanca ve çok sayıda silah parçası ele geçirilirken, 2 şüpheli gözaltına alındı.</description>
+      <pubDate>Fri, 01 Jan 2027 14:02:33 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/680f0ee90d3c8890/kapak.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Mehmet Şimşek'ten 2027 ekonomisi açıklaması: Emeklilerin alım gücü artırılacak</title>
       <link>https://elitvizyon.net/haber/bae7fab1a82f66cc/</link>
@@ -34,6 +43,15 @@
       <pubDate>Fri, 01 Jan 2027 12:31:45 +0000</pubDate>
       <category>MAGAZİN</category>
       <media:content url="https://elitvizyon.net/haber/d7b961f8de1aeb88/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Cumhurbaşkanı Erdoğan'dan MHP Lideri Bahçeli'ye doğum günü çiçeği</title>
+      <link>https://elitvizyon.net/haber/0a1d3a08096808ed/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/0a1d3a08096808ed/</guid>
+      <description>Cumhurbaşkanı Recep Tayyip Erdoğan, MHP Genel Başkanı Devlet Bahçeli'nin doğum gününü 79 kırmızı gülden oluşan çiçekle kutladı.</description>
+      <pubDate>Fri, 01 Jan 2027 12:27:00 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/0a1d3a08096808ed/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>Türkiye'nin tünel, köprü ve viyadük uzunluğu 1756 kilometreye çıktı</title>
@@ -405,15 +423,6 @@
       <media:content url="https://elitvizyon.net/haber/c90d7d837b4e5959/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
-      <title>İran'daki suikastlar ve örtülü operasyonların arka planı</title>
-      <link>https://elitvizyon.net/haber/7706828d17540481/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/7706828d17540481/</guid>
-      <description>İranlı bilim insanlarına ve kritik komutanlara yönelik operasyonların amacı ve istihbarat zafiyetleri ele alınıyor.</description>
-      <pubDate>Fri, 01 Jan 2027 06:07:37 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/7706828d17540481/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
       <title>Bakan Kacır'dan Gazze vurgusu: Türkiye tarihin doğru tarafında duruyor</title>
       <link>https://elitvizyon.net/haber/bf10f919e968cdb0/</link>
       <guid isPermaLink="true">https://elitvizyon.net/haber/bf10f919e968cdb0/</guid>
@@ -448,15 +457,6 @@
       <pubDate>Fri, 01 Jan 2027 04:56:13 +0000</pubDate>
       <category>GÜNDEM</category>
       <media:content url="https://elitvizyon.net/haber/958ac51e257fad9b/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>1 milyar liralık büyük ikramiye sahibini buldu</title>
-      <link>https://elitvizyon.net/haber/5f74045dfd2a806f/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/5f74045dfd2a806f/</guid>
-      <description>Milli Piyango yılbaşı çekilişinde 1 milyar liralık büyük ikramiye çekilişi gerçekleştirildi. Büyük ikramiye numaraları ve detaylar belli oldu.</description>
-      <pubDate>Fri, 01 Jan 2027 04:46:06 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/5f74045dfd2a806f/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
