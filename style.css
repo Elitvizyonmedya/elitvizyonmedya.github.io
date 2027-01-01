@@ -865,3 +865,9 @@ html.splash-on{overflow:hidden}
 .sh-more .ev-vb-wrap img{display:block}
 .slide>.ev-vbadge{top:14px;right:12px;font-size:.85rem;padding:4px 8px 3px}
 .hc>.ev-vbadge{top:8px;right:8px}
+
+/* Mobil kaydırıcı: oklar haber başlığının üzerini kapatmasın. */
+@media (max-width: 700px){
+ .slider > .arr{top:14px;width:36px;height:36px}
+ .slider > .arr.l{left:auto;right:52px}
+}
