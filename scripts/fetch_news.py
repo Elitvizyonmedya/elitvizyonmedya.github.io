@@ -1787,7 +1787,8 @@ def seo_fetch_images(root, entries):
         if ('h/' + aid) not in _kaynak_load('sources'):
             q = _kaynak_queue(root).get(aid) or {}
             kaynak_remember('h/' + aid, q.get('image'))
-        own_by_id[aid] = kaynak_image(aid, 'h')
+        own_by_id[aid] = kaynak_image(aid, 'h', context=_source_context(
+                aid, 'h', it.get('title'), it.get('summary'), it.get('tag') or cid))
         if not own_by_id[aid]:
             pending.append({'key': aid, 'title': it.get('title'), 'summary': it.get('summary'), 'category': it.get('tag') or cid})
     if _TOPIC:
@@ -2871,8 +2872,8 @@ OWNED_TOPIC_VARIANTS = {
     'ucak': ['dunya-3', 'dunya'],
     'deniz': ['deniz'],
     'tarim': ['tarim'],
-    'dizi': ['dizi', 'magazin-3', 'magazin'],
-    'magazin': ['magazin', 'magazin-2', 'magazin-3', 'dizi'],
+    'dizi': ['dizi', 'magazin-3'],
+    'magazin': ['magazin-notr', 'magazin-3', 'dizi'],
     'gundem': ['gundem', 'gundem-2', 'gundem-3', 'gundem-4'],
 }
 # (konu, [anahtar sözcükler]) — sıra önemli. Eşleşme sözcük başında olur, Türkçe ekler kabul edilir.
@@ -3118,6 +3119,16 @@ def owned_image_name(key, title, summary='', category='', avoid=None):
 
 
 def owned_image_path(root, key, title, summary='', category=''):
+    rel = _owned_image_path(root, key, title, summary, category)
+    if _TOPIC and rel and rel.startswith('/img/sd/'):
+        name = rel.rsplit('/', 1)[-1].replace('.webp', '')
+        safe = _TOPIC.safe_library_name(name)
+        if safe != name:
+            return '/img/sd/' + safe + '.webp'
+    return rel
+
+
+def _owned_image_path(root, key, title, summary='', category=''):
     """Site içi yol: kişi portresi (/img/kisi/) ya da /img/sd/<ad>.webp (dosya yoksa gundem.webp)."""
     sem = _TOPIC.sem_choice(key, title, summary, category) if _TOPIC else None
     if sem and sem.get('image'):
@@ -3133,6 +3144,18 @@ def owned_image_path(root, key, title, summary='', category=''):
             candidate = '/img/kisi/' + sem['slug'] + '.webp'
             if os.path.exists(os.path.join(root, candidate.lstrip('/'))):
                 pr = candidate
+        elif _PEOPLE and _PEOPLE_MAP and (sem.get('category') in ('magazin', 'konser', 'dizi') or 'magazin' in str(category or '').lower().replace('i̇','i')):
+            try:
+                person = _PEOPLE.person_for(title, _PEOPLE_MAP, allow_fetch=False)
+                if person:
+                    candidate = '/img/kisi/' + person['slug'] + '.webp'
+                    if os.path.exists(os.path.join(root, candidate.lstrip('/'))):
+                        pr = candidate
+                        c = _PEOPLE.credit(person)
+                        if c:
+                            PERSON_CREDIT[candidate] = c
+            except Exception as e:
+                print('UYARI: kişi görseli', type(e).__name__)
     else:
         pr = _person_image(title)
     if pr:
@@ -3283,7 +3306,7 @@ def _kaynak_download(url):
         return None
 
 
-def kaynak_image(key, kind='h', data=None):
+def _kaynak_image_base(key, kind='h', data=None, context=None):
     """Onaylı kendi fotoğrafın site içi yolu (/img/kaynak/<kind>/<key>.webp) ya da None.
     kind 'h' = normal haber (key=id), 'sd' = son dakika (key=slug)."""
     if not _LOGO or not key:
@@ -3337,7 +3360,7 @@ def kaynak_image(key, kind='h', data=None):
     before = dict(checks.get(h) or {})
     # Yayımlanacak kırpılmış görseli de kontrol edilebilecek şekilde, hazırlanmış dosyayı denetle.
     ph = _LOGO.sha1(prep)
-    ok, reason = _LOGO.check(prep, checks, url=url)
+    ok, reason = _LOGO.check(prep, checks, url=url, context=context)
     if before.get('ok') is False:
         ok = False
     pc = checks.get(ph) or {}
@@ -3360,6 +3383,50 @@ def kaynak_image(key, kind='h', data=None):
         f.write(prep)
     os.replace(path + '.tmp', path)
     return rel
+
+
+def _source_context(key, kind, title, summary='', category=''):
+    if not _LOGO:
+        return None
+    sem = _TOPIC.sem_get(str(key or ''), title, kind) if _TOPIC else None
+    topic = (sem or {}).get('category') or ''
+    if not _LOGO.relevance_required(title, category, topic):
+        return None
+    cat = str(category or '').replace('İ', 'i').replace('I', 'ı').lower()
+    return {'title': str(title or ''), 'summary': str(summary or ''), 'category': str(category or ''),
+            'strict': 'magazin' in cat or topic in ('magazin', 'konser', 'dizi')}
+
+
+def _source_relevance(rel, context, existing=False):
+    if not rel or not context:
+        return rel
+    path = os.path.join(ROOT, rel.lstrip('/'))
+    with open(path, 'rb') as f:
+        data = f.read()
+    checks = _kaynak_load('checks')
+    result = _LOGO.relevance_result(data, checks, context)
+    if result is None:
+        # Önceden onaylanmış magazin dışı kişi fotoğraflarını topluca yeniden ücretlendirmeden koru.
+        if existing and not context.get('strict'):
+            return rel
+        result = _LOGO.check_relevance(data, checks, context)
+        if result is not None:
+            _KAYNAK_STATE['dirty'] = True
+    if result is True:
+        return rel
+    if result is False:
+        name = rel.rsplit('/', 1)[-1].replace('.webp', '')
+        kind = rel.split('/')[-2]
+        _kaynak_load('approved')[f'{kind}/{name}'] = False
+        _KAYNAK_STATE['dirty'] = True
+    return None
+
+
+def kaynak_image(key, kind='h', data=None, context=None):
+    ak = f'{kind}/{key}'
+    existing = bool(_kaynak_load('approved').get(ak))
+    rel = _kaynak_image_base(key, kind, data=data, context=context)
+    return _source_relevance(rel, context, existing=existing)
 
 
 def breaking_topic_image(title, summary='', category=''):
@@ -3389,6 +3456,8 @@ def _reusable_breaking_image(row):
         return False
     if name in _TOPIC.VARIANTS.get('siyaset', []) and _TOPIC.classify(title, summary, cat) != 'siyaset':
         return False
+    if name in _TOPIC.RETIRED_PEOPLE_IMAGES:
+        return False
     if name in ('spor', 'futbol-1', 'futbol-4', 'futbol-5', 'futbol-6', 'dunya', 'ekonomi', 'ekonomi-3', 'editorial-safe', 'toren-1', 'gundem'):
         return False
     return True
@@ -3401,11 +3470,12 @@ def _breaking_own_image(row):
     slug = str(row.get('slug') or '')
     u = str(row.get('image_url') or '').strip()
     ak = 'sd/' + slug
+    context = _source_context(slug, 'sd', row.get('title'), row.get('summary'), row.get('category'))
     approved = _kaynak_load('approved')
     if approved.get(ak) is False:
         return None
     if approved.get(ak):
-        return kaynak_image(slug, 'sd')
+        return kaynak_image(slug, 'sd', context=context)
     if u.startswith(BREAKING_STORAGE_PREFIX + 'ok/'):
         name = u[len(BREAKING_STORAGE_PREFIX + 'ok/'):]
         if not re.fullmatch(r'[A-Za-z0-9._-]+', name) or '..' in name:
@@ -3413,8 +3483,8 @@ def _breaking_own_image(row):
         if not _LOGO or not _LOGO.budget_available() or _KAYNAK_STATE['checked'] >= KAYNAK_MAX_CHECKS:
             return None
         data = _kaynak_download(u)
-        return kaynak_image(slug, 'sd', data=data) if data else None
-    return kaynak_image(slug, 'sd')
+        return kaynak_image(slug, 'sd', data=data, context=context) if data else None
+    return kaynak_image(slug, 'sd', context=context)
 
 
 def _breaking_title_graphic(slug, title, topic=''):
@@ -3462,8 +3532,22 @@ def breaking_image(row):
         if selected.startswith('/img/kaynak/sd/') and '..' not in selected:
             selected_slug = selected.rsplit('/', 1)[-1].replace('.webp', '')
             if selected_slug and _kaynak_load('approved').get('sd/' + selected_slug) is True and os.path.isfile(os.path.join(ROOT, selected.lstrip('/'))):
-                _SD_EDITORIAL_CACHE[key] = SITE + selected
-                return SITE + selected
+                cross_context = _source_context(slug, 'sd', title, summary, category)
+                if cross_context:
+                    cross_context['strict'] = True
+                    with open(os.path.join(ROOT, selected.lstrip('/')), 'rb') as cf:
+                        cross_data = cf.read()
+                    cross_checks = _kaynak_load('checks')
+                    cross_ok = _LOGO.relevance_result(cross_data, cross_checks, cross_context) if _LOGO else False
+                    if cross_ok is None and _LOGO:
+                        cross_ok = _LOGO.check_relevance(cross_data, cross_checks, cross_context)
+                        if cross_ok is not None:
+                            _KAYNAK_STATE['dirty'] = True
+                else:
+                    cross_ok = True
+                if cross_ok:
+                    _SD_EDITORIAL_CACHE[key] = SITE + selected
+                    return SITE + selected
         if sem:
             own_choice = owned_image_path(ROOT, slug, title, summary, category)
             # Kütüphanede karşılığı olmayan genel haberlerde başlığa özel temsili grafik.
@@ -3934,6 +4018,8 @@ def render_breaking_hub_page(rows):
     if(entry && entry[0] === String(r.title || '')) return entry[1];
     // Canlı akışa yeni düşen haber: servisin Gemini ile seçtiği, sitemize ait görsel.
     var liveOwn = u.indexOf('https://elitvizyon.net/') === 0 ? u.slice('https://elitvizyon.net'.length) : u;
+    var retiredPeople = {"/img/sd/konser-1.webp":"/img/sd/sahne-notr.webp","/img/sd/konser-2.webp":"/img/sd/sahne-notr.webp","/img/sd/magazin.webp":"/img/sd/magazin-notr.webp","/img/sd/magazin-2.webp":"/img/sd/magazin-notr.webp"};
+    if(Object.prototype.hasOwnProperty.call(retiredPeople, liveOwn)) return retiredPeople[liveOwn];
     if((new RegExp('^/img/(sd|kisi)/[a-z0-9._-]+[.]webp$')).test(liveOwn) && liveOwn !== '/img/sd/editorial-safe.webp') return liveOwn;
     return '/img/sd/' + 'editorial-safe.webp';
   }
@@ -4283,7 +4369,9 @@ def generate_breaking_news(root):
             _TOPIC.sem_prefetch([{'key': r.get('slug'), 'title': r.get('title'), 'summary': r.get('summary'), 'category': r.get('category')}
                                  for r in rows if not is_hidden_sd(r['slug'])
                                  and not (approved_sd.get('sd/' + str(r.get('slug') or ''))
-                                          and os.path.exists(os.path.join(ROOT, 'img', 'kaynak', 'sd', str(r.get('slug')) + '.webp')))
+                                          and os.path.exists(os.path.join(ROOT, 'img', 'kaynak', 'sd', str(r.get('slug')) + '.webp'))
+                                          and _source_relevance('/img/kaynak/sd/' + str(r.get('slug')) + '.webp',
+                                               _source_context(r.get('slug'), 'sd', r.get('title'), r.get('summary'), r.get('category')), existing=True))
                                  and r.get('slug') not in BREAKING_KEEP_SLUGS], 'sd')
         except Exception as e:
             print('UYARI: son dakika görsel seçimi', type(e).__name__)

@@ -53,9 +53,9 @@ VARIANTS = {
     'diplomasi': ['dunya-2'],
     'dunya': ['dunya-2'],
     'belediye': ['belediye', 'belediye-ofis'],
-    'magazin': ['magazin-2', 'konser-2'],
+    'magazin': ['magazin-notr'],
     'dizi': ['dizi', 'magazin-3'],
-    'konser': ['konser-1', 'konser-2', 'magazin-3'],
+    'konser': ['sahne-notr', 'magazin-3'],
     'kedi': ['kedi-1', 'kedi-2'],
     'kopek': ['kopek-1'],
     'din': ['cami-1', 'cami-2'],
@@ -435,7 +435,7 @@ SEM_DESCRIPTIONS = {
  'yenidogan':'yeni doğan bebekler ve doğum','kutlama':'yeni yıl, bayram ve genel kutlamalar',
  'calisma':'çalışma hayatı, mesai, istihdam ve işçi hakları','piyango':'piyango ve çekiliş',
  'uyku':'uyku ve jet lag',
- 'fabrika':'sanayi, üretim ve fabrika','magazin':'ünlüler ve magazin','konser':'konser, müzik grubu ve şarkı yarışması',
+ 'fabrika':'sanayi, üretim ve fabrika','magazin':'ünlüler ve magazin','konser':'konser, müzik grubu, şarkıcı ve müzisyenin sahnede performans göstermesi',
  'borsa':'yalnızca borsa ve hisse senedi','liman':'liman, kargo, deniz ticareti ve tanker',
  'ucak':'yalnızca sivil uçak ve havalimanı; askeri uçaklar savunma','ekonomi':'ekonomi, para, banka','cocuk':'çocuk parkı',
  'deniz_tatil':'plaj ve tatil','cicek':'çiçekler','yargi':'mahkeme ve adalet','saglik':'sağlık'
@@ -604,6 +604,14 @@ def thematic_image(key, title):
   return ('saglik','/img/sd/saglik-2.webp')
  return None
 
+# Eğlence haberlerinde başka kişilerin yüzlerini gösteren eski kütüphane fotoğrafları kullanılmaz.
+RETIRED_PEOPLE_IMAGES = {
+ 'konser-1':'sahne-notr', 'konser-2':'sahne-notr',
+ 'magazin':'magazin-notr', 'magazin-2':'magazin-notr',
+}
+def safe_library_name(name):
+ return RETIRED_PEOPLE_IMAGES.get(name,name)
+
 def sem_choice(key,title,summary='',category='',kind=None):
  c=sem_get(str(key or ''),title,kind)
  themed=thematic_image(key,title)
@@ -618,4 +626,9 @@ def sem_choice(key,title,summary='',category='',kind=None):
   out['image']=themed[1]
   out['slug']=None
   out['person_or_null']=None
+ selected=str(out.get('image') or '')
+ if selected.startswith('/img/sd/'):
+  name=selected.rsplit('/',1)[-1].replace('.webp','')
+  if name in RETIRED_PEOPLE_IMAGES:
+   out['image']='/img/sd/'+safe_library_name(name)+'.webp'
  return out
