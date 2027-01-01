@@ -5783,10 +5783,40 @@
 "reason": "Görsel Avrupa Birliği bayrağının yakın çekim bir detayından oluşmaktadır. Herhangi bir yazı, logo veya marka işareti bul",
 "strict": 2
 },
+"uyum-174223df111402466efe5e92fc3a722b66efee33": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde haberde adı geçen Meryem Uzerli ve Halit Ergenç birlikte yer almaktadır."
+},
+"uyum-429436501d81cd25b57cd5bb4ed8e3a3a42d8a8a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görseldeki kişi haberin öznesi olan Nilperi Şahinkaya'dır ve duygusal ifadesi haberin içeriğiyle uyumludur."
+},
+"uyum-64293ac8b6e2e46140f94b8ffc589a955ec7d47f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görseldeki kişi Serap Paköz'dür ve haberin konusu olan sağlık süreciyle uyumlu bir hastane ortamında görüntülenmiştir."
+},
+"uyum-77178967ef866c02a9cd23c0b08741806a2c1f0f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde haberde adı geçen Emel Sayın ve Tarık Akan birlikte yer almaktadır."
+},
 "uyum-897212bb6a88f819e414a2d0be248461c6fef7f2": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görseldeki kişi haberde adı geçen oyuncu Ekin Koç'tur."
+},
+"uyum-89b123c7121deea4dfab42e33e32865215fd50c4": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görseldeki kişi Peter Walker değil, aktör Darrell Larson'dır."
+},
+"uyum-a976d00dc6d932d935453000b7fa7a69ba671722": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Ata Demirer'in kimliği açıkça seçilememektedir, sadece bir kişinin bacak ve kol kısmı görünmektedir."
 },
 "uyum-aea265bda47e58cbce1db593237aa5a40dc08c65": {
 "model": "gemini-3.1-flash-lite",
@@ -5797,6 +5827,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görseldeki kişi Alicia Keys'tir ve haberin konusuyla uyumludur."
+},
+"uyum-bea58f87900d91ed7481cb507289e6316cd00e81": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, O Ses Türkiye yılbaşı özel programının jüri üyelerini ve programın atmosferini yansıtmaktadır."
 },
 "uyum-e1b64811c73460665938b7b2cdbf489b17979a4f": {
 "model": "gemini-3.1-flash-lite",
@@ -5812,5 +5847,10 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel, televizyon izleme eylemini temsil eden genel bir stok görseldir ve reyting sonuçları haberiyle uyumludur."
+},
+"uyum-ffffe12807561258e73616c95988b674a5ffb95b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görseldeki gotik tarz ve kıyafet detayları, haberde bahsedilen North West'in Aspen tatilindeki stiliyle uyumludur."
 }
 }
