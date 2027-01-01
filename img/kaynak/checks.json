@@ -248,6 +248,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
+"0acf84abebdc55fd1c3c17e3cd2ec586e23e28ef": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Televizyon ekranı bulanık olduğu için içerik seçilememektedir.",
+"strict": 2
+},
 "0af7a2081c73992d95c637d24282aa8b269fb35c": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -1589,6 +1595,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır. Sadece sebze ve meyvelerin olduğu bir manav",
 "strict": 2
 },
+"492ff80df60e9e4fe60a0f8024a893470f7575ad": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "494b994e7e7744edba733c36cad83601f76f4eef": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1598,6 +1610,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde klavye tuşları üzerindeki harfler, 'Gemini' yazısı ve Gemini logosu bulunmaktadır.",
+"strict": 2
+},
+"49cf19e7ac3ef6e3f54b05540ef682f2d6304347": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
 "4a45d3daa744952860ecbbe1693fc7a4b8eb1f07": {
@@ -1921,6 +1939,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Arka planda el yazısı şeklinde metinler ve ceket yakasında küçük bir rozet/logo bulunmaktadır.",
+"strict": 2
+},
+"595afcc78179c011876914be8fba9510a6b14983": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görsel Lübnan bayrağını göstermektedir, haber ise BM'nin Lübnan'da",
 "strict": 2
 },
 "59651f2ef175bd4e72e3159955ecb17c377112aa": {
@@ -3685,6 +3709,12 @@
 "ok": false,
 "reason": "Görselin arka planında büyük bir MasterChef logosu ve sol taraftaki kişinin elinde aynı logoyu taşıyan bir materyal bulu"
 },
+"a4ad13fd0503ce2bb742a316437dd3ca1a31854a": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin arka planında 'MINISTRY OF FOREIGN AFFAIRS' yazısı ve İran bayrağı amblemi bulunmaktadır. Ayrıca kişinin ceket ",
+"strict": 2
+},
 "a509c4d95a926d39bc15a4ae795a5cf379bc55ec": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -4191,6 +4221,12 @@
 "reason": "Görselin üzerinde 'YILBAŞI KONSERLERİ 2026' şeklinde büyük ve net bir yazı bulunmaktadır.",
 "strict": 2
 },
+"b8eb7a79ff4862d299f5c877e4fd5eb3dc0906e3": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
 "b940d7a0f55d3094df62fa2d27beeb60c533d4c3": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -4532,6 +4568,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant veya filigran bulunmamaktadır."
 },
+"c6a5c9965259a62e2742b6e76d2f3db448843fdb": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görseldeki kişi Ajda Pekkan'dır ve haberle uyumludur.",
+"strict": 2
+},
 "c6ae3b86305cbc85077e611d8a43404b499576d2": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -4621,6 +4663,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya metin bulunmamaktadır."
+},
+"ca0be440588d8db62065576ebf575f675ef78e60": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin arka planında 'MINISTRY OF FOREIGN AFFAIRS' yazısı ve İran bayrağı amblemi bulunmaktadır. Ayrıca kişinin ceket ",
+"strict": 2
 },
 "ca6af13ef9834837a048117db592a81d3330a139": {
 "model": "gemini-3.5-flash-lite",
@@ -4735,6 +4783,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
+"cead44d1c9b3fd5713e59937d1b2e0dbf0a7ff1f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
 "cec0e38116b623ee515b79922604956989f07b3f": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -4745,6 +4799,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran veya haber bandı bulunmamaktadır. Sadece bilgilend"
+},
+"cfcec59dfcb7a8826fdf60e1086d2b4370922b10": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
 },
 "d01088ff518c9ec3f99a371e0f475cf1fc965835": {
 "model": "gemini-3.1-flash-lite",
@@ -4872,6 +4932,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
 "strict": 2
 },
+"d567dffd4a3d392091c344c8dcc3448d0fd36118": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görsel Lübnan bayrağını göstermektedir, haber ise BM'nin Lübnan'da",
+"strict": 2
+},
 "d5ed8456b87c82e4d84252960113299e35a8974e": {
 "model": "gemini-3.5-flash-lite",
 "ok": false,
@@ -4914,6 +4980,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin sağ alt kısmında 'PROF. DR. HALUK GÖRGÜ' şeklinde bir isim yazısı bulunmaktadır.",
+"strict": 2
+},
+"d6ddaa6ed2f6d288770b74b83d7365013c6de7d0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görseldeki kişi Ajda Pekkan'dır ve haberle uyumludur.",
 "strict": 2
 },
 "d6f6b77028898450ff4a334ba3ca2b61ea843918": {
@@ -5076,6 +5148,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": false,
 "reason": "Görselde arka planda ve telefon ekranında Meta şirketinin büyük logosu ve yazısı yer almaktadır."
+},
+"db15b6c41c95aff14e052f061e9b78f0fe016712": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Televizyon ekranı bulanık olduğu için içerik seçilememektedir.",
+"strict": 2
 },
 "db3d99050a40547c588d467f6d77d2fd8e157b1e": {
 "model": "gemini-3.1-flash-lite",
@@ -5640,6 +5718,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, tarih, saat damgası veya haber bandı bulunmamaktadır."
 },
+"f33c3daacb294dee6fa0bce7e94c16ec6b71e245": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
 "f37059ebda164469542a2d8bf3644de8a2ac9f97": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -6031,6 +6115,11 @@
 "ok": false,
 "reason": "Görselde pankart üzerinde İngilizce ve Arapça yazılar bulunmaktadır."
 },
+"uyum-1d7a7d178da18f904e50b4ab980951e1f1f0748a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görseldeki kişi Ajda Pekkan'dır ve haberle uyumludur."
+},
 "uyum-1dbcd96da87d325a7d77b674fe3a52649aa9772a": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -6101,6 +6190,11 @@
 "ok": true,
 "reason": "Görselde haberde adı geçen ünlü sunucu Kadir Ezildi yer almaktadır."
 },
+"uyum-74852ec7d43575540703793187f86a1adf428baf": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görsel Lübnan bayrağını göstermektedir, haber ise BM'nin Lübnan'da"
+},
 "uyum-77178967ef866c02a9cd23c0b08741806a2c1f0f": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -6141,6 +6235,11 @@
 "ok": true,
 "reason": "Görsel, Kilauea Yanardağı'ndaki patlamayı göstermektedir, haberle uyumludur."
 },
+"uyum-8df76d0ee8d0b582bd93a67fe84d1a5097171e98": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Televizyon ekranı bulanık olduğu için içerik seçilememektedir."
+},
 "uyum-8f74249802f49284f72e2bd1d3592db97dcfb984": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -6150,6 +6249,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde polis yeleklerinde 'POLİS' yazısı, kurtarma ekiplerinin kıyafetlerinde 'NEZİR' ve 'HAK' gibi ibareler ve logola"
+},
+"uyum-9bc142b58fcb7400b03d727b2d3c6e587c22cf40": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır."
 },
 "uyum-9d3027ba2609b8c64fe6e636f3c3ce2af7b89d37": {
 "model": "gemini-3.1-flash-lite",
