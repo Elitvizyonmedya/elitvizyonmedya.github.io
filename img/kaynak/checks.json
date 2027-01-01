@@ -2613,6 +2613,12 @@
 "reason": "Kişinin üzerindeki kıyafette 'ASAYİŞ' yazısı ve bir amblem/logo bulunmaktadır.",
 "strict": 2
 },
+"743acd57d26656a283353c9d494ded2f5e79b6fc": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "7458f439545cbc67afcea9925f3ef0ca3d950dea": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -4230,6 +4236,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel sadece gece gökyüzünde patlayan havai fişekleri içermektedir; herhangi bir yazı, logo veya marka işareti bulunmam",
+"strict": 2
+},
+"b56edb935cb999adc47cddda2a155d6f18582f75": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
 "b5877dfc9bf7eb0a35f2a9af449903d59f41e876": {
