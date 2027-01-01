@@ -207,6 +207,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya metin bulunmamaktadır."
 },
+"0cf3f25fb3ce339cad3492d16be018eca745c085": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır; sadece sebze ve meyveler yer almaktadır.",
+"strict": 2
+},
 "0d099a4f3a942782640eafb796e230e7d2105475": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -814,6 +820,12 @@
 "reason": "Roketin gövdesinde dikey olarak yazılmış 'ROCKET' yazısı ve üzerinde bir logo bulunmaktadır.",
 "strict": 2
 },
+"2f5cc433f474a6ab41d1ae60cdec22a94b0effbe": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde 'IMPORT TARIFF' yazısı ve 100 dolarlık banknotların üzerindeki '100' sayıları açıkça görülmektedir.",
+"strict": 2
+},
 "2fdf55c5ef9de8d03cca9a81f74a6f9475d07121": {
 "model": "gemini-3.5-flash-lite",
 "ok": false,
@@ -1253,6 +1265,12 @@
 "ok": true,
 "reason": "Görsel üzerinde TV kanalı, ajans logosu, filigran, alt bant veya benzeri herhangi bir logo veya yazı öğesi bulunmamaktad"
 },
+"48fe3a0982032e3850a2f091d5b8c4b38eca1e09": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır. Sadece sebze ve meyvelerin olduğu bir manav",
+"strict": 2
+},
 "494b994e7e7744edba733c36cad83601f76f4eef": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1636,6 +1654,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Kişinin ceket yakasında küçük bir rozet (logo) ve cep mendilinde yıldız desenleri bulunmaktadır.",
+"strict": 2
+},
+"606d7747debebb8973830d1cf4a8f7297feb3d14": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Gemi gövdesinin üzerinde asılı olan beyaz pankartta okunabilir metinler bulunmaktadır.",
 "strict": 2
 },
 "6098cd588f6915083b2bcb42694c126156260d3e": {
@@ -2173,6 +2197,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
 },
+"7fab0be7ebfe3228cae3d5acd8386926d7df75e7": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Dizüstü bilgisayar ekranında belirsiz bir ışık yansıması olsa da, ",
+"strict": 2
+},
 "7fbc6a85ea4f5c082d02c60b232cf285f780cd29": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -2232,6 +2262,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, filigran veya metin bandı bulunmamaktadır."
+},
+"818ad667abf7e538b790418b432b8caeafb33872": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin alt kısmındaki platform üzerinde 'FİLİSTİN ÖZGÜR OLANA KADAR' yazısı açıkça okunmaktadır.",
+"strict": 2
 },
 "820f627ec4ad3543128c7a2a663a7e024aaf8109": {
 "model": "gemini-3.5-flash-lite",
@@ -2448,6 +2484,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"8b0f92f398a9bc6d5f7430b17cbfc8555e9ea3af": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol alt kısmındaki sarı şerit üzerinde 'ALO 171 Sigara Bırakma Danışma' yazısı açıkça okunabilmektedir.",
+"strict": 2
 },
 "8b250402862d945ec10eb7b2d33f6a7740b8f05c": {
 "model": "gemini-3.1-flash-lite",
@@ -2861,6 +2903,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir kanal logosu, haber bandı, filigran veya metin bulunmamaktadır."
 },
+"a09412151d5002f64a2bbc5681124d39ab2f27ff": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin alt kısmındaki platform üzerinde 'FİLİSTİN ÖZGÜR OLANA KADAR' yazısı açıkça okunmaktadır.",
+"strict": 2
+},
 "a0cd484a4a591d6ba83a5a13359953f57269c28c": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -2893,6 +2941,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin üzerinde haber başlığı niteliğinde büyük metinler (ekran yazısı) bulunmaktadır."
+},
+"a360f7a18819b36d742d39331a43e40a5595c36e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol alt kısmındaki sarı şerit üzerinde 'ALO 171 Sigara Bırakma Danışma' yazısı açıkça okunabilmektedir.",
+"strict": 2
 },
 "a3de9b63022c95704d5a411f579d64e5f6fcfa24": {
 "model": "gemini-3.1-flash-lite",
@@ -3009,6 +3063,12 @@
 "ok": false,
 "reason": "Görsel üzerinde sosyal medya platformuna (Twitter/X) ait arayüz öğeleri ve kullanıcı paylaşımları bulunmaktadır."
 },
+"abd7d43d5ee3771a1e661acf9ad36b75291fa656": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görseldeki jüri koltuklarının ön kısımlarında 'MUTLU YIL' yazıları açıkça okunabilmektedir.",
+"strict": 2
+},
 "ac02c011c1218ac70c058a6072cdae50cd3b8fae": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3116,6 +3176,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
 },
+"b11af8933a2c391eabb8171129f6334e60a2fbb8": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Dizüstü bilgisayar ekranında belirsiz bir ışık yansıması olsa da, ",
+"strict": 2
+},
 "b1514a72fd27a19e8d4800df960c38688ff11743": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -3148,6 +3214,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı, filigran veya ekran yazısı bulunmamaktadır."
+},
+"b3d003d91cdd8ecb74bc3780bae0a2380324d2f2": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görseldeki jüri koltuklarının ön kısımlarında 'MUTLU YIL' yazıları açıkça okunabilmektedir.",
+"strict": 2
 },
 "b4d39b14895ed588d3b1ba9d0d70c62a7541a14a": {
 "model": "gemini-3.1-flash-lite",
@@ -3354,6 +3426,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant, filigran veya metin bulunmamaktadır."
+},
+"bf77e7fa9f31fdc002c8493dd36e9351896caee5": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Gemi gövdesinin üzerinde asılı olan beyaz pankartta okunabilir metinler bulunmaktadır.",
+"strict": 2
 },
 "bfa86054d447ea3b04fbc7a22481163c475a71c9": {
 "model": "gemini-3.5-flash-lite",
@@ -4088,6 +4166,12 @@
 "reason": "Görsel, doğal bir volkanik patlamayı göstermektedir ve herhangi bir yazı, logo veya marka işareti içermemektedir.",
 "strict": 2
 },
+"e2b28c9aaa7e44d174582366b0050d000a6b680d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır; sadece sebze ve meyveler yer almaktadır.",
+"strict": 2
+},
 "e2f14d449113377168a2934a8fd2463c7b59c088": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -4343,6 +4427,12 @@
 "reason": "Kişinin ceket yakasında küçük bir rozet (logo) bulunmaktadır.",
 "strict": 2
 },
+"ee83ec2780de21a4cdf1641223599e927185ff58": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde 'IMPORT TARIFF' yazısı ve 100 dolarlık banknotların üzerindeki '100' sayıları açıkça görülmektedir.",
+"strict": 2
+},
 "eecf3feb191742004bcc446de8332367b2e1e3be": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -4518,6 +4608,12 @@
 "model": "gemini-3-flash-preview",
 "ok": true,
 "reason": "Görselde herhangi bir kanal logosu, filigran veya haber bandı bulunmamaktadır."
+},
+"f75fdf637cf6cab14a5206850f9ddca20e17ed7b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır. Sadece sebze ve meyvelerin olduğu bir manav",
+"strict": 2
 },
 "f79366585de9f093afb876ca8362096a57dbe1a0": {
 "model": "gemini-3.1-flash-lite",
