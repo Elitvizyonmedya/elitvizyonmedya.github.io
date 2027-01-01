@@ -16,7 +16,7 @@ VARIANTS = {
     'atletizm': ['atletizm-1'],
     'kaza': ['kaza', 'ambulans-1', 'ambulans-2'],
     'trafik': ['trafik', 'trafik-2', 'otoyol-1', 'tramvay-1'],
-    'otomobil': ['trafik', 'trafik-2'],
+    'otomobil': ['trafik'],
     'toplu_tasima': ['tramvay-1'],
     'kar': ['kar', 'kar-2', 'kar-3', 'kar-4'],
     'sel': ['sel-1', 'sel-2', 'hava'],
@@ -48,7 +48,7 @@ VARIANTS = {
     'yargi': ['yargi', 'yargi-2', 'mahkeme-1', 'mahkeme-2'],
     'polis': ['polis'],
     'savunma': ['savunma-jet-1', 'savunma-jet-2', 'savunma-jet-3', 'savunma-drone-1', 'savunma-drone-2'],
-    'savas': ['savas-1', 'savas-2'],
+    'savas': ['savas-1', 'enkaz'],
     'siyaset': ['meclis', 'siyaset', 'siyaset-2'],
     'diplomasi': ['dunya-2'],
     'dunya': ['dunya-2'],
@@ -426,7 +426,8 @@ _SEM = {'data': None, 'dirty': False, 'calls': 0, 'disabled': False, 'start': No
 _SEM_BAD_MODELS = set()
 SEM_DESCRIPTIONS = {
  'futbol':'büyük stadyum veya profesyonel futbol','kaza':'kaza veya acil müdahale',
- 'trafik':'trafik, toplu taşıma, otomobil','savunma':'yalnızca gerçek savunma sanayi ve askeri haberler',
+ 'trafik':'trafik, toplu taşıma, otomobil','savunma':'yalnızca savaş uçakları, insansız hava araçları, hava savunma ve savunma sanayi haberleri; kara askerlerinin günlük görevi veya soğuk hava nöbeti için değil',
+ 'enerji':'elektrik, elektrik hatları ve enerji şebekesi; petrol üretimi için fabrika',
  'savas':'yalnızca gerçek savaş ve silahlı çatışma','siyaset':'yalnızca siyaset; meclis ve Türk bayrağı içerir',
  'diplomasi':'uluslararası ilişkiler','dunya':'dünya, nötr','gundem':'nötr şehir manzarası; uygun kategori yoksa',
  'otomobil':'otomobil, elektrikli araç, araba satışı ve karayolu araçları',
