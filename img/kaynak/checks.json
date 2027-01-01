@@ -252,6 +252,12 @@
 "ok": true,
 "reason": "Görselde TV kanalı logosu, ajans logosu, filigran, alt bant veya son dakika yazısı bulunmamaktadır. Arka plandaki amblem"
 },
+"0f415a80ece9ae90ca718b371ed86df6e2b745f8": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde CIA ve Mossad'a ait logolar, bu logoların üzerindeki yazılar ve İran bayrağı üzerindeki amblem bulunmaktadır.",
+"strict": 2
+},
 "100e3700cd08674812fc1bc085880bd38b9c3ae0": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -756,6 +762,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant, filigran veya metin bulunmuyor."
 },
+"2b7541ce3c2af0a8a8cedb3a2a3a61a9f4978e8f": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde CNN Türk mikrofon bayrağı ve arka planda kısmen görünen bir yazı bulunmaktadır.",
+"strict": 2
+},
 "2bc812deb9d0971db20a249092a4380f2a02dd41": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -981,6 +993,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin sol tarafında büyük puntolarla 'KARMA' yazısı yer almaktadır.",
+"strict": 2
+},
+"3842e0c75828d7d1079ab0f7bdeaf6298daf846c": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde CNN Türk mikrofon bayrağı ve arka planda kısmen görünen bir yazı bulunmaktadır.",
 "strict": 2
 },
 "3862ea9026d40453abb64e696131afcaaa288c43": {
@@ -1493,6 +1511,12 @@
 "ok": true,
 "reason": "Fotoğrafta TV kanalı logosu, haber ajansı logosu, filigran, ekran yazısı, alt bant, son dakika bandı veya tarih/saat dam"
 },
+"53830d7ed8c7ec89b960122bdd2613ef32697417": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol alt kısmında 'PROF. DR. ERHAN AFYONCU' yazısı bulunmaktadır.",
+"strict": 2
+},
 "5386f236153b2841e8092b7c258d9261695a6082": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1591,6 +1615,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Arka planda silik bir şekilde metinler ve Donald Trump'ın ceket yakasında Amerikan bayrağı rozeti bulunmaktadır.",
+"strict": 2
+},
+"589ac07bd869e15e306212f3dbac933b87e384ae": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ alt köşesinde Birleşmiş Milletler'in resmi amblemi (logosu) bulunmaktadır.",
 "strict": 2
 },
 "59651f2ef175bd4e72e3159955ecb17c377112aa": {
@@ -1754,6 +1784,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı, filigran veya ekran yazısı bulunmamaktadır."
+},
+"61d933ba33b4819e94c8da9b17290bffc6c50d1b": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görseldeki futbolcuların formalarında sponsor yazıları, marka logoları (Puma, Adidas) ve kulüp armaları bulunmaktadır.",
+"strict": 2
 },
 "61df3bef38c04dfc4316b0e628bfd010a302de45": {
 "model": "gemini-3.5-flash-lite",
@@ -2431,6 +2467,12 @@
 "ok": false,
 "reason": "Sol üst köşede büyük Excalibur marka logosu ve yazısı bulunmaktadır."
 },
+"84cd14c4657f2243be5869ea455f90d2f029092c": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol alt kısmında 'PROF. DR. ERHAN AFYONCU' yazısı bulunmaktadır.",
+"strict": 2
+},
 "8578a26ca841960a42476428f4c565542a6c9f22": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2644,6 +2686,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı, filigran veya ekran yazısı bulunmamaktadır."
+},
+"8f6ebbed1eee16a80a1380a112c9285ab4c8d5d0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "8f904fbf9403d4381f15c983e2ef97c638d33eaa": {
 "model": "gemini-3.1-flash-lite",
@@ -3353,6 +3401,12 @@
 "reason": "Görseldeki jüri koltuklarının ön kısımlarında 'MUTLU YIL' yazıları açıkça okunabilmektedir.",
 "strict": 2
 },
+"b4ca6534a9cf750a170ec3b426dcac4927b98c8c": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Türk bayrağı sembolü, Suudi Arabistan bayrağı ve bayrak üzerindeki yazı/amblem bulunmaktadır.",
+"strict": 2
+},
 "b4d39b14895ed588d3b1ba9d0d70c62a7541a14a": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -3539,6 +3593,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"bc8be17879d51bbda932be2dded38d93ff66f6a3": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görseldeki futbolcuların formalarında sponsor yazıları, marka logoları (Puma, Adidas) ve kulüp armaları bulunmaktadır.",
+"strict": 2
 },
 "bd0b2c8e34be0c71cd56fb918cbbea1ff8592b02": {
 "model": "gemini-3.1-flash-lite",
@@ -4020,6 +4080,12 @@
 "ok": false,
 "reason": "Görselin alt kısmında haber başlığı niteliğinde metinler (ekran yazısı/manşet) bulunmaktadır."
 },
+"d4af14abdf53855ef833b21bdd4975ca6aafc0a5": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde CIA ve Mossad'a ait logolar, bu logoların üzerindeki yazılar ve İran bayrağı üzerindeki amblem bulunmaktadır.",
+"strict": 2
+},
 "d5ed8456b87c82e4d84252960113299e35a8974e": {
 "model": "gemini-3.5-flash-lite",
 "ok": false,
@@ -4263,6 +4329,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya haber metni bulunmamaktadır."
+},
+"df308cf727cad19776910d6a0a350e7a7a6d0336": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Türk bayrağı sembolü, Suudi Arabistan bayrağı ve bayrak üzerindeki yazı/amblem bulunmaktadır.",
+"strict": 2
 },
 "df6ae16e4e95a1e88963fea280c4932d7400acd6": {
 "model": "gemini-3.1-flash-lite",
@@ -4807,6 +4879,12 @@
 "ok": false,
 "reason": "Görselin merkezinde Trabzonspor kulüp amblemi yer almaktadır."
 },
+"f91d4cefd5976396f1fe1e421015350e5e5d3264": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ alt köşesinde Birleşmiş Milletler'in resmi amblemi (logosu) bulunmaktadır.",
+"strict": 2
+},
 "f93db212b1b4d05a7dab098946ddf1056034a3a3": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -4929,6 +5007,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Forma üzerindeki logolar talimat gere"
+},
+"fe54a0e9437899009d2aa3b8ddbb3f2a95410796": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "fe614a816a35fb81e2dff93d103cf199f82586b9": {
 "model": "gemini-3.5-flash-lite",
