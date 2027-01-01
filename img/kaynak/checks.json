@@ -3562,6 +3562,12 @@
 "ok": false,
 "reason": "Görselin merkezinde büyük bir Google marka logosu bulunmaktadır."
 },
+"bbcb398f03ff9a5539b29877391e6d33f21e2ad9": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
 "bbe0121541ff269e0ea2e96e6d0195fdb58f67fe": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -4858,6 +4864,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Arka planda kurum logoları ve amblemleri yer almaktadır."
+},
+"f7b938e80485eac5dea5dd492f9acac47da08f41": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
 },
 "f8068252ca5b3991ad135a1c5bacb370790c33cc": {
 "model": "gemini-3.1-flash-lite",
