@@ -1726,6 +1726,12 @@
 "reason": "Görselin alt kısmında 'Migros ve CarrefourSA yılbaşı sepeti fiyatları 2027' şeklinde açıkça okunabilen bir metin bulunma",
 "strict": 2
 },
+"4ac0477620768ecbbbb464bd6160af997e3e76ab": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde 'SON DAKİKA' yazısı ve arka planda tekrarlanan 'TRT HABER' logoları bulunmaktadır.",
+"strict": 2
+},
 "4aecb476dd831a3b91a7de37f633fbf8dc315fa1": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1890,6 +1896,12 @@
 "ok": false,
 "reason": "Görselin merkezinde Sermaye Piyasası Kurulu'nun (SPK) büyük ve belirgin bir amblemi yer almaktadır."
 },
+"5206f83e13980127c9d2b173c2a30e5554f8aa85": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır.",
+"strict": 2
+},
 "527148c501280ecff78c5417568d531abf96c930": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -2007,6 +2019,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görseldeki 100 TL banknot üzerinde 'Türkiye Cumhuriyet Merkez Bankası' yazısı, banknotun değeri ve Atatürk portresi bulu",
+"strict": 2
+},
+"5743a8dc0e734a1a5736e5036810c2e83611eb84": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır.",
 "strict": 2
 },
 "574922621475bbc90607f7e16e10f7bcecb57a46": {
@@ -2268,6 +2286,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
+"62dd7bab9596f0cc5be29c8e94639c9b3391851e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde 'SON DAKİKA' yazısı ve arka planda tekrarlanan 'TRT HABER' logoları bulunmaktadır.",
 "strict": 2
 },
 "6314fca19fae7192e22c9a241b377e831cdd129b": {
@@ -6523,6 +6547,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel, petrol üretimiyle ilgili haberle uyumlu bir petrol kuyusu görselidir."
+},
+"uyum-b80530bbe245b9b275a2d216ad76a323daef2dab": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır."
 },
 "uyum-b850f6665085eee846cbe2fde7ea8c70838f61c4": {
 "model": "gemini-3.1-flash-lite",
