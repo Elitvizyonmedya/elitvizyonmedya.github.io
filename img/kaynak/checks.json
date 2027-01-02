@@ -1494,6 +1494,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
+"4282aef2a5775cc07c301d56926ea7b62a1042d7": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Elektrik iletim hatlarını gösteren görsel, elektrik",
+"strict": 2
+},
 "42b798b3cef3f263ff92008a5b841ef7e9f23642": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1845,6 +1851,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"4f6d9822d8e35ec1f4c82b2382f8e95d8dc83875": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Arka plandaki çit üzerinde 'DİKKAT' yazılı bir tabela ve görevli kişinin yeleği üzerinde bir logo/amblem bulunmaktadır.",
 "strict": 2
 },
 "4f8ced39bf87d48a1f3a9cc54d454fec0e0ed0b2": {
@@ -3289,6 +3301,12 @@
 "reason": "Görselin zemininde 'TEŞEKKÜRLER TÜRKİYE' ve Arapça yazılar ile sol alt köşede 'Deniz' logolu bir imza bulunmaktadır.",
 "strict": 2
 },
+"880ea471c54c12e9812effc51aadab5dfbb1d709": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Elektrik iletim hatlarını gösteren görsel, elektrik",
+"strict": 2
+},
 "8830a676597b72dbfac6f74e6016e403d1b111d9": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -3350,6 +3368,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde TV kanalı logosu, haber ajansı logosu, alt bant veya benzeri bir haber unsuru bulunmamaktadır. Pipet kut"
+},
+"8ad98fa5df8504a3d190efc1c12e1442f477f651": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Arka planda 'IN CONGRESS' ifadesi kısmen okunabilmektedir.",
+"strict": 2
 },
 "8b018ed0e3d32a5c08bc373a9f2bd70cecb5ac18": {
 "model": "gemini-3.5-flash-lite",
@@ -3628,6 +3652,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"987c86fb137a2c36eb641ee5e23782857a61f89c": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Arka plandaki çit üzerinde 'DİKKAT' yazılı bir tabela ve görevli kişinin yeleği üzerinde bir logo/amblem bulunmaktadır.",
 "strict": 2
 },
 "988bd6f2de55455d7f2ac6c18e54312ff67af635": {
@@ -5145,6 +5175,12 @@
 "reason": "Kişinin ceketinin yakasında Türk bayrağı rozeti bulunmaktadır.",
 "strict": 2
 },
+"d43a451e8f8ffcd053e2f46b12f40b42b6773987": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Arka planda 'IN CONGRESS' ifadesi kısmen okunabilmektedir.",
+"strict": 2
+},
 "d460644befe353010a101a371aab8439cb47fcd6": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -6434,6 +6470,11 @@
 "ok": true,
 "reason": "Görselde haberde adı geçen Hatice Aslan (soldaki kişi) yer almaktadır."
 },
+"uyum-4e845b73bf9fd5b9e34ab27fc05bf1b9da4824d6": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Arka planda 'IN CONGRESS' ifadesi kısmen okunabilmektedir."
+},
 "uyum-5a78ecce6e90ea336ff9f414470ca7dc056c68e3": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -6658,6 +6699,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görseldeki kişi İrem Sak değil, oyuncu Songül Öden'dir."
+},
+"uyum-e46f61507d9e5d46517ec0576de7d0f3d9df64c4": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Elektrik iletim hatlarını gösteren görsel, elektrik"
 },
 "uyum-e7d0d1f1f55d24468a1e5d1b76689271d2a85e76": {
 "model": "gemini-3.1-flash-lite",
