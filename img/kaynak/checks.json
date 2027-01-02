@@ -403,6 +403,12 @@
 "reason": "Görselde kürsü üzerinde T.C. İçişleri Bakanlığı logosu ve yazısı, ayrıca arka planda jandarma araçları üzerinde jandarma",
 "strict": 2
 },
+"0e85e121d5b722554007cea3d41bc23f9636352a": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Gözlüğün sap kısmında Ray-Ban marka yazısı ve logosu bulunmaktadır.",
+"strict": 2
+},
 "0f21a139381aab7d4fa188ff58115f94cc4201f5": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -909,6 +915,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"22a079de7746a370672672409a009556590c6082": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ tarafında büyük puntolarla yazılmış Türkçe metinler bulunmaktadır.",
+"strict": 2
 },
 "22abcada67565220af1675c1cfd54b2864e6a50b": {
 "model": "gemini-3.1-flash-lite",
@@ -1460,6 +1472,12 @@
 "ok": true,
 "reason": "Görsel üzerinde TV kanalı, ajans logosu, filigran, alt bant veya benzeri herhangi bir logo veya yazı bulunmuyor."
 },
+"377170af7d3ed42ebaf892bb88955bcf150208fe": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde 'ANTHROPIC' yazısı ve şirketin logosu açıkça yer almaktadır.",
+"strict": 2
+},
 "37bcad1c46f19448cd62dfe3499b929ec77d2e65": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1656,6 +1674,12 @@
 "reason": "Görsel üzerinde 'Kazma Dağı' ve 'Natanz nükleer santrali' yazıları ile sol alt köşede bir ölçek çubuğu ve bir logo/ikon ",
 "strict": 2
 },
+"3eb04eefb90ec98cca00aa6c00b3db7e9ae917df": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görsel, Rusya bayrağını ve bir bina cephesini göstermektedir; habe",
+"strict": 2
+},
 "3f0775b585d995d9347ba9841227ea762ebc4480": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -1805,6 +1829,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde trenin ön kısmında 'YHT' yazısı ve TCDD Taşımacılık logosu ile yazısı bulunmaktadır.",
+"strict": 2
+},
+"448117e9a75f8cd4e186b7bd6ccba88218d63095": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Motorola logosu, ekran üzerinde saat (11:35) ve tarih (Tue Apr 3) yazıları bulunmaktadır.",
 "strict": 2
 },
 "4496ea30e2b7cf6478cdaa9570c907287a0d3514": {
@@ -2350,6 +2380,12 @@
 "ok": true,
 "reason": "Görselde kanal logosu, alt bant veya ekran yazısı bulunmamaktadır, kürsü üzerindeki amblem resmi protokoldür."
 },
+"57e8d061441da9bdb0f581731cc4d250b16d700e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görsel, Rusya bayrağını ve bir bina cephesini göstermektedir; habe",
+"strict": 2
+},
 "587343e5e49f18d549be29664f8771674ade14e7": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2885,6 +2921,12 @@
 "reason": "Görselde mikrofon süngerleri üzerinde haber ajansı logoları ve yazıları (HAYAT, İLKHA, AA vb.) bulunmaktadır.",
 "strict": 2
 },
+"6d62481ddb458365c6c2ac6c7957c3f7591f6c71": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ tarafında büyük puntolarla yazılmış Türkçe metinler bulunmaktadır.",
+"strict": 2
+},
 "6d68d2c127a067e4cec62c67e089c9a7c1b42b4f": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -3000,6 +3042,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde sağ taraftaki oyuncunun formasında UEFA Şampiyonlar Ligi logosu ve 'FOUNDATION' yazısı, sol taraftaki oyuncunun",
+"strict": 2
+},
+"70f4326c8c93ded4b0c1efd013142f39cfff101b": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Motorola logosu, ekran üzerinde saat (11:35) ve tarih (Tue Apr 3) yazıları bulunmaktadır.",
 "strict": 2
 },
 "712f985e5ed02047753513be0605661373876fb7": {
@@ -3555,6 +3603,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
+"82f9334685a7b8338ac86967bc8643b07bf3836f": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde telefonun üzerinde 'X SERIES' ve 'HONOR' yazıları ile kamera modülü üzerinde küçük bir yazı bulunmaktadır.",
 "strict": 2
 },
 "8301cb66cb7ed170716c31de7edf55ab1ce45afe": {
@@ -4409,6 +4463,12 @@
 "reason": "Görselin sağ üst köşesindeki küçük pencerede 'aselsan' logosu ve 'SİPER' yazısı açıkça görülmektedir.",
 "strict": 2
 },
+"a109aa40241ef6c9bfca1e4c563591edf2ecaf78": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde CNN Türk mikrofon logosu ve arka planda kısmen görünen yazılar bulunmaktadır.",
+"strict": 2
+},
 "a1edd8e7741db474009cf458df607f08a32fe317": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -4526,6 +4586,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
+"a6a2b093d7188fa44ef54e1c215ed864835bd778": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde CNN Türk mikrofon logosu ve arka planda kısmen görünen yazılar bulunmaktadır.",
 "strict": 2
 },
 "a6f8be16a83b72fade1f0a6f124bffcb438d8ff2": {
@@ -4858,6 +4924,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"b32fc5c63de2994a5dd13b9aebc9872958eb3844": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde telefonun üzerinde 'X SERIES' ve 'HONOR' yazıları ile kamera modülü üzerinde küçük bir yazı bulunmaktadır.",
 "strict": 2
 },
 "b34a62cc1371afda291c200ffe31ad30d3e58652": {
@@ -5573,6 +5645,12 @@
 "reason": "Görselin sol alt kısmında yer alan madalyonun üzerinde 'VI' şeklinde Roma rakamı bulunmaktadır.",
 "strict": 2
 },
+"c87a435633c62dd1d4a88729bf37abf3a956075f": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde 'Jamaal', '9:41' ve 'Flip' gibi metinler bulunmaktadır.",
+"strict": 2
+},
 "c8b21450015674aa42464c9611baa771d943e3b5": {
 "model": "gemini-3.5-flash-lite",
 "ok": false,
@@ -5857,6 +5935,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Arka planda 'IN CONGRESS' ifadesi kısmen okunabilmektedir.",
+"strict": 2
+},
+"d43f8e91962fabbe57c409f1cd13bb58e3475793": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde 'ANTHROPIC' yazısı ve şirketin logosu açıkça yer almaktadır.",
 "strict": 2
 },
 "d460644befe353010a101a371aab8439cb47fcd6": {
@@ -6730,6 +6814,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, yazı veya filigran bulunmuyor."
 },
+"eef77fcc42bb1f071116fba06392d440a612b532": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Gözlüğün sap kısmında Ray-Ban marka yazısı ve logosu bulunmaktadır.",
+"strict": 2
+},
 "ef55d529f6b97cd9f3e042b6e2dfa0784035091e": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -6981,6 +7071,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
+"f7f3bad546dc03aff512875ba688ea7133d1051c": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde 'Jamaal', '9:41' ve 'Flip' gibi metinler bulunmaktadır.",
 "strict": 2
 },
 "f8068252ca5b3991ad135a1c5bacb370790c33cc": {
@@ -7401,6 +7497,11 @@
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Görsel, bir hava aracından veya gemiden denize bakı"
 },
+"uyum-69e9d36979c75b1f18b11331d51ab357ae8a897d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Gözlüğün sap kısmında Ray-Ban marka yazısı ve logosu bulunmaktadır."
+},
 "uyum-6c2274991eac4bceaee3708e9b54fc03a5926281": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -7495,6 +7596,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde polis yeleklerinde 'POLİS' yazısı, kurtarma ekiplerinin kıyafetlerinde 'NEZİR' ve 'HAK' gibi ibareler ve logola"
+},
+"uyum-942a742fc782951904fde01615d7d358bebfe78c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde CNN Türk mikrofon logosu ve arka planda kısmen görünen yazılar bulunmaktadır."
 },
 "uyum-978e823c2c05a93d32d796b3b70838157d41a603": {
 "model": "gemini-3.1-flash-lite",
@@ -7620,6 +7726,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde Norwich City kulüp logosu ve forma üzerinde Joma marka logosu bulunmaktadır. Ayrıca arka planda büyük bir 'A' h"
+},
+"uyum-c68a92fcf4e3d7e8ac4ef6b500790e79deba12d1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görsel, Rusya bayrağını ve bir bina cephesini göstermektedir; habe"
 },
 "uyum-c8a28102ba039106286ea6ab66e97ccecf7c9312": {
 "model": "gemini-3.1-flash-lite",
