@@ -775,6 +775,12 @@
 "reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Arka planda ABD ve İsrail bayrakları yer almaktadır",
 "strict": 2
 },
+"21b7bd3445c5f2f0efc44f98615a3fd5775899aa": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır; sadece gece gökyüzünde ışık izleri ve uzaktan",
+"strict": 2
+},
 "21d12d1479f928639184d54e7ffbf0870ea1d4ea": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -3123,6 +3129,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"805ce9b0e91afcd94bd63b222c26f4c2d3dae29d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır; sadece gece gökyüzünde ışık izleri ve uzaktan",
 "strict": 2
 },
 "8092540304076aebcbcec1cf25792325b4f30136": {
