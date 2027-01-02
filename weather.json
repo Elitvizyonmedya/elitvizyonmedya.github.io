@@ -1,19 +1,19 @@
 {
-  "updated": "2027-01-02T02:20:49Z",
-  "observed": "2027-01-02T05:15",
+  "updated": "2027-01-02T02:30:52Z",
+  "observed": "2027-01-02T05:30",
   "source": "Open-Meteo",
   "sourceUrl": "https://open-meteo.com/",
   "items": [
     {
       "city": "İstanbul",
-      "temp": 12.7,
+      "temp": 12.6,
       "code": 3,
       "desc": "Kapalı",
       "icon": "☁️",
       "isDay": false,
       "min": 12.2,
       "max": 15.0,
-      "time": "2027-01-02T05:15"
+      "time": "2027-01-02T05:30"
     },
     {
       "city": "Ankara",
@@ -24,7 +24,7 @@
       "isDay": false,
       "min": -0.7,
       "max": 6.3,
-      "time": "2027-01-02T05:15"
+      "time": "2027-01-02T05:30"
     },
     {
       "city": "İzmir",
@@ -35,18 +35,18 @@
       "isDay": false,
       "min": 13.3,
       "max": 16.0,
-      "time": "2027-01-02T05:15"
+      "time": "2027-01-02T05:30"
     },
     {
       "city": "Bursa",
-      "temp": 12.1,
+      "temp": 11.8,
       "code": 3,
       "desc": "Kapalı",
       "icon": "☁️",
       "isDay": false,
       "min": 9.4,
       "max": 17.5,
-      "time": "2027-01-02T05:15"
+      "time": "2027-01-02T05:30"
     },
     {
       "city": "Antalya",
@@ -57,7 +57,7 @@
       "isDay": false,
       "min": 10.0,
       "max": 14.6,
-      "time": "2027-01-02T05:15"
+      "time": "2027-01-02T05:30"
     },
     {
       "city": "Adana",
@@ -68,18 +68,18 @@
       "isDay": false,
       "min": 8.4,
       "max": 15.1,
-      "time": "2027-01-02T05:15"
+      "time": "2027-01-02T05:30"
     },
     {
       "city": "Konya",
-      "temp": -2.8,
+      "temp": -2.9,
       "code": 2,
       "desc": "Parçalı bulutlu",
       "icon": "☁️",
       "isDay": false,
       "min": -4.1,
       "max": 6.8,
-      "time": "2027-01-02T05:15"
+      "time": "2027-01-02T05:30"
     },
     {
       "city": "Gaziantep",
@@ -90,7 +90,7 @@
       "isDay": false,
       "min": 0.9,
       "max": 7.9,
-      "time": "2027-01-02T05:15"
+      "time": "2027-01-02T05:30"
     },
     {
       "city": "Kayseri",
@@ -101,7 +101,7 @@
       "isDay": false,
       "min": -2.1,
       "max": 6.5,
-      "time": "2027-01-02T05:15"
+      "time": "2027-01-02T05:30"
     },
     {
       "city": "Mersin",
@@ -112,7 +112,7 @@
       "isDay": false,
       "min": 7.8,
       "max": 15.5,
-      "time": "2027-01-02T05:15"
+      "time": "2027-01-02T05:30"
     },
     {
       "city": "Diyarbakır",
@@ -123,29 +123,29 @@
       "isDay": false,
       "min": -2.0,
       "max": 7.3,
-      "time": "2027-01-02T05:15"
+      "time": "2027-01-02T05:30"
     },
     {
       "city": "Samsun",
-      "temp": 11.2,
+      "temp": 11.3,
       "code": 2,
       "desc": "Parçalı bulutlu",
       "icon": "☁️",
       "isDay": false,
       "min": 8.8,
       "max": 17.1,
-      "time": "2027-01-02T05:15"
+      "time": "2027-01-02T05:30"
     },
     {
       "city": "Trabzon",
-      "temp": 5.4,
+      "temp": 5.5,
       "code": 1,
       "desc": "Az bulutlu",
       "icon": "🌙",
       "isDay": false,
       "min": 5.2,
       "max": 13.3,
-      "time": "2027-01-02T05:15"
+      "time": "2027-01-02T05:30"
     },
     {
       "city": "Eskişehir",
@@ -156,18 +156,18 @@
       "isDay": false,
       "min": -0.3,
       "max": 8.7,
-      "time": "2027-01-02T05:15"
+      "time": "2027-01-02T05:30"
     },
     {
       "city": "Erzurum",
-      "temp": -12.9,
+      "temp": -13.0,
       "code": 45,
       "desc": "Sisli",
       "icon": "🌫️",
       "isDay": false,
       "min": -13.4,
       "max": -4.8,
-      "time": "2027-01-02T05:15"
+      "time": "2027-01-02T05:30"
     },
     {
       "city": "Van",
@@ -178,7 +178,7 @@
       "isDay": false,
       "min": -9.1,
       "max": -0.3,
-      "time": "2027-01-02T05:15"
+      "time": "2027-01-02T05:30"
     },
     {
       "city": "Şanlıurfa",
@@ -189,7 +189,7 @@
       "isDay": false,
       "min": 1.7,
       "max": 10.2,
-      "time": "2027-01-02T05:15"
+      "time": "2027-01-02T05:30"
     },
     {
       "city": "Denizli",
@@ -200,18 +200,18 @@
       "isDay": false,
       "min": 3.8,
       "max": 15.0,
-      "time": "2027-01-02T05:15"
+      "time": "2027-01-02T05:30"
     },
     {
       "city": "Muğla",
-      "temp": 7.5,
+      "temp": 7.6,
       "code": 3,
       "desc": "Kapalı",
       "icon": "☁️",
       "isDay": false,
       "min": 7.4,
       "max": 10.0,
-      "time": "2027-01-02T05:15"
+      "time": "2027-01-02T05:30"
     }
   ]
 }
