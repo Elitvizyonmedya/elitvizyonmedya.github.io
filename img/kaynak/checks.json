@@ -298,6 +298,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu, filigran, alt bant veya haber yazısı bulunmamaktadır. Görevlilerin"
 },
+"0c6308398cb469112f4d64852621a3f1ce618da4": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde ambulans üzerinde 'SAĞLIK BAKANLIĞI' yazısı, araç plakaları ve Citroen logosu bulunmaktadır.",
+"strict": 2
+},
 "0c9b71a52e30bf7927544cca02ad94adef30e47d": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -1113,6 +1119,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
+"2e01326711ff88605d78385d63155fc981594692": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde ambulans üzerinde 'SAĞLIK BAKANLIĞI' yazısı, araç plakaları ve Citroen logosu bulunmaktadır.",
 "strict": 2
 },
 "2e48934425922f666fe1d068788a1af48cfe8be8": {
@@ -2315,6 +2327,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"5fcf758153ae02818da342ec79693c3e8e64c043": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde astrolojik harita üzerinde 'ASC', 'IC' gibi kısaltmalar, ev numaraları (1, 2, 3, 12) ve derece bilgileri gibi m",
+"strict": 2
 },
 "6035a30d3b8b330b6b6bd2f21d243331642ab52e": {
 "model": "gemini-3.1-flash-lite",
@@ -5435,6 +5453,12 @@
 "reason": "Görselde T.C. Ticaret Bakanlığı'nın amblemi ve üzerinde 'TÜRKİYE CUMHURİYETİ TİCARET BAKANLIĞI' yazısı bulunmaktadır.",
 "strict": 2
 },
+"d7bd1747345f84d0c7c0ece5e08fbb3236089494": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde astrolojik harita üzerinde 'ASC', 'IC' gibi kısaltmalar, ev numaraları (1, 2, 3, 12) ve derece bilgileri gibi m",
+"strict": 2
+},
 "d7e384dc86082c2e027b3463d97f1cfee382e283": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -6705,6 +6729,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde haberde adı geçen Ukrayna Devlet Başkanı Volodimir Zelenski yer almaktadır."
+},
+"uyum-810c5077fba359477d10a2e1666a2f5beb1bd690": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde ambulans üzerinde 'SAĞLIK BAKANLIĞI' yazısı, araç plakaları ve Citroen logosu bulunmaktadır."
 },
 "uyum-897212bb6a88f819e414a2d0be248461c6fef7f2": {
 "model": "gemini-3.1-flash-lite",
