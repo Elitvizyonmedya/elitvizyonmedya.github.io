@@ -645,6 +645,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant, tarih/saat veya benzeri bir logo/yazı bulunmamakt"
 },
+"1c4a58437be4681fa661969429a9d1b7506bdeb4": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin arka planında İsrail bayrağının bir kısmı (Mavi Davud Yıldızı) görünmektedir, bu bir sembol/logo niteliğindedir",
+"strict": 2
+},
 "1cac8bd0e5a48961680ea3fd9e551716fa2872cb": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2187,6 +2193,12 @@
 "reason": "Emmanuel Macron'un ceketinin yakasında Fransa'nın resmi nişanı olan Légion d'honneur rozeti bulunmaktadır.",
 "strict": 2
 },
+"5df89096a17570888fa1c9fec04621958489ece2": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Konteynerlerin üzerinde lojistik firmalarına ait yazılar ve kodlar bulunmaktadır.",
+"strict": 2
+},
 "5e1eecedca76d904967c8bfeb9564735e1314f21": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2835,6 +2847,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin üzerinde Türkçe metinler (altyazı/başlık formatında) bulunmaktadır.",
+"strict": 2
+},
+"796840d7a791df0b56249940e49553d721408ce2": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin arka planında İsrail bayrağının bir kısmı (Mavi Davud Yıldızı) görünmektedir, bu bir sembol/logo niteliğindedir",
 "strict": 2
 },
 "79942a3924980afddabf0a6b7561931725765d3e": {
@@ -3845,6 +3863,12 @@
 "reason": "Görselin sağ üst köşesindeki küçük pencerede 'aselsan' logosu ve 'SİPER' yazısı açıkça görülmektedir.",
 "strict": 2
 },
+"a1edd8e7741db474009cf458df607f08a32fe317": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Konteynerlerin üzerinde lojistik firmalarına ait yazılar ve kodlar bulunmaktadır.",
+"strict": 2
+},
 "a2044558832787d4d52e2df05112dbe0ec36c8f1": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -4520,6 +4544,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"bc33720902faa6afd26c531b758d92b3a9756b2d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
 },
 "bc374f78c7fb3ac51cb4d8f4a7e7b912b8dcfea5": {
 "model": "gemini-3.5-flash-lite",
@@ -5526,6 +5556,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel, çeşitli doğa fotoğraflarından oluşan bir kolajdır ve herhangi bir yazı, logo veya marka işareti içermemektedir.",
+"strict": 2
+},
+"e27eace2a3139b6decefb2f68816b5427194f9fb": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
 "strict": 2
 },
 "e2a82fd474c94f209eedc26944dca300ec9b0255": {
