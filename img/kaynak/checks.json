@@ -1480,6 +1480,12 @@
 "reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır.",
 "strict": 2
 },
+"36f3b14537f9a6079f897de4a6f274055b293a63": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görseldeki futbolcunun formasında 'apm', 'MONACO' yazıları ve üretici logosu bulunmaktadır.",
+"strict": 2
+},
 "3704647cec9560db0d2cc60dd00313d364ceced5": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -3234,6 +3240,12 @@
 "reason": "Görselde 'aselsan', 'OED', 'HEARTLINE', 'TÜRKİYE CUMHURİYETİ SAĞLIK BAKANLIĞI' gibi birçok yazı ve çeşitli kurum logolar",
 "strict": 2
 },
+"762df9450120155f4316e60adb599dbbd30cd546": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Microsoft marka ismi ve kurumsal logosu açıkça yer almaktadır.",
+"strict": 2
+},
 "76837eccb423728b9cf95570577c0e592d7eead4": {
 "model": "gemini-3-flash-preview",
 "ok": false,
@@ -4364,6 +4376,12 @@
 "reason": "Kişinin ceketinin yakasında Türk bayrağı rozeti bulunmaktadır.",
 "strict": 2
 },
+"9be50821e4695dc44a280c9c5855856f668db34d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol alt kısmında NBA logosu ve yazısı içeren bir kafa bandı bulunmaktadır.",
+"strict": 2
+},
 "9bff4c94f8632529c6ba5e7f14f6ca82a5eeb782": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -4535,6 +4553,12 @@
 "reason": "Görselde CNN Türk mikrofon logosu ve arka planda kısmen görünen yazılar bulunmaktadır.",
 "strict": 2
 },
+"a1bc8fec69b98cd55a6974b00d7ee398133aeff6": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Microsoft marka ismi ve kurumsal logosu açıkça yer almaktadır.",
+"strict": 2
+},
 "a1edd8e7741db474009cf458df607f08a32fe317": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -4646,6 +4670,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Forma üzerinde 'AIA' yazısı, kol kısmında 'Cinch' logosu ve metni ile forma üreticisi logosu bulunmaktadır.",
+"strict": 2
+},
+"a67492ee500b85eeafe6a3293aebcd391ae58248": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görseldeki futbolcunun formasında 'apm', 'MONACO' yazıları ve üretici logosu bulunmaktadır.",
 "strict": 2
 },
 "a682546a834840c960fe617d713bc5ae6b1d5909": {
@@ -6822,6 +6852,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
+"ebe92ab20af9dd35da833a699243b5828c03ca47": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol alt kısmında NBA logosu ve yazısı içeren bir kafa bandı bulunmaktadır.",
+"strict": 2
+},
 "ec0bce277fc6b49ec430a6300b6967bf06c8dc7a": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -7472,6 +7508,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde pankart üzerinde İngilizce ve Arapça yazılar bulunmaktadır."
+},
+"uyum-1bcbc7a35953c41302e2b27c8feb0c1deeab6189": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol alt kısmında NBA logosu ve yazısı içeren bir kafa bandı bulunmaktadır."
 },
 "uyum-1d7a7d178da18f904e50b4ab980951e1f1f0748a": {
 "model": "gemini-3.1-flash-lite",

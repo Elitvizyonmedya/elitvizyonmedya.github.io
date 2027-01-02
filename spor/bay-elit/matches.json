@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2027-01-02T17:01:42+03:00",
+  "updated": "2027-01-02T18:01:20+03:00",
   "date": "2027-01-02",
   "statsDate": "2027-01-02",
   "autoUpdated": true,
@@ -8,52 +8,52 @@
     {
       "id": "tur.1",
       "name": "Trendyol Süper Lig",
-      "updated": "2027-01-02T17:01:42+03:00"
+      "updated": "2027-01-02T18:01:20+03:00"
     },
     {
       "id": "uefa.champions",
       "name": "UEFA Şampiyonlar Ligi",
-      "updated": "2027-01-02T17:01:42+03:00"
+      "updated": "2027-01-02T18:01:20+03:00"
     },
     {
       "id": "uefa.europa",
       "name": "UEFA Avrupa Ligi",
-      "updated": "2027-01-02T17:01:42+03:00"
+      "updated": "2027-01-02T18:01:20+03:00"
     },
     {
       "id": "eng.1",
       "name": "Premier Lig",
-      "updated": "2027-01-02T17:01:42+03:00"
+      "updated": "2027-01-02T18:01:20+03:00"
     },
     {
       "id": "esp.1",
       "name": "La Liga",
-      "updated": "2027-01-02T17:01:42+03:00"
+      "updated": "2027-01-02T18:01:20+03:00"
     },
     {
       "id": "ita.1",
       "name": "Serie A",
-      "updated": "2027-01-02T17:01:42+03:00"
+      "updated": "2027-01-02T18:01:20+03:00"
     },
     {
       "id": "ger.1",
       "name": "Bundesliga",
-      "updated": "2027-01-02T17:01:42+03:00"
+      "updated": "2027-01-02T18:01:20+03:00"
     },
     {
       "id": "fra.1",
       "name": "Ligue 1",
-      "updated": "2027-01-02T17:01:42+03:00"
+      "updated": "2027-01-02T18:01:20+03:00"
     },
     {
       "id": "ned.1",
       "name": "Eredivisie",
-      "updated": "2027-01-02T17:01:42+03:00"
+      "updated": "2027-01-02T18:01:20+03:00"
     },
     {
       "id": "por.1",
       "name": "Primeira Liga",
-      "updated": "2027-01-02T17:01:42+03:00"
+      "updated": "2027-01-02T18:01:20+03:00"
     }
   ],
   "sources": [
@@ -143,7 +143,11 @@
         "ga": 35,
         "points": 17
       },
-      "status": "live"
+      "status": "finished",
+      "finalScore": [
+        4,
+        2
+      ]
     },
     {
       "id": "espn-401882750",
@@ -164,7 +168,11 @@
         "ga": 22,
         "points": 38
       },
-      "status": "live"
+      "status": "finished",
+      "finalScore": [
+        1,
+        2
+      ]
     },
     {
       "id": "espn-401875014",
@@ -185,7 +193,7 @@
         "ga": 15,
         "points": 42
       },
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "espn-401875042",
@@ -206,7 +214,7 @@
         "ga": 28,
         "points": 11
       },
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "espn-401879185",
@@ -227,7 +235,7 @@
         "ga": 39,
         "points": 13
       },
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "espn-401879184",
@@ -248,7 +256,7 @@
         "ga": 41,
         "points": 13
       },
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "espn-401879181",
@@ -269,7 +277,7 @@
         "ga": 40,
         "points": 16
       },
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "espn-401879179",
@@ -290,7 +298,7 @@
         "ga": 29,
         "points": 13
       },
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "espn-401879178",
@@ -1056,10 +1064,10 @@
       "home": "Brighton & Hove Albion",
       "away": "AFC Bournemouth",
       "homeStats": {
-        "played": 18,
-        "gf": 37,
-        "ga": 12,
-        "points": 34
+        "played": 19,
+        "gf": 41,
+        "ga": 14,
+        "points": 37
       },
       "awayStats": {
         "played": 18,
@@ -1392,9 +1400,9 @@
       "home": "Manchester United",
       "away": "Newcastle United",
       "homeStats": {
-        "played": 18,
-        "gf": 25,
-        "ga": 35,
+        "played": 19,
+        "gf": 27,
+        "ga": 39,
         "points": 17
       },
       "awayStats": {
@@ -1476,10 +1484,10 @@
       "home": "Atlético Madrid",
       "away": "Racing Santander",
       "homeStats": {
-        "played": 18,
-        "gf": 39,
-        "ga": 22,
-        "points": 38
+        "played": 19,
+        "gf": 41,
+        "ga": 23,
+        "points": 41
       },
       "awayStats": {
         "played": 17,
@@ -1629,9 +1637,9 @@
         "points": 19
       },
       "awayStats": {
-        "played": 17,
-        "gf": 21,
-        "ga": 32,
+        "played": 18,
+        "gf": 22,
+        "ga": 34,
         "points": 21
       },
       "status": "scheduled"
@@ -3009,10 +3017,10 @@
       "home": "Atlético Madrid",
       "away": "Real Sociedad",
       "homeStats": {
-        "played": 18,
-        "gf": 39,
-        "ga": 22,
-        "points": 38
+        "played": 19,
+        "gf": 41,
+        "ga": 23,
+        "points": 41
       },
       "awayStats": {
         "played": 18,
@@ -3141,9 +3149,9 @@
         "points": 28
       },
       "awayStats": {
-        "played": 18,
-        "gf": 25,
-        "ga": 35,
+        "played": 19,
+        "gf": 27,
+        "ga": 39,
         "points": 17
       },
       "status": "scheduled"
@@ -3870,9 +3878,9 @@
       "home": "Rayo Vallecano",
       "away": "Sevilla",
       "homeStats": {
-        "played": 17,
-        "gf": 21,
-        "ga": 32,
+        "played": 18,
+        "gf": 22,
+        "ga": 34,
         "points": 21
       },
       "awayStats": {
@@ -4086,10 +4094,10 @@
         "points": 29
       },
       "awayStats": {
-        "played": 18,
-        "gf": 37,
-        "ga": 12,
-        "points": 34
+        "played": 19,
+        "gf": 41,
+        "ga": 14,
+        "points": 37
       },
       "status": "scheduled"
     },
@@ -5508,10 +5516,10 @@
       "home": "Brighton & Hove Albion",
       "away": "Manchester City",
       "homeStats": {
-        "played": 18,
-        "gf": 37,
-        "ga": 12,
-        "points": 34
+        "played": 19,
+        "gf": 41,
+        "ga": 14,
+        "points": 37
       },
       "awayStats": {
         "played": 18,
