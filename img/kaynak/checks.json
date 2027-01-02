@@ -2931,6 +2931,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, ajans logosu veya alt bant bulunmamaktadır."
 },
+"70437931c7917ba16123792728530a947380e137": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Görsel, bir hava aracından veya gemiden denize bakı",
+"strict": 2
+},
 "70863c7b504f3e65520b1e2d51a74060d3b89342": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -6392,6 +6398,12 @@
 "ok": false,
 "reason": "Görselde Türk Dil Kurumu'nun (TDK) kurumsal logosu yer almaktadır."
 },
+"e80e8466be8251c5987880d5e18e6915726bfff0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Görsel, bir hava aracından veya gemiden denize bakı",
+"strict": 2
+},
 "e81760bc48ada8b2df0d9061f3e9f98bd1c7b69b": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -7277,6 +7289,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel, ABD ve Küba bayrakları ile askeri unsurları içeren, haberin içeriğiyle uyumlu sembolik bir sahnedir."
+},
+"uyum-694a210aba65d0ceedb4e2615cf6bd901c542b97": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Görsel, bir hava aracından veya gemiden denize bakı"
 },
 "uyum-6c2274991eac4bceaee3708e9b54fc03a5926281": {
 "model": "gemini-3.1-flash-lite",
