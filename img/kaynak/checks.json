@@ -380,6 +380,12 @@
 "ok": true,
 "reason": "Görselde haber kanalı logosu, alt bant veya haber ajansı filigranı bulunmamaktadır; ekrandaki yazılar içerik ile ilgilid"
 },
+"11629b2645ce330c0e14a398654dcdad30c95b5d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde 'AI' ve 'ANTHROPIC' yazıları ile Anthropic şirketinin logosu açıkça yer almaktadır.",
+"strict": 2
+},
 "1198bcadf409ba863660f1c8907e961aa0efe3b0": {
 "model": "gemini-3.5-flash-lite",
 "ok": false,
@@ -728,6 +734,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Arka plandaki yazı sanatçının ismidir"
+},
+"20ceda6a4de72c5f4b54040f7b0eabf1e2033195": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde 'AI' ve 'ANTHROPIC' yazıları ile Anthropic şirketinin logosu açıkça yer almaktadır.",
+"strict": 2
 },
 "20e4052b49f2315bbc41fa5fe67d5932cb00399e": {
 "model": "gemini-3.5-flash-lite",
@@ -4326,6 +4338,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
+"b3b715d650333988442742d3f1e192fbc3a3a1fa": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır. Heykelin üzerindeki detaylar dekoratif amaç",
+"strict": 2
+},
 "b3be827e4a129d744da5167505896e848bd371e5": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -4497,6 +4515,12 @@
 "reason": "Kişinin ceket yakasında bir rozet/logo bulunmaktadır.",
 "strict": 2
 },
+"b98646a77bbb74a6659d88ef5c70405ab70f87a8": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır. Sadece şehir silüeti ve aydınlatma direkler",
+"strict": 2
+},
 "b99456f8b43bb10a2a8b1bf4ab10a97925ed230d": {
 "model": "gemini-3-flash-preview",
 "ok": false,
@@ -4528,6 +4552,12 @@
 "model": "gemini-3-flash-preview",
 "ok": true,
 "reason": "Görselde herhangi bir kanal logosu, filigran, haber bandı veya sonradan eklenmiş yazı bulunmamaktadır."
+},
+"bab0c7ebc01ee71be7a5dbf43bc64ac767341489": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır. Heykelin üzerindeki detaylar dekoratif amaç",
+"strict": 2
 },
 "bb32f696a5dd71e2fd590350994ef137734452c9": {
 "model": "gemini-3.1-flash-lite",
@@ -5834,6 +5864,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"eae3bf5b5d76f0ac100f72663194a2325c39511f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır. Sadece şehir silüeti ve aydınlatma direkler",
 "strict": 2
 },
 "eb08f64d5ca252e6489ab50c74f84fc344a6d126": {
