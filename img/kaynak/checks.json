@@ -1764,6 +1764,12 @@
 "ok": false,
 "reason": "Görselin üst kısmındaki uydu fotoğraflarının sağ alt köşelerinde haber ajansı veya kaynak filigranı (planet logosu) yer "
 },
+"4687e2e3c86df74639b82ee260fb7440a4ded9ed": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "468cce6c5d8c16ce6558f0a5d8b2f6c7f949f948": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -1943,6 +1949,12 @@
 "ok": true,
 "reason": "Görselde TV kanalı logosu, ajans logosu, filigran, alt bant veya benzeri bir yayın unsuru bulunmamaktadır; arkadaki yazı"
 },
+"4d59e90f57194c53cb1ceb2c87fe4da68aabea0a": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Bavulun üzerinde hava yolu şirketine ait barkodlu bir etiket bulunmaktadır ve bu etiketin üzerinde okunabilir metinler m",
+"strict": 2
+},
 "4d6005a99f5190e0a917c41ddb1a8d51d0ec2f31": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1990,6 +2002,12 @@
 "model": "gemini-flash-lite-latest",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"4f4a4c8f89cfac75d0cdd84030fe381325f18836": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kabloların üzerindeki etiketlerde ve sunucu panellerinde metinler ve rakamlar bulunmaktadır.",
+"strict": 2
 },
 "4f590965ace69ebced6e38a9b4a24a16948265d0": {
 "model": "gemini-3.1-flash-lite",
@@ -3123,6 +3141,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
 "strict": 2
 },
+"7b465ca834baa7a7cd8c23e26f5b94ca499289ca": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Arka plandaki çit üzerinde 'DİKKAT' yazılı bir tabela bulunmaktadır.",
+"strict": 2
+},
 "7b497d0a6d30faf5590c5aeca3935342667b59cc": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3206,6 +3230,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir haber kanalı logosu, filigran veya alt bant bulunmamaktadır."
+},
+"7dadca945c01436077a339786e2cdbb94024a959": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Bavulun üzerinde hava yolu şirketine ait barkodlu bir etiket bulunmaktadır ve bu etiketin üzerinde okunabilir metinler m",
+"strict": 2
 },
 "7dbc28e56bfd55a6708fbbd783717494b67a4dfe": {
 "model": "gemini-3.1-flash-lite",
@@ -3597,6 +3627,12 @@
 "ok": true,
 "reason": "Görsel üzerinde TV kanalı logosu, haber ajansı logosu, alt bant veya benzeri bir haber unsuru bulunmamaktadır. Pipet kut"
 },
+"8ad689b3d86fcebfa155ee669a19cdb1a65d8e50": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır; sadece deniz ve rüzgar türbinleri yer almakta",
+"strict": 2
+},
 "8ad98fa5df8504a3d190efc1c12e1442f477f651": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -3765,6 +3801,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir logo, filigran veya yazı bulunmamaktadır."
 },
+"91c47f25270b6811a499ceba8fcd2975abb86b3d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Arka plandaki çit üzerinde 'DİKKAT' yazılı bir tabela bulunmaktadır.",
+"strict": 2
+},
 "920a129313adb9acdd4b2f8625da90cfb508f40f": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3785,6 +3827,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde klavye tuşları üzerindeki harfler, 'Gemini' yazısı ve Gemini logosu bulunmaktadır.",
+"strict": 2
+},
+"93231a8bcfd67dd4f0fdc0fc30d0746b3b7f9119": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Chelsea futbol kulübünün logosu ve formanın üzerinde Nike markasının logosu bulunmaktadır.",
 "strict": 2
 },
 "932b415ac79fb30180f0607ad3936e9d3e742ab6": {
@@ -4494,6 +4542,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
 },
+"aede1cef78ab2b50c6adb9015fe74f1c2a23912f": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ alt kısmında ve sebze reyonlarının üzerinde fiyat veya ürün bilgisi içeren küçük sarı etiketler/kartlar bul",
+"strict": 2
+},
 "af06c20596f2c650fb4e1d3702a62ca06bac50c9": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -5030,6 +5084,18 @@
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
 },
+"c20dd1186b59585b64fe02c20ed028016622e744": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"c24aad0b71f0e8bc4962e603cdaaa5d7ada3730b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "c250f943f755742a7a43f90ea697e85c12a1ae97": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -5056,6 +5122,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin alt kısmında 'MOTOSİKLETLİ POLİS' yazısı ve yunus figürlü bir polis amblemi bulunmaktadır.",
+"strict": 2
+},
+"c2cc64b77ad8f316ac197ebe47c4955e095ffa25": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ alt kısmında ve sebze reyonlarının üzerinde fiyat veya ürün bilgisi içeren küçük sarı etiketler/kartlar bul",
 "strict": 2
 },
 "c2cfb73e8260b2b88caa2cd53b130f9f853d86c5": {
@@ -5709,6 +5781,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel, dijital bir illüstrasyondan ibarettir; herhangi bir yazı, logo, marka veya metin içermemektedir.",
+"strict": 2
+},
+"d8b3b55319f62c3f0c15017e752b17cda387797d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
 "d8c783365cae0a1268d5f37f80169e8a2f864898": {
@@ -6471,6 +6549,12 @@
 "ok": true,
 "reason": "Görselde haber kanalı logosu, alt bant veya filigran bulunmamaktadır; arka plandaki yazılar kurumun kendi etkinlik panos"
 },
+"f3f46fb7b6596c4a9c3960bda5761ca616c86c98": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Chelsea futbol kulübünün logosu ve formanın üzerinde Nike markasının logosu bulunmaktadır.",
+"strict": 2
+},
 "f44c2c48a46596aa0477893cc4a8cd95ec8ced9a": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -6693,6 +6777,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu, alt bant veya ekran yazısı bulunmamaktadır."
 },
+"fc0c147e60db6e6a4619a36b5970b84482e0b6e9": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır; sadece deniz ve rüzgar türbinleri yer almakta",
+"strict": 2
+},
 "fc3c27dbb7294b555d08193a774095a9fd368e96": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -6792,6 +6882,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel düşük çözünürlüklü bir güvenlik kamerası kaydıdır. Herhangi bir metin, logo veya marka işareti tespit edilmemişti",
+"strict": 2
+},
+"ff18f87fec183799cb9535b69973e0491714d5a5": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kabloların üzerindeki etiketlerde ve sunucu panellerinde metinler ve rakamlar bulunmaktadır.",
 "strict": 2
 },
 "ff57c995afc3e5beeadadcf0a7d5ceb017645c48": {
