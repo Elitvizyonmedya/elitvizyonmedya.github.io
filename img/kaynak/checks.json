@@ -1090,6 +1090,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
 },
+"2f10792019e2c59b7386a969197f46f0f33f7df7": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görseldeki kişi Mücteba Hamaney'dir, haber metni ile uyumludur.",
+"strict": 2
+},
 "2f339a2d72e926ee179eca47e29c540f67c7e13f": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -3746,6 +3752,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Orta paneldeki 'aselsan' yazısı saha "
+},
+"9b6c342d9dc18bb62dedb1b6ed457c82d1c10e4f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görseldeki kişi Mücteba Hamaney'dir, haber metni ile uyumludur.",
+"strict": 2
 },
 "9b86da4be1ef587dde42b7547f3157a98910c40a": {
 "model": "gemini-3.1-flash-lite",
@@ -6440,6 +6452,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde Ediz Gürel'in boynundaki yaka kartı askısında ve arka plandaki yeşil panoda satranç turnuvalarına ait logolar v"
+},
+"uyum-1394547291b6a9047af6af88f940681f5ff9e2a7": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görseldeki kişi Mücteba Hamaney'dir, haber metni ile uyumludur."
 },
 "uyum-174223df111402466efe5e92fc3a722b66efee33": {
 "model": "gemini-3.1-flash-lite",
