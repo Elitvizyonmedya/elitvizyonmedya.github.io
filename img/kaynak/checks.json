@@ -10,6 +10,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
 },
+"001841120d8ba294bcf180b483d2d9b1dec397dd": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görseldeki erkek kişi Ekin Uzunlar, yanındaki kadın ise sevgilisi ",
+"strict": 2
+},
 "007a1be1dbeb740ead9ad12f90d2d7435d7972bf": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -186,6 +192,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde çok sayıda konteyner üzerinde 'MAERSK', 'HAMBURG SÜD' gibi marka isimleri ve logoları açıkça okunabilmektedir.",
+"strict": 2
+},
+"0737315a37bc130ba63f6d67d38c04475fb24ae5": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Galatasaray forması üzerinde marka logosu (Puma), kulüp arması ve sponsor yazıları (Pasifik, Ark) bulunmaktadır",
 "strict": 2
 },
 "075e3ca3d67e12d6f82e70c6f791a235f4e6a540": {
@@ -389,6 +401,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde kürsü üzerinde T.C. İçişleri Bakanlığı logosu ve yazısı, ayrıca arka planda jandarma araçları üzerinde jandarma",
+"strict": 2
+},
+"0f21a139381aab7d4fa188ff58115f94cc4201f5": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Uçak görseli, hava sahası uçuş uyarısı haberiyle ko",
 "strict": 2
 },
 "0f2958ea6358ec8d9544e3fa1276f479509dbd8c": {
@@ -617,6 +635,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": false,
 "reason": "Görselin üzerinde büyük başlık ve yazı bantları bulunmaktadır."
+},
+"182f212a7121d62ea0188bc565a3c0901c0f8f71": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Uçak görseli, hava sahası uçuş uyarısı haberiyle ko",
+"strict": 2
 },
 "183aa38fee76df882162e21ab96a5b4950bb42dd": {
 "model": "gemini-3.1-flash-lite",
@@ -930,6 +954,12 @@
 "reason": "Görsel, çeşitli olayları ve temaları (doğa, uzay, spor, bilim) temsil eden sanatsal bir kolajdır. İncelemeler sonucunda ",
 "strict": 2
 },
+"24b9ccd56c4c8bceadb762dd7f74493768951b2b": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde İran bayrağının üzerindeki amblem ve radyoaktif tehlike sembolü bulunmaktadır.",
+"strict": 2
+},
 "24ce7badaa2428f33e301b007e679d856c1f872f": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1209,6 +1239,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde ambulans üzerinde 'SAĞLIK BAKANLIĞI' yazısı, araç plakaları ve Citroen logosu bulunmaktadır.",
+"strict": 2
+},
+"2e321dbff483a3132706f42ed5bd33e8a106c357": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Galatasaray forması üzerinde marka logosu (Puma), kulüp arması ve sponsor yazıları (Pasifik, Ark) bulunmaktadır",
 "strict": 2
 },
 "2e48934425922f666fe1d068788a1af48cfe8be8": {
@@ -2802,6 +2838,12 @@
 "ok": true,
 "reason": "Görsel üzerinde kanal logosu, alt bant, son dakika yazısı veya filigran bulunmamaktadır."
 },
+"6b11372fd188c8846dd5465bb930bb249f603d9c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Fotoğraftaki kişi Songül Karlı'dır ve haberle tam u",
+"strict": 2
+},
 "6b40c224783fd3db6d158bd6999c7babeb6df11a": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3175,6 +3217,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
 },
+"789a79c00f13aacfc13e71458f205a19ff9e3b21": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görseldeki erkek kişi Ekin Uzunlar, yanındaki kadın ise sevgilisi ",
+"strict": 2
+},
 "78b0b131c3b6ee4d8d287967c3a60dec14de5c40": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -3368,6 +3416,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
+"7ef0a0cf400306e705d409e5fe3bba3f98ae2f02": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde bir sürücü belgesi tutulmaktadır; belgenin üzerinde metinler ve Türkiye Cumhuriyeti'ne ait logo/amblem bulunmak",
+"strict": 2
+},
 "7f0a744cdaaa70420010fc6dc6e5ffdba661df13": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -3473,6 +3527,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin alt kısmındaki platform üzerinde 'FİLİSTİN ÖZGÜR OLANA KADAR' yazısı açıkça okunmaktadır.",
+"strict": 2
+},
+"819e30f69f478284c3150c4a5f85d98ce3086084": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Fotoğraftaki kişi Songül Karlı'dır ve haberle tam u",
 "strict": 2
 },
 "81ee75ab7b939ef5c81bbf2b61e121e3676da405": {
@@ -4172,6 +4232,12 @@
 "reason": "Görselde herhangi bir metin veya marka logosu bulunmamaktadır; sadece dijital temalı grafiksel öğeler ve kilit simgeleri",
 "strict": 2
 },
+"9bccb20daf09433b2c8bbc6b241e961fda073a8d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde bir sürücü belgesi tutulmaktadır; belgenin üzerinde metinler ve Türkiye Cumhuriyeti'ne ait logo/amblem bulunmak",
+"strict": 2
+},
 "9be1991e959305c04a06dc75ef38d000be22d84e": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -4187,6 +4253,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır; sadece üç adet akıllı telefonun arka yüzü yer almak",
+"strict": 2
+},
+"9c3cac30eb1f12a65b12d890d41897e183f4fac4": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde İran bayrağının üzerindeki amblem ve radyoaktif tehlike sembolü bulunmaktadır.",
 "strict": 2
 },
 "9c465c4002ffc390edf76c80b5732c7941df9611": {
@@ -5156,6 +5228,12 @@
 "ok": false,
 "reason": "Görselin hem sağ tarafında devasa bir Borsa İstanbul logosu hem de arka plandaki ekranlarda tekrarlanan Borsa İstanbul l"
 },
+"becb9ef4821495ef3386753f2e6751071720ca8f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Fotoğraftaki kişiler haberde adı geçen İbrahim Kutl",
+"strict": 2
+},
 "bf1b04069bf11c4996ed58cf372f3d8434e91ee7": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -5330,6 +5408,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Sol üst köşede TRT HABER logosu bulunmaktadır."
+},
+"c4c5f7ea14b19372624cef84fe8f65898d9cfdb3": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır.",
+"strict": 2
 },
 "c4ce0aa1d40ca55cbf60bd0afa28a2f3c5cc1fe8": {
 "model": "gemini-3.1-flash-lite",
@@ -5645,6 +5729,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran veya haber bandı bulunmamaktadır. Sadece bilgilend"
+},
+"cfcd5544a71eac2104abee20fdc8fb745d13f7e9": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Fotoğraftaki kişiler haberde adı geçen İbrahim Kutl",
+"strict": 2
 },
 "cfcec59dfcb7a8826fdf60e1086d2b4370922b10": {
 "model": "gemini-3.1-flash-lite",
@@ -6086,6 +6176,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"dcdaaac6751268aec8dfd5b1b51edfe4976a38cd": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır.",
+"strict": 2
 },
 "dd0e3c05724ec082381db9ea7b0a04edf9de6a5f": {
 "model": "gemini-3.1-flash-lite",
@@ -7205,6 +7301,11 @@
 "ok": true,
 "reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görselde Uraz Kaygılaroğlu ve eski eşi Melis İşiten kızlarıyla bir"
 },
+"uyum-2a3f79875aff4b379823362caec9e8906a3e2202": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde Galatasaray forması üzerinde marka logosu (Puma), kulüp arması ve sponsor yazıları (Pasifik, Ark) bulunmaktadır"
+},
 "uyum-315c5453bf990ad061491473e787e65ba6cb091c": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -7244,6 +7345,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görseldeki kişi haberde bahsedilen futbolcu Alvyn Sanches'tir."
+},
+"uyum-3ee1004f85304d4f8b9ea8a1e4eed2dad0922b15": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Uçak görseli, hava sahası uçuş uyarısı haberiyle ko"
 },
 "uyum-429436501d81cd25b57cd5bb4ed8e3a3a42d8a8a": {
 "model": "gemini-3.1-flash-lite",
@@ -7325,6 +7431,11 @@
 "ok": true,
 "reason": "Görsel, kelepçeli bir kişi ve uçak merdiveni ile haberdeki firari sanıkların getirilmesi konusunu temsil etmektedir."
 },
+"uyum-78e5630769d9d92957b11decf7d43a796cf0f75f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Fotoğraftaki kişiler haberde adı geçen İbrahim Kutl"
+},
 "uyum-7b9e270b196ea006e1ff6ae79a223c58d6864e4f": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -7349,6 +7460,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde '2 OCAK 2027 CANLI ALTIN FİYATLARI' yazısı ve altın külçesi simgesi bulunmaktadır."
+},
+"uyum-83ca0c9af06414783d048bb780e5547609b874cc": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde bir sürücü belgesi tutulmaktadır; belgenin üzerinde metinler ve Türkiye Cumhuriyeti'ne ait logo/amblem bulunmak"
 },
 "uyum-897212bb6a88f819e414a2d0be248461c6fef7f2": {
 "model": "gemini-3.1-flash-lite",
@@ -7395,6 +7511,11 @@
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır."
 },
+"uyum-9c50570efe33bb7a6cf223aebcbf71f44faf739e": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Fotoğraftaki kişi Songül Karlı'dır ve haberle tam u"
+},
 "uyum-9d3027ba2609b8c64fe6e636f3c3ce2af7b89d37": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -7424,6 +7545,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde Ata Demirer'in kimliği açıkça seçilememektedir, sadece bir kişinin bacak ve kol kısmı görünmektedir."
+},
+"uyum-aaef767ef62bad4d689955be8f9341429c7e5fc0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır."
 },
 "uyum-ad663183c2e1fb853f5d01895d786b3081218126": {
 "model": "gemini-3.1-flash-lite",
@@ -7494,6 +7620,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde Norwich City kulüp logosu ve forma üzerinde Joma marka logosu bulunmaktadır. Ayrıca arka planda büyük bir 'A' h"
+},
+"uyum-c8a28102ba039106286ea6ab66e97ccecf7c9312": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görseldeki erkek kişi Ekin Uzunlar, yanındaki kadın ise sevgilisi "
 },
 "uyum-cd41cf09c56195d84aab28b9b3f0db672d55d90c": {
 "model": "gemini-3.1-flash-lite",
