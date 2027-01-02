@@ -296,6 +296,12 @@
 "reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görseldeki kişi Fatma Betül Sayan Kaya'dır ve haber içeriğiyle doğ",
 "strict": 2
 },
+"0aced2ec9cabadb65819f3eb0095729bac1c8013": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde oyuncuların formalarında 'SPURS' yazısı, 'LEDGER' sponsor logosu ve Nike logosu bulunmaktadır.",
+"strict": 2
+},
 "0acf84abebdc55fd1c3c17e3cd2ec586e23e28ef": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -626,6 +632,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin alt orta kısmında 'TEMMUZ' yazısı bulunmaktadır."
+},
+"18ba4aba8e84cf33d6085b9ea2665b0ab9217002": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde NBA logosu, forma üzerindeki 'Wash', 'Golden State Warriors' yazıları ve 'Rakuten' marka logosu bulunmaktadır.",
+"strict": 2
 },
 "18bf88e55215d88d8998809500cf280133e7af5d": {
 "model": "gemini-3.1-flash-lite",
@@ -1278,6 +1290,12 @@
 "reason": "Görselin arka planında büyük puntolarla yazılmış metinler ve mikrofon üzerinde CNN TÜRK logosu bulunmaktadır.",
 "strict": 2
 },
+"32cdb1e2936bcfdbb5d79cab2680416a7c6d779b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
 "32f48fc6abcfbc10f178c6f5a911bfcba045b8d7": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1583,6 +1601,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"3e1edba22ed8d75d76137454220d0b5f98905f1f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
 "strict": 2
 },
 "3e2d4cc36df5199ec8821f26f945bf3c61388e50": {
@@ -2367,6 +2391,12 @@
 "reason": "Görselde futbolcunun formasında Nike logosu, Atletico Madrid kulüp arması ve forma sponsoru olan 'Riyadh Air' yazısı ve ",
 "strict": 2
 },
+"5c05aa723b42d1a8a3385ddd559812bba56e43c9": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde oyuncuların formalarında 'SPURS' yazısı, 'LEDGER' sponsor logosu ve Nike logosu bulunmaktadır.",
+"strict": 2
+},
 "5c09e0ad85b3161ff284e290393832419752469a": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2568,6 +2598,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": false,
 "reason": "Arka plandaki büyük ekranda TÜBİTAK, TÜBA ve bakanlık logoları ile etkinlik yazısı yer almaktadır."
+},
+"63236b9f94559e8df258fb4b6cd8c9be0f157456": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Norwich City kulüp logosu ve forma üzerinde Joma marka logosu bulunmaktadır. Ayrıca arka planda büyük bir 'A' h",
+"strict": 2
 },
 "63ca3c18bb774bc25382b47f28c992d3fecd9309": {
 "model": "gemini-3.1-flash-lite",
@@ -3601,6 +3637,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır; sadece sanatsal bir illüstrasyon mevcuttur.",
 "strict": 2
 },
+"877b2feb8a69cad083a90ce2a1a92d7558f2ae52": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol tarafında yer alan bayrak üzerinde 'SAMSUN' yazısı ve bir logo bulunmaktadır.",
+"strict": 2
+},
 "87afcdd6698a4c0a46f2a38e44d983d133bff33f": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -4237,6 +4279,12 @@
 "ok": false,
 "reason": "Görselin ortasında büyük bir haber bandı/ekran yazısı bulunmaktadır."
 },
+"9e930cfa1a6a0da737e9d48afd80d37389dfc1dc": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Gece gökyüzünde hareket eden bir ışık izini gösterm",
+"strict": 2
+},
 "9edb4da0672e79bdb15f365b40c963d1f4d136b5": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -4868,6 +4916,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır. Altın külçelerinin üzerindeki "
 },
+"b775757146a70297caadd1a90b8f999de71aed9a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır, sadece Almanya bayrağı ve bir bayrak direği yer almaktadır.",
+"strict": 2
+},
 "b789a4298025b27e4d0b0c979c4152975cef8583": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -5294,6 +5348,12 @@
 "reason": "Görselin arka planındaki uçak gövdesinde 'CUMHUR' yazısı ve merdivenlerin yan tarafında 'TURKISH AIRLINES' logosu/yazısı",
 "strict": 2
 },
+"c5ce38bc07cf677045afb3ef557d4aeedb1a08c7": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Banknotların üzerinde '200', '100' rakamları ve 'TÜRKİYE CUMHURİYET MERKEZ BANKASI' gibi metinler açıkça görülmektedir.",
+"strict": 2
+},
 "c5e9824cd93bd80ef1d8b1c04a4cd5c5541c9034": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -5597,6 +5657,12 @@
 "ok": false,
 "reason": "Görselde CNN Türk kanal logosu, isim bantları ve haber ekranı arayüzü bulunmaktadır."
 },
+"d0a45e052d5d76994ffe6f58d00316de3aa4e041": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Norwich City kulüp logosu ve forma üzerinde Joma marka logosu bulunmaktadır. Ayrıca arka planda büyük bir 'A' h",
+"strict": 2
+},
 "d1082d5d6c8bddd115b88006db957e2fe6c7ad51": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -5751,6 +5817,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"d65fd728d66d234ef2d953fee09d444e79a04d4b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır, sadece Almanya bayrağı ve bir bayrak direği yer almaktadır.",
+"strict": 2
 },
 "d6942777c0cef8524ecc07f7fd01c4b51078fc0f": {
 "model": "gemini-3.1-flash-lite",
@@ -5992,6 +6064,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu, alt bant veya filigran bulunmamaktadır."
+},
+"dbe77525431e8f661db51909318545e79d140c83": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde NBA logosu, forma üzerindeki 'Wash', 'Golden State Warriors' yazıları ve 'Rakuten' marka logosu bulunmaktadır.",
+"strict": 2
 },
 "dbec7af7773791899f0b08a37dfe0130718f0a52": {
 "model": "gemini-flash-lite-latest",
@@ -6630,6 +6708,12 @@
 "reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
 "strict": 2
 },
+"f349bd765bb309ee4dd7b4b6e4948a32b98529bd": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Gece gökyüzünde hareket eden bir ışık izini gösterm",
+"strict": 2
+},
 "f37059ebda164469542a2d8bf3644de8a2ac9f97": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -6796,6 +6880,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir kanal logosu, filigran veya haber bandı bulunmamaktadır."
 },
+"f824c0196dfa77b4c1e8e1d46712fb2084c02797": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sol tarafında yer alan bayrak üzerinde 'SAMSUN' yazısı ve bir logo bulunmaktadır.",
+"strict": 2
+},
 "f830f8b780b7f9917da0e20a324c7c67015dd513": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -6900,6 +6990,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Alışveriş sepetinin içindeki ürün ambalajlarının üzerinde çeşitli yazılar, marka logoları ve grafiksel tasarımlar bulunm",
+"strict": 2
+},
+"fc9cfe48c06f5716fdaffe671577ecb64590d85b": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Banknotların üzerinde '200', '100' rakamları ve 'TÜRKİYE CUMHURİYET MERKEZ BANKASI' gibi metinler açıkça görülmektedir.",
 "strict": 2
 },
 "fd11f0cd9ba40c86f7d44dd8393a485fbb0e3945": {
@@ -7087,10 +7183,20 @@
 "ok": true,
 "reason": "Görsel, taşınmaz satışını temsil eden genel bir sahnedir, haberle uyumludur."
 },
+"uyum-1ed6fe4a868e7c46350df4d00db6a3726e36b5a4": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde oyuncuların formalarında 'SPURS' yazısı, 'LEDGER' sponsor logosu ve Nike logosu bulunmaktadır."
+},
 "uyum-2712407fd58b9779e77505d12d316137a44e904b": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görselde Uraz Kaygılaroğlu ve eski eşi Melis İşiten kızlarıyla bir"
+},
+"uyum-315c5453bf990ad061491473e787e65ba6cb091c": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde NBA logosu, forma üzerindeki 'Wash', 'Golden State Warriors' yazıları ve 'Rakuten' marka logosu bulunmaktadır."
 },
 "uyum-349627622e75a065defa5ad72cf01b0bf4b21517": {
 "model": "gemini-3.1-flash-lite",
@@ -7116,6 +7222,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel, Avrupa Birliği Konseyi ile ilgili haberle uyumlu Avrupa Birliği bayrağını göstermektedir."
+},
+"uyum-3db781a7908f3d8f16f599b17afb0e2fd6670e39": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Gece gökyüzünde hareket eden bir ışık izini gösterm"
 },
 "uyum-3e4d7092e306ae2fa40455da8e5cde35c34037f2": {
 "model": "gemini-3.1-flash-lite",
@@ -7361,6 +7472,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel, haberde bahsedilen hastalık durumuyla uyumlu bir sahneyi göstermektedir."
+},
+"uyum-c597bcbe7c9cbf3e5f4e8469e5675f379d8b68e1": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Norwich City kulüp logosu ve forma üzerinde Joma marka logosu bulunmaktadır. Ayrıca arka planda büyük bir 'A' h"
 },
 "uyum-cd41cf09c56195d84aab28b9b3f0db672d55d90c": {
 "model": "gemini-3.1-flash-lite",
