@@ -4807,6 +4807,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
 "strict": 2
 },
+"ac705847856ea567e824a5584515b25b33c5f9fb": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Arka planda Türk bayrağının bir kısmı görünmektedir ancak bu bir l",
+"strict": 2
+},
 "ac78391909f13d6d32368ebedabbee64ff73f3aa": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -5795,6 +5801,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Arka plandaki bayraklar siyasi parti "
+},
+"cc94616523795330b29d2ee06ee2e95c2fd32415": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Arka planda Türk bayrağının bir kısmı görünmektedir ancak bu bir l",
+"strict": 2
 },
 "cc94de5bbaa40428be5b024fe63583c1f3031fe4": {
 "model": "gemini-3.1-flash-lite",
@@ -7710,6 +7722,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde futbolcunun şortunda '26' rakamı ve formasında marka logosu bulunmaktadır."
+},
+"uyum-9a79e4a2e1e394ddd5064dd65fbe4c476aa3bad1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Arka planda Türk bayrağının bir kısmı görünmektedir ancak bu bir l"
 },
 "uyum-9bc142b58fcb7400b03d727b2d3c6e587c22cf40": {
 "model": "gemini-3.1-flash-lite",
