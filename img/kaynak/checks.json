@@ -720,6 +720,12 @@
 "reason": "Görselin alt kısmında 'MOTOSİKLETLİ POLİS' yazısı ve yunus figürlü bir polis amblemi bulunmaktadır.",
 "strict": 2
 },
+"1e4bd77141f354d2e5ab0ec9f011637d731435e7": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Sağ alt köşedeki kişinin kıyafetinde (kol kısmında) beyaz renkli, okunabilir harflerden oluşan bir yazı bulunmaktadır.",
+"strict": 2
+},
 "1e73dde99a6903884bebf75935c3394f54a1fe1d": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -1048,6 +1054,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"2bf66e6ca5478f9fa01fb9a790d950a566d8a8a1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "2bf724831e6588320f09b290ed570fd572621d18": {
 "model": "gemini-3.1-flash-lite",
@@ -1592,6 +1604,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"43c6f01369e46cd81d64da9722903ade57f2927e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Sağ alt köşedeki kişinin kıyafetinde (kol kısmında) beyaz renkli, okunabilir harflerden oluşan bir yazı bulunmaktadır.",
 "strict": 2
 },
 "43ce3da4ed990ac5cc77d932e0fa8ffbdeda656f": {
@@ -5017,6 +5035,12 @@
 "reason": "Görselin sağ alt köşesinde CNN TÜRK logosu ve sol alt kısımda isim/unvan içeren alt bant yazısı bulunmaktadır."
 },
 "c6f5375b2edea714012dca1e1cbb40fd17a7f3fa": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"c756caeee0f13157e660df046be7b69bbf216b27": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
