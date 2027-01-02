@@ -266,6 +266,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
+"0abaaf3546762d87675d42e1238a0b2b4bb8bbb8": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görseldeki kişi Fatma Betül Sayan Kaya'dır ve haber içeriğiyle doğ",
+"strict": 2
+},
 "0acf84abebdc55fd1c3c17e3cd2ec586e23e28ef": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -702,6 +708,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu veya alt bant bulunmamaktadır."
 },
+"1e38636ce22858f823e844ef52541c1b977574e1": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin alt kısmında 'MOTOSİKLETLİ POLİS' yazısı ve yunus figürlü bir polis amblemi bulunmaktadır.",
+"strict": 2
+},
 "1e73dde99a6903884bebf75935c3394f54a1fe1d": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -723,6 +735,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"2038e7fb357c7f5996f3f00d55eefae46da64804": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görseldeki tüm karelerde T.C. Batman Valiliği İl Jandarma Komutanlığı yazıları ve kurum logoları bulunmaktadır.",
 "strict": 2
 },
 "204653ad09e6357d6bffa59397041c2617eb680a": {
@@ -962,6 +980,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin üzerinde 'YILBAŞI KONSERLERİ 2026' şeklinde büyük ve net bir yazı bulunmaktadır.",
+"strict": 2
+},
+"29ca8241a26d1d0a953445ba123b14259013ff1f": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ tarafında Lübnan bayrağı yer almaktadır; bayrak üzerindeki sedir ağacı sembolü bir logo/amblem niteliği taş",
 "strict": 2
 },
 "29e19e6239ab0183e02e812e2fc41a200f89d19f": {
@@ -1482,6 +1506,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde dijital arayüzü temsil eden soyut ikonlar ve grafiksel öğeler bulunmaktadır ancak herhangi bir metin, marka log",
+"strict": 2
+},
+"40e2a7064ad0810a898a8d4445ebda02df5e7a59": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, gece gökyüzünde hareket eden bir meteor veya benzeri bir gök cismini göstermektedir. Herhangi bir yazı, logo vey",
 "strict": 2
 },
 "40f74289a8d53f49633faa12ce57b808e97c70a8": {
@@ -2185,6 +2215,12 @@
 "ok": false,
 "reason": "Görselin üst kısmında büyük harflerle 'ARALIK 2026' yazısı bulunmaktadır."
 },
+"5cd014a0608df1184a21eb41952b9c0cdf77832e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde mikrofon süngerleri üzerinde RUPTLY, ISNA, AP gibi haber ajansı logoları ve yazıları bulunmaktadır.",
+"strict": 2
+},
 "5cd84ab6a9f3ae9331ab5affb9103c0cfa0d81da": {
 "model": "gemini-flash-lite-latest",
 "ok": true,
@@ -2216,6 +2252,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran veya haber bandı bulunmamaktadır. Ekipman üzerinde"
+},
+"5dc09419af9032b06dbcb61a31388d551ab9635a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görseldeki kişi Fatma Betül Sayan Kaya'dır ve haber içeriğiyle doğ",
+"strict": 2
 },
 "5ddfc659ad910b04a55f64c637805d7458672dd4": {
 "model": "gemini-3.1-flash-lite",
@@ -2407,6 +2449,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde 'aselsan', 'OED', 'HEARTLINE', 'TÜRKİYE CUMHURİYETİ SAĞLIK BAKANLIĞI' gibi birçok yazı ve çeşitli kurum logolar",
+"strict": 2
+},
+"66c08fae1a4ecaea286fe7f69841a5dba4ff1ae3": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görseldeki tüm karelerde T.C. Batman Valiliği İl Jandarma Komutanlığı yazıları ve kurum logoları bulunmaktadır.",
 "strict": 2
 },
 "66c807b77ab73f6e08cf76c318a223eb8213b76d": {
@@ -2912,6 +2960,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
+"7ad113e3c7988b973c0049ea0387ccb2127f5bdf": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ tarafında Lübnan bayrağı yer almaktadır; bayrak üzerindeki sedir ağacı sembolü bir logo/amblem niteliği taş",
 "strict": 2
 },
 "7b0c1e1173e31b0723c3139544b042ffc1c15116": {
@@ -3442,6 +3496,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri bir unsur bulunmamak"
 },
+"8d5bb962a1a8a96100e51e9f63a48c999522a8d1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, gece gökyüzünde hareket eden bir meteor veya benzeri bir gök cismini göstermektedir. Herhangi bir yazı, logo vey",
+"strict": 2
+},
 "8dc43d90d24da0e3210ba13efd264e22819a7263": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3900,6 +3960,18 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
+"9f46710857b0101030777ffa62930622892e1f5e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "The image contains the national emblem of Iran, which includes stylized Arabic script, and the flag of the United States",
+"strict": 2
+},
+"9f47fed58f5f7030a85d78a98049e6bddf79c3ea": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel tamamen karanlık bir arka plan üzerinde hareket eden bir ışık kaynağı ve izinden oluşmaktadır; herhangi bir yazı,",
+"strict": 2
+},
 "9fd99f2025e3edf389527de7e76134c85ff139ed": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -3978,6 +4050,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin arka planında büyük bir MasterChef logosu ve sol taraftaki kişinin elinde aynı logoyu taşıyan bir materyal bulu"
+},
+"a448abaf6e201e5d98dc22b7186592529c1f5c51": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde mikrofon süngerleri üzerinde RUPTLY, ISNA, AP gibi haber ajansı logoları ve yazıları bulunmaktadır.",
+"strict": 2
 },
 "a4ad13fd0503ce2bb742a316437dd3ca1a31854a": {
 "model": "gemini-3.1-flash-lite",
@@ -4660,6 +4738,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir haber kanalı logosu, alt bant veya metin bulunmamaktadır."
 },
+"bd83b8b11f945d328e6bfb6f2d3d9c6080b2604d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "The image contains the national emblem of Iran, which includes stylized Arabic script, and the flag of the United States",
+"strict": 2
+},
 "bde9c483ab89daa3130849f50f741bd6b51f9774": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -4768,6 +4852,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde dalış saati arayüzüne ait çeşitli metinler, rakamlar ve ölçü birimleri (DEPTH, DTIME, TTS, DECO STOP, AVG, MAX,",
+"strict": 2
+},
+"c2a674384a99860a2b01ac8cb3a5b96eca35f938": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin alt kısmında 'MOTOSİKLETLİ POLİS' yazısı ve yunus figürlü bir polis amblemi bulunmaktadır.",
 "strict": 2
 },
 "c2cfb73e8260b2b88caa2cd53b130f9f853d86c5": {
@@ -5921,6 +6011,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV kanalı logosu, haber bandı, filigran veya metin bulunmamaktadır."
 },
+"ec2c788c6ad492f06d3699d3a2372e4cff608ff1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel tamamen karanlık bir arka plan üzerinde hareket eden bir ışık kaynağı ve izinden oluşmaktadır; herhangi bir yazı,",
+"strict": 2
+},
 "ecb2d4bfbbf006af3be98b18c0077947ca376ca3": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -6493,6 +6589,11 @@
 "ok": true,
 "reason": "Görsel, haberde bahsedilen iPhone modelini temsil eden bir akıllı telefonu göstermektedir."
 },
+"uyum-37dd83eafedf23ba6f58a41532067967d774cb37": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde mikrofon süngerleri üzerinde RUPTLY, ISNA, AP gibi haber ajansı logoları ve yazıları bulunmaktadır."
+},
 "uyum-3b0705e91ea8ed56b45d3422308a76cedfc159f9": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -6622,6 +6723,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde polis yeleklerinde 'POLİS' yazısı, kurtarma ekiplerinin kıyafetlerinde 'NEZİR' ve 'HAK' gibi ibareler ve logola"
+},
+"uyum-978e823c2c05a93d32d796b3b70838157d41a603": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görseldeki kişi Fatma Betül Sayan Kaya'dır ve haber içeriğiyle doğ"
 },
 "uyum-9bc142b58fcb7400b03d727b2d3c6e587c22cf40": {
 "model": "gemini-3.1-flash-lite",
