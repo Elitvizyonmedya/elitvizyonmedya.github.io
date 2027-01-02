@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2027-01-02T16:01:45+03:00",
+  "updated": "2027-01-02T17:01:42+03:00",
   "date": "2027-01-02",
   "statsDate": "2027-01-02",
   "autoUpdated": true,
@@ -8,52 +8,52 @@
     {
       "id": "tur.1",
       "name": "Trendyol Süper Lig",
-      "updated": "2027-01-02T16:01:45+03:00"
+      "updated": "2027-01-02T17:01:42+03:00"
     },
     {
       "id": "uefa.champions",
       "name": "UEFA Şampiyonlar Ligi",
-      "updated": "2027-01-02T16:01:45+03:00"
+      "updated": "2027-01-02T17:01:42+03:00"
     },
     {
       "id": "uefa.europa",
       "name": "UEFA Avrupa Ligi",
-      "updated": "2027-01-02T16:01:45+03:00"
+      "updated": "2027-01-02T17:01:42+03:00"
     },
     {
       "id": "eng.1",
       "name": "Premier Lig",
-      "updated": "2027-01-02T16:01:45+03:00"
+      "updated": "2027-01-02T17:01:42+03:00"
     },
     {
       "id": "esp.1",
       "name": "La Liga",
-      "updated": "2027-01-02T16:01:45+03:00"
+      "updated": "2027-01-02T17:01:42+03:00"
     },
     {
       "id": "ita.1",
       "name": "Serie A",
-      "updated": "2027-01-02T16:01:45+03:00"
+      "updated": "2027-01-02T17:01:42+03:00"
     },
     {
       "id": "ger.1",
       "name": "Bundesliga",
-      "updated": "2027-01-02T16:01:45+03:00"
+      "updated": "2027-01-02T17:01:42+03:00"
     },
     {
       "id": "fra.1",
       "name": "Ligue 1",
-      "updated": "2027-01-02T16:01:45+03:00"
+      "updated": "2027-01-02T17:01:42+03:00"
     },
     {
       "id": "ned.1",
       "name": "Eredivisie",
-      "updated": "2027-01-02T16:01:45+03:00"
+      "updated": "2027-01-02T17:01:42+03:00"
     },
     {
       "id": "por.1",
       "name": "Primeira Liga",
-      "updated": "2027-01-02T16:01:45+03:00"
+      "updated": "2027-01-02T17:01:42+03:00"
     }
   ],
   "sources": [
@@ -118,7 +118,11 @@
         "ga": 27,
         "points": 17
       },
-      "status": "live"
+      "status": "finished",
+      "finalScore": [
+        2,
+        1
+      ]
     },
     {
       "id": "espn-401878728",
@@ -989,9 +993,9 @@
       "home": "Genoa",
       "away": "Monza",
       "homeStats": {
-        "played": 16,
-        "gf": 15,
-        "ga": 27,
+        "played": 17,
+        "gf": 16,
+        "ga": 29,
         "points": 17
       },
       "awayStats": {
@@ -1373,10 +1377,10 @@
         "points": 21
       },
       "awayStats": {
-        "played": 16,
-        "gf": 11,
-        "ga": 22,
-        "points": 17
+        "played": 17,
+        "gf": 13,
+        "ga": 23,
+        "points": 20
       },
       "status": "scheduled"
     },
@@ -1751,9 +1755,9 @@
         "points": 25
       },
       "awayStats": {
-        "played": 16,
-        "gf": 15,
-        "ga": 27,
+        "played": 17,
+        "gf": 16,
+        "ga": 29,
         "points": 17
       },
       "status": "scheduled"
@@ -2270,10 +2274,10 @@
       "home": "Cagliari",
       "away": "Sassuolo",
       "homeStats": {
-        "played": 16,
-        "gf": 11,
-        "ga": 22,
-        "points": 17
+        "played": 17,
+        "gf": 13,
+        "ga": 23,
+        "points": 20
       },
       "awayStats": {
         "played": 16,
@@ -2774,10 +2778,10 @@
       "home": "Cagliari",
       "away": "Como",
       "homeStats": {
-        "played": 16,
-        "gf": 11,
-        "ga": 22,
-        "points": 17
+        "played": 17,
+        "gf": 13,
+        "ga": 23,
+        "points": 20
       },
       "awayStats": {
         "played": 16,
@@ -3914,9 +3918,9 @@
         "points": 27
       },
       "awayStats": {
-        "played": 16,
-        "gf": 15,
-        "ga": 27,
+        "played": 17,
+        "gf": 16,
+        "ga": 29,
         "points": 17
       },
       "status": "scheduled"

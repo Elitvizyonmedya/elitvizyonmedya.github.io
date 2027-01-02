@@ -325,6 +325,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, filigran veya alt bant bulunmamaktadır. Bloklar üzerindeki "
 },
+"0ba825ac118afb0dd0913abf11bbf8d132c456d0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Fotoğraftaki kişi Nicky Hayen'dir, bu nedenle haberle uyumludur.",
+"strict": 2
+},
 "0bc58c5bfc5f4698b812accabc19b814b447456b": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -437,6 +443,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
 },
+"1014a49d682475f03c8272e7646f9bf1d2e06086": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Rayo Vallecano ve Atletico Madrid kulüp logoları ile 'Rayo Vallecano-Atletico Madrid' ve 'CANLI İZLE ŞİFRESİZ' ",
+"strict": 2
+},
 "1044b11669105324c6ce404d9cf7fe550a5aa8ce": {
 "model": "gemini-3.5-flash-lite",
 "ok": false,
@@ -488,6 +500,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"12334ea3d3780c477c9da5e3ee4b643ca6351dc2": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Fenerbahçe kulüp logosu, Adidas marka logoları, Juventus kulüp logosu ve forma üzerinde çeşitli yazılar bulunma",
+"strict": 2
 },
 "1275a375420236517fd89de4b93735c11fcdcc35": {
 "model": "gemini-3.1-flash-lite",
@@ -631,6 +649,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, ajans logosu, filigran, alt bant veya metin bulunmamaktadır."
+},
+"178e095f21001091deb61b1c0f609c88099dd328": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Fotoğraftaki kişi Nicky Hayen'dir, bu nedenle haberle uyumludur.",
+"strict": 2
 },
 "1799ea4ebf2381594d525427a255bc0e983080dd": {
 "model": "gemini-3.1-flash-lite",
@@ -1366,6 +1390,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, filigran veya haber bandı bulunmamaktadır."
 },
+"339ddaaff7424f9fe681167e64b389b717a2048a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Haber metninde İlker Aksum'un kızı Lila ile olduğu belirtilmesine ",
+"strict": 2
+},
 "33af91c11835faecfaa27b9a9edcfba11980bef4": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1713,6 +1743,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
 "strict": 2
 },
+"3fecd43e54da250c36f63fbf1fd48960de1d4d46": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır; sadece soyut bir robot eli ve dijital ağ ba",
+"strict": 2
+},
 "401df6bfd3b3049c61d211dabeb786680aa03d54": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1984,6 +2020,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde TV kanalı, ajans logosu, filigran, alt bant veya benzeri herhangi bir logo veya yazı öğesi bulunmamaktad"
+},
+"48e6db7d36e493b2658c2f5727413d760f058211": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Haber metninde İlker Aksum'un kızı Lila ile olduğu belirtilmesine ",
+"strict": 2
 },
 "48fe3a0982032e3850a2f091d5b8c4b38eca1e09": {
 "model": "gemini-3.1-flash-lite",
@@ -3212,6 +3254,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Arka plandaki kulüp amblemi ve isim k"
 },
+"76d422f9bce574ba8b0ddaff7b6187a51a6b5c8e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Fenerbahçe kulüp logosu, Adidas marka logoları, Juventus kulüp logosu ve forma üzerinde çeşitli yazılar bulunma",
+"strict": 2
+},
 "76f0dcbe755cdb977af3e35ca066877b1969a95d": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3899,6 +3947,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır. Ekranda görünen kurum logoları haber "
 },
+"8beb89a2bfd8820566e74f264bfe3abe23a467f6": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır; sadece soyut bir robot eli ve dijital ağ ba",
+"strict": 2
+},
 "8c16e5f7b173b0196e4f5873e4a6f3d192d7627d": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -4101,6 +4155,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır; sadece bir kurumun amblemi yer almakt"
 },
+"94118ecbef8cfb6a55b2889440d9ef8dd34ea3f1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır.",
+"strict": 2
+},
 "9416dd8d70968a6adf8c1f05206b52931ce25a4a": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -4208,6 +4268,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Kişinin ceket yakasında Türk bayrağı rozeti bulunmaktadır.",
+"strict": 2
+},
+"9961e590822a8e8e0f2256b4071da3e51e6e4d35": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde forma üzerinde APF logosu, Puma logosu ve forma numarası gibi metin ve logolar bulunmaktadır.",
 "strict": 2
 },
 "99721bd578244f0311df9ab8903850528eba533a": {
@@ -4834,6 +4900,12 @@
 "model": "gemini-flash-lite-latest",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant veya filigran bulunmamaktadır."
+},
+"af414095961968631290f93945ef0d27e33387cf": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Rayo Vallecano ve Atletico Madrid kulüp logoları ile 'Rayo Vallecano-Atletico Madrid' ve 'CANLI İZLE ŞİFRESİZ' ",
+"strict": 2
 },
 "af5a899bab1e8e6629530421358fe69fb742c336": {
 "model": "gemini-3.1-flash-lite",
@@ -6411,6 +6483,12 @@
 "reason": "Görselin üzerinde 'Bir dönemin ünlü oyuncusu YILLAR SONRA' şeklinde Türkçe metin bulunmaktadır.",
 "strict": 2
 },
+"e18261eaf26f1d39da2d55e182c1643b45aa6efa": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır.",
+"strict": 2
+},
 "e1dec28de5c50cbcf9f3b460316327b84c043cf1": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -6507,6 +6585,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde hesap makinesi tuşları üzerinde rakamlar ve matematiksel semboller, ayrıca arka plandaki kağıt üzerinde sayısal",
+"strict": 2
+},
+"e5741d517b95cc9efcb7376f7080d53ccb8df106": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde forma üzerinde APF logosu, Puma logosu ve forma numarası gibi metin ve logolar bulunmaktadır.",
 "strict": 2
 },
 "e5a9e8d8474df426c744cb7525a3df6413794ffc": {
@@ -7407,6 +7491,11 @@
 "ok": false,
 "reason": "Görselde NBA logosu, forma üzerindeki 'Wash', 'Golden State Warriors' yazıları ve 'Rakuten' marka logosu bulunmaktadır."
 },
+"uyum-3472756e2cd07e2107eb18472c843039cc1453fb": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır."
+},
 "uyum-349627622e75a065defa5ad72cf01b0bf4b21517": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -7466,6 +7555,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Arka planda 'IN CONGRESS' ifadesi kısmen okunabilmektedir."
+},
+"uyum-511183047a2d726c51882e479923b61029fd5a35": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde forma üzerinde APF logosu, Puma logosu ve forma numarası gibi metin ve logolar bulunmaktadır."
 },
 "uyum-5a78ecce6e90ea336ff9f414470ca7dc056c68e3": {
 "model": "gemini-3.1-flash-lite",
@@ -7601,6 +7695,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde CNN Türk mikrofon logosu ve arka planda kısmen görünen yazılar bulunmaktadır."
+},
+"uyum-96bc4bd592c20a9f2b5fdf8a19e3c185eed36c8f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde Rayo Vallecano ve Atletico Madrid kulüp logoları ile 'Rayo Vallecano-Atletico Madrid' ve 'CANLI İZLE ŞİFRESİZ' "
 },
 "uyum-978e823c2c05a93d32d796b3b70838157d41a603": {
 "model": "gemini-3.1-flash-lite",
@@ -7782,6 +7881,11 @@
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Elektrik iletim hatlarını gösteren görsel, elektrik"
 },
+"uyum-e76bb14e51e448a901ed1740486ef285a65da977": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Haber metninde İlker Aksum'un kızı Lila ile olduğu belirtilmesine "
+},
 "uyum-e7d0d1f1f55d24468a1e5d1b76689271d2a85e76": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -7827,10 +7931,20 @@
 "ok": true,
 "reason": "Görselde haberde adı geçen Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş yer almaktadır."
 },
+"uyum-fa58800f2d699fb9e433b86d828f739d82191db0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde Fenerbahçe kulüp logosu, Adidas marka logoları, Juventus kulüp logosu ve forma üzerinde çeşitli yazılar bulunma"
+},
 "uyum-fc86d72521972b5d8a3cd5eabc261d16a80ec967": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel, haberde bahsedilen 1 Ocak Galata Köprüsü'ndeki Filistin'e destek yürüyüşünü ve bu yürüyüşe çağrı yapan ünlü isimleri içermektedir."
+},
+"uyum-fdaa99a05e005a68743726f4b63ff25a23216358": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Fotoğraftaki kişi Nicky Hayen'dir, bu nedenle haberle uyumludur."
 },
 "uyum-fe941c3d89e9591e367b09b1f7c4c8dbfe0e9180": {
 "model": "gemini-3.1-flash-lite",
