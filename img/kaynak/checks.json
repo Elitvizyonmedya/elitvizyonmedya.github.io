@@ -1490,6 +1490,12 @@
 "reason": "Görselde İsrail, İran ve ABD bayrakları ile bu ülkelere ait resmi semboller/amblemler yer almaktadır.",
 "strict": 2
 },
+"3c05be324371abcb83ab78a165b3f83fe88aa90f": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
 "3c1d971cf2114529a48f8a2bf0e8e110e59c73bf": {
 "model": "gemini-3-flash-preview",
 "ok": false,
@@ -4271,6 +4277,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde mikrofon süngerleri üzerinde RUPTLY, ISNA, AP gibi haber ajansı logoları ve yazıları bulunmaktadır.",
+"strict": 2
+},
+"a4ab3e36646adc8262afb3fffe3a98e2e2a8e6d2": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
 "strict": 2
 },
 "a4ad13fd0503ce2bb742a316437dd3ca1a31854a": {
