@@ -59,6 +59,12 @@
 "reason": "Donald Trump'ın ceketinin yakasında Amerikan bayrağı rozeti (logo) bulunmaktadır.",
 "strict": 2
 },
+"01785cf90e8e59faf0fa46eec05c5abc24a34241": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görsel üzerinde '2 OCAK 2027 CANLI ALTIN FİYATLARI' yazısı ve altın külçesi simgesi bulunmaktadır.",
+"strict": 2
+},
 "020db429f01b762f9bd14c353c7d7c928a1e172d": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -113,6 +119,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "The shipping containers have various alphanumeric codes and identification markings printed on them.",
+"strict": 2
+},
+"053f2e30cf3685374ab8b8032fa7b3e5504ae9ad": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, tarım arazileri ve bir sulama kanalından oluşan doğal bir manzara çekimidir. Herhangi bir yazı, logo veya marka ",
 "strict": 2
 },
 "054208de04912c5c875c68de2aa2ca09f1dddb21": {
@@ -563,6 +575,12 @@
 "reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Elektrik iletim hatlarını gösteren görsel, TEİAŞ'ın kapasite ödeme",
 "strict": 2
 },
+"166951fdde7fa695492b96a60e15f5cdc320d548": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görsel, dondurucu soğuk ve karlı bir havayı yansıttığı için haberl",
+"strict": 2
+},
 "16adb154128c6ad066c40a98f79ef48d55cbc65a": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -881,6 +899,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"23e78e9a5ce40b4b956b22f5a1703d02444707c0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görsel, haberde adı geçen 79 yaşındaki Faize Karaca'yı değil, başk",
 "strict": 2
 },
 "243c82d7a8d787575608616711ed5dd5b1c7cc8f": {
@@ -1203,6 +1227,12 @@
 "ok": false,
 "reason": "Arka planda büyük harflerle 'cemil ipekçi' yazısı yer almaktadır."
 },
+"2fefbd8a5586ac7e5b418ca3d7b7e5927eb232b5": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görsel, dondurucu soğuk ve karlı bir havayı yansıttığı için haberl",
+"strict": 2
+},
 "2ff6ef3a054f841787868e20b2c10ee2680c0ef0": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1270,6 +1300,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, filigran veya haber bandı bulunmamaktadır."
 },
+"33af91c11835faecfaa27b9a9edcfba11980bef4": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görsel, haberde adı geçen 79 yaşındaki Faize Karaca'yı değil, başk",
+"strict": 2
+},
 "33bbfc3fc334d81f04970b03bebd6da79529d493": {
 "model": "gemini-3-flash-preview",
 "ok": false,
@@ -1287,6 +1323,12 @@
 "strict": 2
 },
 "348bede50a76b6f6de7a6802647418c60b6fb22a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"34b58f0d7478a8510c6a63af2c1cc6092a6d3d9e": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
@@ -1500,6 +1542,12 @@
 "model": "gemini-3-flash-preview",
 "ok": false,
 "reason": "Görsel üzerinde sonradan eklenmiş kırmızı bir ok işareti (grafik bindirme) bulunmaktadır."
+},
+"3c34e663feff92766b2fd09c7b9ce9ebab3cf080": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde borsa ekranlarında çok sayıda yazı, şirket ismi (Empire State Realty Trust) ve NYSE gibi logolar bulunmaktadır.",
+"strict": 2
 },
 "3d3c0b8d0416047dde0ac9f644033313c5aafbd5": {
 "model": "gemini-3.1-flash-lite",
@@ -2092,6 +2140,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Fotoğrafta TV kanalı logosu, haber ajansı logosu, filigran, ekran yazısı, alt bant, son dakika bandı veya tarih/saat dam"
+},
+"5299d672f0f4ffa7ec29ebe16451f8792af3bbcc": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görsel üzerinde '2 OCAK 2027 CANLI ALTIN FİYATLARI' yazısı ve altın külçesi simgesi bulunmaktadır.",
+"strict": 2
 },
 "52b6a545ed1c95955bb49a88f495fca485967f20": {
 "model": "gemini-3.1-flash-lite",
@@ -3084,6 +3138,12 @@
 "ok": true,
 "reason": "Mikrofon üzerindeki logolar haber ajansı veya kanal logosu kategorisine girmemektedir."
 },
+"78e33b056d1d16e0133338dfb90ef8f8ccb3f8ed": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde TRT Haber logosu, harita üzerinde ülke isimleri (TÜRKİYE, KKTC, GKRY, SURİYE, LÜBNAN) ve bir konum haritası bul",
+"strict": 2
+},
 "78e909c609bc6896737fca52c3bfd5326113ab6e": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -3571,6 +3631,12 @@
 "reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır. Elektrik iletim hatlarını gösteren görsel, elektrik",
 "strict": 2
 },
+"88190154c35886091421098b63f9c51d8c2ee141": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "8830a676597b72dbfac6f74e6016e403d1b111d9": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -3681,6 +3747,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin sol kenarında 'E' harfi görünmektedir.",
+"strict": 2
+},
+"8c989916ef66e480ca473851ff5f656ee835735d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
 "strict": 2
 },
 "8cf7ce1fec69f96d2a3ccd44b4d0a228beb389d3": {
@@ -4991,6 +5063,12 @@
 "reason": "Görselde forma üzerinde 'PASIFIK HOLDING' yazısı, Galatasaray kulüp arması, Puma logosu ve arkadaki oyuncunun formasında",
 "strict": 2
 },
+"bd40bd86da6cc44d59ec6cb52fd0a5964ca56e05": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde borsa ekranlarında çok sayıda yazı, şirket ismi (Empire State Realty Trust) ve NYSE gibi logolar bulunmaktadır.",
+"strict": 2
+},
 "bd6c6a8c1041305c0d54eef9031c8e8bae06c4b0": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -5575,6 +5653,12 @@
 "reason": "Görselde motosikletlerin ön kısımlarında 'KUBA' marka yazıları, arka plandaki panolarda 'ZONTES' ve 'LS2' gibi marka log",
 "strict": 2
 },
+"d3291f47f5412a12d4a5823cccccfde93e310a81": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "d36681be7011fc7e1d160d25bce45f1a5011399c": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -5947,6 +6031,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, filigran veya metin bulunmamaktadır."
+},
+"dd85c1d589e2a95995f619e233764ca5538cd479": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde TRT Haber logosu, harita üzerinde ülke isimleri (TÜRKİYE, KKTC, GKRY, SURİYE, LÜBNAN) ve bir konum haritası bul",
+"strict": 2
 },
 "dd8f94b810f018a216142f57dbd7235c8f500601": {
 "model": "gemini-3.5-flash-lite",
@@ -6651,6 +6741,12 @@
 "ok": false,
 "reason": "Görselin ön planındaki büyük sütun ekranlarda ve iç mekan panolarında Borsa İstanbul'un büyük logo ve yazıları açıkça ye"
 },
+"f668af42b6cc2b24591a3df188b591f2ed1dd52d": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, tarım arazileri ve bir sulama kanalından oluşan doğal bir manzara çekimidir. Herhangi bir yazı, logo veya marka ",
+"strict": 2
+},
 "f6c8cd49e197240094c3331b05f92e0f0555a0dc": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -6966,6 +7062,11 @@
 "ok": true,
 "reason": "Görselde haberde adı geçen Meryem Uzerli ve Halit Ergenç birlikte yer almaktadır."
 },
+"uyum-17d23d3aa023609469d4995c6c0e94344ad39c93": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde borsa ekranlarında çok sayıda yazı, şirket ismi (Empire State Realty Trust) ve NYSE gibi logolar bulunmaktadır."
+},
 "uyum-1911a0f8177310ecaa4b98309fe72569895fc792": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -7066,6 +7167,11 @@
 "ok": true,
 "reason": "Görsel, ABD ve Küba bayrakları ile askeri unsurları içeren, haberin içeriğiyle uyumlu sembolik bir sahnedir."
 },
+"uyum-6c2274991eac4bceaee3708e9b54fc03a5926281": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görsel, haberde adı geçen 79 yaşındaki Faize Karaca'yı değil, başk"
+},
 "uyum-72ec74a9e54f7d66c19e5668238315789f51b934": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -7110,6 +7216,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde ambulans üzerinde 'SAĞLIK BAKANLIĞI' yazısı, araç plakaları ve Citroen logosu bulunmaktadır."
+},
+"uyum-821e582273732ff270a8e443cc01bb80d26932cb": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel üzerinde '2 OCAK 2027 CANLI ALTIN FİYATLARI' yazısı ve altın külçesi simgesi bulunmaktadır."
 },
 "uyum-897212bb6a88f819e414a2d0be248461c6fef7f2": {
 "model": "gemini-3.1-flash-lite",
@@ -7275,6 +7386,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır."
+},
+"uyum-d8c151e83c97354cff7316078867861523d60261": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görsel, dondurucu soğuk ve karlı bir havayı yansıttığı için haberl"
 },
 "uyum-e055b9a99771b8d0e299b35e80a5122316a89156": {
 "model": "gemini-3.1-flash-lite",
