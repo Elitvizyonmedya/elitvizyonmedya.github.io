@@ -1811,6 +1811,9 @@ def seo_fetch_images(root, entries):
             spec = ('genel', 'HABER GRAFİĞİ', title) if sem.get('category') == 'gundem' and not sem.get('slug') else None
         else:
             spec = _EDITORIAL.plan(aid, title, summary, category, _TOPIC, portrait='/img/kisi/' in rel)
+        # Kütüphanede uzay görseli yok; veri merkezi görseli yerine nötr kapak.
+        if not own_by_id.get(aid) and 'gökvatan' in str(title or '').replace('İ','i').lower() and not (sem and sem.get('image')):
+            spec = ('genel', 'HABER GRAFİĞİ', title)
         if spec:
             try:
                 changed += int(_EDITORIAL.render(dst, spec))
@@ -3456,6 +3459,8 @@ def _reusable_breaking_image(row):
     if name in _TOPIC.VARIANTS.get('siyaset', []) and _TOPIC.classify(title, summary, cat) != 'siyaset':
         return False
     if name in _TOPIC.RETIRED_PEOPLE_IMAGES:
+        return False
+    if name in ('trafik-2','tramvay-1') and _TOPIC.classify(title, summary, cat) in ('trafik','otomobil'):
         return False
     if name in ('spor', 'futbol-1', 'futbol-4', 'futbol-5', 'futbol-6', 'dunya', 'ekonomi', 'ekonomi-3', 'editorial-safe', 'toren-1', 'gundem'):
         return False

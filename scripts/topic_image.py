@@ -14,8 +14,8 @@ VARIANTS = {
     'voleybol': ['voleybol-1'],
     'tenis': ['tenis-1', 'tenis-2'],
     'atletizm': ['atletizm-1'],
-    'kaza': ['kaza', 'ambulans-1', 'ambulans-2'],
-    'trafik': ['trafik', 'trafik-2', 'otoyol-1'],
+    'kaza': ['kaza'],
+    'trafik': ['otoyol-1', 'otoyol-2', 'trafik'],
     'otomobil': ['trafik'],
     'toplu_tasima': ['trafik-2'],
     'kar': ['kar', 'kar-2', 'kar-3', 'kar-4'],
@@ -46,7 +46,7 @@ VARIANTS = {
     'siber': ['teknoloji-3', 'bilgisayar-1'],
     'uzay': ['teknoloji-3'],
     'yargi': ['yargi', 'yargi-2', 'mahkeme-1', 'mahkeme-2'],
-    'polis': ['polis'],
+    'polis': ['mahkeme-2'],
     'savunma': ['savunma-jet-1', 'savunma-jet-2', 'savunma-jet-3', 'savunma-drone-1', 'savunma-drone-2'],
     'savas': ['savas-1', 'enkaz'],
     'siyaset': ['meclis', 'siyaset', 'siyaset-2'],
@@ -594,6 +594,33 @@ def thematic_image(key, title):
   return ('market','/img/sd/ekonomi-3.webp')
  if re.search(r'evde(?:ki)? |ev yangın|apartman(?:da|daki)? yangın|evde çıkan yangın',t+' ') and 'yangın' in t:
   return ('yangin','/img/sd/yangin.webp')
+ # 2 Ocak: yinelenen konu uyumsuzlukları.
+ if re.search(r'kütüphane',t):
+  return ('kitap','/img/sd/kutuphane-1.webp')
+ if re.search(r'ithalat.*denetim|gümrük.*denetim',t):
+  return ('liman','/img/sd/liman-1.webp')
+ if re.search(r'doğu akdeniz (geçidi|geçiş)',t):
+  return ('deniz','/img/sd/deniz.webp')
+ if re.search(r'hibe deste|hibe program|hibe yard',t):
+  return ('ekonomi','/img/sd/ekonomi-2.webp')
+ if re.search(r'dondurucu soğuk|şiddetli soğuk|kar yağış|yoğun kar|karla mücadele',t):
+  v=['kar','kar-2','kar-3','kar-4']
+  return ('kar','/img/sd/'+v[fnv1a(str(key or title))%len(v)]+'.webp')
+ if re.search(r'şok cihaz|defibrilatör',t):
+  return ('saglik','/img/sd/saglik.webp')
+ if 'dini lider' in t and re.search(r'iran|iranlı|hamaney',t):
+  return ('din','/img/sd/cami-2.webp')
+ if re.match(r'^(abd başkanı )?trump.{0,3}tan .*açıklama',t) and os.path.isfile(os.path.join(SEM_ROOT,'img','kisi','donald-trump.webp')):
+  return ('savas' if re.search(r'iran|savaş|saldırı',t) else 'diplomasi','/img/kisi/donald-trump.webp')
+ if re.search(r'patlama',t) and re.search(r'iran|meşhed|tahran|isfehan|şiraz',t):
+  return ('savas','/img/sd/enkaz.webp')
+ if re.search(r'yılbaşı|kutlama',t) and re.search(r'\d+\s*(kişi\s*)?(ölü|öldü|yaşamını yitirdi|hayatını kaybetti|yaralı)|bilanço ağır',t):
+  return ('saglik','/img/sd/hastane-1.webp')
+ if re.search(r'şüpheli ölüm|boğdu|boğarak|boğduğu|boğuldu|cinayet',t) and re.search(r'gözaltı|tutuk|öldür|boğ',t):
+  v=['yargi-2','mahkeme-1']
+  return ('yargi','/img/sd/'+v[fnv1a(str(key or title))%len(v)]+'.webp')
+ if re.search(r'trafik cez|ehliyetsiz sürücü|trafik denetim',t):
+  return ('trafik','/img/sd/otoyol-1.webp')
  if 'toplu taşıma' in t:
   return ('toplu_tasima','/img/sd/trafik-2.webp')
  if 'emekli maaş' in t:
@@ -606,6 +633,7 @@ def thematic_image(key, title):
 
 # Eğlence haberlerinde başka kişilerin yüzlerini gösteren eski kütüphane fotoğrafları kullanılmaz.
 RETIRED_PEOPLE_IMAGES = {
+ 'ambulans-2':'kaza', 'polis':'mahkeme-2',
  'konser-1':'sahne-notr', 'konser-2':'sahne-notr',
  'magazin':'magazin-notr', 'magazin-2':'magazin-notr', 'toren-1':'dunya-2', 'dizi':'sinema-notr',
 }
@@ -626,6 +654,8 @@ def sem_choice(key,title,summary='',category='',kind=None):
   out['image']=themed[1]
   out['slug']=None
   out['person_or_null']=None
+ if out.get('category') in ('trafik','otomobil') and str(out.get('image') or '') in ('/img/sd/trafik-2.webp','/img/sd/tramvay-1.webp'):
+  out['image']='/img/sd/otoyol-1.webp'
  selected=str(out.get('image') or '')
  if selected.startswith('/img/sd/'):
   name=selected.rsplit('/',1)[-1].replace('.webp','')
