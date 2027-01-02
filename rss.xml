@@ -6,7 +6,7 @@
     <description>Elitvizyon güncel haberleri: gündem, dünya, ekonomi, spor, teknoloji ve magazin.</description>
     <language>tr-TR</language>
     <atom:link href="https://elitvizyon.net/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 02 Jan 2027 15:00:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:10:22 +0000</lastBuildDate>
     <image><url>https://elitvizyon.net/img/icon-512.png</url><title>Elitvizyon</title><link>https://elitvizyon.net/</link></image>
     <item>
       <title>Juventus'tan Mason Greenwood iddiası</title>
@@ -25,6 +25,24 @@
       <pubDate>Sat, 02 Jan 2027 12:47:59 +0000</pubDate>
       <category>SPOR</category>
       <media:content url="https://elitvizyon.net/haber/de69561e552feec6/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Bakan Fidan'dan kritik diplomasi trafiği</title>
+      <link>https://elitvizyon.net/haber/4b0d77b8b7a8c2b6/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/4b0d77b8b7a8c2b6/</guid>
+      <description>Dışişleri Bakanı Hakan Fidan, Suriye Dışişleri Bakanı Esad Hasan Şeybani, İran Dışişleri Bakanı Abbas Arakçi ve R4 ülkelerinin dışişleri bakanlarıyla ayrı ayrı telefon görüşmeleri ve çevrimiçi toplantı gerçekleştirdi.</description>
+      <pubDate>Sat, 02 Jan 2027 12:26:00 +0000</pubDate>
+      <category>GÜNDEM</category>
+      <media:content url="https://elitvizyon.net/haber/4b0d77b8b7a8c2b6/kapak.webp" medium="image" type="image/webp" />
+    </item>
+    <item>
+      <title>Rafael Benítez Ipswich Town teknik direktörlüğüne getirildi</title>
+      <link>https://elitvizyon.net/haber/adad05defa3f2e82/</link>
+      <guid isPermaLink="true">https://elitvizyon.net/haber/adad05defa3f2e82/</guid>
+      <description>İngiltere Premier Lig temsilcisi Ipswich Town, 66 yaşındaki İspanyol teknik direktör Rafael Benítez ile 2026 yazına dek sözleşme imzaladı.</description>
+      <pubDate>Sat, 02 Jan 2027 12:09:53 +0000</pubDate>
+      <category>SPOR</category>
+      <media:content url="https://elitvizyon.net/haber/adad05defa3f2e82/kapak.webp" medium="image" type="image/webp" />
     </item>
     <item>
       <title>İran: Fordow ve Natanz nükleer tesislerinde radyasyon bulaşması yok</title>
@@ -439,24 +457,6 @@
       <pubDate>Sat, 02 Jan 2027 03:56:00 +0000</pubDate>
       <category>DÜNYA</category>
       <media:content url="https://elitvizyon.net/haber/16e385693925a5b6/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>abd başkanı trump'ın hedefindeki kazma dağı'nın stratejik önemi</title>
-      <link>https://elitvizyon.net/haber/2d22492b3e4cf7dc/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/2d22492b3e4cf7dc/</guid>
-      <description>abd başkanı trump'ın savaş bitmeden hedef alınabileceğini söylediği kazma dağı, iran'ın nükleer tesislerini ve santrifüjlerini yerin metrelerce altına taşıdığı iddialarıyla yeniden dünya gündemine oturdu.</description>
-      <pubDate>Sat, 02 Jan 2027 03:25:00 +0000</pubDate>
-      <category>DÜNYA</category>
-      <media:content url="https://elitvizyon.net/haber/2d22492b3e4cf7dc/kapak.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Başsavcılıktan Fatma Betül Sayan Kaya açıklaması: İddialar gerçeği yansıtmıyor</title>
-      <link>https://elitvizyon.net/haber/40407bfd80da4d26/</link>
-      <guid isPermaLink="true">https://elitvizyon.net/haber/40407bfd80da4d26/</guid>
-      <description>İstanbul Cumhuriyet Başsavcılığı, Fatma Betül Sayan Kaya'nın adli kontrol şartını ihlal ederek AVM'ye gittiği iddialarını yalanlayarak incelemelerde ihlale rastlanmadığını açıkladı ve yalan paylaşımlara soruşturma başlattı.</description>
-      <pubDate>Sat, 02 Jan 2027 02:40:22 +0000</pubDate>
-      <category>GÜNDEM</category>
-      <media:content url="https://elitvizyon.net/haber/40407bfd80da4d26/kapak.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>

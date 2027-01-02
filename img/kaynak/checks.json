@@ -285,6 +285,12 @@
 "reason": "Görselin sol tarafında büyük puntolarla 'KARMA' yazısı yer almaktadır.",
 "strict": 2
 },
+"0a254bfff04be8f514560262874ce3778755a9f1": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Arka planda Türkiye Cumhuriyeti Dışişleri Bakanlığı'nın logosu ve çok sayıda dilde yazılmış kurum ismi bulunmaktadır.",
+"strict": 2
+},
 "0a377d829eb7fe479a1d2cc591dfa539c29453d2": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -1609,6 +1615,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
+"3b32ac72679a746a8b73f7da0f7dbf4fe85f06ae": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Arka planda Türkiye Cumhuriyeti Dışişleri Bakanlığı'nın logosu ve çok sayıda dilde yazılmış kurum ismi bulunmaktadır.",
 "strict": 2
 },
 "3b3cf9cd339c224ce9e9857031152dfdadccfbfb": {
@@ -4179,6 +4191,12 @@
 "reason": "Kişinin ceket yakasında Türk bayrağı rozeti bulunmaktadır.",
 "strict": 2
 },
+"9458e3b25d52871f30116f921fffce9afe37d72e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Everton kulübü logoları, Cazoo ve Hummel marka yazıları bulunmaktadır.",
+"strict": 2
+},
 "945a955b1586c6fa17cabf87f1465471990254a7": {
 "model": "gemini-3.5-flash-lite",
 "ok": false,
@@ -5763,6 +5781,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": false,
 "reason": "Sol üst köşede Nedim Şener'e ait portre ve isim içeren bir grafik/künye yer almaktadır."
+},
+"c8d82641a887558be54b188db456b0ea1b38d34c": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Everton kulübü logoları, Cazoo ve Hummel marka yazıları bulunmaktadır.",
+"strict": 2
 },
 "c92bdbb37f295796ab7dd5f4e42ed02f6f5624c3": {
 "model": "gemini-3.1-flash-lite",
@@ -7823,6 +7847,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde Sandra Bullock ve oğlu Louis'nin geçmiş yıllara ait olduğu belirtilen fotoğrafı yer almaktadır."
+},
+"uyum-af960127620519e9683622531922f4d409fd8f15": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Everton kulübü logoları, Cazoo ve Hummel marka yazıları bulunmaktadır."
 },
 "uyum-b1b5b86f527ad558d9ca9e89c52e7c03d29b1b21": {
 "model": "gemini-3.1-flash-lite",
