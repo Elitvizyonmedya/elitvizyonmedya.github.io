@@ -147,6 +147,12 @@
 "reason": "Askerin kaskının üzerinde küçük bir logo ve yazı etiketi bulunmaktadır.",
 "strict": 2
 },
+"061fb8bf6382b6a6942801b0c26cc132641814fb": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görseldeki bez çanta üzerinde Türkiye Cumhuriyeti Cumhurbaşkanlığı arması ve yazı bulunmaktadır.",
+"strict": 2
+},
 "066f26e498d02ab9879785dd28e5ea75826a6a08": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -1207,6 +1213,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı veya filigran bulunmamaktadır."
+},
+"312fe289d9dedf972517cd54ecc101ce65a406e0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "31d1b049e25dabc6e9522aba832775d6bbbcc586": {
 "model": "gemini-3.1-flash-lite",
@@ -2541,6 +2553,12 @@
 "reason": "Görselde Beşiktaş kulüp logosu, futbolcuların formalarında çeşitli sponsor logoları (Auchan, Nexans, vb.) ve forma üzeri",
 "strict": 2
 },
+"6620f6a54f18ab92164dcefcd65d6d35231af8cd": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde futbolcunun şortunda '26' rakamı ve formasında marka logosu bulunmaktadır.",
+"strict": 2
+},
 "66a346f99d9ee10f88b947d31815dba1339c7aff": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -2669,6 +2687,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde kanal logosu, alt bant, son dakika yazısı veya filigran bulunmamaktadır."
+},
+"6b40c224783fd3db6d158bd6999c7babeb6df11a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "6b5f3b25d015fe2938f61a51e30001d2a290c302": {
 "model": "gemini-3.1-flash-lite",
@@ -3815,6 +3839,12 @@
 "ok": false,
 "reason": "Görselin üzerinde Borsa İstanbul'un kurumsal logosu ve ismi belirgin bir şekilde yer almaktadır."
 },
+"964f0bd130743a8477f1b483f235441e9310be6c": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görselde Uraz Kaygılaroğlu ve eski eşi Melis İşiten kızlarıyla bir",
+"strict": 2
+},
 "9652829f05a92a510d08e8813cc72406ad7c5356": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -4102,6 +4132,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel tamamen karanlık bir arka plan üzerinde hareket eden bir ışık kaynağı ve izinden oluşmaktadır; herhangi bir yazı,",
+"strict": 2
+},
+"9f4d390afbd3c0cb333865f5154311d98c78969a": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin kravatında Lübnan bayrağını temsil eden küçük bir sedir ağacı amblemi ve ceket yakasında küçük bir rozet bulunma",
 "strict": 2
 },
 "9fd99f2025e3edf389527de7e76134c85ff139ed": {
@@ -4503,6 +4539,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, alt bant, filigran veya haber yazısı bulunmamaktadır."
 },
+"b0928bb0275e0a0d7712b68a6a456644ee0e7e96": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde futbolcunun şortunda '26' rakamı ve formasında marka logosu bulunmaktadır.",
+"strict": 2
+},
 "b0caa6d9d8ecb4a57deefa02d9202f6d6c2a5ea9": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -4870,6 +4912,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin üst kısmında İHA (İhlas Haber Ajansı) logosu ve altında haber metni içeren bir bant bulunmaktadır."
+},
+"bd24d159fc2db5a25e8e5205e2ed9efb46d03df9": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "bd37b3965ddd1b26b080b0bccf6c761766208bff": {
 "model": "gemini-3.1-flash-lite",
@@ -5404,6 +5452,12 @@
 "reason": "The headscarf worn by the healthcare worker features a repeating Gucci logo pattern, and the medical waste bin contains ",
 "strict": 2
 },
+"d21cc5bfb177e61cdd0724d71bece9b8274f2632": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görselde Uraz Kaygılaroğlu ve eski eşi Melis İşiten kızlarıyla bir",
+"strict": 2
+},
 "d242ab40438d3a226fd5682ca9c5365a1a11ae49": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -5880,6 +5934,12 @@
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir TV logosu, haber bandı veya filigran bulunmamaktadır. Kişilerin yakalarındaki küçük fotoğra"
 },
+"e09e249b9b1767cca33e6d14d2687fa8f8bdda86": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "e0d20d3d1b2af1f9ed72c452f5363dbb94191045": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -5974,6 +6034,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": false,
 "reason": "Görselin üzerinde 'CANLI YAYIN' şeklinde ekran yazısı/grafiği yer almaktadır."
+},
+"e40c548c2c844609bccacf037092e4ed914ecced": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin kravatında Lübnan bayrağını temsil eden küçük bir sedir ağacı amblemi ve ceket yakasında küçük bir rozet bulunma",
+"strict": 2
 },
 "e4151762452a083460d6c469a41735f6e8909559": {
 "model": "gemini-3.1-flash-lite",
@@ -6705,6 +6771,12 @@
 "ok": true,
 "reason": "Görsel üzerinde TV kanalı, ajans logosu, filigran, alt bant veya benzeri eklenmiş bir logo bulunmamaktadır; kıyafetler ü"
 },
+"fe74c824ea1088237bdbc04c8a7accbb3155c338": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görseldeki bez çanta üzerinde Türkiye Cumhuriyeti Cumhurbaşkanlığı arması ve yazı bulunmaktadır.",
+"strict": 2
+},
 "fe8501178dbe87d354876e7e416812d17208abac": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -6805,6 +6877,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel, taşınmaz satışını temsil eden genel bir sahnedir, haberle uyumludur."
+},
+"uyum-2712407fd58b9779e77505d12d316137a44e904b": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görselde Uraz Kaygılaroğlu ve eski eşi Melis İşiten kızlarıyla bir"
 },
 "uyum-349627622e75a065defa5ad72cf01b0bf4b21517": {
 "model": "gemini-3.1-flash-lite",
@@ -6960,6 +7037,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görseldeki kişi Fatma Betül Sayan Kaya'dır ve haber içeriğiyle doğ"
+},
+"uyum-98fad8a476b1a8b494572bac4bb362db78358503": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde futbolcunun şortunda '26' rakamı ve formasında marka logosu bulunmaktadır."
 },
 "uyum-9bc142b58fcb7400b03d727b2d3c6e587c22cf40": {
 "model": "gemini-3.1-flash-lite",
