@@ -378,6 +378,12 @@
 "reason": "Görselde CIA ve Mossad'a ait logolar, bu logoların üzerindeki yazılar ve İran bayrağı üzerindeki amblem bulunmaktadır.",
 "strict": 2
 },
+"0f56a7c9d02ffd2ab40cccc61daf71d0d3ce5aa0": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görseldeki kişi Ebru Şahin'dir ve haberde bahsedilen Finlandiya'da",
+"strict": 2
+},
 "100e3700cd08674812fc1bc085880bd38b9c3ae0": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -720,6 +726,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır. Geleneksel kıyafetler ve dekoratif desenler",
+"strict": 2
+},
+"1dfda68a0da40d7d3767b9171bff258966464275": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üst kısmında belirgin bir şekilde 'Google' yazısı ve logosu yer almaktadır.",
 "strict": 2
 },
 "1e0255518ea80027d724465984ddad57f67601fe": {
@@ -1487,6 +1499,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
+"strict": 2
+},
+"3d576581aea57121b635b982dd6330f55582102d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin ceketinin yakasında küçük bir rozet/amblem bulunmaktadır.",
 "strict": 2
 },
 "3d6f912a71a157c5c577f28ba146faa927066b84": {
@@ -2371,6 +2389,12 @@
 "reason": "Donald Trump'ın ceketinin yakasında Amerikan bayrağı şeklinde bir rozet (pin) bulunmaktadır.",
 "strict": 2
 },
+"5f736ec9232dae485ddc1688d8e847e3987a3e87": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Kişinin ceketinin yakasında küçük bir rozet/amblem bulunmaktadır.",
+"strict": 2
+},
 "5fc84029258aa4e3a7b321167ae3dbb9f773a5d2": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -2521,6 +2545,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde 'aselsan', 'OED', 'HEARTLINE', 'TÜRKİYE CUMHURİYETİ SAĞLIK BAKANLIĞI' gibi birçok yazı ve çeşitli kurum logolar",
+"strict": 2
+},
+"66b96ff815c310edd5485476a4c159b8ddb00553": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görsel üzerinde '2 OCAK 2027' ve 'YAĞIŞ RAPORU' yazıları ile bir bulut ve yağmur simgesi (grafik/logo) bulunmaktadır.",
 "strict": 2
 },
 "66c08fae1a4ecaea286fe7f69841a5dba4ff1ae3": {
@@ -2806,6 +2836,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir logo, yazı veya haber bandı bulunmamaktadır."
+},
+"726382f876b40e545127f3361dc499bed4f28bd0": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Türkiye Cumhuriyeti Sağlık Bakanlığı'nın logosu ve üzerinde kurumun adı yazılıdır.",
+"strict": 2
 },
 "72983847622c473643f0a9531454d5c1b3718cbc": {
 "model": "gemini-3.1-flash-lite",
@@ -4559,6 +4595,12 @@
 "reason": "Öndeki askerin kolunda Türk bayrağı ve bir askeri birim amblemi/logosu bulunmaktadır.",
 "strict": 2
 },
+"b4eac36ef85d8ae405b39293d22d0f659b5a180e": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Türk Lirası banknotları üzerinde 'Türkiye Cumhuriyet Merkez Bankası', banknot değerleri (200, 100, 50) ve seri ",
+"strict": 2
+},
 "b5008a4adea448052a75a9fd654aaf9815434b0e": {
 "model": "gemini-3-flash-preview",
 "ok": true,
@@ -4950,6 +4992,12 @@
 "ok": false,
 "reason": "Görselin sol üst kısmında büyük bir TÜBİTAK logosu ve yazısı bulunmaktadır."
 },
+"c266f1ea827d26d3eb2e2baf1fe03e4fd623bdf3": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde Türk Lirası banknotları üzerinde 'Türkiye Cumhuriyet Merkez Bankası', banknot değerleri (200, 100, 50) ve seri ",
+"strict": 2
+},
 "c26d935d58a946af93624fffab9f406e5cde16a8": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -5092,6 +5140,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
+"c75672f6d1355beb5a487b8b5c44004572a58057": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde 'Bir dönemin ünlü oyuncusu YILLAR SONRA' şeklinde Türkçe metin bulunmaktadır.",
 "strict": 2
 },
 "c756caeee0f13157e660df046be7b69bbf216b27": {
@@ -5626,6 +5680,12 @@
 "reason": "Kişinin ceket yakasında Türkiye Cumhuriyeti bayrağı rozeti ve sağ tarafta Türk bayrağı bulunmaktadır.",
 "strict": 2
 },
+"d9b4759c40a753537a44aa9fea180d46e58324a0": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görsel üzerinde '2 OCAK 2027' ve 'YAĞIŞ RAPORU' yazıları ile bir bulut ve yağmur simgesi (grafik/logo) bulunmaktadır.",
+"strict": 2
+},
 "d9d546ad8336843392a5d4d125e0eb7a9840765b": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -5840,6 +5900,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, filigran veya metin bulunmamaktadır."
+},
+"e17eebc80c0bead29e63a116198af4cd442968dc": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üzerinde 'Bir dönemin ünlü oyuncusu YILLAR SONRA' şeklinde Türkçe metin bulunmaktadır.",
+"strict": 2
 },
 "e1dec28de5c50cbcf9f3b460316327b84c043cf1": {
 "model": "gemini-3.1-flash-lite",
@@ -6138,6 +6204,12 @@
 "reason": "Görselde Jandarma aracının üzerinde, önündeki tabelada ve arka plandaki binada çeşitli yazılar ve resmi kurum logoları b",
 "strict": 2
 },
+"ebc93fb697f3b9b04c7240a439a81bf197cee1b3": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
+},
 "ec0bce277fc6b49ec430a6300b6967bf06c8dc7a": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -6231,10 +6303,22 @@
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber ajansı logosu, alt bant veya filigran bulunmamaktadır."
 },
+"ef6a718bbee143437bb6c74c1a80ad2c309ba051": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin üst kısmında belirgin bir şekilde 'Google' yazısı ve logosu yer almaktadır.",
+"strict": 2
+},
 "ef9fa94ebf0fb68e4e58db09c3efd9dd00266901": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Ceket yakasında küçük bir rozet/logo bulunmaktadır.",
+"strict": 2
+},
+"efef894e00450267cd9befbb7197e7d773b25bf5": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görseldeki kişi Ebru Şahin'dir ve haberde bahsedilen Finlandiya'da",
 "strict": 2
 },
 "eff476d4f444f91bb90b1ad1b94aae74740d1ed5": {
@@ -6420,6 +6504,12 @@
 "model": "gemini-3-flash-preview",
 "ok": true,
 "reason": "Görselde herhangi bir kanal logosu, filigran veya haber bandı bulunmamaktadır."
+},
+"f759b8a89e441dab3503c7a846f13d08888ee925": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır.",
+"strict": 2
 },
 "f75fdf637cf6cab14a5206850f9ddca20e17ed7b": {
 "model": "gemini-3.1-flash-lite",
@@ -6681,6 +6771,11 @@
 "ok": true,
 "reason": "Görselde Ediz Gürel'in boynundaki yaka kartı askısında ve arka plandaki yeşil panoda satranç turnuvalarına ait logolar v"
 },
+"uyum-0eaf69a8472e538cc4c2c6297ad5a81a2f3da4bd": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı veya logo bulunmamaktadır. Görseldeki kişi Ebru Şahin'dir ve haberde bahsedilen Finlandiya'da"
+},
 "uyum-1394547291b6a9047af6af88f940681f5ff9e2a7": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -6890,6 +6985,11 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde forma üzerinde 'PASIFIK HOLDING' yazısı, Galatasaray kulüp arması, Puma logosu ve arkadaki oyuncunun formasında"
+},
+"uyum-a6d4fc340f47a89f92c66fdd80e8b07665a32aed": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselin üzerinde 'Bir dönemin ünlü oyuncusu YILLAR SONRA' şeklinde Türkçe metin bulunmaktadır."
 },
 "uyum-a976d00dc6d932d935453000b7fa7a69ba671722": {
 "model": "gemini-3.1-flash-lite",
