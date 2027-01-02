@@ -198,6 +198,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik işareti bulunmamaktadır. Arka plandaki ekran sadece eski bir fotoğra",
 "strict": 2
 },
+"084121a2591fc091bcae4a377d8d91c015720712": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ alt köşesinde 'Ahmet Hakan' yazısı ve figürün altında '1967' ibaresi bulunmaktadır.",
+"strict": 2
+},
 "08bfd245b988769566d786515e38f413d34b9cec": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -555,6 +561,12 @@
 "ok": true,
 "reason": "Görsel üzerinde TV kanalı logosu, haber ajansı logosu, filigran, alt bant veya benzeri herhangi bir yayın unsuru bulunma"
 },
+"1734430eed7d0a39f5adc5c5f7dc567a9b7637f2": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselin sağ alt köşesinde 'Ahmet Hakan' yazısı ve figürün altında '1967' ibaresi bulunmaktadır.",
+"strict": 2
+},
 "175e071d755543cd077d5f0437cad6c007637fd3": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -667,6 +679,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselin arka planında İsrail bayrağının bir kısmı (Mavi Davud Yıldızı) görünmektedir, bu bir sembol/logo niteliğindedir",
+"strict": 2
+},
+"1ca104dd92869f150860ff08ce4beb09d27f8bd2": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görsel üzerinde 'Kazma Dağı' ve 'Natanz nükleer santrali' yazıları ile sol alt köşede bir ölçek çubuğu ve bir logo/ikon ",
 "strict": 2
 },
 "1cac8bd0e5a48961680ea3fd9e551716fa2872cb": {
@@ -1488,6 +1506,12 @@
 "ok": false,
 "reason": "Televizyon ekranında maç yayınına ait skor tabelası ve grafikler yer almaktadır."
 },
+"3e48f2d70e6a5832527394c73ae5abddfe54db55": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görsel üzerinde 'Kazma Dağı' ve 'Natanz nükleer santrali' yazıları ile sol alt köşede bir ölçek çubuğu ve bir logo/ikon ",
+"strict": 2
+},
 "3f0775b585d995d9347ba9841227ea762ebc4480": {
 "model": "gemini-3.1-flash-lite",
 "ok": false,
@@ -1904,6 +1928,12 @@
 "model": "gemini-3.5-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı logosu, haber bandı, filigran veya ek yazısı bulunmamaktadır."
+},
+"4e6657ccbf70433b9cf586de6e98259cdf115b74": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, Doha şehir silüetini gösteren bir gece manzarasıdır. Yapılan detaylı incelemede herhangi bir yazı, logo, marka i",
+"strict": 2
 },
 "4e8abbd9e55b3deb7974a882de7f051731a4ad36": {
 "model": "gemini-3.1-flash-lite",
@@ -2509,6 +2539,12 @@
 "ok": false,
 "reason": "Görselin sağ tarafında DHA haber ajansının logosu bulunmaktadır."
 },
+"6728c71639a90ad68a5223bdb92c11d544e2c2d1": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
 "67354202014417a6e03d0f11842876a8f401e7fd": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -2743,6 +2779,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görsel üzerinde herhangi bir kanal logosu, alt bant veya filigran bulunmamaktadır."
+},
+"70da7321857b19c8edcd7f9e22929c7307ee64fe": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde sağ taraftaki oyuncunun formasında UEFA Şampiyonlar Ligi logosu ve 'FOUNDATION' yazısı, sol taraftaki oyuncunun",
+"strict": 2
 },
 "712f985e5ed02047753513be0605661373876fb7": {
 "model": "gemini-flash-lite-latest",
@@ -3040,6 +3082,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": true,
 "reason": "Görselde herhangi bir TV kanalı, haber ajansı logosu veya haber bandı bulunmamaktadır. Görünen yazı kurumun kendi tabela"
+},
+"7be80975507a6fc81ba6693703992f60934db9b9": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde şehir isimleri, gün isimleri ve hava durumu sıcaklık değerlerini belirten metinler ve rakamlar bulunmaktadır.",
+"strict": 2
 },
 "7bed221958461b43359e6f7aafe8faff83d9fc88": {
 "model": "gemini-3.1-flash-lite",
@@ -4325,6 +4373,12 @@
 "reason": "Görselde herhangi bir yazı, logo, marka veya grafik öğesi bulunmamaktadır.",
 "strict": 2
 },
+"ad6186dd4a74318ce876a6d78e22b947cfdaa6e3": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görsel, Doha şehir silüetini gösteren bir gece manzarasıdır. Yapılan detaylı incelemede herhangi bir yazı, logo, marka i",
+"strict": 2
+},
 "ad6afc533dab48e445758c2a459c91851d44ffd9": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -5394,6 +5448,12 @@
 "reason": "Forma üzerinde 'beko' yazısı, Beşiktaş kulüp arması ve Nike logosu bulunmaktadır.",
 "strict": 2
 },
+"d4b760644f7af861bebee9f4e3552c0d9d83e55d": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde sağ taraftaki oyuncunun formasında UEFA Şampiyonlar Ligi logosu ve 'FOUNDATION' yazısı, sol taraftaki oyuncunun",
+"strict": 2
+},
 "d566485dfb6332a4fee046dbfc84dcb108611d47": {
 "model": "gemini-3.1-flash-lite",
 "ok": true,
@@ -5634,6 +5694,12 @@
 "ok": true,
 "reason": "Görselde herhangi bir haber kanalı logosu, filigran veya haber bandı bulunmamaktadır."
 },
+"db6de81c37d4b4a52823082937eadec757ed3b8a": {
+"model": "gemini-3.1-flash-lite",
+"ok": true,
+"reason": "Görselde herhangi bir yazı, logo veya marka işareti bulunmamaktadır.",
+"strict": 2
+},
 "db9b9d786609ee6023cfb386513dfad5ca775a3a": {
 "model": "gemini-3.5-flash-lite",
 "ok": true,
@@ -5720,6 +5786,12 @@
 "model": "gemini-3.1-flash-lite",
 "ok": false,
 "reason": "Görselde Türk bayrağı sembolü, Suudi Arabistan bayrağı ve bayrak üzerindeki yazı/amblem bulunmaktadır.",
+"strict": 2
+},
+"df4ac1139adf65feef4fdc591a4f8f72b937e2bc": {
+"model": "gemini-3.1-flash-lite",
+"ok": false,
+"reason": "Görselde şehir isimleri, gün isimleri ve hava durumu sıcaklık değerlerini belirten metinler ve rakamlar bulunmaktadır.",
 "strict": 2
 },
 "df55becff541389807f87ae7cce359b11ddab9a4": {
